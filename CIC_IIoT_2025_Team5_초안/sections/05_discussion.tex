@@ -1,0 +1,27 @@
+\section{Discussion and Future Work}
+Our analysis supports three practical conclusions.
+First, aggregation length is part of the experimental design.
+The ten representations of a capture are evaluated separately, and their shared temporal boundaries prevent overlap between training and test intervals.
+The nine-second Full71 tree performs best in the length comparison.
+The nine-second Full71 and ten-second Selected63 experiments differ in both aggregation length and feature count.
+
+Second, all-zero observations are useful parts of the provided data.
+Their exclusion reduces the performance of the one-second baseline on the same complete test set.
+We retain them rather than equate zero values with invalid records.
+The result demonstrates why a preprocessing decision should be evaluated under a fixed test condition.
+
+Third, feature reduction depends on aggregation length and model choice.
+The ten-second Selected63 tree is a practical baseline candidate with 97.91\% accuracy and 96.06\% macro-F1.
+Its remaining errors deserve attention, especially for web and brute force observations.
+The historical one-second reduction is a useful exploratory lead, subject to a new training-only selection experiment.
+
+These results describe prediction on the later parts of the same captures.
+The file has only one benign capture episode, and the web class is concentrated on one device.
+Strong performance here therefore motivates testing on other capture dates and devices rather than a claim of universal deployment performance.
+The matched comparison controls which episodes appear in testing. It does not make the aggregated rows identical or give equal weight to every episode.
+
+If we continue with this dataset for the final project, we prioritize two extensions.
+We first inspect web and brute force errors and compare a small number of targeted changes under the same split.
+We then seek additional benign captures and device diversity for a separate-session evaluation.
+The intended application is classification of device observation windows into benign traffic and attack categories.
+It is not yet a claim about packet-level detection latency or an operational alarm system.

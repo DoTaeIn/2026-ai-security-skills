@@ -1,0 +1,35 @@
+\subsection{Baseline Performance}
+We compare DT (Decision Tree) and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
+DT uses a maximum depth of 10 and a random seed of 42.
+LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
+Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
+We do not perform a hyperparameter search.
+
+\input{tables/03_baseline.tex}
+
+\begin{figure}[!htb]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/03a_window_comparison.pdf}
+\caption{Full71 DT across lengths.}\label{fig:window-comparison}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/03b_class_recall.pdf}
+\caption{Recall at ten seconds.}\label{fig:class-recall}
+\end{subfigure}
+\caption{\textbf{Aggregation and class-specific results.} The common-capture curve uses the same 664 test episodes at every length; rows still differ by aggregation length. Recall is reported for Full71 and Selected63 on the same 4,216 test rows.}
+\label{fig:performance}
+\end{figure}
+
+Table~\ref{tab:baseline} shows higher macro-F1 for DT than LR in the detailed comparisons.
+At ten seconds, Selected63 reduces the feature count by 11.27\% and raises DT macro-F1 by 0.77 percentage points.
+The one-second historical 47-feature set reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
+This result remains exploratory because Historical47 comes from the earlier analysis.
+
+Figure~\ref{fig:window-comparison} shows the highest Full71 macro-F1 at nine seconds: 95.48\% on all eligible test captures and 95.09\% on the common captures.
+Figure~\ref{fig:class-recall} shows the tradeoff of the ten-second reduction.
+Recall for the brute force class falls from 93.22\% to 91.53\%, while web recall remains 91.18\%.
+Benign FPR rises from 0.58\% to 0.69\%.
+The improvement in average performance does not mean that every class improves.

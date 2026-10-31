@@ -1,0 +1,19 @@
+\section{Dataset Overview}
+We analyze DataSense (CIC IIoT 2025), a dataset from CIC (Canadian Institute for Cybersecurity) for security research in IIoT (Industrial Internet of Things)~\citep{firouzi2025datasense}.
+The task is multiclass classification with target column \texttt{label2} and eight categories: benign, reconnaissance, DoS (Denial of Service), DDoS (Distributed Denial of Service), MITM (Man in the Middle), malware, web, and brute force.
+We ask how aggregation length and preprocessing choices affect this task.
+Our analysis covers the complete provided CSV (Comma-Separated Values) file.
+It contains alternative aggregations of the same captures, rather than 685,671 independent attack events.
+Table~\ref{tab:overview} defines the scope of our experiments.
+
+\input{tables/01_overview.tex}
+
+\section{Dataset Collection and Preprocessing}
+\subsection{Dataset Collection}
+The original research combines sensor and network observations in a controlled laboratory~\citep{firouzi2025datasense}.
+The official distribution is available from the Canadian Institute for Cybersecurity.\footnote{\url{https://www.unb.ca/cic/datasets/iiot-dataset-2025.html}}
+We use the combined file supplied to our team. Each row summarizes one device over a window of 1 to 10 seconds.
+Its numeric inputs describe traffic counts, packet sizes, time intervals, protocol flags, and log statistics.
+The official laboratory description lists 40 devices and 12 hours of normal operation; our file contains 38 observed devices and one hour of benign observations.
+These scopes must be distinguished.
+Figure~\ref{fig:composition} shows substantial class and device imbalance. Web observations occur on one device, \texttt{edge1}.

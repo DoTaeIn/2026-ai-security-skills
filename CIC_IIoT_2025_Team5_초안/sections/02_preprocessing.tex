@@ -1,0 +1,48 @@
+\subsection{Dataset Preprocessing}
+We process all rows and evaluate each aggregation length separately.
+The model inputs are 71 numeric features. Identifiers, timestamps, and labels support data checks and splitting. They are excluded from classifier inputs.
+We exclude fields that contain long lists from both the model inputs and the quality checks.
+No missing or infinite values occur in the checked fields.
+No duplicate records are found when the loaded metadata and numeric features are considered together.
+Repeated numeric vectors at different devices or times remain valid observations.
+
+We retain all-zero windows, in which all 71 input features are zero. Their frequency is 34.71\% at one second and 1.43\% at ten seconds.
+Table~\ref{tab:zero-policy} compares both training policies on the same complete one-second test set.
+Excluding all-zero windows from the training set reduces accuracy by 29.45 percentage points.
+The FPR (False Positive Rate) for benign observations rises from 2.51\% to 51.28\%.
+An evaluation restricted to active observations would answer a different question.
+We therefore retain zero windows in the primary baseline and do not discard extreme traffic merely because its magnitude is large.
+
+\input{tables/02_zero_policy.tex}
+
+We infer 937 capture episodes from the timestamps and detailed labels.
+Within each detailed label, intervals separated by at most ten seconds form a continuous episode across devices and aggregation lengths.
+The resulting episodes correspond one to one with the original full capture labels.
+For every episode, we place the split at 80\% of elapsed capture time.
+This boundary is shared across its devices and aggregation lengths.
+A row enters training only if its window ends by the boundary; it enters testing only if its window starts at or after the boundary.
+We purge windows that cross the boundary.
+This matters because attack windows at eight, nine, and ten seconds overlap between adjacent rows.
+
+Across all lengths, the split contains 544,985 training rows, 123,604 test rows, and 17,082 purged rows.
+The training and test intervals do not overlap under the verified capture grouping.
+These pooled counts describe the audit; each length uses a separate model.
+The test set represents later observations within the same captures.
+Model transformations and selection of the new 63-feature set use training data only.
+The historical 47-feature comparator comes from our earlier exploratory analysis and does not share this selection guarantee.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/01a_class_distribution.pdf}
+\caption{Class distribution.}\label{fig:class-counts}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/01b_device_coverage.pdf}
+\caption{Device coverage.}\label{fig:device-coverage}
+\end{subfigure}
+\caption{\textbf{Composition of the one-second data.} The left panel counts rows; the right panel counts devices with at least one row in each class.}
+\label{fig:composition}
+\end{figure}
