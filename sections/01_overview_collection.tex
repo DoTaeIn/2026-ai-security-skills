@@ -1,0 +1,18 @@
+\section{Dataset Overview and Collection}
+\subsection{Motivation and task}
+Industrial Internet of Things (IIoT) systems connect sensors, edge computers, and network services. Their heterogeneous behavior makes attack detection a useful classification problem. DataSense combines time-synchronized sensor logs and network traffic from a controlled IIoT laboratory \citep{firouzi2025datasense}.
+
+Our task is \textbf{eight-class classification}: given the numeric measurements of one device during an observation window, predict \texttt{label2}. The classes are benign, reconnaissance, DoS, DDoS, MITM, malware, web, and brute force. Our question is: \textbf{how do aggregation length and preprocessing choices change attack classification?}
+
+\subsection{Collection and unit of analysis}
+The original testbed contains five layers: IIoT/IoT devices, network infrastructure, edge computing, cloud services, and attackers. Sensor logs are collected using MQTT/Filebeat, and mirrored network traffic is captured with TShark. Timestamps support their synchronization. Attacks include scanning, flooding, spoofing, web exploitation, brute force, and malware activity.
+
+We analyze the complete combined CSV supplied to the team. \textbf{One row represents one device during a 1--10-second aggregation window}; it is neither one packet nor one independent attack. Different window lengths are alternative representations of the same captures and are evaluated separately.
+
+\input{tables/01_overview.tex}
+
+The official study describes 40 testbed devices and 12 hours of normal collection. Our supplied file contains 38 observed devices and one hour of benign observations. We distinguish the original collection from our analysis scope. The paper's 84 extracted features also differ from our 94 CSV columns and 71 numeric model inputs.
+
+\subsection{Access and reuse}
+The \href{https://www.unb.ca/cic/datasets/iiot-dataset-2025.html}{official CIC dataset page} provides the distribution. Reproduction requires our exact \texttt{combined\_dataset.csv} and processing scope. If this combined file is difficult to obtain, it should be uploaded to the course's Dataset Sharing board.
+
