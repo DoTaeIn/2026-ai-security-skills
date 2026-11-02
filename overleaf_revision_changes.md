@@ -82,4 +82,15 @@ overleaf_revision.patch는 정지윤 원본 대비 최종 수정본의 문장/�
 ### 작성자 정렬 작업의 저장 상태
 - 작성자 정렬은 Overleaf와 config.tex에 반영됨.
 - 정렬한 첫 PDF에서 2열 정렬과 본문 5페이지를 확인함. 이후 표 너비를 소폭 조정한 최종 PDF는 브라우저 다운로드 오류로 다시 받지 못함.
-- 현재 제출 폴더의 PDF와 제출 ZIP은 직전 커밋 버전임. 제출 전에 Overleaf에서 최종 PDF를 다시 내려받아 갱신해야 함.
+- 위 다운로드 미완료 상태는 아래 그림 배치 수정 작업에서 최종 PDF와 ZIP을 갱신하여 해결함.
+
+## 추가 수정: 그림 2·3을 3.2절 앞에 배치
+
+- iclr2027_conference.tex: placeins 패키지를 추가. 본문 문단 간격을 기존 6pt에서 2pt로 조정해 본문 5페이지 유지. 글꼴·글자 크기·본문 여백은 유지.
+- sections/04_baseline.tex: 3.2 Baseline Performance 직전에 FloatBarrier를 넣어 앞 절의 그림 2·3이 넘어오지 않게 함.
+- sections/03_analysis.tex: 그림 2의 두 패널 폭을 각 0.48에서 0.40 linewidth로 조정하고 전체를 가운데 배치. 그림 3과 다른 그림의 크기는 유지.
+- 최종 PDF 4페이지: 그림 2 → 그림 3 → 3.2 Baseline Performance 순서.
+- 본문·결론 문장, 실험 수치, 그림 데이터는 그대로 유지. 결론 소스는 직전 커밋과 바이트 단위로 동일.
+- config.tex: 사용자가 Overleaf에서 갱신한 이름 Park, Younghyeon 및 최신 이메일을 그대로 반영.
+- 본문 5페이지와 참고문헌 1페이지, Overleaf Errors 0 / Warnings 0 / Info 0. 전체 페이지 렌더링 점검 완료.
+- 최종 PDF와 제출 ZIP을 갱신하여 이전 작성자 정렬 PDF 다운로드 미완료 상태도 해결. 한국어 번역 PDF는 이 배치 수정의 대상에 포함하지 않음.

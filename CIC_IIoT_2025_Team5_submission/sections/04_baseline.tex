@@ -1,3 +1,5 @@
+% Keep the data-analysis figures before the baseline subsection.
+\FloatBarrier
 \subsection{Baseline Performance}\label{sec:baseline}
 We compare DT and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
 DT uses a maximum depth of 10 and a random seed of 42.
@@ -5,7 +7,9 @@ LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
 Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
 We do not perform a hyperparameter search.
 
+
 \input{tables/03_baseline.tex}
+
 
 \begin{figure}[!htb]
 \centering
@@ -23,12 +27,14 @@ We do not perform a hyperparameter search.
 \label{fig:performance}
 \end{figure}
 
+
 Table~\ref{tab:baseline} shows higher macro-F1 for DT than LR in the detailed comparisons.
 At ten seconds, Selected63 reduces the feature count by 11.27\% and raises DT macro-F1 by 0.77 percentage points.
 At one second, Historical47 reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
 The Historical47 results in Table~\ref{tab:baseline} use the current temporal evaluation protocol.
 However, the feature list comes from earlier exploration at ten seconds rather than selection using only the current training data.
 These results remain exploratory and motivate reconstruction of the selection procedure within training data.
+
 
 Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal.
 Longer windows do not improve performance monotonically.

@@ -1,6 +1,6 @@
 --- rev/README_revision_ko.md
 +++ rev2/README_revision_ko.md
-@@ -1,22 +1,38 @@
+@@ -1,22 +1,54 @@
 -# 수정 사항 및 확인이 필요한 항목
 +# DataSense 제출용 수정 내역
  
@@ -54,25 +54,35 @@
 +- 결론 sections/05_discussion.tex는 이 수정 작업 전 원문과 완전히 동일하게 유지.
 +- 최종 검증: 본문 5페이지 + 참고문헌 1페이지, Overleaf Errors 0 / Warnings 0 / Info 0.
 +- figure_data/performance_plot_data.json과 scripts/rebuild_performance_figures.py는 성능 그래프 재현용 자료.
++
++## 작성자 칸 정렬
++
++- config.tex의 작성자 블록을 동일한 폭의 2열·2행 표로 정렬.
++- 이름·소속·이메일의 내용과 글자 크기를 유지하고, 이름만 기존처럼 굵게 표시.
++- 각 열에서 위아래 작성자 정보의 시작 위치를 통일.
++
++## 그림 2·3과 3.2절의 순서 수정
++
++- 그림 2·3이 3.2 Baseline Performance보다 먼저 나오도록 placeins의 FloatBarrier를 추가.
++- 최종 PDF 4페이지에서 그림 2 → 그림 3 → 3.2절 순서로 배치.
++- 본문 5페이지를 유지하도록 문단 간격을 6pt에서 2pt로, 그림 2의 각 패널 폭을 0.48에서 0.40 linewidth로 조정하고 두 패널을 가운데 배치.
++- 그림 3의 크기와 본문 글꼴·여백, 본문·결론의 문장과 수치는 유지.
++- 사용자가 갱신한 최신 작성자 이름·이메일을 그대로 동기화.
++- 이전에 미완료였던 작성자 정렬 PDF 저장을 이번 PDF·제출 ZIP 갱신으로 완료.
++- 최종 PDF: 본문 5페이지 + 참고문헌 1페이지. Errors / Warnings / Info 모두 0.
 --- rev/config.tex
 +++ rev2/config.tex
-@@ -3,17 +3,19 @@
- % The group number is confirmed; the team has no separate name.
+@@ -1,21 +1,15 @@
+-% Student1--Student3 are intentional placeholders requested by the team.
+-% Replace them with the remaining author names before submission.
+-% The group number is confirmed; the team has no separate name.
++% Preserve the author information entered by the team.
  \title{CIC IIoT 2025 (DataSense)}
- \author{
+-\author{
 -Sungmin Shim \\
-+Ahn, Jin\\
-+Team 5 \\
-+\texttt{example123@cau.ac.kr}
-+\And
-+Park, Yeonghyun\\
-+Team 5 \\
-+\texttt{example123@cau.ac.kr}
-+\And
-+Shim, Sungmin\\
- Team 5 \\
- \texttt{solomon1221@cau.ac.kr}
- \And
+-Team 5 \\
+-\texttt{solomon1221@cau.ac.kr}
+-\And
 -Student1 \\
 -Team 5
 -\And
@@ -80,10 +90,21 @@
 -Team 5
 -\And
 -Jiyun Jeong \\
-+Jeong, Jiyun\\
- Team 5 \\
- \texttt{wldbs1112@cau.ac.kr}
+-Team 5 \\
+-\texttt{wldbs1112@cau.ac.kr}
++\author{%
++\normalfont%
++\begin{tabular}[t]{@{}p{\dimexpr0.5\textwidth-\tabcolsep-2pt\relax}@{}p{\dimexpr0.5\textwidth-\tabcolsep-2pt\relax}@{}}
++\textbf{Ahn, Jin} & \textbf{Park, Younghyeon}\\
++Team 5 & Team 5\\
++\texttt{dotaein@cau.ac.kr} & \texttt{parkyounghu2@cau.ac.kr}\\
++\textbf{Shim, Sungmin} & \textbf{Jeong, Jiyun}\\
++Team 5 & Team 5\\
++\texttt{solomon1221@cau.ac.kr} & \texttt{wldbs1112@cau.ac.kr}
++\end{tabular}%
  }
+ % Continuous paper layout. Enable page blocks only for a page-by-page talk.
+ \newif\iffivepageblocks
 --- rev/figure_data/performance_plot_data.json
 +++ rev2/figure_data/performance_plot_data.json
 @@ -0,0 +1,194 @@
@@ -283,7 +304,12 @@
 +}
 --- rev/iclr2027_conference.tex
 +++ rev2/iclr2027_conference.tex
-@@ -8,6 +8,7 @@
+@@ -4,10 +4,12 @@
+ \usepackage{graphicx}
+ \usepackage{booktabs}
+ \usepackage{subcaption}
++\usepackage{placeins}
+ \usepackage{hyperref}
  \usepackage{url}
  \hypersetup{colorlinks=true,linkcolor=blue,filecolor=blue,urlcolor=blue,citecolor=blue}
  \input{config.tex}
@@ -291,16 +317,19 @@
  \iclrfinalcopy
  \begin{document}
  % Reduce spacing around figures and captions
-@@ -17,6 +18,8 @@
+@@ -17,7 +19,11 @@
  \setlength{\abovecaptionskip}{4pt}
  \setlength{\belowcaptionskip}{2pt}
  \raggedbottom
 +% Recover space above the first-page title without changing page margins.
 +\vspace*{-0.15in}
  \maketitle
++% Keep figures with their subsection while preserving the five-page body.
++\setlength{\parskip}{2pt}
  \input{sections/01_overview_collection.tex}
  \presentationbreak
-@@ -31,3 +34,4 @@
+ \input{sections/02_preprocessing.tex}
+@@ -31,3 +37,4 @@
  \bibliographystyle{iclr2027_conference}
  \bibliography{iclr2027_conference}
  \end{document}
@@ -534,7 +563,7 @@
 +\end{figure}
 --- rev/sections/03_analysis.tex
 +++ rev2/sections/03_analysis.tex
-@@ -6,7 +6,7 @@
+@@ -6,19 +6,19 @@
  We therefore report macro-F1 and recall for each class in addition to accuracy.
  F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
  
@@ -543,6 +572,21 @@
  DoS and DDoS have much higher median packet counts than benign observations.
  SYN counts show a different pattern: reconnaissance has a positive median, whereas DoS and DDoS have a median of zero.
  The overlapping distributions show why one feature alone is insufficient to describe all attack categories.
+ 
+ \begin{figure}[!htb]
+ \centering
+-\begin{subfigure}[t]{0.48\linewidth}
++\begin{subfigure}[t]{0.40\linewidth}
+ \centering
+ \includegraphics[width=\linewidth]{figs/distribution_packets.pdf}
+ \caption{Destination packet counts.}\label{fig:packet-distribution}
+-\end{subfigure}\hfill
+-\begin{subfigure}[t]{0.48\linewidth}
++\end{subfigure}\hspace{0.04\linewidth}
++\begin{subfigure}[t]{0.40\linewidth}
+ \centering
+ \includegraphics[width=\linewidth]{figs/distribution_syn.pdf}
+ \caption{SYN flag counts.}\label{fig:syn-distribution}
 @@ -29,7 +29,7 @@
  
  Feature selection considers both statistical association and measurement meaning.
@@ -561,15 +605,25 @@
 -We therefore treat Historical47 as an exploratory comparator.
 --- rev/sections/04_baseline.tex
 +++ rev2/sections/04_baseline.tex
-@@ -1,5 +1,5 @@
+@@ -1,11 +1,15 @@
 -\subsection{Baseline Performance}
 -We compare DT (Decision Tree) and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
++% Keep the data-analysis figures before the baseline subsection.
++\FloatBarrier
 +\subsection{Baseline Performance}\label{sec:baseline}
 +We compare DT and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
  DT uses a maximum depth of 10 and a random seed of 42.
  LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
  Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
-@@ -19,16 +19,20 @@
+ We do not perform a hyperparameter search.
+ 
++
+ \input{tables/03_baseline.tex}
++
+ 
+ \begin{figure}[!htb]
+ \centering
+@@ -19,16 +23,22 @@
  \includegraphics[width=\linewidth]{figs/03b_class_recall.pdf}
  \caption{Recall at ten seconds.}\label{fig:class-recall}
  \end{subfigure}
@@ -578,6 +632,7 @@
  \label{fig:performance}
  \end{figure}
  
++
  Table~\ref{tab:baseline} shows higher macro-F1 for DT than LR in the detailed comparisons.
  At ten seconds, Selected63 reduces the feature count by 11.27\% and raises DT macro-F1 by 0.77 percentage points.
 -The one-second historical 47-feature set reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
@@ -588,6 +643,7 @@
 +These results remain exploratory and motivate reconstruction of the selection procedure within training data.
  
 -Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal: longer windows do not improve performance monotonically, and the set and number of eligible test rows may change with window length.
++
 +Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal.
 +Longer windows do not improve performance monotonically.
 +The set and number of eligible test rows can change with window length.
