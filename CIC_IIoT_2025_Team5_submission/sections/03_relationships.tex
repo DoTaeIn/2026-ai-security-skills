@@ -1,0 +1,30 @@
+Feature selection considers both statistical association and measurement meaning.
+Figure~\ref{fig:correlation} displays the actual observations for two feature pairs in the same training data.
+The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after rows with two zero values are excluded.
+Both correlations exceed 0.999.
+For the mean and maximum of MSS (Maximum Segment Size), 73.11\% of rows are joint zeros.
+The overall correlation exceeds 0.999, whereas the active-only correlation falls to 0.319.
+Within the active group, 93.43\% of rows share the same pair of values, $(1460,1460)$.
+The scatter plots distinguish the separation between zero and nonzero observations from the limited variation within the active group.
+For each pair, active-only analysis excludes rows in which both features are zero.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.32\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/scatter_ip_packet.pdf}
+\caption{IP length and packet size.}\label{fig:ip-packet-scatter}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.32\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/scatter_mss_all.pdf}
+\caption{MSS, all training rows.}\label{fig:mss-all-scatter}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.32\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/scatter_mss_active.pdf}
+\caption{MSS, active-only detail.}\label{fig:mss-active-scatter}
+\end{subfigure}
+\caption{\textbf{High correlation and the underlying observations.} Panels (a) and (b) use all ten-second training rows. Panel (c) excludes joint-zero MSS rows and uses zoomed axes. Coordinates and Pearson correlations use original values without sampling or jitter. Points can overlap; annotations count rows at the marked positions.}
+\label{fig:correlation}
+\end{figure}

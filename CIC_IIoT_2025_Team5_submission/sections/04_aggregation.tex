@@ -1,0 +1,23 @@
+Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal.
+Longer windows do not improve performance monotonically.
+The set and number of eligible test rows can change with window length.
+Figure~\ref{fig:class-recall} shows the tradeoff of the ten-second reduction.
+Recall for the brute force class falls from 93.22\% to 91.53\%, while web recall remains 91.18\%.
+Benign FPR rises from 0.58\% to 0.69\%.
+The improvement in average performance does not mean that every class improves.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/03a_window_comparison.pdf}
+\caption{Full71 DT across lengths.}\label{fig:window-comparison}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/03b_class_recall.pdf}
+\caption{Recall at ten seconds.}\label{fig:class-recall}
+\end{subfigure}
+\caption{\textbf{Aggregation and class-specific results.} Panel (a) compares all eligible test captures with the 664 segments shared across all lengths; row counts can differ. Panel (b) compares Full71 and Selected63 on the same 4,216 ten-second test rows. Wavy axis breaks omit 5 to 75\% in (a) and 5 to 90\% in (b).}
+\label{fig:performance}
+\end{figure}

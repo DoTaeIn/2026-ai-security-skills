@@ -1,0 +1,250 @@
+{
+  "provenance": {
+    "class_source": "/Users/soli/Desktop/인지보 팀플/output/overleaf_prep/evidence/result_snapshot.json",
+    "class_source_sha256": "ffff86775c4720a90c36763fa8a7855d6ea8f03f73b25e6dac8d69c176444666",
+    "device_source": "이전버전/새배치전_2026-11-02/CIC_IIoT_2025_Team5_submission/figs/01c_device_attack_distribution.pdf",
+    "device_source_sha256": "29a4d81bb9323563b4162fb434fb49f797bc2111179273f7b1c38809fe971d20",
+    "device_extract_method": "Exact integer recovery from 105 vector bar widths, calibrated against all five vector x-axis tick marks (0, 2000, 4000, 6000, 8000). No pixel/OCR measurements or raw CSV scan.",
+    "device_count_max_rounding_error": 1.4779296492406502e-05,
+    "device_axis_pt_per_row": 0.06171640212499999,
+    "device_scope": "Top 15 devices by observed one-second attack-window count; excludes benign windows.",
+    "cross_checks": [
+      "All 105 recovered counts within 0.001 of an integer.",
+      "All five vector tick marks agree with the linear scale within 0.000001 pt.",
+      "Top-15 total counts retain descending original device order.",
+      "Top-15 web count is 2796, equal to full one-second web count; only edge1 has web windows.",
+      "Top-15 category counts never exceed corresponding full class counts."
+    ]
+  },
+  "classes": [
+    "benign",
+    "recon",
+    "dos",
+    "ddos",
+    "mitm",
+    "malware",
+    "web",
+    "bruteforce"
+  ],
+  "class_labels": [
+    "Benign",
+    "Recon",
+    "DoS",
+    "DDoS",
+    "MITM",
+    "Malware",
+    "Web",
+    "Bruteforce"
+  ],
+  "class_counts_1s": [
+    136800,
+    33648,
+    18420,
+    18056,
+    8062,
+    7541,
+    2796,
+    1868
+  ],
+  "class_devices": [
+    38,
+    38,
+    34,
+    33,
+    26,
+    9,
+    1,
+    5
+  ],
+  "class_count_color": "#18689a",
+  "coverage_color": "#d56d22",
+  "device_classes": [
+    "recon",
+    "dos",
+    "ddos",
+    "mitm",
+    "malware",
+    "web",
+    "bruteforce"
+  ],
+  "device_colors": {
+    "recon": "#1f77b4",
+    "dos": "#ff7f0e",
+    "ddos": "#2ca02c",
+    "mitm": "#d62728",
+    "malware": "#9467bd",
+    "web": "#8c564b",
+    "bruteforce": "#e377c2"
+  },
+  "device_names": [
+    "mqtt-broker",
+    "edge1",
+    "router",
+    "ap",
+    "wisenet-camera",
+    "steam-sensor",
+    "yi-camera",
+    "motion-sensor",
+    "weather-sensor",
+    "accelerometer-sensor",
+    "soil-sensor",
+    "water-sensor",
+    "light-sensor",
+    "sound-sensor",
+    "ultrasonic-sensor"
+  ],
+  "device_counts": [
+    [
+      1037,
+      1170,
+      859,
+      2673,
+      2659,
+      0,
+      602
+    ],
+    [
+      1003,
+      922,
+      798,
+      116,
+      2633,
+      2796,
+      602
+    ],
+    [
+      1035,
+      797,
+      677,
+      1101,
+      322,
+      0,
+      121
+    ],
+    [
+      1002,
+      734,
+      677,
+      59,
+      382,
+      0,
+      422
+    ],
+    [
+      1035,
+      921,
+      798,
+      61,
+      312,
+      0,
+      0
+    ],
+    [
+      1036,
+      616,
+      679,
+      240,
+      363,
+      0,
+      0
+    ],
+    [
+      1011,
+      674,
+      738,
+      119,
+      306,
+      0,
+      0
+    ],
+    [
+      1018,
+      616,
+      674,
+      234,
+      295,
+      0,
+      0
+    ],
+    [
+      1036,
+      613,
+      677,
+      240,
+      269,
+      0,
+      0
+    ],
+    [
+      1033,
+      615,
+      680,
+      240,
+      0,
+      0,
+      0
+    ],
+    [
+      1034,
+      615,
+      677,
+      241,
+      0,
+      0,
+      0
+    ],
+    [
+      1032,
+      616,
+      676,
+      241,
+      0,
+      0,
+      0
+    ],
+    [
+      1034,
+      611,
+      677,
+      240,
+      0,
+      0,
+      0
+    ],
+    [
+      1034,
+      612,
+      674,
+      242,
+      0,
+      0,
+      0
+    ],
+    [
+      1033,
+      613,
+      676,
+      240,
+      0,
+      0,
+      0
+    ]
+  ],
+  "device_total_counts": [
+    9000,
+    8870,
+    4053,
+    3276,
+    3127,
+    2934,
+    2848,
+    2837,
+    2835,
+    2568,
+    2567,
+    2565,
+    2562,
+    2562,
+    2562
+  ]
+}

@@ -5,6 +5,7 @@
 \usepackage{booktabs}
 \usepackage{subcaption}
 \usepackage{placeins}
+\usepackage{float}
 \usepackage{hyperref}
 \usepackage{url}
 \hypersetup{colorlinks=true,linkcolor=blue,filecolor=blue,urlcolor=blue,citecolor=blue}
@@ -24,14 +25,21 @@
 \maketitle
 % Keep figures with their subsection while preserving the five-page body.
 \setlength{\parskip}{2pt}
+% Page 1: overview, Table 1, and collection.
 \input{sections/01_overview_collection.tex}
-\presentationbreak
+\clearpage
+% Page 2: preprocessing, Table 2, and evaluation setup.
 \input{sections/02_preprocessing.tex}
-\presentationbreak
+\clearpage
+% Page 3: composition and distributions with Figures 1 and 2.
 \input{sections/03_analysis.tex}
-\presentationbreak
+\clearpage
+% Page 4: feature relationships, Figure 3, and Table 3.
+\input{sections/03_relationships.tex}
 \input{sections/04_baseline.tex}
-\presentationbreak
+\clearpage
+% Page 5: aggregation results, Figure 4, and the complete discussion.
+\input{sections/04_aggregation.tex}
 \input{sections/05_discussion.tex}
 \clearpage
 \bibliographystyle{iclr2027_conference}

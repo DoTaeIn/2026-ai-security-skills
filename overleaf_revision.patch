@@ -1,16 +1,16 @@
 --- rev/README_revision_ko.md
 +++ rev2/README_revision_ko.md
-@@ -1,22 +1,54 @@
+@@ -1,22 +1,42 @@
 -# 수정 사항 및 확인이 필요한 항목
-+# DataSense 제출용 수정 내역
++# DataSense 현재 제출본 — 그림·설명 같은 쪽 배치
  
 -이 ZIP은 원본 Overleaf 소스를 기준으로 요청된 문장 수정 사항을 반영한 프로젝트입니다. **기존 실험 수치·기존 그래프는 재계산하지 않았습니다.**
-+수정 기준: 정지윤본의 복사 프로젝트 DataSense_Overleaf_rev2.
-+수정일: 2026-11-02 (Asia/Seoul).
-+메인 파일: iclr2027_conference.tex.
++수정 대상: DataSense_Overleaf_rev2
++https://www.overleaf.com/project/6ae7ddeae86458698345a179
++메인 파일: iclr2027_conference.tex
  
 -## 반영된 사항
-+## 본문 변경
++## 최종 페이지 구성
  
 -- **Capture segment 937개**: `label_full`과 시간 간격으로 구분한 연속 수집 구간이라는 의미를 설명하고, 개별 공격 사건 937개로 오해하지 않게 수정했습니다.
 -- **행과 주요 Feature 설명**: 한 행은 한 장치의 한 집계 시간 구간에 해당함을 명시하고, 패킷 수·SYN 수·패킷 크기·패킷 간격의 의미를 보완했습니다.
@@ -20,56 +20,44 @@
 -- **664 matched segments**: 모든 Time Window 길이에서 평가 가능한 테스트 창이 있는 공통 수집 구간 664개로 풀어 썼습니다.
 -- **추가 의견 3개**: 9초 결과의 비단조성, Feature 감소 시 공격별 Recall 저하, 동일 수집 구간 내 평가의 일반화 한계를 Discussion에 반영했습니다.
 -- **작성자**: 이전 대화에서 확인된 `Jiyun Jeong`을 기존 `Student3` 위치에 반영했습니다. 나머지 팀원 정보는 확인 후 수정하세요.
-+- sections/01_overview_collection.tex: MQTT/Filebeat와 TShark를 이용한 수집 방법, TCP·SYN 최초 약어 정의를 보완하고 긴 문장을 나눔.
-+- sections/02_preprocessing.tex: DT·macro-F1·FPR을 첫 사용에서 설명. 그림 1의 세 패널을 subfigure로 통일하고 각 caption/label을 지정. 장비별 공격 분포 패널은 정지윤본의 크기와 상단 배치로 복원.
-+- sections/03_analysis.tex: SYN 중복 풀이를 정리. Historical47 설명을 현재 평가 조건 설명으로 연결.
-+- sections/04_baseline.tex: Historical47의 과거 특징 선정과 현재 시간 분할 평가를 구분. 현재 학습 데이터만으로 특징 목록을 선정한 것이 아니라는 한계를 명시.
-+- sections/05_discussion.tex: 초기·최종 실험 조건 차이, 점수 차이의 인과 해석 한계, 일반화 한계, 별도 효율성 측정 필요성을 보완. 현재시제와 짧은 문장으로 정리.
++| 페이지 | 내용 |
++|---|---|
++| 1 | 개요, Table 1과 설명, 수집 방법 |
++| 2 | 전처리, Table 2와 설명, 시간 분할, 2.3 Evaluation Setup |
++| 3 | Figure 1·2와 각각의 본문 설명 |
++| 4 | Figure 3·상관관계 설명, 3.2 Baseline Performance, Table 3과 성능 해설 |
++| 5 | Figure 4(a)·(b)와 해설, 결론 원문 전체 |
++| 6 | 참고문헌 |
  
 -## 데이터가 없어 미반영된 항목
-+## 유의사항 점검
++## 주요 변경
  
 -- 추가 시 본문이 늘어날 수 있으므로 **참고문헌 제외 5페이지 분량과 그래프 가독성**을 재검토해야 합니다.
-+- 지정 템플릿·과목명·기본 본문 폰트 및 참고문헌 출력 명령 유지.
-+- 기존 실험 수치와 표 데이터를 유지. 성능 그래프 두 개는 축 생략 표시를 추가해 다시 그림. 실험 재계산 없음.
-+- 본문 현재시제, 약어 최초 정의, 문장 분리, 표·그림 참조 및 caption/label 점검.
-+- 지표는 소수점 두 자리 유지. 0.995, 0.999, 0.319는 구별에 필요한 세 자리 유지.
-+- 사용자가 Overleaf에 입력한 최신 작성자 정보를 그대로 반영. 이름·이메일은 임의로 수정하지 않음.
-+- 과제 공지에 따라 참고문헌 제외 본문 최대 5페이지. 최종 PDF는 본문 5페이지와 참고문헌 1페이지.
++- Figure 1: 왼쪽 38%에 (a)·(b)를 위아래로, 오른쪽 60%에 (c)를 배치. 같은 데이터·색상·순서로 세 패널을 다시 그리고 최종 크기에서 7pt 이상 글자를 유지.
++- F1 정의, 특징 선택 규칙, DT·LR 설정을 2쪽의 새 2.3 Evaluation Setup으로 이동. 본문 문장 누락 없음.
++- 상관관계 설명은 sections/03_relationships.tex로, 집계 시간·재현율 결과는 sections/04_aggregation.tex로 분리.
++- 그림·표를 해당 본문 페이지에 배치하도록 [H]와 페이지 묶음을 사용. 기본 본문 글꼴·여백·작성자 정보·제목 간격 유지.
++- Figure 1(c)의 web 공격이 edge1에 집중됨을 설명하는 한 문장 추가. 수치·실험 조건·기존 캡션·표 데이터는 유지.
++- sections/05_discussion.tex는 변경 전 백업과 바이트 단위로 동일. 결론을 줄이지 않음.
  
 -## 활용 방법
-+## 제출 파일
++## 재현 자료
  
 -Overleaf에서 새 프로젝트를 만들 때 이 ZIP을 업로드하거나, 기존 공동 프로젝트라면 `sections/`, `tables/`, `config.tex`의 변경 내용을 팀원과 조율하여 반영하세요. 기존 프로젝트에 압축파일을 통째로 덮어쓰면 이후 팀원들이 수정한 내용이 사라질 수 있습니다.
-+과제 제출 ZIP 하나에 생성된 PDF와 전체 LaTeX 소스를 함께 포함해야 함. Overleaf에서 Recompile 후 PDF와 source (.zip)를 각각 내려받아 같은 ZIP으로 묶을 수 있음.
-+이 저장소의 submission 폴더에는 소스와 PDF를 보관함. CIC_IIoT_2025_Team5_submission.zip은 PDF와 전체 LaTeX 소스를 함께 담은 과제 제출용 패키지. source.zip은 Overleaf 소스 백업용.
++- figure_data/composition_plot_data.json 및 scripts/rebuild_composition_figures.py: Figure 1 재현.
++- 클래스·장비 커버리지는 기존 result_snapshot.json과 대조. 장비별 105개 값은 백업된 벡터 PDF의 정확한 막대 폭·눈금을 이용해 정수로 복원하고 오차와 검증 결과를 JSON에 기록.
++- figure_data/performance_plot_data.json 및 scripts/rebuild_performance_figures.py: Figure 4 축 생략 그래프 재현.
 +
-+## 2026-11-02 성능 그래프와 첫 페이지 간격 수정
++## 검증 및 제출
 +
-+- 그림 4(a): y축 0–5%를 남기고 5–75%를 물결표로 생략. 주 구간은 75–100%.
-+- 그림 4(b): x축 0–5%를 남기고 5–90%를 물결표로 생략. 주 구간은 90–100%.
-+- 두 그래프의 수치·색상·글자 크기·외곽 크기는 유지. 생략 구간을 그림 4 캡션에 명시.
-+- title_spacing.tex: 작성자 행 사이의 strut을 24pt에서 10pt로, 제목 블록 하단 간격을 0.3in에서 0.05in으로 축소.
-+- iclr2027_conference.tex: 제목 앞의 세로 공백을 0.15in 줄임. 기본 글꼴과 본문 여백은 유지.
-+- 결론 sections/05_discussion.tex는 이 수정 작업 전 원문과 완전히 동일하게 유지.
-+- 최종 검증: 본문 5페이지 + 참고문헌 1페이지, Overleaf Errors 0 / Warnings 0 / Info 0.
-+- figure_data/performance_plot_data.json과 scripts/rebuild_performance_figures.py는 성능 그래프 재현용 자료.
++- 본문 5쪽 + 참고문헌 1쪽. Overleaf Errors 0 / Warnings 0 / Info 0.
++- 전체 6쪽을 렌더링해 겹침·잘림과 가독성 확인. 모든 그림·표의 배치 페이지와 본문 해설 페이지가 일치.
++- CIC_IIoT_2025_Team5_submission.zip에는 최신 PDF와 전체 현재 LaTeX 소스·재현 자료를 포함.
++- 한국어 번역 PDF는 이 새 배치 수정의 대상에 포함하지 않음.
 +
-+## 작성자 칸 정렬
++## 변경 전 백업
 +
-+- config.tex의 작성자 블록을 동일한 폭의 2열·2행 표로 정렬.
-+- 이름·소속·이메일의 내용과 글자 크기를 유지하고, 이름만 기존처럼 굵게 표시.
-+- 각 열에서 위아래 작성자 정보의 시작 위치를 통일.
-+
-+## 그림 2·3과 3.2절의 순서 수정
-+
-+- 그림 2·3이 3.2 Baseline Performance보다 먼저 나오도록 placeins의 FloatBarrier를 추가.
-+- 최종 PDF 4페이지에서 그림 2 → 그림 3 → 3.2절 순서로 배치.
-+- 본문 5페이지를 유지하도록 문단 간격을 6pt에서 2pt로, 그림 2의 각 패널 폭을 0.48에서 0.40 linewidth로 조정하고 두 패널을 가운데 배치.
-+- 그림 3의 크기와 본문 글꼴·여백, 본문·결론의 문장과 수치는 유지.
-+- 사용자가 갱신한 최신 작성자 이름·이메일을 그대로 동기화.
-+- 이전에 미완료였던 작성자 정렬 PDF 저장을 이번 PDF·제출 ZIP 갱신으로 완료.
-+- 최종 PDF: 본문 5페이지 + 참고문헌 1페이지. Errors / Warnings / Info 모두 0.
++저장소의 이전버전/새배치전_2026-11-02/에 변경 전 PDF·전체 소스·제출 ZIP·Overleaf 소스 ZIP을 보관. 복원 기준 커밋 f1ab621.
 --- rev/config.tex
 +++ rev2/config.tex
 @@ -1,21 +1,15 @@
@@ -105,6 +93,259 @@
  }
  % Continuous paper layout. Enable page blocks only for a page-by-page talk.
  \newif\iffivepageblocks
+--- rev/figure_data/composition_plot_data.json
++++ rev2/figure_data/composition_plot_data.json
+@@ -0,0 +1,250 @@
++{
++  "provenance": {
++    "class_source": "/Users/soli/Desktop/인지보 팀플/output/overleaf_prep/evidence/result_snapshot.json",
++    "class_source_sha256": "ffff86775c4720a90c36763fa8a7855d6ea8f03f73b25e6dac8d69c176444666",
++    "device_source": "이전버전/새배치전_2026-11-02/CIC_IIoT_2025_Team5_submission/figs/01c_device_attack_distribution.pdf",
++    "device_source_sha256": "29a4d81bb9323563b4162fb434fb49f797bc2111179273f7b1c38809fe971d20",
++    "device_extract_method": "Exact integer recovery from 105 vector bar widths, calibrated against all five vector x-axis tick marks (0, 2000, 4000, 6000, 8000). No pixel/OCR measurements or raw CSV scan.",
++    "device_count_max_rounding_error": 1.4779296492406502e-05,
++    "device_axis_pt_per_row": 0.06171640212499999,
++    "device_scope": "Top 15 devices by observed one-second attack-window count; excludes benign windows.",
++    "cross_checks": [
++      "All 105 recovered counts within 0.001 of an integer.",
++      "All five vector tick marks agree with the linear scale within 0.000001 pt.",
++      "Top-15 total counts retain descending original device order.",
++      "Top-15 web count is 2796, equal to full one-second web count; only edge1 has web windows.",
++      "Top-15 category counts never exceed corresponding full class counts."
++    ]
++  },
++  "classes": [
++    "benign",
++    "recon",
++    "dos",
++    "ddos",
++    "mitm",
++    "malware",
++    "web",
++    "bruteforce"
++  ],
++  "class_labels": [
++    "Benign",
++    "Recon",
++    "DoS",
++    "DDoS",
++    "MITM",
++    "Malware",
++    "Web",
++    "Bruteforce"
++  ],
++  "class_counts_1s": [
++    136800,
++    33648,
++    18420,
++    18056,
++    8062,
++    7541,
++    2796,
++    1868
++  ],
++  "class_devices": [
++    38,
++    38,
++    34,
++    33,
++    26,
++    9,
++    1,
++    5
++  ],
++  "class_count_color": "#18689a",
++  "coverage_color": "#d56d22",
++  "device_classes": [
++    "recon",
++    "dos",
++    "ddos",
++    "mitm",
++    "malware",
++    "web",
++    "bruteforce"
++  ],
++  "device_colors": {
++    "recon": "#1f77b4",
++    "dos": "#ff7f0e",
++    "ddos": "#2ca02c",
++    "mitm": "#d62728",
++    "malware": "#9467bd",
++    "web": "#8c564b",
++    "bruteforce": "#e377c2"
++  },
++  "device_names": [
++    "mqtt-broker",
++    "edge1",
++    "router",
++    "ap",
++    "wisenet-camera",
++    "steam-sensor",
++    "yi-camera",
++    "motion-sensor",
++    "weather-sensor",
++    "accelerometer-sensor",
++    "soil-sensor",
++    "water-sensor",
++    "light-sensor",
++    "sound-sensor",
++    "ultrasonic-sensor"
++  ],
++  "device_counts": [
++    [
++      1037,
++      1170,
++      859,
++      2673,
++      2659,
++      0,
++      602
++    ],
++    [
++      1003,
++      922,
++      798,
++      116,
++      2633,
++      2796,
++      602
++    ],
++    [
++      1035,
++      797,
++      677,
++      1101,
++      322,
++      0,
++      121
++    ],
++    [
++      1002,
++      734,
++      677,
++      59,
++      382,
++      0,
++      422
++    ],
++    [
++      1035,
++      921,
++      798,
++      61,
++      312,
++      0,
++      0
++    ],
++    [
++      1036,
++      616,
++      679,
++      240,
++      363,
++      0,
++      0
++    ],
++    [
++      1011,
++      674,
++      738,
++      119,
++      306,
++      0,
++      0
++    ],
++    [
++      1018,
++      616,
++      674,
++      234,
++      295,
++      0,
++      0
++    ],
++    [
++      1036,
++      613,
++      677,
++      240,
++      269,
++      0,
++      0
++    ],
++    [
++      1033,
++      615,
++      680,
++      240,
++      0,
++      0,
++      0
++    ],
++    [
++      1034,
++      615,
++      677,
++      241,
++      0,
++      0,
++      0
++    ],
++    [
++      1032,
++      616,
++      676,
++      241,
++      0,
++      0,
++      0
++    ],
++    [
++      1034,
++      611,
++      677,
++      240,
++      0,
++      0,
++      0
++    ],
++    [
++      1034,
++      612,
++      674,
++      242,
++      0,
++      0,
++      0
++    ],
++    [
++      1033,
++      613,
++      676,
++      240,
++      0,
++      0,
++      0
++    ]
++  ],
++  "device_total_counts": [
++    9000,
++    8870,
++    4053,
++    3276,
++    3127,
++    2934,
++    2848,
++    2837,
++    2835,
++    2568,
++    2567,
++    2565,
++    2562,
++    2562,
++    2562
++  ]
++}
 --- rev/figure_data/performance_plot_data.json
 +++ rev2/figure_data/performance_plot_data.json
 @@ -0,0 +1,194 @@
@@ -304,11 +545,12 @@
 +}
 --- rev/iclr2027_conference.tex
 +++ rev2/iclr2027_conference.tex
-@@ -4,10 +4,12 @@
+@@ -4,10 +4,13 @@
  \usepackage{graphicx}
  \usepackage{booktabs}
  \usepackage{subcaption}
 +\usepackage{placeins}
++\usepackage{float}
  \usepackage{hyperref}
  \usepackage{url}
  \hypersetup{colorlinks=true,linkcolor=blue,filecolor=blue,urlcolor=blue,citecolor=blue}
@@ -317,7 +559,7 @@
  \iclrfinalcopy
  \begin{document}
  % Reduce spacing around figures and captions
-@@ -17,7 +19,11 @@
+@@ -17,17 +20,29 @@
  \setlength{\abovecaptionskip}{4pt}
  \setlength{\belowcaptionskip}{2pt}
  \raggedbottom
@@ -326,14 +568,144 @@
  \maketitle
 +% Keep figures with their subsection while preserving the five-page body.
 +\setlength{\parskip}{2pt}
++% Page 1: overview, Table 1, and collection.
  \input{sections/01_overview_collection.tex}
- \presentationbreak
+-\presentationbreak
++\clearpage
++% Page 2: preprocessing, Table 2, and evaluation setup.
  \input{sections/02_preprocessing.tex}
-@@ -31,3 +37,4 @@
+-\presentationbreak
++\clearpage
++% Page 3: composition and distributions with Figures 1 and 2.
+ \input{sections/03_analysis.tex}
+-\presentationbreak
++\clearpage
++% Page 4: feature relationships, Figure 3, and Table 3.
++\input{sections/03_relationships.tex}
+ \input{sections/04_baseline.tex}
+-\presentationbreak
++\clearpage
++% Page 5: aggregation results, Figure 4, and the complete discussion.
++\input{sections/04_aggregation.tex}
+ \input{sections/05_discussion.tex}
+ \clearpage
  \bibliographystyle{iclr2027_conference}
  \bibliography{iclr2027_conference}
  \end{document}
 +
+--- rev/scripts/rebuild_composition_figures.py
++++ rev2/scripts/rebuild_composition_figures.py
+@@ -0,0 +1,110 @@
++"""Rebuild Figure 1 panels at their intended printed size.
++
++Run with Python, numpy and matplotlib. Reads the retained exact plot-data extract;
++does not read the raw CSV or fit models. LaTeX supplies the subcaptions/caption.
++"""
++from pathlib import Path
++import argparse
++import json
++import os
++
++os.environ.setdefault("MPLCONFIGDIR", "/tmp/datasense-composition-mpl")
++import matplotlib
++matplotlib.use("Agg")
++import matplotlib.pyplot as plt
++import numpy as np
++
++ROOT = Path(__file__).resolve().parents[1]
++DATA = json.loads((ROOT / "figure_data/composition_plot_data.json").read_text())
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--preview-dir", type=Path)
++    args = parser.parse_args()
++    figs = ROOT / "figs"
++    figs.mkdir(exist_ok=True)
++    if args.preview_dir:
++        args.preview_dir.mkdir(parents=True, exist_ok=True)
++    plt.rcParams.update({
++        "font.family": "DejaVu Sans", "font.size": 7.2,
++        "axes.labelsize": 7.2, "xtick.labelsize": 7.1,
++        "ytick.labelsize": 7.2, "legend.fontsize": 7.2,
++        "pdf.fonttype": 42, "axes.spines.top": False,
++        "axes.spines.right": False, "axes.linewidth": 0.6,
++    })
++
++    def save(fig, name):
++        fig.canvas.draw()
++        renderer = fig.canvas.get_renderer()
++        # Every axis/legend text must remain inside the fixed physical canvas.
++        for text in fig.findobj(matplotlib.text.Text):
++            if not text.get_visible() or not text.get_text():
++                continue
++            box = text.get_window_extent(renderer)
++            assert box.x0 >= -0.5 and box.y0 >= -0.5, (name, text.get_text(), box)
++            assert box.x1 <= fig.bbox.width + 0.5 and box.y1 <= fig.bbox.height + 0.5, (name, text.get_text(), box)
++        fig.savefig(figs / (name + ".pdf"))
++        if args.preview_dir:
++            fig.savefig(args.preview_dir / (name + ".png"), dpi=300)
++        plt.close(fig)
++
++    labels = DATA["class_labels"]
++    y = np.arange(len(labels))
++    assert len(labels) == len(DATA["class_counts_1s"]) == len(DATA["class_devices"]) == 8
++    for name, values, color, xlabel, xlim, ticks, ticklabels in [
++        ("01a_class_distribution", DATA["class_counts_1s"], DATA["class_count_color"],
++         "Rows (1-second windows)", (0, 173000), [0, 70000, 140000], ["0", "70k", "140k"]),
++        ("01b_device_coverage", DATA["class_devices"], DATA["coverage_color"],
++         "Observed devices", (0, 44), [0, 20, 40], ["0", "20", "40"]),
++    ]:
++        fig, ax = plt.subplots(figsize=(2.09, 1.25))
++        fig.subplots_adjust(left=0.30, right=0.97, bottom=0.29, top=0.985)
++        ax.barh(y, values, height=0.65, color=color)
++        ax.set_yticks(y, labels)
++        ax.set_ylim(-0.55, 7.55)
++        ax.invert_yaxis()
++        ax.set_xlim(xlim)
++        ax.set_xticks(ticks, ticklabels)
++        ax.set_xlabel(xlabel, labelpad=2)
++        ax.tick_params(axis="both", pad=2, length=2.5, width=0.6)
++        for i, n in enumerate(values):
++            label = f"{n / 1000:.1f}k" if name == "01a_class_distribution" else str(n)
++            offset = 1600 if name == "01a_class_distribution" else 0.6
++            ax.text(n + offset, i, label, va="center", fontsize=7.0)
++        save(fig, name)
++
++    counts = np.asarray(DATA["device_counts"], dtype=int)
++    assert counts.shape == (15, 7) and np.all(counts >= 0)
++    assert np.array_equal(counts.sum(axis=1), DATA["device_total_counts"])
++    assert counts[:, 5].sum() == DATA["class_counts_1s"][6] == 2796
++    assert np.flatnonzero(counts[:, 5]).tolist() == [1]
++    fig, ax = plt.subplots(figsize=(3.3, 2.70))
++    fig.subplots_adjust(left=0.36, right=0.98, bottom=0.32, top=0.985)
++    y = np.arange(15)
++    left = np.zeros(15, dtype=int)
++    for i, category in enumerate(DATA["device_classes"]):
++        ax.barh(y, counts[:, i], left=left, height=0.70,
++                color=DATA["device_colors"][category], label=category)
++        left += counts[:, i]
++    ax.set_yticks(y, DATA["device_names"])
++    ax.set_ylim(-0.55, 14.55)
++    ax.invert_yaxis()
++    ax.set_xlim(0, 9500)
++    ax.set_xticks([0, 4000, 8000], ["0", "4k", "8k"])
++    ax.set_xlabel("1-second attack windows", labelpad=2)
++    ax.tick_params(axis="both", pad=2, length=2.5, width=0.6)
++    ax.grid(axis="x", color="#d7dde2", linewidth=0.4, zorder=0)
++    ax.set_axisbelow(True)
++    fig.legend(*ax.get_legend_handles_labels(), loc="lower center",
++               bbox_to_anchor=(0.54, 0.005), ncol=4, title="Attack category",
++               frameon=False, fontsize=7.0, title_fontsize=7.2,
++               handlelength=0.95, handletextpad=0.3, columnspacing=0.75,
++               borderaxespad=0.0, labelspacing=0.25)
++    save(fig, "01c_device_attack_distribution")
++    print("Wrote Figure 1 panels: 2.09x1.25in, 2.09x1.25in, 3.3x2.70in.")
++    print("Preserved 8 class counts, 8 coverage counts, and all 105 device/category counts.")
++
++
++if __name__ == "__main__":
++    main()
 --- rev/scripts/rebuild_performance_figures.py
 +++ rev2/scripts/rebuild_performance_figures.py
 @@ -0,0 +1,97 @@
@@ -492,24 +864,20 @@
  The same temporal cutoff applies to all devices and window lengths within that segment.
  A row enters training only if its window ends by the boundary; it enters testing only if its window starts at or after the boundary.
  We purge windows that cross the boundary.
-@@ -29,48 +31,26 @@
+@@ -28,49 +30,17 @@
+ Model transformations and selection of the new 63-feature set use training data only.
  The historical 47-feature comparator comes from our earlier exploratory analysis and does not share this selection guarantee.
  
++\subsection{Evaluation Setup}
++F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
  
-+
- \begin{figure}[!t]
+-\begin{figure}[!t]
 -    \centering
-+\centering
-+\begin{subfigure}[t]{0.48\linewidth}
-+\centering
-+\includegraphics[width=\linewidth]{figs/01a_class_distribution.pdf}
-+\caption{Class distribution.}\label{fig:class-distribution}
-+\end{subfigure}\hfill
-+\begin{subfigure}[t]{0.48\linewidth}
-+\centering
-+\includegraphics[width=\linewidth]{figs/01b_device_coverage.pdf}
-+\caption{Device coverage.}\label{fig:device-coverage}
-+\end{subfigure}
++Our new selection rule uses predefined groups of related measurements and an absolute Pearson correlation threshold of 0.995 within training data.
++It retains 63 features at both one and ten seconds.
++The rule identifies reduction candidates; it does not prove that every removed feature contains identical information.
++Counts of FIN (Finish) and RST (Reset) flags remain separate because they describe different protocol behavior.
++We then compare the reduced feature set with all 71 features on identical test rows within each aggregation length.
  
 -    % (a) Class distribution
 -    \begin{minipage}[t]{0.48\linewidth}
@@ -552,28 +920,56 @@
 -    the 15 devices with the most attack windows.
 -    }       
 -    \label{fig:composition}
--\end{figure}+\vspace{3pt}
-+\begin{subfigure}[t]{0.96\linewidth}
+-\end{figure}+We compare DT and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
++DT uses a maximum depth of 10 and a random seed of 42.
++LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
++Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
++We do not perform a hyperparameter search.
+--- rev/sections/03_analysis.tex
++++ rev2/sections/03_analysis.tex
+@@ -4,21 +4,49 @@
+ Figure~\ref{fig:composition}(a) shows 136,800 benign rows and 1,868 brute force rows at one second.
+ Figure~\ref{fig:composition}(b) shows that reconnaissance spans all 38 devices, whereas web attacks occur on one device.
+ We therefore report macro-F1 and recall for each class in addition to accuracy.
+-F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
++Figure~\ref{fig:composition}(c) shows that web attack windows are concentrated on \texttt{edge1}.
+ 
+-Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN (Synchronize) flags across classes in the ten-second training data.
++\begin{figure}[H]
 +\centering
-+\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio]{figs/01c_device_attack_distribution.pdf}
++\begin{minipage}[t]{0.38\linewidth}
++\vspace{0pt}
++\begin{subfigure}[t]{\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/01a_class_distribution.pdf}
++\caption{Class distribution.}\label{fig:class-distribution}
++\end{subfigure}
++\par\vspace{2pt}
++\begin{subfigure}[t]{\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/01b_device_coverage.pdf}
++\caption{Device coverage.}\label{fig:device-coverage}
++\end{subfigure}
++\end{minipage}\hfill
++\begin{minipage}[t]{0.60\linewidth}
++\vspace{0pt}
++\begin{subfigure}[t]{\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/01c_device_attack_distribution.pdf}
 +\caption{Attack distribution by device (top 15).}\label{fig:device-attack-distribution}
 +\end{subfigure}
++\end{minipage}
 +\caption{\textbf{Data composition at one second.} Class counts, device coverage, and attack categories among the 15 devices with the most attack windows. Counts represent observation windows rather than independent attacks.}
 +\label{fig:composition}
 +\end{figure}
---- rev/sections/03_analysis.tex
-+++ rev2/sections/03_analysis.tex
-@@ -6,19 +6,19 @@
- We therefore report macro-F1 and recall for each class in addition to accuracy.
- F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
- 
--Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN (Synchronize) flags across classes in the ten-second training data.
++
 +Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN flags across classes in the ten-second training data.
  DoS and DDoS have much higher median packet counts than benign observations.
  SYN counts show a different pattern: reconnaissance has a positive median, whereas DoS and DDoS have a median of zero.
  The overlapping distributions show why one feature alone is insufficient to describe all attack categories.
  
- \begin{figure}[!htb]
+-\begin{figure}[!htb]
++\begin{figure}[H]
  \centering
 -\begin{subfigure}[t]{0.48\linewidth}
 +\begin{subfigure}[t]{0.40\linewidth}
@@ -587,69 +983,153 @@
  \centering
  \includegraphics[width=\linewidth]{figs/distribution_syn.pdf}
  \caption{SYN flag counts.}\label{fig:syn-distribution}
-@@ -29,7 +29,7 @@
- 
- Feature selection considers both statistical association and measurement meaning.
- Figure~\ref{fig:correlation} displays the actual observations for two feature pairs in the same training data.
+@@ -26,44 +54,3 @@
+ \caption{\textbf{Class-specific feature distributions.} All 23,145 ten-second training rows are used. Boxes show the median and IQR (Interquartile Range); whiskers end at observed values within the raw-value 1.5-IQR fences. Gray points show more extreme values, which remain in the analysis. Count axes use $\log_{10}(1+x)$ and retain zeros.}
+ \label{fig:feature-distributions}
+ \end{figure}
+-
+-Feature selection considers both statistical association and measurement meaning.
+-Figure~\ref{fig:correlation} displays the actual observations for two feature pairs in the same training data.
 -The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after joint-zero rows are excluded.
-+The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after rows with two zero values are excluded.
- Both correlations exceed 0.999.
- For the mean and maximum of MSS (Maximum Segment Size), 73.11\% of rows are joint zeros.
- The overall correlation exceeds 0.999, whereas the active-only correlation falls to 0.319.
-@@ -64,6 +64,3 @@
- Counts of FIN (Finish) and RST (Reset) flags remain separate because they describe different protocol behavior.
- We then compare the reduced feature set with all 71 features on identical test rows within each aggregation length.
- 
+-Both correlations exceed 0.999.
+-For the mean and maximum of MSS (Maximum Segment Size), 73.11\% of rows are joint zeros.
+-The overall correlation exceeds 0.999, whereas the active-only correlation falls to 0.319.
+-Within the active group, 93.43\% of rows share the same pair of values, $(1460,1460)$.
+-The scatter plots distinguish the separation between zero and nonzero observations from the limited variation within the active group.
+-For each pair, active-only analysis excludes rows in which both features are zero.
+-
+-\begin{figure}[!htb]
+-\centering
+-\begin{subfigure}[t]{0.32\linewidth}
+-\centering
+-\includegraphics[width=\linewidth]{figs/scatter_ip_packet.pdf}
+-\caption{IP length and packet size.}\label{fig:ip-packet-scatter}
+-\end{subfigure}\hfill
+-\begin{subfigure}[t]{0.32\linewidth}
+-\centering
+-\includegraphics[width=\linewidth]{figs/scatter_mss_all.pdf}
+-\caption{MSS, all training rows.}\label{fig:mss-all-scatter}
+-\end{subfigure}\hfill
+-\begin{subfigure}[t]{0.32\linewidth}
+-\centering
+-\includegraphics[width=\linewidth]{figs/scatter_mss_active.pdf}
+-\caption{MSS, active-only detail.}\label{fig:mss-active-scatter}
+-\end{subfigure}
+-\caption{\textbf{High correlation and the underlying observations.} Panels (a) and (b) use all ten-second training rows. Panel (c) excludes joint-zero MSS rows and uses zoomed axes. Coordinates and Pearson correlations use original values without sampling or jitter. Points can overlap; annotations count rows at the marked positions.}
+-\label{fig:correlation}
+-\end{figure}
+-
+-Our new selection rule uses predefined groups of related measurements and an absolute Pearson correlation threshold of 0.995 within training data.
+-It retains 63 features at both one and ten seconds.
+-The rule identifies reduction candidates; it does not prove that every removed feature contains identical information.
+-Counts of FIN (Finish) and RST (Reset) flags remain separate because they describe different protocol behavior.
+-We then compare the reduced feature set with all 71 features on identical test rows within each aggregation length.
+-
 -Historical47 is a fixed set of 47 features from our earlier ten-second exploration.
 -Its one-second result motivates a future reconstruction of the selection procedure within training data.
 -We therefore treat Historical47 as an exploratory comparator.
+--- rev/sections/03_relationships.tex
++++ rev2/sections/03_relationships.tex
+@@ -0,0 +1,30 @@
++Feature selection considers both statistical association and measurement meaning.
++Figure~\ref{fig:correlation} displays the actual observations for two feature pairs in the same training data.
++The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after rows with two zero values are excluded.
++Both correlations exceed 0.999.
++For the mean and maximum of MSS (Maximum Segment Size), 73.11\% of rows are joint zeros.
++The overall correlation exceeds 0.999, whereas the active-only correlation falls to 0.319.
++Within the active group, 93.43\% of rows share the same pair of values, $(1460,1460)$.
++The scatter plots distinguish the separation between zero and nonzero observations from the limited variation within the active group.
++For each pair, active-only analysis excludes rows in which both features are zero.
++
++\begin{figure}[H]
++\centering
++\begin{subfigure}[t]{0.32\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/scatter_ip_packet.pdf}
++\caption{IP length and packet size.}\label{fig:ip-packet-scatter}
++\end{subfigure}\hfill
++\begin{subfigure}[t]{0.32\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/scatter_mss_all.pdf}
++\caption{MSS, all training rows.}\label{fig:mss-all-scatter}
++\end{subfigure}\hfill
++\begin{subfigure}[t]{0.32\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/scatter_mss_active.pdf}
++\caption{MSS, active-only detail.}\label{fig:mss-active-scatter}
++\end{subfigure}
++\caption{\textbf{High correlation and the underlying observations.} Panels (a) and (b) use all ten-second training rows. Panel (c) excludes joint-zero MSS rows and uses zoomed axes. Coordinates and Pearson correlations use original values without sampling or jitter. Points can overlap; annotations count rows at the marked positions.}
++\label{fig:correlation}
++\end{figure}
+--- rev/sections/04_aggregation.tex
++++ rev2/sections/04_aggregation.tex
+@@ -0,0 +1,23 @@
++Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal.
++Longer windows do not improve performance monotonically.
++The set and number of eligible test rows can change with window length.
++Figure~\ref{fig:class-recall} shows the tradeoff of the ten-second reduction.
++Recall for the brute force class falls from 93.22\% to 91.53\%, while web recall remains 91.18\%.
++Benign FPR rises from 0.58\% to 0.69\%.
++The improvement in average performance does not mean that every class improves.
++
++\begin{figure}[H]
++\centering
++\begin{subfigure}[t]{0.48\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/03a_window_comparison.pdf}
++\caption{Full71 DT across lengths.}\label{fig:window-comparison}
++\end{subfigure}\hfill
++\begin{subfigure}[t]{0.48\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/03b_class_recall.pdf}
++\caption{Recall at ten seconds.}\label{fig:class-recall}
++\end{subfigure}
++\caption{\textbf{Aggregation and class-specific results.} Panel (a) compares all eligible test captures with the 664 segments shared across all lengths; row counts can differ. Panel (b) compares Full71 and Selected63 on the same 4,216 ten-second test rows. Wavy axis breaks omit 5 to 75\% in (a) and 5 to 90\% in (b).}
++\label{fig:performance}
++\end{figure}
 --- rev/sections/04_baseline.tex
 +++ rev2/sections/04_baseline.tex
-@@ -1,11 +1,15 @@
+@@ -1,35 +1,9 @@
 -\subsection{Baseline Performance}
 -We compare DT (Decision Tree) and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
-+% Keep the data-analysis figures before the baseline subsection.
-+\FloatBarrier
+-DT uses a maximum depth of 10 and a random seed of 42.
+-LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
+-Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
+-We do not perform a hyperparameter search.
+-
 +\subsection{Baseline Performance}\label{sec:baseline}
-+We compare DT and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
- DT uses a maximum depth of 10 and a random seed of 42.
- LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
- Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
- We do not perform a hyperparameter search.
- 
-+
  \input{tables/03_baseline.tex}
-+
- 
- \begin{figure}[!htb]
- \centering
-@@ -19,16 +23,22 @@
- \includegraphics[width=\linewidth]{figs/03b_class_recall.pdf}
- \caption{Recall at ten seconds.}\label{fig:class-recall}
- \end{subfigure}
+-
+-\begin{figure}[!htb]
+-\centering
+-\begin{subfigure}[t]{0.48\linewidth}
+-\centering
+-\includegraphics[width=\linewidth]{figs/03a_window_comparison.pdf}
+-\caption{Full71 DT across lengths.}\label{fig:window-comparison}
+-\end{subfigure}\hfill
+-\begin{subfigure}[t]{0.48\linewidth}
+-\centering
+-\includegraphics[width=\linewidth]{figs/03b_class_recall.pdf}
+-\caption{Recall at ten seconds.}\label{fig:class-recall}
+-\end{subfigure}
 -\caption{\textbf{Aggregation and class-specific results.} The matched curve restricts evaluation to 664 capture segments that have eligible test windows at all ten aggregation lengths; the number of rows can still differ by length. Recall is reported for Full71 and Selected63 on the same 4,216 test rows.}
-+\caption{\textbf{Aggregation and class-specific results.} Panel (a) compares all eligible test captures with the 664 segments shared across all lengths; row counts can differ. Panel (b) compares Full71 and Selected63 on the same 4,216 ten-second test rows. Wavy axis breaks omit 5 to 75\% in (a) and 5 to 90\% in (b).}
- \label{fig:performance}
- \end{figure}
+-\label{fig:performance}
+-\end{figure}
  
-+
  Table~\ref{tab:baseline} shows higher macro-F1 for DT than LR in the detailed comparisons.
  At ten seconds, Selected63 reduces the feature count by 11.27\% and raises DT macro-F1 by 0.77 percentage points.
 -The one-second historical 47-feature set reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
 -This result remains exploratory because Historical47 comes from the earlier analysis.
+-
+-Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal: longer windows do not improve performance monotonically, and the set and number of eligible test rows may change with window length.
+-Figure~\ref{fig:class-recall} shows the tradeoff of the ten-second reduction.
+-Recall for the brute force class falls from 93.22\% to 91.53\%, while web recall remains 91.18\%.
+-Benign FPR rises from 0.58\% to 0.69\%.
+-The improvement in average performance does not mean that every class improves.
 +At one second, Historical47 reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
 +The Historical47 results in Table~\ref{tab:baseline} use the current temporal evaluation protocol.
 +However, the feature list comes from earlier exploration at ten seconds rather than selection using only the current training data.
 +These results remain exploratory and motivate reconstruction of the selection procedure within training data.
- 
--Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal: longer windows do not improve performance monotonically, and the set and number of eligible test rows may change with window length.
-+
-+Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal.
-+Longer windows do not improve performance monotonically.
-+The set and number of eligible test rows can change with window length.
- Figure~\ref{fig:class-recall} shows the tradeoff of the ten-second reduction.
- Recall for the brute force class falls from 93.22\% to 91.53\%, while web recall remains 91.18\%.
- Benign FPR rises from 0.58\% to 0.69\%.
 --- rev/sections/05_discussion.tex
 +++ rev2/sections/05_discussion.tex
 @@ -1,36 +1,18 @@
@@ -704,6 +1184,30 @@
 +The results do not establish generalization to unseen devices, factories, dates, or attacks.
 +Future work examines web and brute-force errors, reconstructs feature selection within training data, and seeks additional benign sessions and device diversity.
 +Validation on independent sessions, uncertainty estimates, and latency measurements remain necessary.
+--- rev/tables/01_overview.tex
++++ rev2/tables/01_overview.tex
+@@ -1,4 +1,4 @@
+-\begin{table}[htbp]
++\begin{table}[H]
+ \centering
+ \caption{\textbf{Scope of the provided CSV.} Numeric model inputs exclude device identifiers, timestamps, and labels.}
+ \label{tab:overview}
+--- rev/tables/02_zero_policy.tex
++++ rev2/tables/02_zero_policy.tex
+@@ -1,4 +1,4 @@
+-\begin{table}[htbp]
++\begin{table}[H]
+ \centering
+ \caption{\textbf{Effect of the zero-window policy.} A decision tree with 71 features uses one-second windows. Both training policies are evaluated on the same 44,773 test rows. Values are percentages.}
+ \label{tab:zero-policy}
+--- rev/tables/03_baseline.tex
++++ rev2/tables/03_baseline.tex
+@@ -1,4 +1,4 @@
+-\begin{table}[!htb]
++\begin{table}[H]
+ \centering
+ \caption{\textbf{Classification baseline.} Accuracy and macro-F1 are percentages under the purged temporal split. Test counts are 44,773 at one second and 4,216 at ten seconds. Selected63 uses training data for selection; Historical47 is an earlier exploratory set.}
+ \label{tab:baseline}
 --- rev/title_spacing.tex
 +++ rev2/title_spacing.tex
 @@ -0,0 +1,23 @@

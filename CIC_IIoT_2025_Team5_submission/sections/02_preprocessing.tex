@@ -30,27 +30,17 @@ Thus, the test set contains later observations from already represented captures
 Model transformations and selection of the new 63-feature set use training data only.
 The historical 47-feature comparator comes from our earlier exploratory analysis and does not share this selection guarantee.
 
+\subsection{Evaluation Setup}
+F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
 
+Our new selection rule uses predefined groups of related measurements and an absolute Pearson correlation threshold of 0.995 within training data.
+It retains 63 features at both one and ten seconds.
+The rule identifies reduction candidates; it does not prove that every removed feature contains identical information.
+Counts of FIN (Finish) and RST (Reset) flags remain separate because they describe different protocol behavior.
+We then compare the reduced feature set with all 71 features on identical test rows within each aggregation length.
 
-\begin{figure}[!t]
-\centering
-\begin{subfigure}[t]{0.48\linewidth}
-\centering
-\includegraphics[width=\linewidth]{figs/01a_class_distribution.pdf}
-\caption{Class distribution.}\label{fig:class-distribution}
-\end{subfigure}\hfill
-\begin{subfigure}[t]{0.48\linewidth}
-\centering
-\includegraphics[width=\linewidth]{figs/01b_device_coverage.pdf}
-\caption{Device coverage.}\label{fig:device-coverage}
-\end{subfigure}
-
-\vspace{3pt}
-\begin{subfigure}[t]{0.96\linewidth}
-\centering
-\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio]{figs/01c_device_attack_distribution.pdf}
-\caption{Attack distribution by device (top 15).}\label{fig:device-attack-distribution}
-\end{subfigure}
-\caption{\textbf{Data composition at one second.} Class counts, device coverage, and attack categories among the 15 devices with the most attack windows. Counts represent observation windows rather than independent attacks.}
-\label{fig:composition}
-\end{figure}
+We compare DT and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
+DT uses a maximum depth of 10 and a random seed of 42.
+LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
+Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
+We do not perform a hyperparameter search.
