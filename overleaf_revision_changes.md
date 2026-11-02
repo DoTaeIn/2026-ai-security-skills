@@ -70,3 +70,16 @@ overleaf_revision.patch는 정지윤 원본 대비 최종 수정본의 문장/�
 - 첫 페이지의 머리말·제목·이름 겹침 없음, 모든 페이지 렌더링 점검.
 - 축 생략 전 PDF·그래프·제출 ZIP은 이전버전/축생략전_성능그래프/에 보관.
 - 사용 방법 참고: https://matplotlib.org/stable/gallery/subplots_axes_and_figures/broken_axis.html
+
+## 추가 수정: 작성자 칸 정렬
+
+- config.tex의 자동 줄바꿈 방식(\And)을 고정폭 2열 표로 변경.
+- 왼쪽 열은 Ahn/Jin과 Shim/Sungmin, 오른쪽 열은 Park/Yeonghyun과 Jeong/Jiyun이 같은 x좌표에서 시작.
+- 소속과 이메일도 각 열의 시작점에 맞추고, 각 행의 세로 위치를 통일.
+- 이름·소속·이메일 내용과 글자 크기를 그대로 유지. 이름만 굵게 표시.
+- 결론과 본문 텍스트는 변경하지 않음.
+
+### 작성자 정렬 작업의 저장 상태
+- 작성자 정렬은 Overleaf와 config.tex에 반영됨.
+- 정렬한 첫 PDF에서 2열 정렬과 본문 5페이지를 확인함. 이후 표 너비를 소폭 조정한 최종 PDF는 브라우저 다운로드 오류로 다시 받지 못함.
+- 현재 제출 폴더의 PDF와 제출 ZIP은 직전 커밋 버전임. 제출 전에 Overleaf에서 최종 PDF를 다시 내려받아 갱신해야 함.

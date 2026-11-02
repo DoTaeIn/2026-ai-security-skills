@@ -36,3 +36,9 @@
 - 결론 sections/05_discussion.tex는 이 수정 작업 전 원문과 완전히 동일하게 유지.
 - 최종 검증: 본문 5페이지 + 참고문헌 1페이지, Overleaf Errors 0 / Warnings 0 / Info 0.
 - figure_data/performance_plot_data.json과 scripts/rebuild_performance_figures.py는 성능 그래프 재현용 자료.
+
+## 작성자 칸 정렬
+
+- config.tex의 작성자 블록을 동일한 폭의 2열·2행 표로 정렬.
+- 이름·소속·이메일의 내용과 글자 크기를 유지하고, 이름만 기존처럼 굵게 표시.
+- 각 열에서 위아래 작성자 정보의 시작 위치를 통일.
