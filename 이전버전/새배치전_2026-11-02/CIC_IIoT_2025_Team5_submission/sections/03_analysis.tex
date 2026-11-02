@@ -1,0 +1,66 @@
+\section{Data Analysis and Baseline Performance}
+\subsection{Data Analysis}
+Class frequency and device coverage affect how performance should be interpreted.
+Figure~\ref{fig:composition}(a) shows 136,800 benign rows and 1,868 brute force rows at one second.
+Figure~\ref{fig:composition}(b) shows that reconnaissance spans all 38 devices, whereas web attacks occur on one device.
+We therefore report macro-F1 and recall for each class in addition to accuracy.
+F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
+
+Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN flags across classes in the ten-second training data.
+DoS and DDoS have much higher median packet counts than benign observations.
+SYN counts show a different pattern: reconnaissance has a positive median, whereas DoS and DDoS have a median of zero.
+The overlapping distributions show why one feature alone is insufficient to describe all attack categories.
+
+\begin{figure}[!htb]
+\centering
+\begin{subfigure}[t]{0.40\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/distribution_packets.pdf}
+\caption{Destination packet counts.}\label{fig:packet-distribution}
+\end{subfigure}\hspace{0.04\linewidth}
+\begin{subfigure}[t]{0.40\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/distribution_syn.pdf}
+\caption{SYN flag counts.}\label{fig:syn-distribution}
+\end{subfigure}
+\caption{\textbf{Class-specific feature distributions.} All 23,145 ten-second training rows are used. Boxes show the median and IQR (Interquartile Range); whiskers end at observed values within the raw-value 1.5-IQR fences. Gray points show more extreme values, which remain in the analysis. Count axes use $\log_{10}(1+x)$ and retain zeros.}
+\label{fig:feature-distributions}
+\end{figure}
+
+Feature selection considers both statistical association and measurement meaning.
+Figure~\ref{fig:correlation} displays the actual observations for two feature pairs in the same training data.
+The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after rows with two zero values are excluded.
+Both correlations exceed 0.999.
+For the mean and maximum of MSS (Maximum Segment Size), 73.11\% of rows are joint zeros.
+The overall correlation exceeds 0.999, whereas the active-only correlation falls to 0.319.
+Within the active group, 93.43\% of rows share the same pair of values, $(1460,1460)$.
+The scatter plots distinguish the separation between zero and nonzero observations from the limited variation within the active group.
+For each pair, active-only analysis excludes rows in which both features are zero.
+
+\begin{figure}[!htb]
+\centering
+\begin{subfigure}[t]{0.32\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/scatter_ip_packet.pdf}
+\caption{IP length and packet size.}\label{fig:ip-packet-scatter}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.32\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/scatter_mss_all.pdf}
+\caption{MSS, all training rows.}\label{fig:mss-all-scatter}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.32\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/scatter_mss_active.pdf}
+\caption{MSS, active-only detail.}\label{fig:mss-active-scatter}
+\end{subfigure}
+\caption{\textbf{High correlation and the underlying observations.} Panels (a) and (b) use all ten-second training rows. Panel (c) excludes joint-zero MSS rows and uses zoomed axes. Coordinates and Pearson correlations use original values without sampling or jitter. Points can overlap; annotations count rows at the marked positions.}
+\label{fig:correlation}
+\end{figure}
+
+Our new selection rule uses predefined groups of related measurements and an absolute Pearson correlation threshold of 0.995 within training data.
+It retains 63 features at both one and ten seconds.
+The rule identifies reduction candidates; it does not prove that every removed feature contains identical information.
+Counts of FIN (Finish) and RST (Reset) flags remain separate because they describe different protocol behavior.
+We then compare the reduced feature set with all 71 features on identical test rows within each aggregation length.
+

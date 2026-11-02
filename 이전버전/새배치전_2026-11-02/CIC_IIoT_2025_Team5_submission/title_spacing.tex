@@ -1,0 +1,23 @@
+% Compact only title/author spacing; retain template fonts and body layout.
+\makeatletter
+\def\@maketitle{\vbox{\hsize\textwidth
+%\linewidth\hsize \vskip 0.1in \toptitlebar \centering
+{\LARGE\sc \@title\par}
+%\bottomtitlebar % \vskip 0.1in %  minus
+\ificlrfinal
+    \lhead{Artificial Intelligence and Security}
+    \def\And{\end{tabular}\hfil\linebreak[0]\hfil
+            \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\ignorespaces}%
+  \def\AND{\end{tabular}\hfil\linebreak[4]\hfil
+            \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\ignorespaces}%
+    \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\@author\end{tabular}%
+\else
+       \lhead{Under review as a conference paper at ICLR 2027}
+   \def\And{\end{tabular}\hfil\linebreak[0]\hfil
+            \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\ignorespaces}%
+  \def\AND{\end{tabular}\hfil\linebreak[4]\hfil
+            \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\ignorespaces}%
+    \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}Anonymous authors\\Paper under double-blind review\end{tabular}%
+\fi
+\vskip 0.05in}}
+\makeatother

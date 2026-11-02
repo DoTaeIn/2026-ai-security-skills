@@ -1,0 +1,56 @@
+\subsection{Dataset Preprocessing}
+We process all rows and evaluate each aggregation length separately.
+The model inputs are 71 numeric features. Identifiers, timestamps, and labels support data checks and splitting. They are excluded from classifier inputs.
+We exclude fields that contain long lists from both the model inputs and the quality checks.
+No missing or infinite values occur in the checked fields.
+No duplicate records are found when the loaded metadata and numeric features are considered together.
+Repeated numeric vectors at different devices or times remain valid observations.
+
+We retain all-zero windows, in which all 71 input features are zero. Their frequency is 34.71\% at one second and 1.43\% at ten seconds.
+Table~\ref{tab:zero-policy} compares both training policies for a DT (Decision Tree) on the same complete test set of one-second windows.
+We report accuracy, macro-F1 (Macro-averaged F1 Score), and benign FPR (False Positive Rate).
+Excluding all-zero windows from the training set reduces accuracy by 29.45 percentage points.
+The FPR for benign observations rises from 2.51\% to 51.28\%.
+An evaluation restricted to active observations would answer a different question.
+We therefore retain zero windows in the primary baseline and do not discard extreme traffic merely because its magnitude is large.
+
+\input{tables/02_zero_policy.tex}
+
+We identify 937 time-contiguous capture segments from records with the same detailed capture label (\texttt{label\_full}).
+Intervals separated by no more than ten seconds belong to the same segment. These segments are derived from the file rather than 937 independently verified attack events. For each segment, the first 80\% of its elapsed time is reserved for training and the final 20\% for testing; the split is \emph{within each segment}, not an 80/20 allocation of entire attack categories.
+The same temporal cutoff applies to all devices and window lengths within that segment.
+A row enters training only if its window ends by the boundary; it enters testing only if its window starts at or after the boundary.
+We purge windows that cross the boundary.
+This matters because attack windows at eight, nine, and ten seconds overlap between adjacent rows.
+
+Across all lengths, the split contains 544,985 training rows, 123,604 test rows, and 17,082 purged rows.
+The training and test intervals do not overlap under the verified capture grouping.
+These pooled counts describe the audit; each length uses a separate model.
+Thus, the test set contains later observations from already represented captures, not entirely unseen capture sessions.
+Model transformations and selection of the new 63-feature set use training data only.
+The historical 47-feature comparator comes from our earlier exploratory analysis and does not share this selection guarantee.
+
+
+
+\begin{figure}[!t]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/01a_class_distribution.pdf}
+\caption{Class distribution.}\label{fig:class-distribution}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figs/01b_device_coverage.pdf}
+\caption{Device coverage.}\label{fig:device-coverage}
+\end{subfigure}
+
+\vspace{3pt}
+\begin{subfigure}[t]{0.96\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio]{figs/01c_device_attack_distribution.pdf}
+\caption{Attack distribution by device (top 15).}\label{fig:device-attack-distribution}
+\end{subfigure}
+\caption{\textbf{Data composition at one second.} Class counts, device coverage, and attack categories among the 15 devices with the most attack windows. Counts represent observation windows rather than independent attacks.}
+\label{fig:composition}
+\end{figure}
