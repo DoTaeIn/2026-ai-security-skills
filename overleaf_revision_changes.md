@@ -5,10 +5,10 @@
 - 과제 공지: 참고문헌 제외 최대 5페이지, PDF와 모든 LaTeX 소스를 하나의 ZIP에 포함.
 - 최종 검증: PDF 총 6페이지 = 본문 5페이지 + 참고문헌 1페이지. Errors 0, Warnings 0, Info 0.
 - 6페이지에는 참고문헌만 있고 본문 내용은 5페이지에서 종료. 모든 페이지를 PNG로 렌더링해 잘림/배치 확인.
-- 최종 제출 패키지: CIC_IIoT_2025_Team5_submission.zip (PDF + 소스 33개). source.zip은 소스만 담은 백업.
+- 최종 제출 패키지: CIC_IIoT_2025_Team5_submission.zip (최신 PDF + 필요한 LaTeX 소스 + 그래프 재현 자료).
 - 정지윤본의 템플릿/폰트/여백/연속 논문 구성 유지. 그림 1은 원래 [!t], 높이 0.32 textheight, 간격 3pt로 복원.
-- 그림 1의 subfigure별 caption/label은 유지. 표/지표/그래프 파일 및 데이터는 변경하지 않음.
-- 작성자 config.tex는 원본과 바이트 단위로 동일. Student1/Student2는 사용자가 추후 확정.
+- 그림 1의 subfigure별 caption/label은 유지. 표/지표 데이터는 유지. 그림 4의 두 그래프는 아래 축 생략 방식으로 수정.
+- 작성자 config.tex는 사용자가 직접 갱신한 Overleaf의 최신 내용을 동기화. 이름·이메일은 임의로 수정하지 않음.
 - 기존 참고문헌 두 항목은 Google Scholar의 인용→BibTeX 경로에서 확인. 새 인용 생성 없음.
 - 본문 현재시제, 첫 약어 정의, 짧은 문장, 지표 두 자리 표기 적용. 구별에 필요한 상관계수/임계값 세 자리는 유지.
 
@@ -49,4 +49,24 @@
 
 ## 상세 전후 비교
 
-overleaf_revision.patch는 정지윤 원본 대비 최종 수정본의 문장/코드 차이를 보존. 메인 파일의 차이는 끝부분 빈 줄 1개뿐.
+overleaf_revision.patch는 정지윤 원본 대비 최종 수정본의 문장/코드 차이를 보존. 메인 파일에는 제목·작성자 간격 조정용 파일 입력과 제목 앞 세로 간격 조정이 포함됨.
+
+## 추가 수정: 축 생략 및 제목·작성자 공백 (2026-11-02)
+
+| 파일 | 변경 |
+|---|---|
+| figs/03a_window_comparison.pdf | y축 5–75%를 물결표로 생략. 0–5%와 75–100% 표시. |
+| figs/03b_class_recall.pdf | x축 5–90%를 물결표로 생략. 0–5%와 90–100% 표시. |
+| sections/04_baseline.tex | 그림 4 캡션에 두 생략 구간 명시. |
+| title_spacing.tex | 제목·작성자 블록의 행 사이 strut 24pt→10pt, 블록 하단 간격 0.3in→0.05in. |
+| iclr2027_conference.tex | title_spacing.tex 입력, 제목 위 공간 0.15in 축소. |
+| sections/05_discussion.tex | 추가 축약 없음. 이번 수정 직전 원문과 바이트 단위로 동일. |
+| figure_data/performance_plot_data.json | 원본 result_snapshot.json의 정확한 성능 수치 보관. |
+| scripts/rebuild_performance_figures.py | 동일한 수치·색상·글자 크기·외곽 크기로 두 축 생략 그래프 재현. |
+| config.tex | 사용자가 직접 수정한 최신 작성자 정보 동기화. |
+
+- 모든 성능 수치와 클래스 순서를 원본과 대조해 일치 확인. 학습·평가 재실행 없음.
+- 최종 Overleaf PDF는 본문 5페이지, 참고문헌 1페이지. Errors / Warnings / Info 모두 0.
+- 첫 페이지의 머리말·제목·이름 겹침 없음, 모든 페이지 렌더링 점검.
+- 축 생략 전 PDF·그래프·제출 ZIP은 이전버전/축생략전_성능그래프/에 보관.
+- 사용 방법 참고: https://matplotlib.org/stable/gallery/subplots_axes_and_figures/broken_axis.html

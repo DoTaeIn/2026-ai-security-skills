@@ -1,6 +1,6 @@
---- 정지윤본/README_revision_ko.md
-+++ 수정본/README_revision_ko.md
-@@ -1,22 +1,27 @@
+--- rev/README_revision_ko.md
++++ rev2/README_revision_ko.md
+@@ -1,22 +1,38 @@
 -# 수정 사항 및 확인이 필요한 항목
 +# DataSense 제출용 수정 내역
  
@@ -31,10 +31,10 @@
  
 -- 추가 시 본문이 늘어날 수 있으므로 **참고문헌 제외 5페이지 분량과 그래프 가독성**을 재검토해야 합니다.
 +- 지정 템플릿·과목명·기본 본문 폰트 및 참고문헌 출력 명령 유지.
-+- 기존 실험 수치·표 데이터·PDF 그래프 원본 유지. 실험 재계산 없음.
++- 기존 실험 수치와 표 데이터를 유지. 성능 그래프 두 개는 축 생략 표시를 추가해 다시 그림. 실험 재계산 없음.
 +- 본문 현재시제, 약어 최초 정의, 문장 분리, 표·그림 참조 및 caption/label 점검.
 +- 지표는 소수점 두 자리 유지. 0.995, 0.999, 0.319는 구별에 필요한 세 자리 유지.
-+- 작성자 정보는 사용자 요청에 따라 수정하지 않음. Student1·Student2는 제출 전에 사용자가 확정해야 함.
++- 사용자가 Overleaf에 입력한 최신 작성자 정보를 그대로 반영. 이름·이메일은 임의로 수정하지 않음.
 +- 과제 공지에 따라 참고문헌 제외 본문 최대 5페이지. 최종 PDF는 본문 5페이지와 참고문헌 1페이지.
  
 -## 활용 방법
@@ -43,117 +43,405 @@
 -Overleaf에서 새 프로젝트를 만들 때 이 ZIP을 업로드하거나, 기존 공동 프로젝트라면 `sections/`, `tables/`, `config.tex`의 변경 내용을 팀원과 조율하여 반영하세요. 기존 프로젝트에 압축파일을 통째로 덮어쓰면 이후 팀원들이 수정한 내용이 사라질 수 있습니다.
 +과제 제출 ZIP 하나에 생성된 PDF와 전체 LaTeX 소스를 함께 포함해야 함. Overleaf에서 Recompile 후 PDF와 source (.zip)를 각각 내려받아 같은 ZIP으로 묶을 수 있음.
 +이 저장소의 submission 폴더에는 소스와 PDF를 보관함. CIC_IIoT_2025_Team5_submission.zip은 PDF와 전체 LaTeX 소스를 함께 담은 과제 제출용 패키지. source.zip은 Overleaf 소스 백업용.
---- 정지윤본/sections/05_discussion.tex
-+++ 수정본/sections/05_discussion.tex
-@@ -1,36 +1,18 @@
- \section{Discussion and Future Work}
-+Aggregation length affects classification performance, which is not monotonic across lengths.
-+The composition of eligible test observations changes with length.
-+Excluding all-zero windows from training harms performance on the same test set at one second.
-+This finding applies to the supplied data and evaluation population.
-+Feature reduction improves average performance at ten seconds, whereas brute-force recall decreases and benign FPR increases.
-+Fewer features do not establish lower runtime, memory use, or deployment latency; these quantities require separate measurement.
++
++## 2026-11-02 성능 그래프와 첫 페이지 간격 수정
++
++- 그림 4(a): y축 0–5%를 남기고 5–75%를 물결표로 생략. 주 구간은 75–100%.
++- 그림 4(b): x축 0–5%를 남기고 5–90%를 물결표로 생략. 주 구간은 90–100%.
++- 두 그래프의 수치·색상·글자 크기·외곽 크기는 유지. 생략 구간을 그림 4 캡션에 명시.
++- title_spacing.tex: 작성자 행 사이의 strut을 24pt에서 10pt로, 제목 블록 하단 간격을 0.3in에서 0.05in으로 축소.
++- iclr2027_conference.tex: 제목 앞의 세로 공백을 0.15in 줄임. 기본 글꼴과 본문 여백은 유지.
++- 결론 sections/05_discussion.tex는 이 수정 작업 전 원문과 완전히 동일하게 유지.
++- 최종 검증: 본문 5페이지 + 참고문헌 1페이지, Overleaf Errors 0 / Warnings 0 / Info 0.
++- figure_data/performance_plot_data.json과 scripts/rebuild_performance_figures.py는 성능 그래프 재현용 자료.
+--- rev/config.tex
++++ rev2/config.tex
+@@ -3,17 +3,19 @@
+ % The group number is confirmed; the team has no separate name.
+ \title{CIC IIoT 2025 (DataSense)}
+ \author{
+-Sungmin Shim \\
++Ahn, Jin\\
++Team 5 \\
++\texttt{example123@cau.ac.kr}
++\And
++Park, Yeonghyun\\
++Team 5 \\
++\texttt{example123@cau.ac.kr}
++\And
++Shim, Sungmin\\
+ Team 5 \\
+ \texttt{solomon1221@cau.ac.kr}
+ \And
+-Student1 \\
+-Team 5
+-\And
+-Student2 \\
+-Team 5
+-\And
+-Jiyun Jeong \\
++Jeong, Jiyun\\
+ Team 5 \\
+ \texttt{wldbs1112@cau.ac.kr}
+ }
+--- rev/figure_data/performance_plot_data.json
++++ rev2/figure_data/performance_plot_data.json
+@@ -0,0 +1,194 @@
++{
++  "source_csv": {
++    "filename": "combined_dataset.csv",
++    "bytes": 3302457978,
++    "sha256": "4db33c7b73a6e715d1b4484f4d4c77747a5e9355abf70c394c043cd27579a9f9"
++  },
++  "classes": [
++    "benign",
++    "recon",
++    "dos",
++    "ddos",
++    "mitm",
++    "malware",
++    "web",
++    "bruteforce"
++  ],
++  "window_macro_f1": [
++    {
++      "seconds": 1,
++      "macro_f1": 0.8898769313687434
++    },
++    {
++      "seconds": 2,
++      "macro_f1": 0.8041962326341392
++    },
++    {
++      "seconds": 3,
++      "macro_f1": 0.9006595547656768
++    },
++    {
++      "seconds": 4,
++      "macro_f1": 0.9052093700538697
++    },
++    {
++      "seconds": 5,
++      "macro_f1": 0.9315033081391365
++    },
++    {
++      "seconds": 6,
++      "macro_f1": 0.9353316110818402
++    },
++    {
++      "seconds": 7,
++      "macro_f1": 0.9256938836927657
++    },
++    {
++      "seconds": 8,
++      "macro_f1": 0.9476450515157833
++    },
++    {
++      "seconds": 9,
++      "macro_f1": 0.9547964307632122
++    },
++    {
++      "seconds": 10,
++      "macro_f1": 0.9528558647850216
++    }
++  ],
++  "matched_window_results": [
++    {
++      "seconds": 1,
++      "all_test_episodes": 937,
++      "common_episodes": 664,
++      "common_test_rows": 41706,
++      "common_accuracy": 0.9201074185968445,
++      "common_macro_f1": 0.8829139242351738,
++      "episode_balanced_accuracy": 0.8946888393039331,
++      "episode_balanced_macro_f1": 0.7707132470230095
++    },
++    {
++      "seconds": 2,
++      "all_test_episodes": 937,
++      "common_episodes": 664,
++      "common_test_rows": 19979,
++      "common_accuracy": 0.7777666549877371,
++      "common_macro_f1": 0.7926872124272948,
++      "episode_balanced_accuracy": 0.8999646208245499,
++      "episode_balanced_macro_f1": 0.7682617394220803
++    },
++    {
++      "seconds": 3,
++      "all_test_episodes": 937,
++      "common_episodes": 664,
++      "common_test_rows": 12976,
++      "common_accuracy": 0.9463625154130703,
++      "common_macro_f1": 0.8918375810423991,
++      "episode_balanced_accuracy": 0.9089886577335531,
++      "episode_balanced_macro_f1": 0.7762422292592998
++    },
++    {
++      "seconds": 4,
++      "all_test_episodes": 905,
++      "common_episodes": 664,
++      "common_test_rows": 9471,
++      "common_accuracy": 0.9526977087952697,
++      "common_macro_f1": 0.8960905165085217,
++      "episode_balanced_accuracy": 0.9112527647491401,
++      "episode_balanced_macro_f1": 0.7735092947834288
++    },
++    {
++      "seconds": 5,
++      "all_test_episodes": 929,
++      "common_episodes": 664,
++      "common_test_rows": 7789,
++      "common_accuracy": 0.963409937090769,
++      "common_macro_f1": 0.9250769304708276,
++      "episode_balanced_accuracy": 0.9276617754965772,
++      "episode_balanced_macro_f1": 0.8135878044338563
++    },
++    {
++      "seconds": 6,
++      "all_test_episodes": 897,
++      "common_episodes": 664,
++      "common_test_rows": 5970,
++      "common_accuracy": 0.9705192629815745,
++      "common_macro_f1": 0.9293117756270306,
++      "episode_balanced_accuracy": 0.9338337334808412,
++      "episode_balanced_macro_f1": 0.8008416106241335
++    },
++    {
++      "seconds": 7,
++      "all_test_episodes": 678,
++      "common_episodes": 664,
++      "common_test_rows": 5140,
++      "common_accuracy": 0.9706225680933852,
++      "common_macro_f1": 0.9245777614204319,
++      "episode_balanced_accuracy": 0.9335772923313701,
++      "episode_balanced_macro_f1": 0.781593102936714
++    },
++    {
++      "seconds": 8,
++      "all_test_episodes": 897,
++      "common_episodes": 664,
++      "common_test_rows": 4987,
++      "common_accuracy": 0.9677160617605775,
++      "common_macro_f1": 0.942110137180207,
++      "episode_balanced_accuracy": 0.9485298372909969,
++      "episode_balanced_macro_f1": 0.8423542779650443
++    },
++    {
++      "seconds": 9,
++      "all_test_episodes": 897,
++      "common_episodes": 664,
++      "common_test_rows": 4360,
++      "common_accuracy": 0.9772935779816514,
++      "common_macro_f1": 0.9509334532913112,
++      "episode_balanced_accuracy": 0.9452527134220325,
++      "episode_balanced_macro_f1": 0.8342681934568215
++    },
++    {
++      "seconds": 10,
++      "all_test_episodes": 883,
++      "common_episodes": 664,
++      "common_test_rows": 3993,
++      "common_accuracy": 0.976709241172051,
++      "common_macro_f1": 0.94867732863261,
++      "episode_balanced_accuracy": 0.9515088503429701,
++      "episode_balanced_macro_f1": 0.8343910311304432
++    }
++  ],
++  "recalls": {
++    "full71": [
++      0.9941520467836257,
++      0.9395465994962217,
++      0.9392857142857143,
++      0.9625850340136054,
++      0.9402985074626866,
++      0.9579439252336449,
++      0.9117647058823529,
++      0.9322033898305084
++    ],
++    "selected": [
++      0.9930555555555556,
++      0.9445843828715366,
++      0.9464285714285714,
++      0.9659863945578231,
++      0.9552238805970149,
++      0.9906542056074766,
++      0.9117647058823529,
++      0.9152542372881356
++    ]
++  },
++  "support_10s": [
++    2736,
++    397,
++    280,
++    294,
++    134,
++    214,
++    102,
++    59
++  ],
++  "provenance": "Retained result_snapshot.json, also embedded in archived Full_Dataset_Analysis_Brief.ipynb cell 2. No model fitting or data resampling."
++}
+--- rev/iclr2027_conference.tex
++++ rev2/iclr2027_conference.tex
+@@ -8,6 +8,7 @@
+ \usepackage{url}
+ \hypersetup{colorlinks=true,linkcolor=blue,filecolor=blue,urlcolor=blue,citecolor=blue}
+ \input{config.tex}
++\input{title_spacing.tex}
+ \iclrfinalcopy
+ \begin{document}
+ % Reduce spacing around figures and captions
+@@ -17,6 +18,8 @@
+ \setlength{\abovecaptionskip}{4pt}
+ \setlength{\belowcaptionskip}{2pt}
+ \raggedbottom
++% Recover space above the first-page title without changing page margins.
++\vspace*{-0.15in}
+ \maketitle
+ \input{sections/01_overview_collection.tex}
+ \presentationbreak
+@@ -31,3 +34,4 @@
+ \bibliographystyle{iclr2027_conference}
+ \bibliography{iclr2027_conference}
+ \end{document}
++
+--- rev/scripts/rebuild_performance_figures.py
++++ rev2/scripts/rebuild_performance_figures.py
+@@ -0,0 +1,97 @@
++"""Render Figure 4 with explicit wavy axis breaks; model results stay unchanged.
++
++Run: python scripts/rebuild_performance_figures.py
++Requires numpy and matplotlib. Coordinates and series retain the source values.
++Method: https://matplotlib.org/stable/gallery/subplots_axes_and_figures/broken_axis.html
++"""
++from pathlib import Path
++import json
++import os
++
++os.environ.setdefault("MPLCONFIGDIR", "/tmp/datasense-axis-mpl")
++import numpy as np
++import matplotlib
++matplotlib.use("Agg")
++import matplotlib.pyplot as plt
++from matplotlib.lines import Line2D
++
++ROOT = Path(__file__).resolve().parents[1]
++DATA = json.loads((ROOT / "figure_data/performance_plot_data.json").read_text())
++PREVIEW = Path(os.environ.get("DATASENSE_PREVIEW_DIR", "/tmp/datasense-axis-preview"))
++PREVIEW.mkdir(parents=True, exist_ok=True)
++plt.rcParams.update({
++    "font.family": "DejaVu Sans", "font.size": 8.5,
++    "axes.labelsize": 8.5, "xtick.labelsize": 8, "ytick.labelsize": 8.5,
++    "legend.fontsize": 7.5, "pdf.fonttype": 42,
++    "axes.spines.top": False, "axes.spines.right": False,
++    "axes.linewidth": .6, "lines.linewidth": 1.3,
++})
++BLUE, ORANGE = "#18689a", "#d56d22"
++
++
++def wave(fig, center, span=.032, amplitude=.006):
++    """A visible wavy cut mark in figure coordinates; no metric transformation."""
++    u = np.linspace(0, 1, 100)
++    x = center[0] + span * (u - .5)
++    y = center[1] + amplitude * np.sin(4 * np.pi * u)
++    line = Line2D(x, y, transform=fig.transFigure, color="#222222",
++                  linewidth=.9, clip_on=False, zorder=20)
++    fig.add_artist(line)
++
++
++def save(fig, name):
++    # Match the original 2.64 x 2.35 inch PDF canvas to preserve LaTeX layout.
++    fig.savefig(ROOT / "figs" / f"{name}.pdf")
++    fig.savefig(PREVIEW / f"{name}.png", dpi=240)
++    plt.close(fig)
++
++
++# (a): 0--5% is retained as a small baseline segment; 5--75% is omitted.
++sec = np.arange(1, 11)
++full = np.array([r["macro_f1"] for r in DATA["window_macro_f1"]]) * 100
++matched = np.array([r["common_macro_f1"] for r in DATA["matched_window_results"]]) * 100
++assert len(full) == len(matched) == 10
++assert np.all((full >= 75) & (full <= 100))
++assert np.all((matched >= 75) & (matched <= 100))
++fig = plt.figure(figsize=(2.64, 2.35))
++top = fig.add_axes([.21, .32, .77, .65])
++zero = fig.add_axes([.21, .21, .77, .045], sharex=top)
++for ax in (top, zero):
++    ax.plot(sec, full, "o-", markersize=3, color=BLUE, label="All eligible captures")
++    ax.plot(sec, matched, "s--", markersize=3, color=ORANGE, label="Common 664 captures")
++    ax.set_xlim(.5, 10.5)
++top.set(ylim=(75, 100), yticks=[75, 80, 85, 90, 95, 100])
++top.spines["bottom"].set_visible(False)
++top.tick_params(axis="x", bottom=False, labelbottom=False)
++zero.set(ylim=(0, 5), yticks=[0], xticks=sec, xlabel="Window length (seconds)")
++zero.tick_params(axis="x", labelsize=7.5)
++fig.text(.02, .63, "Macro-F1 (%)", rotation=90, va="center", fontsize=8.5)
++top.legend(loc="lower right", frameon=False, fontsize=7)
++wave(fig, (.21, .285))
++save(fig, "03a_window_comparison")
++
++# (b): the bars still have a visible zero origin; 5--90% is omitted.
++labels = ["Benign", "Recon", "DoS", "DDoS", "MITM", "Malware", "Web", "Bruteforce"]
++y = np.arange(8)
++rec_full = np.array(DATA["recalls"]["full71"]) * 100
++rec_selected = np.array(DATA["recalls"]["selected"]) * 100
++assert np.all((rec_full >= 90) & (rec_full <= 100))
++assert np.all((rec_selected >= 90) & (rec_selected <= 100))
++fig = plt.figure(figsize=(2.64, 2.35))
++zero = fig.add_axes([.31, .23, .035, .62])
++high = fig.add_axes([.40, .23, .54, .62], sharey=zero)
++for ax in (zero, high):
++    ax.barh(y - .17, rec_full, .34, color=BLUE, label="Full71")
++    ax.barh(y + .17, rec_selected, .34, color=ORANGE, label="Selected63")
++    ax.set_ylim(7.6, -.6)
++zero.set(xlim=(0, 5), xticks=[0], yticks=y, yticklabels=labels)
++high.set(xlim=(90, 100), xticks=[90, 95, 100])
++high.spines["left"].set_visible(False)
++high.tick_params(axis="y", left=False, labelleft=False)
++fig.text(.625, .055, "Class recall (%)", ha="center", fontsize=8.5)
++handles, legend_labels = high.get_legend_handles_labels()
++fig.legend(handles, legend_labels, loc="upper center", bbox_to_anchor=(.625, .98),
++           ncol=2, handlelength=1, columnspacing=.6, frameon=False, fontsize=7.5)
++wave(fig, (.3725, .23), span=.035)
++save(fig, "03b_class_recall")
++print("Rendered unchanged values with explicit wavy axis breaks.")
+--- rev/sections/01_overview_collection.tex
++++ rev2/sections/01_overview_collection.tex
+@@ -3,17 +3,26 @@
+ The task is multiclass classification with target column \texttt{label2} and eight categories: benign, reconnaissance, DoS (Denial of Service), DDoS (Distributed Denial of Service), MITM (Man in the Middle), malware, web, and brute force.
+ We ask how aggregation length and preprocessing choices affect this task.
+ Our analysis covers the complete provided CSV (Comma-Separated Values) file.
+-The 685,671 rows are window-level records, not independent attacks: a row summarizes the measurements of one device over one aggregation interval, and the same capture can be represented at several window lengths.
++The 685,671 rows represent observation windows rather than independent attacks.
++Each row summarizes measurements of one device over one aggregation interval.
++The same capture can have representations at several window lengths.
+ Table~\ref{tab:overview} defines the scope of our experiments.
  
--Our analysis provides three main findings.
--First, aggregation length affects classification
--performance. The nine-second Full71 decision tree
--achieves the highest observed macro-F1, but
--performance is not monotonic across window lengths.
--Different aggregation lengths also change the
--composition of eligible test observations.
-+The initial exploration uses data at ten seconds, excludes all-zero windows, and applies a stratified random 80/20 split.
-+The final analysis evaluates lengths separately, retains all-zero windows, and purges windows that cross the temporal split boundary.
-+These conditions differ, so differences between initial and final scores cannot be attributed to feature reduction alone.
+ \input{tables/01_overview.tex}
  
--Second, all-zero windows should not be discarded
--without evaluation. Removing them from training
--substantially reduces one-second classification
--performance on the same test set.
--
--Third, feature reduction involves class-specific
--tradeoffs. At ten seconds, Selected63 achieves
--97.91\% accuracy and 96.06\% macro-F1, but
--brute-force recall decreases from 93.22\% to
--91.53\%, while benign FPR rises from 0.58\%
--to 0.69\%. Higher average performance therefore
--does not guarantee better detection of every class.
--
--Our temporal split evaluates later windows from
--the same capture segments, not independent attack
--sessions or unseen devices. The limited benign
--capture diversity and concentration of web
--observations on one device further restrict
--generalization claims.
--
--Future work will examine web and brute-force
--classification errors, evaluate targeted improvements
--under the same split, and seek additional benign
--sessions and device diversity. Operational deployment
--would also require independent validation and
--latency measurements.
-+The temporal split evaluates later windows from the same capture segments rather than unseen sessions or devices.
-+The file contains one benign capture segment, and web observations are concentrated on \texttt{edge1}.
-+Patterns specific to a device can remain in numeric features after explicit identifiers are excluded.
-+The results do not establish generalization to unseen devices, factories, dates, or attacks.
-+Future work examines web and brute-force errors, reconstructs feature selection within training data, and seeks additional benign sessions and device diversity.
-+Validation on independent sessions, uncertainty estimates, and latency measurements remain necessary.
---- 정지윤본/sections/04_baseline.tex
-+++ 수정본/sections/04_baseline.tex
-@@ -1,5 +1,5 @@
--\subsection{Baseline Performance}
--We compare DT (Decision Tree) and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
-+\subsection{Baseline Performance}\label{sec:baseline}
-+We compare DT and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
- DT uses a maximum depth of 10 and a random seed of 42.
- LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
- Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
-@@ -25,10 +25,14 @@
- 
- Table~\ref{tab:baseline} shows higher macro-F1 for DT than LR in the detailed comparisons.
- At ten seconds, Selected63 reduces the feature count by 11.27\% and raises DT macro-F1 by 0.77 percentage points.
--The one-second historical 47-feature set reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
--This result remains exploratory because Historical47 comes from the earlier analysis.
-+At one second, Historical47 reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
-+The Historical47 results in Table~\ref{tab:baseline} use the current temporal evaluation protocol.
-+However, the feature list comes from earlier exploration at ten seconds rather than selection using only the current training data.
-+These results remain exploratory and motivate reconstruction of the selection procedure within training data.
- 
--Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal: longer windows do not improve performance monotonically, and the set and number of eligible test rows may change with window length.
-+Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal.
-+Longer windows do not improve performance monotonically.
-+The set and number of eligible test rows can change with window length.
- Figure~\ref{fig:class-recall} shows the tradeoff of the ten-second reduction.
- Recall for the brute force class falls from 93.22\% to 91.53\%, while web recall remains 91.18\%.
- Benign FPR rises from 0.58\% to 0.69\%.
---- 정지윤본/sections/03_analysis.tex
-+++ 수정본/sections/03_analysis.tex
-@@ -6,7 +6,7 @@
- We therefore report macro-F1 and recall for each class in addition to accuracy.
- F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
- 
--Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN (Synchronize) flags across classes in the ten-second training data.
-+Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN flags across classes in the ten-second training data.
- DoS and DDoS have much higher median packet counts than benign observations.
- SYN counts show a different pattern: reconnaissance has a positive median, whereas DoS and DDoS have a median of zero.
- The overlapping distributions show why one feature alone is insufficient to describe all attack categories.
-@@ -29,7 +29,7 @@
- 
- Feature selection considers both statistical association and measurement meaning.
- Figure~\ref{fig:correlation} displays the actual observations for two feature pairs in the same training data.
--The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after joint-zero rows are excluded.
-+The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after rows with two zero values are excluded.
- Both correlations exceed 0.999.
- For the mean and maximum of MSS (Maximum Segment Size), 73.11\% of rows are joint zeros.
- The overall correlation exceeds 0.999, whereas the active-only correlation falls to 0.319.
-@@ -64,6 +64,3 @@
- Counts of FIN (Finish) and RST (Reset) flags remain separate because they describe different protocol behavior.
- We then compare the reduced feature set with all 71 features on identical test rows within each aggregation length.
- 
--Historical47 is a fixed set of 47 features from our earlier ten-second exploration.
--Its one-second result motivates a future reconstruction of the selection procedure within training data.
--We therefore treat Historical47 as an exploratory comparator.
---- 정지윤본/sections/02_preprocessing.tex
-+++ 수정본/sections/02_preprocessing.tex
+ \section{Dataset Collection and Preprocessing}
+ \subsection{Dataset Collection}
+-The original research combines sensor and network observations in a controlled laboratory~\citep{firouzi2025datasense}.
++The original research combines sensor and network observations in a controlled IIoT laboratory~\citep{firouzi2025datasense}.
++Sensor logs use MQTT (Message Queuing Telemetry Transport) and Filebeat.
++Mirrored network traffic is captured with TShark, and timestamps support synchronization between the two sources.
+ The official distribution is available from the Canadian Institute for Cybersecurity.\footnote{\url{https://www.unb.ca/cic/datasets/iiot-dataset-2025.html}}
+-We use the combined file supplied to our team. Each row summarizes one device over a window of 1 to 10 seconds.
+-For example, destination packet count measures incoming traffic volume, TCP SYN flag count reflects connection-attempt activity, and mean packet size and inter-packet intervals summarize packet size and timing. These features characterize an observation window, not a distinct attack event.
+-The official laboratory description lists 40 devices and 12 hours of normal operation; our file contains 38 observed devices and one hour of benign observations.
++We use the combined file supplied to our team.
++Destination packet count measures incoming traffic volume.
++TCP (Transmission Control Protocol) SYN (Synchronize) flag count reflects connection attempts.
++Mean packet size and intervals between packets summarize traffic size and timing.
++The official laboratory description lists 40 devices and 12 hours of normal operation.
++Our file contains 38 observed devices and one hour of benign observations.
+ These scopes must be distinguished.
+-We use one-second windows to describe dataset composition (Figure~\ref{fig:composition}) and ten-second training windows to illustrate feature distributions and correlations (Figures~\ref{fig:feature-distributions}--\ref{fig:correlation}). Baselines then compare window lengths directly; this separation avoids treating different aggregations as independent samples. Figure~\ref{fig:composition} shows class and device imbalance. Web observations occur on one device, \texttt{edge1}.
++We use windows of one second to describe dataset composition (Figure~\ref{fig:composition}).
++We use training windows of ten seconds to illustrate feature distributions and correlations (Figures~\ref{fig:feature-distributions}--\ref{fig:correlation}).
++Baselines compare window lengths separately so that different aggregations are not treated as independent samples.
+--- rev/sections/02_preprocessing.tex
++++ rev2/sections/02_preprocessing.tex
 @@ -7,15 +7,17 @@
  Repeated numeric vectors at different devices or times remain valid observations.
  
@@ -244,45 +532,145 @@
 +\caption{\textbf{Data composition at one second.} Class counts, device coverage, and attack categories among the 15 devices with the most attack windows. Counts represent observation windows rather than independent attacks.}
 +\label{fig:composition}
 +\end{figure}
---- 정지윤본/sections/01_overview_collection.tex
-+++ 수정본/sections/01_overview_collection.tex
-@@ -3,17 +3,26 @@
- The task is multiclass classification with target column \texttt{label2} and eight categories: benign, reconnaissance, DoS (Denial of Service), DDoS (Distributed Denial of Service), MITM (Man in the Middle), malware, web, and brute force.
- We ask how aggregation length and preprocessing choices affect this task.
- Our analysis covers the complete provided CSV (Comma-Separated Values) file.
--The 685,671 rows are window-level records, not independent attacks: a row summarizes the measurements of one device over one aggregation interval, and the same capture can be represented at several window lengths.
-+The 685,671 rows represent observation windows rather than independent attacks.
-+Each row summarizes measurements of one device over one aggregation interval.
-+The same capture can have representations at several window lengths.
- Table~\ref{tab:overview} defines the scope of our experiments.
+--- rev/sections/03_analysis.tex
++++ rev2/sections/03_analysis.tex
+@@ -6,7 +6,7 @@
+ We therefore report macro-F1 and recall for each class in addition to accuracy.
+ F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
  
- \input{tables/01_overview.tex}
+-Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN (Synchronize) flags across classes in the ten-second training data.
++Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN flags across classes in the ten-second training data.
+ DoS and DDoS have much higher median packet counts than benign observations.
+ SYN counts show a different pattern: reconnaissance has a positive median, whereas DoS and DDoS have a median of zero.
+ The overlapping distributions show why one feature alone is insufficient to describe all attack categories.
+@@ -29,7 +29,7 @@
  
- \section{Dataset Collection and Preprocessing}
- \subsection{Dataset Collection}
--The original research combines sensor and network observations in a controlled laboratory~\citep{firouzi2025datasense}.
-+The original research combines sensor and network observations in a controlled IIoT laboratory~\citep{firouzi2025datasense}.
-+Sensor logs use MQTT (Message Queuing Telemetry Transport) and Filebeat.
-+Mirrored network traffic is captured with TShark, and timestamps support synchronization between the two sources.
- The official distribution is available from the Canadian Institute for Cybersecurity.\footnote{\url{https://www.unb.ca/cic/datasets/iiot-dataset-2025.html}}
--We use the combined file supplied to our team. Each row summarizes one device over a window of 1 to 10 seconds.
--For example, destination packet count measures incoming traffic volume, TCP SYN flag count reflects connection-attempt activity, and mean packet size and inter-packet intervals summarize packet size and timing. These features characterize an observation window, not a distinct attack event.
--The official laboratory description lists 40 devices and 12 hours of normal operation; our file contains 38 observed devices and one hour of benign observations.
-+We use the combined file supplied to our team.
-+Destination packet count measures incoming traffic volume.
-+TCP (Transmission Control Protocol) SYN (Synchronize) flag count reflects connection attempts.
-+Mean packet size and intervals between packets summarize traffic size and timing.
-+The official laboratory description lists 40 devices and 12 hours of normal operation.
-+Our file contains 38 observed devices and one hour of benign observations.
- These scopes must be distinguished.
--We use one-second windows to describe dataset composition (Figure~\ref{fig:composition}) and ten-second training windows to illustrate feature distributions and correlations (Figures~\ref{fig:feature-distributions}--\ref{fig:correlation}). Baselines then compare window lengths directly; this separation avoids treating different aggregations as independent samples. Figure~\ref{fig:composition} shows class and device imbalance. Web observations occur on one device, \texttt{edge1}.
-+We use windows of one second to describe dataset composition (Figure~\ref{fig:composition}).
-+We use training windows of ten seconds to illustrate feature distributions and correlations (Figures~\ref{fig:feature-distributions}--\ref{fig:correlation}).
-+Baselines compare window lengths separately so that different aggregations are not treated as independent samples.
---- 정지윤본/iclr2027_conference.tex
-+++ 수정본/iclr2027_conference.tex
-@@ -31,3 +31,4 @@
- \bibliographystyle{iclr2027_conference}
- \bibliography{iclr2027_conference}
- \end{document}
-+
+ Feature selection considers both statistical association and measurement meaning.
+ Figure~\ref{fig:correlation} displays the actual observations for two feature pairs in the same training data.
+-The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after joint-zero rows are excluded.
++The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after rows with two zero values are excluded.
+ Both correlations exceed 0.999.
+ For the mean and maximum of MSS (Maximum Segment Size), 73.11\% of rows are joint zeros.
+ The overall correlation exceeds 0.999, whereas the active-only correlation falls to 0.319.
+@@ -64,6 +64,3 @@
+ Counts of FIN (Finish) and RST (Reset) flags remain separate because they describe different protocol behavior.
+ We then compare the reduced feature set with all 71 features on identical test rows within each aggregation length.
+ 
+-Historical47 is a fixed set of 47 features from our earlier ten-second exploration.
+-Its one-second result motivates a future reconstruction of the selection procedure within training data.
+-We therefore treat Historical47 as an exploratory comparator.
+--- rev/sections/04_baseline.tex
++++ rev2/sections/04_baseline.tex
+@@ -1,5 +1,5 @@
+-\subsection{Baseline Performance}
+-We compare DT (Decision Tree) and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
++\subsection{Baseline Performance}\label{sec:baseline}
++We compare DT and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
+ DT uses a maximum depth of 10 and a random seed of 42.
+ LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
+ Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
+@@ -19,16 +19,20 @@
+ \includegraphics[width=\linewidth]{figs/03b_class_recall.pdf}
+ \caption{Recall at ten seconds.}\label{fig:class-recall}
+ \end{subfigure}
+-\caption{\textbf{Aggregation and class-specific results.} The matched curve restricts evaluation to 664 capture segments that have eligible test windows at all ten aggregation lengths; the number of rows can still differ by length. Recall is reported for Full71 and Selected63 on the same 4,216 test rows.}
++\caption{\textbf{Aggregation and class-specific results.} Panel (a) compares all eligible test captures with the 664 segments shared across all lengths; row counts can differ. Panel (b) compares Full71 and Selected63 on the same 4,216 ten-second test rows. Wavy axis breaks omit 5 to 75\% in (a) and 5 to 90\% in (b).}
+ \label{fig:performance}
+ \end{figure}
+ 
+ Table~\ref{tab:baseline} shows higher macro-F1 for DT than LR in the detailed comparisons.
+ At ten seconds, Selected63 reduces the feature count by 11.27\% and raises DT macro-F1 by 0.77 percentage points.
+-The one-second historical 47-feature set reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
+-This result remains exploratory because Historical47 comes from the earlier analysis.
++At one second, Historical47 reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
++The Historical47 results in Table~\ref{tab:baseline} use the current temporal evaluation protocol.
++However, the feature list comes from earlier exploration at ten seconds rather than selection using only the current training data.
++These results remain exploratory and motivate reconstruction of the selection procedure within training data.
+ 
+-Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal: longer windows do not improve performance monotonically, and the set and number of eligible test rows may change with window length.
++Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal.
++Longer windows do not improve performance monotonically.
++The set and number of eligible test rows can change with window length.
+ Figure~\ref{fig:class-recall} shows the tradeoff of the ten-second reduction.
+ Recall for the brute force class falls from 93.22\% to 91.53\%, while web recall remains 91.18\%.
+ Benign FPR rises from 0.58\% to 0.69\%.
+--- rev/sections/05_discussion.tex
++++ rev2/sections/05_discussion.tex
+@@ -1,36 +1,18 @@
+ \section{Discussion and Future Work}
++Aggregation length affects classification performance, which is not monotonic across lengths.
++The composition of eligible test observations changes with length.
++Excluding all-zero windows from training harms performance on the same test set at one second.
++This finding applies to the supplied data and evaluation population.
++Feature reduction improves average performance at ten seconds, whereas brute-force recall decreases and benign FPR increases.
++Fewer features do not establish lower runtime, memory use, or deployment latency; these quantities require separate measurement.
+ 
+-Our analysis provides three main findings.
+-First, aggregation length affects classification
+-performance. The nine-second Full71 decision tree
+-achieves the highest observed macro-F1, but
+-performance is not monotonic across window lengths.
+-Different aggregation lengths also change the
+-composition of eligible test observations.
++The initial exploration uses data at ten seconds, excludes all-zero windows, and applies a stratified random 80/20 split.
++The final analysis evaluates lengths separately, retains all-zero windows, and purges windows that cross the temporal split boundary.
++These conditions differ, so differences between initial and final scores cannot be attributed to feature reduction alone.
+ 
+-Second, all-zero windows should not be discarded
+-without evaluation. Removing them from training
+-substantially reduces one-second classification
+-performance on the same test set.
+-
+-Third, feature reduction involves class-specific
+-tradeoffs. At ten seconds, Selected63 achieves
+-97.91\% accuracy and 96.06\% macro-F1, but
+-brute-force recall decreases from 93.22\% to
+-91.53\%, while benign FPR rises from 0.58\%
+-to 0.69\%. Higher average performance therefore
+-does not guarantee better detection of every class.
+-
+-Our temporal split evaluates later windows from
+-the same capture segments, not independent attack
+-sessions or unseen devices. The limited benign
+-capture diversity and concentration of web
+-observations on one device further restrict
+-generalization claims.
+-
+-Future work will examine web and brute-force
+-classification errors, evaluate targeted improvements
+-under the same split, and seek additional benign
+-sessions and device diversity. Operational deployment
+-would also require independent validation and
+-latency measurements.
++The temporal split evaluates later windows from the same capture segments rather than unseen sessions or devices.
++The file contains one benign capture segment, and web observations are concentrated on \texttt{edge1}.
++Patterns specific to a device can remain in numeric features after explicit identifiers are excluded.
++The results do not establish generalization to unseen devices, factories, dates, or attacks.
++Future work examines web and brute-force errors, reconstructs feature selection within training data, and seeks additional benign sessions and device diversity.
++Validation on independent sessions, uncertainty estimates, and latency measurements remain necessary.
+--- rev/title_spacing.tex
++++ rev2/title_spacing.tex
+@@ -0,0 +1,23 @@
++% Compact only title/author spacing; retain template fonts and body layout.
++\makeatletter
++\def\@maketitle{\vbox{\hsize\textwidth
++%\linewidth\hsize \vskip 0.1in \toptitlebar \centering
++{\LARGE\sc \@title\par}
++%\bottomtitlebar % \vskip 0.1in %  minus
++\ificlrfinal
++    \lhead{Artificial Intelligence and Security}
++    \def\And{\end{tabular}\hfil\linebreak[0]\hfil
++            \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\ignorespaces}%
++  \def\AND{\end{tabular}\hfil\linebreak[4]\hfil
++            \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\ignorespaces}%
++    \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\@author\end{tabular}%
++\else
++       \lhead{Under review as a conference paper at ICLR 2027}
++   \def\And{\end{tabular}\hfil\linebreak[0]\hfil
++            \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\ignorespaces}%
++  \def\AND{\end{tabular}\hfil\linebreak[4]\hfil
++            \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}\ignorespaces}%
++    \begin{tabular}[t]{l}\bf\rule{\z@}{10pt}Anonymous authors\\Paper under double-blind review\end{tabular}%
++\fi
++\vskip 0.05in}}
++\makeatother

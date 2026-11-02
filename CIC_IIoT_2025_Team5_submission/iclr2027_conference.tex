@@ -8,6 +8,7 @@
 \usepackage{url}
 \hypersetup{colorlinks=true,linkcolor=blue,filecolor=blue,urlcolor=blue,citecolor=blue}
 \input{config.tex}
+\input{title_spacing.tex}
 \iclrfinalcopy
 \begin{document}
 % Reduce spacing around figures and captions
@@ -17,6 +18,8 @@
 \setlength{\abovecaptionskip}{4pt}
 \setlength{\belowcaptionskip}{2pt}
 \raggedbottom
+% Recover space above the first-page title without changing page margins.
+\vspace*{-0.15in}
 \maketitle
 \input{sections/01_overview_collection.tex}
 \presentationbreak
