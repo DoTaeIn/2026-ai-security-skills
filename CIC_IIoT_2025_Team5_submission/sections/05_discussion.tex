@@ -1,32 +1,18 @@
 \section{Discussion and Future Work}
-Our analysis provides three main findings.
-First, aggregation length affects classification performance.
-The Full71 DT at nine seconds achieves the highest observed macro-F1 among the Full71 models.
-However, performance is not monotonic across window lengths.
-Different aggregation lengths change the composition of eligible test observations.
-
-Second, the decision to exclude all-zero windows requires evaluation.
-Removing them from training substantially reduces classification performance on the same test set at one second.
-This finding applies to the supplied data and evaluation population rather than every dataset with zero values.
+Aggregation length affects classification performance, which is not monotonic across lengths.
+The composition of eligible test observations changes with length.
+Excluding all-zero windows from training harms performance on the same test set at one second.
+This finding applies to the supplied data and evaluation population.
+Feature reduction improves average performance at ten seconds, whereas brute-force recall decreases and benign FPR increases.
+Fewer features do not establish lower runtime, memory use, or deployment latency; these quantities require separate measurement.
 
 The initial exploration uses data at ten seconds, excludes all-zero windows, and applies a stratified random 80/20 split.
-The final analysis evaluates aggregation lengths separately, retains all-zero windows, and uses a temporal split with boundary-crossing windows removed.
-Several experimental conditions differ between these analyses.
-Consequently, differences between the initial exploratory scores and the final scores cannot be attributed to feature reduction alone.
+The final analysis evaluates lengths separately, retains all-zero windows, and purges windows that cross the temporal split boundary.
+These conditions differ, so differences between initial and final scores cannot be attributed to feature reduction alone.
 
-Third, feature reduction involves tradeoffs across classes.
-At ten seconds, Selected63 achieves 97.91\% accuracy and 96.06\% macro-F1.
-However, brute-force recall decreases from 93.22\% to 91.53\%, and benign FPR rises from 0.58\% to 0.69\%.
-Higher average performance does not guarantee better detection of every class.
-Fewer features do not by themselves establish lower runtime, memory use, or deployment latency.
-These quantities require separate measurement.
-
-Our temporal split evaluates later windows from the same capture segments rather than entirely unseen sessions or devices.
-The supplied file contains only one benign capture segment, and web observations are concentrated on \texttt{edge1}.
-Traffic patterns specific to a device can remain in numeric features even when explicit device identifiers are excluded.
-These results do not establish generalization to unseen devices, factories, dates, or attacks.
-Validation on independent sessions and uncertainty estimates remain necessary.
-
-Future work examines classification errors for web and brute-force attacks and evaluates targeted improvements under the same split.
-Additional benign sessions and device diversity are needed.
-Operational deployment requires independent validation and latency measurements.
+The temporal split evaluates later windows from the same capture segments rather than unseen sessions or devices.
+The file contains one benign capture segment, and web observations are concentrated on \texttt{edge1}.
+Patterns specific to a device can remain in numeric features after explicit identifiers are excluded.
+The results do not establish generalization to unseen devices, factories, dates, or attacks.
+Future work examines web and brute-force errors, reconstructs feature selection within training data, and seeks additional benign sessions and device diversity.
+Validation on independent sessions, uncertainty estimates, and latency measurements remain necessary.

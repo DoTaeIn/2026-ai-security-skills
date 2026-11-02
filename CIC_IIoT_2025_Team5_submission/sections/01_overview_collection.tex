@@ -16,15 +16,13 @@ The original research combines sensor and network observations in a controlled I
 Sensor logs use MQTT (Message Queuing Telemetry Transport) and Filebeat.
 Mirrored network traffic is captured with TShark, and timestamps support synchronization between the two sources.
 The official distribution is available from the Canadian Institute for Cybersecurity.\footnote{\url{https://www.unb.ca/cic/datasets/iiot-dataset-2025.html}}
-We use the combined file supplied to our team. Each row summarizes one device over a window of 1 to 10 seconds.
+We use the combined file supplied to our team.
 Destination packet count measures incoming traffic volume.
 TCP (Transmission Control Protocol) SYN (Synchronize) flag count reflects connection attempts.
 Mean packet size and intervals between packets summarize traffic size and timing.
-These features characterize an observation window rather than a distinct attack event.
 The official laboratory description lists 40 devices and 12 hours of normal operation.
 Our file contains 38 observed devices and one hour of benign observations.
 These scopes must be distinguished.
 We use windows of one second to describe dataset composition (Figure~\ref{fig:composition}).
 We use training windows of ten seconds to illustrate feature distributions and correlations (Figures~\ref{fig:feature-distributions}--\ref{fig:correlation}).
 Baselines compare window lengths separately so that different aggregations are not treated as independent samples.
-Figure~\ref{fig:composition} shows class and device imbalance. Web observations occur on one device, \texttt{edge1}.
