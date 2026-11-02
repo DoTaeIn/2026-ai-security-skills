@@ -1,0 +1,34 @@
+\documentclass{article}
+\usepackage{iclr2027_conference,times}
+\input{math_commands.tex}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{subcaption}
+\usepackage{hyperref}
+\usepackage{url}
+\hypersetup{colorlinks=true,linkcolor=blue,filecolor=blue,urlcolor=blue,citecolor=blue}
+\input{config.tex}
+\iclrfinalcopy
+\begin{document}
+% Reduce spacing around figures and captions
+\setlength{\textfloatsep}{7pt plus 1pt minus 1pt}
+\setlength{\floatsep}{6pt plus 1pt minus 1pt}
+\setlength{\intextsep}{6pt plus 1pt minus 1pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{2pt}
+\raggedbottom
+\maketitle
+\input{sections/01_overview_collection.tex}
+\presentationbreak
+\input{sections/02_preprocessing.tex}
+\presentationbreak
+\input{sections/03_analysis.tex}
+\presentationbreak
+\input{sections/04_baseline.tex}
+\presentationbreak
+\input{sections/05_discussion.tex}
+\clearpage
+\bibliographystyle{iclr2027_conference}
+\bibliography{iclr2027_conference}
+\end{document}
+

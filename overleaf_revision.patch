@@ -1,0 +1,302 @@
+--- 정지윤본/README_revision_ko.md
++++ 수정본/README_revision_ko.md
+@@ -1,22 +1,27 @@
+-# 수정 사항 및 확인이 필요한 항목
++# DataSense 제출용 수정 내역
+ 
+-이 ZIP은 원본 Overleaf 소스를 기준으로 요청된 문장 수정 사항을 반영한 프로젝트입니다. **기존 실험 수치·기존 그래프는 재계산하지 않았습니다.**
++수정 기준: 정지윤본의 복사 프로젝트 DataSense_Overleaf_rev2.
++수정일: 2026-11-02 (Asia/Seoul).
++메인 파일: iclr2027_conference.tex.
+ 
+-## 반영된 사항
++## 본문 변경
+ 
+-- **Capture segment 937개**: `label_full`과 시간 간격으로 구분한 연속 수집 구간이라는 의미를 설명하고, 개별 공격 사건 937개로 오해하지 않게 수정했습니다.
+-- **행과 주요 Feature 설명**: 한 행은 한 장치의 한 집계 시간 구간에 해당함을 명시하고, 패킷 수·SYN 수·패킷 크기·패킷 간격의 의미를 보완했습니다.
+-- **All-zero window**: 기존 비교 실험과 결과를 유지했습니다.
+-- **Train/Test Split**: 각 Capture Segment에서 시간상 앞 80%를 학습, 뒤 20%를 평가하며 경계에 걸친 창은 제외한다는 의미로 설명했습니다.
+-- **1초/10초 연결**: 1초는 구성·분포 소개, 10초는 Feature 특성의 상세 사례, 1~10초는 Baseline 비교라는 역할을 앞부분에 명시했습니다.
+-- **664 matched segments**: 모든 Time Window 길이에서 평가 가능한 테스트 창이 있는 공통 수집 구간 664개로 풀어 썼습니다.
+-- **추가 의견 3개**: 9초 결과의 비단조성, Feature 감소 시 공격별 Recall 저하, 동일 수집 구간 내 평가의 일반화 한계를 Discussion에 반영했습니다.
+-- **작성자**: 이전 대화에서 확인된 `Jiyun Jeong`을 기존 `Student3` 위치에 반영했습니다. 나머지 팀원 정보는 확인 후 수정하세요.
++- sections/01_overview_collection.tex: MQTT/Filebeat와 TShark를 이용한 수집 방법, TCP·SYN 최초 약어 정의를 보완하고 긴 문장을 나눔.
++- sections/02_preprocessing.tex: DT·macro-F1·FPR을 첫 사용에서 설명. 그림 1의 세 패널을 subfigure로 통일하고 각 caption/label을 지정. 장비별 공격 분포 패널을 확대.
++- sections/03_analysis.tex: SYN 중복 풀이를 정리. Historical47 설명을 현재 평가 조건 설명으로 연결.
++- sections/04_baseline.tex: Historical47의 과거 특징 선정과 현재 시간 분할 평가를 구분. 현재 학습 데이터만으로 특징 목록을 선정한 것이 아니라는 한계를 명시.
++- sections/05_discussion.tex: 초기·최종 실험 조건 차이, 점수 차이의 인과 해석 한계, 일반화 한계, 별도 효율성 측정 필요성을 보완. 현재시제와 짧은 문장으로 정리.
+ 
+-## 데이터가 없어 미반영된 항목
++## 유의사항 점검
+ 
+-- 추가 시 본문이 늘어날 수 있으므로 **참고문헌 제외 5페이지 분량과 그래프 가독성**을 재검토해야 합니다.
++- 지정 템플릿·과목명·기본 본문 폰트 및 참고문헌 출력 명령 유지.
++- 기존 실험 수치·표 데이터·PDF 그래프 원본 유지. 실험 재계산 없음.
++- 본문 현재시제, 약어 최초 정의, 문장 분리, 표·그림 참조 및 caption/label 점검.
++- 지표는 소수점 두 자리 유지. 0.995, 0.999, 0.319는 구별에 필요한 세 자리 유지.
++- 작성자 정보는 사용자 요청에 따라 수정하지 않음. Student1·Student2는 제출 전에 사용자가 확정해야 함.
++- 첨부 튜토리얼과 전사문에서 페이지 수 제한은 확인되지 않음. 별도 과제 공지의 분량 제한은 따로 확인해야 함.
+ 
+-## 활용 방법
++## 제출 파일
+ 
+-Overleaf에서 새 프로젝트를 만들 때 이 ZIP을 업로드하거나, 기존 공동 프로젝트라면 `sections/`, `tables/`, `config.tex`의 변경 내용을 팀원과 조율하여 반영하세요. 기존 프로젝트에 압축파일을 통째로 덮어쓰면 이후 팀원들이 수정한 내용이 사라질 수 있습니다.
++PDF와 소스 ZIP을 함께 제출해야 함. Overleaf에서 Recompile 후 PDF와 source (.zip)를 각각 내려받을 수 있음.
++이 저장소의 submission 폴더에는 소스와 PDF를, sibling 이름의 source ZIP에는 같은 Overleaf 소스를 보관함.
+--- 정지윤본/sections/05_discussion.tex
++++ 수정본/sections/05_discussion.tex
+@@ -1,36 +1,32 @@
+ \section{Discussion and Future Work}
++Our analysis provides three main findings.
++First, aggregation length affects classification performance.
++The Full71 DT at nine seconds achieves the highest observed macro-F1 among the Full71 models.
++However, performance is not monotonic across window lengths.
++Different aggregation lengths change the composition of eligible test observations.
+ 
+-Our analysis provides three main findings.
+-First, aggregation length affects classification
+-performance. The nine-second Full71 decision tree
+-achieves the highest observed macro-F1, but
+-performance is not monotonic across window lengths.
+-Different aggregation lengths also change the
+-composition of eligible test observations.
++Second, the decision to exclude all-zero windows requires evaluation.
++Removing them from training substantially reduces classification performance on the same test set at one second.
++This finding applies to the supplied data and evaluation population rather than every dataset with zero values.
+ 
+-Second, all-zero windows should not be discarded
+-without evaluation. Removing them from training
+-substantially reduces one-second classification
+-performance on the same test set.
++The initial exploration uses data at ten seconds, excludes all-zero windows, and applies a stratified random 80/20 split.
++The final analysis evaluates aggregation lengths separately, retains all-zero windows, and uses a temporal split with boundary-crossing windows removed.
++Several experimental conditions differ between these analyses.
++Consequently, differences between the initial exploratory scores and the final scores cannot be attributed to feature reduction alone.
+ 
+-Third, feature reduction involves class-specific
+-tradeoffs. At ten seconds, Selected63 achieves
+-97.91\% accuracy and 96.06\% macro-F1, but
+-brute-force recall decreases from 93.22\% to
+-91.53\%, while benign FPR rises from 0.58\%
+-to 0.69\%. Higher average performance therefore
+-does not guarantee better detection of every class.
++Third, feature reduction involves tradeoffs across classes.
++At ten seconds, Selected63 achieves 97.91\% accuracy and 96.06\% macro-F1.
++However, brute-force recall decreases from 93.22\% to 91.53\%, and benign FPR rises from 0.58\% to 0.69\%.
++Higher average performance does not guarantee better detection of every class.
++Fewer features do not by themselves establish lower runtime, memory use, or deployment latency.
++These quantities require separate measurement.
+ 
+-Our temporal split evaluates later windows from
+-the same capture segments, not independent attack
+-sessions or unseen devices. The limited benign
+-capture diversity and concentration of web
+-observations on one device further restrict
+-generalization claims.
++Our temporal split evaluates later windows from the same capture segments rather than entirely unseen sessions or devices.
++The supplied file contains only one benign capture segment, and web observations are concentrated on \texttt{edge1}.
++Traffic patterns specific to a device can remain in numeric features even when explicit device identifiers are excluded.
++These results do not establish generalization to unseen devices, factories, dates, or attacks.
++Validation on independent sessions and uncertainty estimates remain necessary.
+ 
+-Future work will examine web and brute-force
+-classification errors, evaluate targeted improvements
+-under the same split, and seek additional benign
+-sessions and device diversity. Operational deployment
+-would also require independent validation and
+-latency measurements.
++Future work examines classification errors for web and brute-force attacks and evaluates targeted improvements under the same split.
++Additional benign sessions and device diversity are needed.
++Operational deployment requires independent validation and latency measurements.
+--- 정지윤본/sections/04_baseline.tex
++++ 수정본/sections/04_baseline.tex
+@@ -1,5 +1,5 @@
+-\subsection{Baseline Performance}
+-We compare DT (Decision Tree) and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
++\subsection{Baseline Performance}\label{sec:baseline}
++We compare DT and LR (Logistic Regression) with scikit-learn~\citep{pedregosa2011scikit}.
+ DT uses a maximum depth of 10 and a random seed of 42.
+ LR uses $C=1$, a maximum of 700 iterations, and a tolerance of $10^{-3}$.
+ Its pipeline applies median imputation, $\operatorname{sgn}(x)\log(1+|x|)$, and standardization; fitted transformations use training data only.
+@@ -25,10 +25,14 @@
+ 
+ Table~\ref{tab:baseline} shows higher macro-F1 for DT than LR in the detailed comparisons.
+ At ten seconds, Selected63 reduces the feature count by 11.27\% and raises DT macro-F1 by 0.77 percentage points.
+-The one-second historical 47-feature set reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
+-This result remains exploratory because Historical47 comes from the earlier analysis.
++At one second, Historical47 reaches 89.53\% macro-F1 with 33.80\% fewer features than Full71.
++The Historical47 results in Table~\ref{tab:baseline} use the current temporal evaluation protocol.
++However, the feature list comes from earlier exploration at ten seconds rather than selection using only the current training data.
++These results remain exploratory and motivate reconstruction of the selection procedure within training data.
+ 
+-Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal: longer windows do not improve performance monotonically, and the set and number of eligible test rows may change with window length.
++Figure~\ref{fig:window-comparison} shows the highest observed Full71 macro-F1 at nine seconds: 95.48\% over all eligible test segments and 95.09\% over the 664 matched segments. This does not establish nine seconds as universally optimal.
++Longer windows do not improve performance monotonically.
++The set and number of eligible test rows can change with window length.
+ Figure~\ref{fig:class-recall} shows the tradeoff of the ten-second reduction.
+ Recall for the brute force class falls from 93.22\% to 91.53\%, while web recall remains 91.18\%.
+ Benign FPR rises from 0.58\% to 0.69\%.
+--- 정지윤본/sections/03_analysis.tex
++++ 수정본/sections/03_analysis.tex
+@@ -6,7 +6,7 @@
+ We therefore report macro-F1 and recall for each class in addition to accuracy.
+ F1 is the harmonic mean of precision and recall. Macro-F1 gives equal weight to the F1 score of each class; accuracy gives equal weight to each test row.
+ 
+-Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN (Synchronize) flags across classes in the ten-second training data.
++Figure~\ref{fig:feature-distributions} compares destination packet counts and counts of SYN flags across classes in the ten-second training data.
+ DoS and DDoS have much higher median packet counts than benign observations.
+ SYN counts show a different pattern: reconnaissance has a positive median, whereas DoS and DDoS have a median of zero.
+ The overlapping distributions show why one feature alone is insufficient to describe all attack categories.
+@@ -29,7 +29,7 @@
+ 
+ Feature selection considers both statistical association and measurement meaning.
+ Figure~\ref{fig:correlation} displays the actual observations for two feature pairs in the same training data.
+-The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after joint-zero rows are excluded.
++The maxima of IP (Internet Protocol) length and packet size remain strongly correlated after rows with two zero values are excluded.
+ Both correlations exceed 0.999.
+ For the mean and maximum of MSS (Maximum Segment Size), 73.11\% of rows are joint zeros.
+ The overall correlation exceeds 0.999, whereas the active-only correlation falls to 0.319.
+@@ -64,6 +64,5 @@
+ Counts of FIN (Finish) and RST (Reset) flags remain separate because they describe different protocol behavior.
+ We then compare the reduced feature set with all 71 features on identical test rows within each aggregation length.
+ 
+-Historical47 is a fixed set of 47 features from our earlier ten-second exploration.
+-Its one-second result motivates a future reconstruction of the selection procedure within training data.
+-We therefore treat Historical47 as an exploratory comparator.
++Historical47 is a fixed set of 47 features from earlier exploration at ten seconds.
++Section~\ref{sec:baseline} distinguishes the origin of this feature list from its evaluation under the current temporal split.
+--- 정지윤본/sections/02_preprocessing.tex
++++ 수정본/sections/02_preprocessing.tex
+@@ -7,15 +7,17 @@
+ Repeated numeric vectors at different devices or times remain valid observations.
+ 
+ We retain all-zero windows, in which all 71 input features are zero. Their frequency is 34.71\% at one second and 1.43\% at ten seconds.
+-Table~\ref{tab:zero-policy} compares both training policies on the same complete one-second test set.
++Table~\ref{tab:zero-policy} compares both training policies for a DT (Decision Tree) on the same complete test set of one-second windows.
++We report accuracy, macro-F1 (Macro-averaged F1 Score), and benign FPR (False Positive Rate).
+ Excluding all-zero windows from the training set reduces accuracy by 29.45 percentage points.
+-The FPR (False Positive Rate) for benign observations rises from 2.51\% to 51.28\%.
++The FPR for benign observations rises from 2.51\% to 51.28\%.
+ An evaluation restricted to active observations would answer a different question.
+ We therefore retain zero windows in the primary baseline and do not discard extreme traffic merely because its magnitude is large.
+ 
+ \input{tables/02_zero_policy.tex}
+ 
+-We identify 937 time-contiguous capture segments by grouping records with the same detailed capture label (\texttt{label\_full}) and joining intervals separated by no more than ten seconds. These segments are derived from the file rather than 937 independently verified attack events. For each segment, the first 80\% of its elapsed time is reserved for training and the final 20\% for testing; the split is \emph{within each segment}, not an 80/20 allocation of entire attack categories.
++We identify 937 time-contiguous capture segments from records with the same detailed capture label (\texttt{label\_full}).
++Intervals separated by no more than ten seconds belong to the same segment. These segments are derived from the file rather than 937 independently verified attack events. For each segment, the first 80\% of its elapsed time is reserved for training and the final 20\% for testing; the split is \emph{within each segment}, not an 80/20 allocation of entire attack categories.
+ The same temporal cutoff applies to all devices and window lengths within that segment.
+ A row enters training only if its window ends by the boundary; it enters testing only if its window starts at or after the boundary.
+ We purge windows that cross the boundary.
+@@ -29,48 +31,26 @@
+ The historical 47-feature comparator comes from our earlier exploratory analysis and does not share this selection guarantee.
+ 
+ 
+-\begin{figure}[!t]
+-    \centering
+ 
+-    % (a) Class distribution
+-    \begin{minipage}[t]{0.48\linewidth}
+-        \centering
+-        \includegraphics[
+-            width=\linewidth
+-        ]{figs/01a_class_distribution.pdf}
++\begin{figure}[!htbp]
++\centering
++\begin{subfigure}[t]{0.48\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/01a_class_distribution.pdf}
++\caption{Class distribution.}\label{fig:class-distribution}
++\end{subfigure}\hfill
++\begin{subfigure}[t]{0.48\linewidth}
++\centering
++\includegraphics[width=\linewidth]{figs/01b_device_coverage.pdf}
++\caption{Device coverage.}\label{fig:device-coverage}
++\end{subfigure}
+ 
+-        {\footnotesize (a) Class distribution.}
+-    \end{minipage}
+-    \hfill
+-    % (b) Device coverage
+-    \begin{minipage}[t]{0.48\linewidth}
+-        \centering
+-        \includegraphics[
+-            width=\linewidth
+-        ]{figs/01b_device_coverage.pdf}
+-
+-        {\footnotesize (b) Device coverage.}
+-    \end{minipage}
+-
+-    \vspace{3pt}
+-
+-    % (c) Device-by-category attack distribution
+-    \includegraphics[
+-    width=\linewidth,
+-    height=0.32\textheight,
+-    keepaspectratio
+-    ]   {figs/01c_device_attack_distribution.pdf}
+-
+-    {\footnotesize
+-    (c) Attack distribution by device (top 15).
+-    }
+-
+-    \caption{
+-    One-second data composition:
+-    (a) class counts;
+-    (b) device coverage;
+-    (c) attack-category distribution among
+-    the 15 devices with the most attack windows.
+-    }       
+-    \label{fig:composition}
+-\end{figure}+\medskip
++\begin{subfigure}[t]{0.96\linewidth}
++\centering
++\includegraphics[width=\linewidth,height=0.42\textheight,keepaspectratio]{figs/01c_device_attack_distribution.pdf}
++\caption{Attack distribution among the 15 devices with the most attack windows.}\label{fig:device-attack-distribution}
++\end{subfigure}
++\caption{\textbf{Data composition at one second.} Panels (a) and (b) show class counts and device coverage. Panel (c) shows the attack categories among the 15 devices with the most attack windows. Counts represent observation windows rather than independent attacks.}
++\label{fig:composition}
++\end{figure}
+--- 정지윤본/sections/01_overview_collection.tex
++++ 수정본/sections/01_overview_collection.tex
+@@ -3,17 +3,28 @@
+ The task is multiclass classification with target column \texttt{label2} and eight categories: benign, reconnaissance, DoS (Denial of Service), DDoS (Distributed Denial of Service), MITM (Man in the Middle), malware, web, and brute force.
+ We ask how aggregation length and preprocessing choices affect this task.
+ Our analysis covers the complete provided CSV (Comma-Separated Values) file.
+-The 685,671 rows are window-level records, not independent attacks: a row summarizes the measurements of one device over one aggregation interval, and the same capture can be represented at several window lengths.
++The 685,671 rows represent observation windows rather than independent attacks.
++Each row summarizes measurements of one device over one aggregation interval.
++The same capture can have representations at several window lengths.
+ Table~\ref{tab:overview} defines the scope of our experiments.
+ 
+ \input{tables/01_overview.tex}
+ 
+ \section{Dataset Collection and Preprocessing}
+ \subsection{Dataset Collection}
+-The original research combines sensor and network observations in a controlled laboratory~\citep{firouzi2025datasense}.
++The original research combines sensor and network observations in a controlled IIoT laboratory~\citep{firouzi2025datasense}.
++Sensor logs use MQTT (Message Queuing Telemetry Transport) and Filebeat.
++Mirrored network traffic is captured with TShark, and timestamps support synchronization between the two sources.
+ The official distribution is available from the Canadian Institute for Cybersecurity.\footnote{\url{https://www.unb.ca/cic/datasets/iiot-dataset-2025.html}}
+ We use the combined file supplied to our team. Each row summarizes one device over a window of 1 to 10 seconds.
+-For example, destination packet count measures incoming traffic volume, TCP SYN flag count reflects connection-attempt activity, and mean packet size and inter-packet intervals summarize packet size and timing. These features characterize an observation window, not a distinct attack event.
+-The official laboratory description lists 40 devices and 12 hours of normal operation; our file contains 38 observed devices and one hour of benign observations.
++Destination packet count measures incoming traffic volume.
++TCP (Transmission Control Protocol) SYN (Synchronize) flag count reflects connection attempts.
++Mean packet size and intervals between packets summarize traffic size and timing.
++These features characterize an observation window rather than a distinct attack event.
++The official laboratory description lists 40 devices and 12 hours of normal operation.
++Our file contains 38 observed devices and one hour of benign observations.
+ These scopes must be distinguished.
+-We use one-second windows to describe dataset composition (Figure~\ref{fig:composition}) and ten-second training windows to illustrate feature distributions and correlations (Figures~\ref{fig:feature-distributions}--\ref{fig:correlation}). Baselines then compare window lengths directly; this separation avoids treating different aggregations as independent samples. Figure~\ref{fig:composition} shows class and device imbalance. Web observations occur on one device, \texttt{edge1}.
++We use windows of one second to describe dataset composition (Figure~\ref{fig:composition}).
++We use training windows of ten seconds to illustrate feature distributions and correlations (Figures~\ref{fig:feature-distributions}--\ref{fig:correlation}).
++Baselines compare window lengths separately so that different aggregations are not treated as independent samples.
++Figure~\ref{fig:composition} shows class and device imbalance. Web observations occur on one device, \texttt{edge1}.
+--- 정지윤본/iclr2027_conference.tex
++++ 수정본/iclr2027_conference.tex
+@@ -31,3 +31,4 @@
+ \bibliographystyle{iclr2027_conference}
+ \bibliography{iclr2027_conference}
+ \end{document}
++
