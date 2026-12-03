@@ -1,0 +1,112 @@
+{
+  "source_rows": 50000,
+  "processed_translation_queue": 4455,
+  "eligible_translation_queue": 4455,
+  "translation_status": {
+    "original_english": 44931,
+    "restricted_security_content": 614,
+    "translated": 4426,
+    "english_verified": 29
+  },
+  "available_english_complete": 49386,
+  "rows_with_new_text": 4426,
+  "by_source_language": {
+    "ar": {
+      "translated": 3
+    },
+    "bg": {
+      "translated": 1
+    },
+    "cs": {
+      "translated": 5
+    },
+    "de": {
+      "restricted_security_content": 4,
+      "translated": 87
+    },
+    "en": {
+      "original_english": 44931
+    },
+    "es": {
+      "restricted_security_content": 3,
+      "translated": 260
+    },
+    "fi": {
+      "translated": 1
+    },
+    "fr": {
+      "restricted_security_content": 2,
+      "translated": 120
+    },
+    "hu": {
+      "translated": 2
+    },
+    "id": {
+      "translated": 21
+    },
+    "it": {
+      "translated": 18
+    },
+    "ja": {
+      "restricted_security_content": 12,
+      "translated": 921
+    },
+    "ko": {
+      "restricted_security_content": 7,
+      "translated": 402
+    },
+    "mul": {
+      "restricted_security_content": 162,
+      "translated": 147,
+      "english_verified": 7
+    },
+    "nb": {
+      "translated": 5
+    },
+    "nl": {
+      "translated": 10,
+      "english_verified": 2
+    },
+    "pl": {
+      "restricted_security_content": 1,
+      "translated": 24
+    },
+    "pt": {
+      "restricted_security_content": 6,
+      "translated": 267
+    },
+    "ro": {
+      "translated": 1
+    },
+    "ru": {
+      "restricted_security_content": 2,
+      "translated": 98
+    },
+    "sv": {
+      "translated": 3
+    },
+    "th": {
+      "translated": 5
+    },
+    "tr": {
+      "restricted_security_content": 1,
+      "translated": 33
+    },
+    "uk": {
+      "translated": 7
+    },
+    "und": {
+      "restricted_security_content": 16,
+      "english_verified": 20,
+      "translated": 23
+    },
+    "vi": {
+      "restricted_security_content": 8,
+      "translated": 57
+    },
+    "zh": {
+      "restricted_security_content": 390,
+      "translated": 1905
+    }
+  }
+}
