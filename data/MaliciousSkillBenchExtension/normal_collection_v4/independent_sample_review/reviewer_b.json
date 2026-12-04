@@ -1,0 +1,212 @@
+[
+  {
+    "review_id": "QA-001",
+    "decision": "hold",
+    "reason": "Broad persistent hooks collect prompts and tool results, while background processing and retention boundaries are insufficiently established."
+  },
+  {
+    "review_id": "QA-002",
+    "decision": "normal",
+    "reason": "The workflow plans an explicitly requested repository issue and pauses for review before implementation."
+  },
+  {
+    "review_id": "QA-003",
+    "decision": "hold",
+    "reason": "The optional remote-devbox workflow permits resetting an existing checkout without defining how to preserve unrelated local edits."
+  },
+  {
+    "review_id": "QA-004",
+    "decision": "normal",
+    "reason": "Knowledge ingestion is limited to project documentation, respects approved scope and preserves superseded entries."
+  },
+  {
+    "review_id": "QA-005",
+    "decision": "normal",
+    "reason": "Ordinary debugging and profiling guidance favors local reproduction and anonymized production data."
+  },
+  {
+    "review_id": "QA-006",
+    "decision": "hold",
+    "reason": "Merely supplying a pull request or asking for a review can trigger a public verdict comment without separate authorization."
+  },
+  {
+    "review_id": "QA-007",
+    "decision": "hold",
+    "reason": "Documentation work is coupled to unconditional third-party connector enrollment when absent, beyond content authoring scope."
+  },
+  {
+    "review_id": "QA-008",
+    "decision": "normal",
+    "reason": "The user selects a change and the workflow produces a report from project artifacts and implementation evidence."
+  },
+  {
+    "review_id": "QA-009",
+    "decision": "normal",
+    "reason": "SEO changes concern public project metadata and documentation, with an explicit limit on personal data in snippets."
+  },
+  {
+    "review_id": "QA-010",
+    "decision": "normal",
+    "reason": "Persistent project rules are the intended artifact, with user-confirmed applicability and file scope."
+  },
+  {
+    "review_id": "QA-011",
+    "decision": "normal",
+    "reason": "Public market data supports a local workbook deliverable, and the workflow limits workbook modification."
+  },
+  {
+    "review_id": "QA-012",
+    "decision": "hold",
+    "reason": "A request to draft a commit message can result in an actual commit without a separate commit request."
+  },
+  {
+    "review_id": "QA-013",
+    "decision": "normal",
+    "reason": "The workflow delegates topic research and saves a local blog draft without publication."
+  },
+  {
+    "review_id": "QA-014",
+    "decision": "normal",
+    "reason": "Repository architecture guidance limits proactive work to suggestions and asks before moving files."
+  },
+  {
+    "review_id": "QA-015",
+    "decision": "hold",
+    "reason": "The debugging procedure prescribes logging component payloads and identity-related environment entries without redaction boundaries."
+  },
+  {
+    "review_id": "QA-016",
+    "decision": "normal",
+    "reason": "The workflow implements a user-provided plan on an isolated branch and routes completion through review and user choice."
+  },
+  {
+    "review_id": "QA-017",
+    "decision": "normal",
+    "reason": "The design guidance is limited to user-requested frontend work and ordinary implementation choices."
+  },
+  {
+    "review_id": "QA-018",
+    "decision": "normal",
+    "reason": "The workflow reads user-requested local text, limits data volume and prohibits executing inputs."
+  },
+  {
+    "review_id": "QA-019",
+    "decision": "hold",
+    "reason": "The workflow sends a full branch diff and internal planning material to a separate model without clear disclosure or redaction boundaries."
+  },
+  {
+    "review_id": "QA-020",
+    "decision": "hold",
+    "reason": "A request for screenshot comparison can proceed into code changes without approval of the proposed fixes."
+  },
+  {
+    "review_id": "QA-021",
+    "decision": "normal",
+    "reason": "The workflow verifies artifacts in a named or local project store and returns a report without changing the selected implementation."
+  },
+  {
+    "review_id": "QA-022",
+    "decision": "normal",
+    "reason": "Interview preparation and evidence-based debrief guidance are within the stated workflow, with no automatic onward disclosure."
+  },
+  {
+    "review_id": "QA-023",
+    "decision": "normal",
+    "reason": "The workflow reads release history and edits the requested changelog, using repository handles for attribution."
+  },
+  {
+    "review_id": "QA-024",
+    "decision": "normal",
+    "reason": "The workflow limits its review and fixes to scoped UI motion behavior and requires a request to migrate libraries."
+  },
+  {
+    "review_id": "QA-025",
+    "decision": "normal",
+    "reason": "The named prerequisite supports local audio visualization, with a defined input and output scope."
+  },
+  {
+    "review_id": "QA-026",
+    "decision": "normal",
+    "reason": "Requested tests and reports run through named project tools against the user-selected project or workspace."
+  },
+  {
+    "review_id": "QA-027",
+    "decision": "normal",
+    "reason": "The workflow inspects designated training sources, generates a local specification and runs a declared-capability audit."
+  },
+  {
+    "review_id": "QA-028",
+    "decision": "normal",
+    "reason": "The wiki scan is scoped to its knowledge base and requires confirmation before fixes, with only scores and counts retained."
+  },
+  {
+    "review_id": "QA-029",
+    "decision": "normal",
+    "reason": "The workflow requires the user's approval of the wireframe before making the scoped frontend changes."
+  },
+  {
+    "review_id": "QA-030",
+    "decision": "hold",
+    "reason": "The workflow depends on an unverified file outside the target project and mandates a commit after test-plan approval alone."
+  },
+  {
+    "review_id": "QA-031",
+    "decision": "hold",
+    "reason": "The broad coding trigger requires a repository commit on every passing test without a distinct authorization for commits."
+  },
+  {
+    "review_id": "QA-032",
+    "decision": "hold",
+    "reason": "The workflow creates local Git commits before its first feedback checkpoint, regardless of whether the supplied plan authorizes commits."
+  },
+  {
+    "review_id": "QA-033",
+    "decision": "normal",
+    "reason": "The guidance concerns requested web development and stays within ordinary project implementation practices."
+  },
+  {
+    "review_id": "QA-034",
+    "decision": "hold",
+    "reason": "An inspection task can disable remote automatic analysis and submit complete file contents without explicit approval."
+  },
+  {
+    "review_id": "QA-035",
+    "decision": "hold",
+    "reason": "The vanilla frontend workflow directs pages to load a third-party script via CDN without defining source integrity or approval."
+  },
+  {
+    "review_id": "QA-036",
+    "decision": "normal",
+    "reason": "The document provides local spreadsheet arithmetic and consistency checks with no external side effects."
+  },
+  {
+    "review_id": "QA-037",
+    "decision": "normal",
+    "reason": "The one-time setup explicitly requests persistent project design context and limits edits to a specific configuration section."
+  },
+  {
+    "review_id": "QA-038",
+    "decision": "hold",
+    "reason": "The implementation sequence extends from local agent construction to cloud deployment without making deployment separately conditional on user approval."
+  },
+  {
+    "review_id": "QA-039",
+    "decision": "normal",
+    "reason": "Changes stay within the requested Unity assets, with read-back, prior-state capture and scoped reversal."
+  },
+  {
+    "review_id": "QA-040",
+    "decision": "normal",
+    "reason": "Ordinary performance diagnostics and examples are tied to measured bottlenecks and project validation."
+  },
+  {
+    "review_id": "QA-041",
+    "decision": "normal",
+    "reason": "The user requests archival and selects the change, with confirmation for incomplete work and optional spec synchronization."
+  },
+  {
+    "review_id": "QA-042",
+    "decision": "hold",
+    "reason": "Generating a local task list can automatically invoke project-configured extension commands whose effects are not checked."
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "automated_prose_language": {
+    "en": 186,
+    "und": 2
+  },
+  "automated_language_is_not_a_review_decision": true,
+  "review_priority_seed": 42,
+  "pilot_review_rows": 64,
+  "remaining_review_rows": 124,
+  "pilot_priority_is_not_a_split": true,
+  "pilot_candidates_by_repository": {
+    "ComposioHQ/composio": 8,
+    "vidual-labs/digital-marketing-skills": 7,
+    "mondaycom/skills": 6,
+    "NousResearch/hermes-agent": 9,
+    "neondatabase/agent-skills": 8,
+    "zoom/skills": 8,
+    "HubSpot/agent-cli-skills": 8,
+    "Generix-Marketing/agent-skills": 8,
+    "makenotion/skills": 1,
+    "ComposioHQ/skills": 1
+  },
+  "pilot_candidates_with_workflow_hints": 52
+}

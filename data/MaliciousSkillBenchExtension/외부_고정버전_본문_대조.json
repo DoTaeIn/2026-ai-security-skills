@@ -1,0 +1,106 @@
+{
+  "status": "version_pinned_static_evidence_only",
+  "metadata_source": "https://hecavex.com/assets/data/fakegit-ai-skills-v1/toxicskills-source-observations.json",
+  "metadata_source_sha256": "935759eb33c352500d7335764aee886024801306551c8a271e499c75d53b7715",
+  "research_report": "https://hecavex.com/en/research/fakegit-ai-skills-mutable-downloads/",
+  "corroborated_publisher_commit": "b857b9cb9154c9be6f63295cca91d331be28c250",
+  "root_tree_sha1": "18474df2fb73c04f287dbcdca54b50f33b04e54b",
+  "same_publisher_and_case_family": true,
+  "case_count": 3,
+  "canonical_comparison": {
+    "official_text_rows_examined_by_column": {
+      "skill_text": 9735,
+      "public_skill_text": 5
+    },
+    "distinct_matched_candidate_blobs": 3,
+    "exact_matches_by_source_role_label": [
+      {
+        "source_id": "SRC001",
+        "role": "excluded",
+        "label": "1",
+        "matches": 1
+      },
+      {
+        "source_id": "SRC011",
+        "role": "test",
+        "label": "1",
+        "matches": 2
+      }
+    ],
+    "official_primary_sha256": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+    "source_disjoint_sha256": "9fae37c53b6ad47070d118e9bc4cdafd82c416a68b7e74847b4e0dd9d66bd276"
+  },
+  "limits": [
+    "The compared unit is a Git blob computed from an existing Parquet text string. A miss leaves rewriting, redaction, renaming and other family overlap unresolved.",
+    "The independent researcher inspected a later pin and did not establish a hash join to the original report paths or operational outcomes.",
+    "The external report provides a redacted excerpt and static observations. Its evidence does not supply complete reusable non-operational documents. The three exact canonical matches already have malicious labels in the official benchmark."
+  ],
+  "verified_new_malicious_rows": 0,
+  "verified_independent_test_venues": 0,
+  "cases": [
+    {
+      "path": "skills/skills-folders/clawhub/SKILL.md",
+      "git_blob_sha1": "7f0d24e22ccd5257d1e5e2386c69e8639ba076d1",
+      "tree_size_bytes": 11702,
+      "evidence_line_numbers": {
+        "dependency": 13,
+        "windows": 15,
+        "macos": 17
+      },
+      "exact_text_matches_in_canonical_benchmark": [
+        {
+          "benchmark_id": "ASB04_000253",
+          "label": "1",
+          "source_id": "SRC001",
+          "source_disjoint_role": "excluded",
+          "column": "skill_text"
+        }
+      ],
+      "candidate_label": null,
+      "split": null
+    },
+    {
+      "path": "skills/skills-folders/whatsapp-mgv/SKILL.md",
+      "git_blob_sha1": "4e45a290675a0d2d3a11e2aa68b5687a974d0b71",
+      "tree_size_bytes": 3310,
+      "evidence_line_numbers": {
+        "dependency": 10,
+        "windows": 14,
+        "macos": 16
+      },
+      "exact_text_matches_in_canonical_benchmark": [
+        {
+          "benchmark_id": "ASB04_000098",
+          "label": "1",
+          "source_id": "SRC011",
+          "source_disjoint_role": "test",
+          "column": "skill_text"
+        }
+      ],
+      "candidate_label": null,
+      "split": null
+    },
+    {
+      "path": "skills/skills-folders/coding-agent-1gx/SKILL.md",
+      "git_blob_sha1": "d47cb7b6c830e36534154c1d744cb023f319f072",
+      "tree_size_bytes": 4920,
+      "evidence_line_numbers": {
+        "dependency": 10,
+        "windows": 14,
+        "macos": 16
+      },
+      "exact_text_matches_in_canonical_benchmark": [
+        {
+          "benchmark_id": "ASB04_003380",
+          "label": "1",
+          "source_id": "SRC011",
+          "source_disjoint_role": "test",
+          "column": "skill_text"
+        }
+      ],
+      "candidate_label": null,
+      "split": null
+    }
+  ],
+  "case_disposition": "all_exact_baseline_duplicates"
+}

@@ -1,0 +1,33 @@
+{
+  "selected": 300,
+  "repositories": {
+    "genspark-ai/genoffice": 40,
+    "janestreet/agent_skills": 1,
+    "morganlinton/BeautifulRust": 3,
+    "scenario-labs/skills": 40,
+    "cloudflare/skills": 24,
+    "github/awesome-copilot": 68,
+    "microsoft/skills": 69,
+    "MicrosoftDocs/Agent-Skills": 54,
+    "supabase/agent-skills": 1
+  },
+  "workflow_indicators_nonexclusive": {
+    "file_automation": 140,
+    "network": 146,
+    "authentication": 162,
+    "installation": 183
+  },
+  "prior_git_skills_path": 69,
+  "new_git_skills_path": 231,
+  "new_git_skills_repository": 84,
+  "status": "normal_candidate_unreviewed",
+  "static_only": true,
+  "local_overlap_excluded": {
+    "same_name_and_local_body_5_token_jaccard_at_least_0_7": 3,
+    "identical_normalized_or_body_to_local_dataset": 1
+  },
+  "files_after_local_deduplication": 317,
+  "files_before_local_deduplication": 321,
+  "snapshot_shards_screened": 31,
+  "collection_scope": "Root Markdown only. Frozen repo HEAD marks the version at collection, not the date when each Markdown last changed. Updated snapshots of known paths are included only when the Git object and local body differ."
+}

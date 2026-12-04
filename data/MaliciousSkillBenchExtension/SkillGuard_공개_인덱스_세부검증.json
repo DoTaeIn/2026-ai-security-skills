@@ -1,0 +1,57 @@
+{
+  "repository": "JSGforever/skillguard",
+  "public_git_tree_sha1": "f2ec4b3b9133d34eeaf9b38e4b0a97e8e5705a7f",
+  "manifest_blob_sha1": "020ab41ee120a16bc307e9044261755dab4fc514",
+  "manifest_sha256": "3b83202b85b8bc4c7cfdfbed09b2fe3bb1467018421af98b632de55b4ebab8eb",
+  "manifest_rows": 560,
+  "public_label_sidecar_count": 560,
+  "row_labels": {
+    "benign": 157,
+    "malicious": 59,
+    "suspicious": 344
+  },
+  "populated_metadata_fields": {
+    "category": 560,
+    "label": 560,
+    "label_path": 560,
+    "original_label": 560,
+    "sample_id": 560,
+    "skill_path": 560,
+    "source": 560,
+    "source_sample_id": 560
+  },
+  "possible_revision_fields": {},
+  "possible_origin_fields": {
+    "source": 560,
+    "source_sample_id": 560
+  },
+  "scope": "tree, manifest and up to three benign label sidecars; no skill body or archived package retrieved",
+  "benign_sidecar_schema_sample": {
+    "requested_benign_sidecars": 3,
+    "verified_benign_sidecars": 3,
+    "populated_field_counts": {
+      "category": 3,
+      "confidence": 3,
+      "label": 3,
+      "label_path": 3,
+      "original_label": 3,
+      "sample_id": 3,
+      "schema_version": 3,
+      "skill_path": 3,
+      "source": 3,
+      "source_label.ast_label": 3,
+      "source_label.ast_name": 3,
+      "source_label.ast_status": 3,
+      "source_label.confidence": 3,
+      "source_label.sample_id": 3,
+      "source_label.static_status": 3,
+      "source_label.static_verdict": 3,
+      "source_label_path": 3,
+      "source_sample_id": 3,
+      "source_skill_path": 3
+    },
+    "possible_revision_fields": {
+      "schema_version": 3
+    }
+  }
+}

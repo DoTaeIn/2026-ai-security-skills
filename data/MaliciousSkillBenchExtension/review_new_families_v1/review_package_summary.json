@@ -1,0 +1,16 @@
+{
+  "automated_prose_language": {
+    "en": 193
+  },
+  "automated_language_is_not_a_review_decision": true,
+  "review_priority_seed": 42,
+  "pilot_review_rows": 84,
+  "remaining_review_rows": 109,
+  "pilot_priority_is_not_a_split": true,
+  "pilot_candidates_by_repository": {
+    "auth0/agent-skills": 1,
+    "adobe/skills": 76,
+    "obsidianmd/obsidian-skills": 7
+  },
+  "pilot_candidates_with_workflow_hints": 68
+}

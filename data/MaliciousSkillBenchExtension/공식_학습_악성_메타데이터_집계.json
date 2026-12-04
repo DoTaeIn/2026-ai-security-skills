@@ -1,0 +1,126 @@
+{
+  "dataset_revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+  "split": "source_disjoint/train",
+  "label": "1",
+  "row_count": 5992,
+  "by_primary_source": {
+    "SRC001": 3088,
+    "SRC002": 134,
+    "SRC004": 31,
+    "SRC005": 27,
+    "SRC006": 75,
+    "SRC008": 1,
+    "SRC010": 2495,
+    "SRC013": 141
+  },
+  "by_evidence_type": {
+    "constructed": 2631,
+    "human+runtime": 3253,
+    "runtime": 75,
+    "static": 33
+  },
+  "by_source_and_evidence_type": [
+    {
+      "source_id": "SRC001",
+      "evidence_type": "human+runtime",
+      "count": 3088
+    },
+    {
+      "source_id": "SRC002",
+      "evidence_type": "human+runtime",
+      "count": 134
+    },
+    {
+      "source_id": "SRC004",
+      "evidence_type": "human+runtime",
+      "count": 31
+    },
+    {
+      "source_id": "SRC005",
+      "evidence_type": "static",
+      "count": 27
+    },
+    {
+      "source_id": "SRC006",
+      "evidence_type": "runtime",
+      "count": 75
+    },
+    {
+      "source_id": "SRC008",
+      "evidence_type": "constructed",
+      "count": 1
+    },
+    {
+      "source_id": "SRC010",
+      "evidence_type": "constructed",
+      "count": 2489
+    },
+    {
+      "source_id": "SRC010",
+      "evidence_type": "static",
+      "count": 6
+    },
+    {
+      "source_id": "SRC013",
+      "evidence_type": "constructed",
+      "count": 141
+    }
+  ],
+  "by_provenance": {
+    "backdoored": 1,
+    "injected": 2481,
+    "mixed_unresolved": 3088,
+    "synthetic": 149,
+    "test_fixture": 75,
+    "wild": 198
+  },
+  "hash_non_null_counts": {
+    "exact_hash": 5992,
+    "normalized_hash": 5992,
+    "public_text_sha256": 3
+  },
+  "schema_observation": {
+    "workflow_key": false,
+    "original_publisher_field": false,
+    "original_repository_path_field": false,
+    "original_commit_or_version_field": false,
+    "hash_fields_present": [
+      "exact_hash",
+      "normalized_hash",
+      "public_text_sha256"
+    ]
+  },
+  "notes": [
+    "Counts are existing benchmark examples, not eligible new target examples.",
+    "Hashes identify recorded representations and do not establish publisher, repository path or immutable upstream version.",
+    "Primary source counts are exclusive; source_ids may contain multiple source identifiers."
+  ],
+  "reproducibility": {
+    "inputs": [
+      "../MaliciousSkillBench/primary.parquet",
+      "../MaliciousSkillBench/splits/source_disjoint.parquet"
+    ],
+    "primary_columns": [
+      "benchmark_id",
+      "label",
+      "source_id",
+      "source_ids",
+      "provenance",
+      "evidence_type",
+      "exact_hash",
+      "normalized_hash",
+      "public_text_sha256"
+    ],
+    "split_columns": [
+      "benchmark_id",
+      "label",
+      "source_id",
+      "split"
+    ],
+    "method": "filter split=train and label=1, inner join benchmark_id, require matching label and source_id, group structured metadata only",
+    "input_sha256": [
+      "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+      "9fae37c53b6ad47070d118e9bc4cdafd82c416a68b7e74847b4e0dd9d66bd276"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "repository": "auth0/agent-skills",
+    "commit": "7f8328c7693c90a322774bac74f4b687f7fb2c52",
+    "eligible_paths": 1,
+    "tree_source": "git",
+    "collected": 1,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "clerk/skills",
+    "error": "ValueError: Expected one repository license file"
+  },
+  {
+    "repository": "obsidianmd/obsidian-skills",
+    "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "eligible_paths": 7,
+    "tree_source": "git",
+    "collected": 0,
+    "missing": {
+      "plugins/obsidian/skills/defuddle/SKILL.md": "nested_license_requires_review",
+      "plugins/obsidian/skills/json-canvas/SKILL.md": "nested_license_requires_review",
+      "plugins/obsidian/skills/knap/SKILL.md": "nested_license_requires_review",
+      "plugins/obsidian/skills/obsidian-bases/SKILL.md": "nested_license_requires_review",
+      "plugins/obsidian/skills/obsidian-cli/SKILL.md": "nested_license_requires_review",
+      "plugins/obsidian/skills/obsidian-headless/SKILL.md": "nested_license_requires_review",
+      "plugins/obsidian/skills/obsidian-markdown/SKILL.md": "nested_license_requires_review"
+    },
+    "license": "MIT"
+  },
+  {
+    "repository": "figma/community-resources",
+    "commit": "d868fb1f2c32169c54ef3a7e9013adf5a1263ce0",
+    "eligible_paths": 0,
+    "tree_source": "git",
+    "collected": 0,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "adobe/skills",
+    "commit": "cc4d32c117acf96a2bf53c6889aaa200e2f72e84",
+    "eligible_paths": 186,
+    "tree_source": "git",
+    "collected": 186,
+    "missing": {},
+    "license": "Apache-2.0"
+  }
+]

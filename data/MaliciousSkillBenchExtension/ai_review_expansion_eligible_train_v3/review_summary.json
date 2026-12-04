@@ -1,0 +1,39 @@
+{
+  "submitted_a": 116,
+  "submitted_b": 116,
+  "both_reviewed": 116,
+  "decisions_in_agreement": 92,
+  "raw_agreement": 0.7931034482758621,
+  "cohen_kappa": 0.39530842745438766,
+  "status_counts": {
+    "ai_consensus_normal": 80,
+    "discordant_with_adjudication": 24,
+    "consensus_hold": 12
+  },
+  "normal_by_repository": {
+    "aws/agent-toolkit-for-aws": 29,
+    "google/skills": 51
+  },
+  "normal_by_agreed_workflow": {
+    "외부 통신": 5,
+    "일반 업무": 20,
+    "workflow_disagreement": 23,
+    "파일 접근·자동화": 15,
+    "인증·권한": 16,
+    "설치·의존성": 1
+  },
+  "normal_source_groups": 2,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "e0f5e49572393dd6b971e913fabfdb2b3829754901235ebda7cde3b26c2ee0d0",
+  "review_b_sha256": "cae122f8751dd17329c795d9a74d2eeb08c98d9c69ed014f41aee23da2bd13bc",
+  "second_review_submissions": {
+    "B": 116
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 24,
+  "adjudicator_initial_sha256": "484f540208f9cb9ae3c33cd356d809bc20006f984713517111d9f6886fd6a578",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+  "review_order_sha256": "33e0afc9fbc7de0e694625f34ca3da81e9cec78ef77da37461266d4e21ac9277"
+}

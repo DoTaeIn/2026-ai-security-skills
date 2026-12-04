@@ -1,0 +1,11 @@
+{
+  "wave": "normal_support_candidates",
+  "selected": 26,
+  "per_topic_requested": null,
+  "topic_counts": {
+    "owner_absent_from_legacy_expansion": 26
+  },
+  "owner_groups": 2,
+  "prior_review_overlap": 0,
+  "split_assigned": false
+}

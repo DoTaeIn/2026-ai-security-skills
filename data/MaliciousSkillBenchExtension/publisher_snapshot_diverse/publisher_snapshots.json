@@ -1,0 +1,32 @@
+[
+  {
+    "repository": "neondatabase/agent-skills",
+    "commit": "0ee61459945ce5c1009850d5711e0e97550bed22",
+    "eligible_paths": 23,
+    "collected": 23,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "better-auth/skills",
+    "error": "ValueError: Repository is a fork or its published license needs review"
+  },
+  {
+    "repository": "ComposioHQ/composio",
+    "commit": "fd90a9f0f77a4f3a67bb4a59d75081507762d24c",
+    "eligible_paths": 26,
+    "collected": 26,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "ComposioHQ/skills",
+    "commit": "c4b270016aa8c832bb6d5824175da1bb94690b89",
+    "eligible_paths": 2,
+    "collected": 1,
+    "missing": {
+      ".agents/skills/skill-creator/SKILL.md": "nested_license_requires_review"
+    },
+    "license": "MIT"
+  }
+]

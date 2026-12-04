@@ -1,0 +1,38 @@
+[
+  {
+    "repository": "google/skills",
+    "commit": "220c8993c61b23fc4ef41d6e42399f73d21c0d18",
+    "eligible_paths": 229,
+    "collected": 229,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "googleworkspace/cli",
+    "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+    "eligible_paths": 95,
+    "collected": 95,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "huggingface/skills",
+    "commit": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+    "eligible_paths": 19,
+    "collected": 19,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "aws/agent-toolkit-for-aws",
+    "commit": "ae9b7c5e86b546569140b77f899a78e13837836e",
+    "eligible_paths": 233,
+    "collected": 233,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "vercel-labs/agent-skills",
+    "error": "ValueError: Repository is a fork or its published license needs review"
+  }
+]

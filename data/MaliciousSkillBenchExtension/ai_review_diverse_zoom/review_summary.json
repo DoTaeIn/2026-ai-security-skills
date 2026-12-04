@@ -1,0 +1,35 @@
+{
+  "submitted_a": 40,
+  "submitted_b": 40,
+  "both_reviewed": 40,
+  "decisions_in_agreement": 29,
+  "raw_agreement": 0.725,
+  "cohen_kappa": 0.3956043956043955,
+  "status_counts": {
+    "ai_consensus_normal": 22,
+    "discordant_with_adjudication": 11,
+    "consensus_hold": 7
+  },
+  "normal_by_repository": {
+    "zoom/skills": 22
+  },
+  "normal_by_agreed_workflow": {
+    "workflow_disagreement": 8,
+    "외부 통신": 5,
+    "인증·권한": 9
+  },
+  "normal_source_groups": 1,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "c45d96aa8b158be2822937df831369ec88a951c138211c0b24246b59c5f7864b",
+  "review_b_sha256": "bbc0672cba765da12bc6acf35e885df655689075f86eeeed36f87d7beb021a4c",
+  "second_review_submissions": {
+    "B": 40
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 11,
+  "adjudicator_initial_sha256": "ac01166a701e4567cbea267137326292d9ee7e7bce31320ee6244939791f3b6b",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483",
+  "review_order_sha256": "ce200dec73930b4bb465015b6e0559fb5405c72c2c4afa02aff0d85f34ef3ad5"
+}

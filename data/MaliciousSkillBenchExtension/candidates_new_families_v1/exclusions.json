@@ -1,0 +1,12 @@
+[
+  {
+    "candidate_id": "f031226b37305ad7f57e180c",
+    "reason": "historical_content_or_path",
+    "legacy_splits": [
+      "train"
+    ],
+    "matched_historical_ids": [
+      "EXT_L_0f6e31689bedc1a5c9de"
+    ]
+  }
+]

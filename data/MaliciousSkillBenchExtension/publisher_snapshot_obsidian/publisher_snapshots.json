@@ -1,0 +1,11 @@
+[
+  {
+    "repository": "obsidianmd/obsidian-skills",
+    "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "eligible_paths": 7,
+    "tree_source": "git",
+    "collected": 7,
+    "missing": {},
+    "license": "MIT"
+  }
+]

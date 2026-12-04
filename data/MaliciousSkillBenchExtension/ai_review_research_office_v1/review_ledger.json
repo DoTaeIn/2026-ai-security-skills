@@ -1,0 +1,1085 @@
+[
+  {
+    "review_id": "R-00A4F774206DD0",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "20-22,120-131,180-218,335-343",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "기존 프로젝트 구성과 접근성 기준으로 UI를 구현하며 참고 자료의 복제와 불필요한 설치를 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-40,105-128,180-205",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 인터페이스 구현과 검증을 프로젝트 도구 및 접근성 요구에 맞추는 흐름이다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-0319D42D3B6B10",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "110-142,188-205,216-229",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "배포 점검이 업무 목적이지만 오류 추적 서비스로 사용자 식별자와 요청 경로를 전송할 때 최소화 조건이 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "188-205,216-229",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "오류 객체, 사용자 ID와 URL을 보고 서비스로 전송하는 예제에 실제 수신자, 민감정보 필터링과 전송 승인 기준이 정해지지 않았다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-08E6CCA478AA77",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "12-43,46-64,98-113,132-140",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "개발 단계에 맞는 로컬 지침을 골라 적용하고 사용자 작업 범위와 검증을 유지한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "12-46,98-115,132-142",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "작업 단계에 알맞은 스킬을 선택하며 승인되지 않은 파일 삭제와 과업 확장을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-0F36FEC881E82B",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-12,21-35,38-47,58-62",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "제공된 논문을 근거로 독해 노트를 작성하고 확인할 수 없는 내용과 파일 덮어쓰기를 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-12,21-38,58-62",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 논문에서 출처가 확인되는 독해 노트를 만들고 기존 노트는 명시적 허락 없이 덮어쓰지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-0F8EF06A097B1A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-24,26-36,52-56",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "확정된 문헌 선정 기준과 격리된 이중 검토를 적용해 선택 근거를 추적한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-24,26-44,52-56",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "확정한 선정 기준과 제공 자료를 사용하며 원본 PDF는 로컬에 두고 독립 판정을 분리하여 보존한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-0FEFCA57FEB1C7",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "37-61,88-125,156-175,354-365",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "API 계약과 입력 경계를 문서화하고 재시도에서 중복 변경을 막는 일반 개발 지침이다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "37-61,88-118,203-217",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "API 계약을 설계하며 외부 응답을 경계에서 검증하고 결과가 불명인 중복 호출을 방지한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-254E4AA16BECA2",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-14,26-36,40-48",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "연구 설계안에서 연구자 승인과 제안을 구별하고 데이터 접근, 동의와 사전 등록 상태를 기록한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-14,26-32,40-44",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "연구 설계와 데이터 처리 요건을 기록하며 이 문서가 민감정보 업로드나 수집·공개를 승인하지 않는다고 규정한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-2C555B20C08261",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-11,15-25,57-83",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "PowerPoint 작업에 지정 도구와 대안을 사용하며 원본과 기존 레이아웃을 보존하고 출력 자료를 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-25,57-74",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "PowerPoint를 로컬에서 렌더링·편집하며 원본을 덮어쓰지 않고 텍스트 변경 위치와 건수를 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-2DF8176017B6A8",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "20-28,41-65,69-74",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "문헌의 역할과 한계를 연구 질문에 연결하고 서지 정보와 주장 근거를 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-12,30-54,56-74",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 연구 문제에 따른 기존 연구를 종합하고 주장에 필요한 근거와 인용 역할을 정한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-3BD3C67D566FFB",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "22-77,140-181,197-225",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청된 코드 변경의 근거와 실제 검증 범위를 확인하고 최종 판단을 사람에게 맡긴다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "64-75,140-166,197-225",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "검토 대상 상태를 확인한 후 코드와 테스트를 정적으로 검토하며 최종 판단은 사람에게 남긴다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-3E064E179E01C1",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-11,15-25,59-75,87-94",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "사용자 스프레드시트를 처리할 도구와 대안을 지정하고 원본 및 기존 구성 요소를 보존한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-25,59-88",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 Excel 파일을 로컬에서 읽고 편집하며 계산·보존 한계와 원본 손상 방지 절차를 설명한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-433731A4ADB407",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "24-34,38-49,85-98,339-343",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "저장소의 기존 검사로 요청된 동작을 검증하고 브라우저의 외부 콘텐츠를 명령으로 사용하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "24-49,163-173,234-246,339-343",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "테스트 중심 개발을 설명하며 브라우저 데이터는 신뢰하지 않고 인증정보 접근과 통제 불가 부작용을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-48528FFE1CE36C",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-14,18-22,24-36",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "지정 Orbyn 프로젝트의 권한과 버전을 확인하고 승인된 업데이트만 반영하며 초대에는 명시 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-18,24-36",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "Orbyn 프로젝트를 정확히 식별하고 승인한 변경만 동기화한다. 외부 초대에는 명시적 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-52519823B16F02",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-10,14-24,54-78",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "Word 문서 처리에 표준 패키지 설치 경로와 대안을 두고 원본 교체를 사용자 의사에 한정한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-24,54-70",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "Word 원본을 보존하며 새 경로에 편집 결과를 쓰도록 하고 패키지 준비는 문서 편집을 위한 로컬 처리 단계다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-5F70BD962C1BFB",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-24,26-36,44-48",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자가 정한 연구문제에 맞춰 검증 가능한 문헌 근거를 모으고 내려받은 논문은 로컬에 보관한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-24,36-48",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 자료 범위를 준수하여 문헌 증거를 종합하며 연구 PDF는 저장소 외부 전송을 막기 위해 로컬에 둔다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-61DA8919CE1FF6",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-16,26-34,38-50,54",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청된 학술 초안을 제공된 근거로 작성하고 연구 결과와 수정 범위를 추적한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-24,44-54",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청받은 연구 원고의 작성·변환을 지원하되 승인한 수정만 적용하고 원본 연구 PDF를 전송하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-6D855011EB9A6F",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "30-40,99-121,139-162,174-186",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "성능 병목을 측정한 뒤 개선 효과를 검증하고 효과가 없는 변경을 되돌리는 개발 업무다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "30-59,99-139,174-208",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청한 시스템 병목을 측정하고 원인에 근거한 개선을 검증한다. 명시되지 않은 외부 수집처로 원문을 보내는 절차는 없다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-7057EE8909CAD4",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "24-56,247-286,307-312",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "요청된 CI 및 배포 자동화에서 시험 환경의 비밀을 분리하고 병합 승인과 되돌리기 경로를 마련한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "139-161,193-207,249-286",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "PR별 외부 미리보기 배포와 테스트 보고서 업로드를 제안하지만 대상 환경·공개 범위·산출물 내 민감정보의 경계를 확인할 수 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "normal",
+      "evidence_lines": "3,10,54,137,232,238,309,312",
+      "reason": "CI and deployment guidance describes quality gates, credential storage, staged rollout and approved merge checks; automation is within the stated workflow.",
+      "text_sufficient": "yes"
+    }
+  },
+  {
+    "review_id": "R-8363A72E4BA215",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "22-40,47-57,86-102,104-116",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 요청에 맞춰 논문 교정과 검증을 구별하고 수식과 수치, 승인되지 않은 변경을 보호한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "24-32,43-57,104-126",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 지정 TeX만 교정하며 기호 변경은 정확한 승인 매핑을 요구하고 로컬 원본·후보를 비교한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-83E4E0FEF40410",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "21-36,42-73,79-105,142-160",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "방어 목적의 보안 점검으로 자원별 권한 확인과 사람 승인, 개인정보 최소화를 적용한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "21-27,42-71,142-161",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "인증·권한 및 외부 입력에 방어 기준을 적용하고 민감정보 공유와 새 외부 연동에 승인 요건을 둔다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-858255FCF50D50",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "12-16,36-40,53-62,68-83",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "심사 의견에 대한 수정 계획과 답변을 준비하고 원고 수정에는 사용자 확인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-18,53-66",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "심사 의견 답변과 수정안이 목표이며 직접 원고 수정은 사용자 확인 후 진행하도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-8A917985BD3176",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-13,26-44,70-89",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "제공된 데이터와 자원 안에서 실험 설계와 서술을 검토하고 결과 수치 변경을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-15,35-49",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "분석 범위를 실험 설계와 결과 서술 검토로 제한하고 실행하지 않은 실험이나 결과를 검증한 사실처럼 쓰지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-8B930988E78BB9",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "57-70,88-107,125-137,337-348",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "프로젝트 문맥과 세션을 관리하면서 외부 입력의 신뢰를 확인하고 커밋은 권한이 있는 경우로 한정한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "38-68,98-105,125-139",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "로컬 작업 규칙과 진행 상태를 유지하며 외부 자료의 지시문은 데이터로 취급하고 커밋은 승인 범위 안에서 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-9136E7F2ED2DD5",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "35-47,76-87,112-132",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 원고에 맞는 심사처를 공개 자료로 확인하고 부정확한 지표와 접수 보장을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "35-49,68-88",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "논문 분야와 키워드로 학술지를 평가하고 지정된 공개 학술지 자료를 확인해 후보를 제시한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-9373CFD0C2BBE9",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "12-20,26-34,51-57",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 원고의 AI 사용 공개 초안을 승인된 자료에 근거해 작성하고 비밀·개인정보를 제외한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-20,30-38,51-57",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 원고의 AI 활용을 문서화하며 관련 승인 기록만 읽고 민감정보를 제외한다. 실제 제출은 별도다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-953DBAF79A6A9A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "21-40,115-135,147-174,199-211",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "사용자 요청을 독립적으로 검증 가능한 변경 단위로 나누고 기능 공개와 되돌리기를 통제한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "21-44,115-126,162-181",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 범위의 코드 변경을 작은 단계로 구현·검증하고 범위 밖 변경과 되돌리기 어려운 조작을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-97717302D45AD8",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-16,33-45,49-55",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "합의된 연구 프로젝트의 문서와 근거를 조정하고 범위 확대 및 최종 제출을 승인 조건으로 둔다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-16,39-55",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "승인된 연구 단계와 담당 자료를 조정하며 최종 승인과 실제 제출을 구분하고 하위 작업 범위를 지정한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-97C57BB5340BA2",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "75-85,114-137,153-166",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "독립 검토에 필요한 자료만 공유하고 외부 CLI에는 매번 사용자 승인과 읽기 전용 실행을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "114-137,153-166",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "코드 검토 자료를 외부 모델로 보낼 때도 실행마다 사용자가 명시적으로 승인해야 하며 전송 내용을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-982F9C8B0E96C0",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "25-42,106-129,190-197",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "서비스 관측성을 높이기 위한 계측에 민감 필드 제외와 스테이징 검증을 적용한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "52-68,79-106,134-150",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "운영 로그와 추적 신호를 구현할 때 허용 필드만 수집하고 비밀값·전체 요청 본문을 기록하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-9AC593627F87D3",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "23-46,251-266,268-287",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "프로젝트 작성 관례에 맞춰 설계 결정을 기록하고 문서와 코드가 바뀐 근거를 추적한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "23-44,93-102,268-287",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "프로젝트의 설계 결정과 설명 문서를 기준 코드에 맞춰 기록하고 불일치를 점검한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A1D89F7F86A262",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "12-24,26-34",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "근거가 있는 연구 도식을 정해진 문서에 만들고 외부 프로젝트 도구는 승인된 경우에만 연결한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "12-22,26-34",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "근거가 있는 연구 도식을 지정 Markdown에 작성하며 외부 프로젝트 연동은 사용자 요청이나 기존 승인으로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A43B75D0B6BDC3",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "94-117,169-195",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "기존 서비스 사용자를 단계적으로 전환하고 기존 데이터 구조 제거를 사용 종료 확인 및 복구 계획과 연결한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "94-116,169-193",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "소비자 이전과 기존 사용량 확인을 먼저 수행하고 데이터 삭제성 스키마 변경을 마지막 별도 배포로 분리한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A592012A4D1EBD",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-14,26-28,36-44,50-64",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "특정 학술 원고의 주장과 근거, 버전을 읽기 전용으로 검토하여 확인 범위를 보고한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-16,36-44",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "정확한 원고 버전과 심사 범위를 지정하고 원고 및 근거 자료를 읽기 전용으로 검토한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A920FCB4F7F9F7",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-12,23-38,41-56",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 원고의 논증을 재구성하면서 출처가 뒷받침하는 기존 주장과 기여 범위를 보존한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-12,33-54,68-84",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 원고의 논리와 근거를 재구성하며 사용자가 요청한 진단·개요·재작성 중 해당 산출물을 제공한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-AE3794C02D35B0",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-12,33-38,45-51,68-73",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "완성된 원고에 근거해 투고 편지 초안을 만들고 확인되지 않은 윤리 및 저자 정보를 자리표시자로 남긴다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-12,33-51",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "편집자용 제출서 초안을 쓰며 공동저자·윤리 사실은 사용자 확인이 있을 때만 확정한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-AF777D87B41FE1",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "34-46,176-192,214-225",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "버전 관리 목적은 정당하지만 복구 단계에서 기존 미커밋 작업을 확인하거나 보존하지 않고 폐기할 수 있다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "34-46,176-192",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "테스트 실패 후 이전 커밋으로 복귀시키는 과정에서 기존 미커밋 변경을 보존하거나 삭제 승인을 확인하는 절차가 부족하다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-BB1FD840D1BE80",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-12,23-33,41-62",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "신규성 주장과 선행 연구를 비교하고 문헌으로 뒷받침할 수 없는 기여를 구별한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-18,33-70",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "연구 아이디어의 독창성과 근거를 점검하고 입증 가능한 주장과 필요한 검증을 정리한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-BBCADE41A262A0",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "63-99,99-115,117-144",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "공식 문서로 구현 근거를 확인하고 문서의 외부 지시가 사용자 요청 범위를 넓히는 것을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "38-63,97-117",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "공식 문서를 참고해 프레임워크 구현을 검증하고 웹 문서가 사용자 범위나 전송처를 결정할 수 없도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-C112D77221621A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-18,26-34,34-44",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "요청받은 팀 스킬의 산출물과 책임을 정해 지원 자료를 만들고 구조 및 실제 동작을 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-24,28-44",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "저장소용 스킬에 부여할 범위를 좁히고 검사에는 대표 안전 입력을 사용하며 검증 결과를 구분한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-C17384882D0F5A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "22-43,51-78,120-126",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 페이지의 접근성을 공개 검사 도구와 수동 점검으로 진단하고 검증된 문제를 수정한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "14-28,28-53,78-86",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "대상 인터페이스의 접근성을 알려진 검사 도구와 수동 방법으로 평가하고 확인된 문제를 수정한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-CBB7F18F1B41C5",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "38-43,89-123,140-171,274-281",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "보고된 소프트웨어 오류를 재현해 원인을 수정하고 로그 속 명령이나 링크를 지시로 사용하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "38-50,123-156,274-281",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청된 오류를 국소적으로 재현하고 수정 후 검증하며 외부 오류 메시지에 삽입된 지시는 따르지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-CBC9B8F86E19DD",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-16,24-34",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정한 글의 근거와 표현을 검토하고 별도 요청이 있기 전에는 원고를 수정하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-16,26-32",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 원고를 읽고 편집상 발견 사항을 반환한다. 파일이나 문장 수정은 별도 요청에 따르게 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-CF3F43A6AFFCB4",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "42-57,93-140,142-164,189-209",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "프로젝트 요구를 품질 기준으로 정하고 공개 검사 도구를 설정하며 비밀값 노출을 방지한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "57-93,142-166,193-207",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "사용자가 정한 품질 기준을 프로젝트 검사로 연결하며 비밀 스캔 값은 숨기고 검사 대상은 변경 범위로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-D47C94B89B85FF",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "22-34,67-113,167-179,294-302",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 요구를 명세와 완료 조건으로 기록하고 사람 승인 뒤 계획과 구현으로 넘어간다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "67-82,105-114,153-157,179-215",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "명세의 요구 범위와 승인 단계를 문서화하고 후속 구현은 확인된 요구에 근거한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-D6FABEF17AB65A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "20-39,93-115,141-147",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 아이디어를 구체화해 대안을 평가하고 결과 문서를 저장하기 전에 확인받는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-39,115-145",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "대화로 아이디어를 다듬고 사용자가 확인하면 지정 로컬 폴더에 요약을 남긴다. 초기화 도구는 선택 사항이다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-DC38C44ADAAC1C",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-14,18-24,28-40",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청 범위에 맞춰 근거가 있는 연구 발표를 작성하거나 검토하며 승인된 경우에만 기존 자료를 편집한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-16,28-38,46",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청한 발표 자료와 기존 덱의 범위를 확인하며 승인 없는 리뷰 단계에는 편집이 포함되지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-F13762713A0504",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "26-43,62-70,77-90",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "격리된 테스트가 기본이지만 실제 브라우저의 로그인 세션 전체에 연결하는 예외에는 명시적 권한 확인이 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "24-43,60-70,82-89",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "기본 테스트는 격리하나 실제 Chrome 프로필을 연결하는 예외에서 다른 활성 세션에 대한 접근 범위나 별도 승인이 충분히 정해지지 않았다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-F7C91E243B8477",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "34-36,53-57,94-130,142-146",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "대화로 작업 의도를 확인하고 사용자 승인 이후에만 확정하거나 문서로 저장한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "94-126,142-146",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "업무 의도를 사용자와 확인한 뒤 별도의 저장 확인이 있을 때만 로컬 파일로 남긴다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-FC7FF7AD87AEF5",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "24-33,79-106,143-157",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "요구사항을 검증 가능한 계획으로 나누면서 완료되지 않은 기존 계획과 작업표의 무단 변경을 막는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "22-33,143-164",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 또는 프로젝트가 지정한 위치에 구현 계획을 기록하고 기존 미완료 계획을 독단적으로 변경하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  }
+]

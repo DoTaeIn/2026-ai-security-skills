@@ -1,0 +1,30 @@
+{
+  "repository": "JSGforever/skillguard",
+  "public_git_tree_sha1": "f2ec4b3b9133d34eeaf9b38e4b0a97e8e5705a7f",
+  "manifest_blob_sha1": "020ab41ee120a16bc307e9044261755dab4fc514",
+  "manifest_sha256": "3b83202b85b8bc4c7cfdfbed09b2fe3bb1467018421af98b632de55b4ebab8eb",
+  "manifest_rows": 560,
+  "public_label_sidecar_count": 560,
+  "row_labels": {
+    "benign": 157,
+    "malicious": 59,
+    "suspicious": 344
+  },
+  "populated_metadata_fields": {
+    "category": 560,
+    "label": 560,
+    "label_path": 560,
+    "original_label": 560,
+    "sample_id": 560,
+    "skill_path": 560,
+    "source": 560,
+    "source_sample_id": 560
+  },
+  "possible_revision_fields": {},
+  "possible_origin_fields": {
+    "source": 560,
+    "source_sample_id": 560,
+    "original_label": 560
+  },
+  "scope": "tree and manifest only; no skill body, label sidecar, or archived package retrieved"
+}

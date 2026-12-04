@@ -1,0 +1,41 @@
+{
+  "submitted_a": 84,
+  "submitted_b": 84,
+  "both_reviewed": 84,
+  "decisions_in_agreement": 70,
+  "raw_agreement": 0.8333333333333334,
+  "cohen_kappa": 0.4285714285714286,
+  "status_counts": {
+    "ai_consensus_normal": 63,
+    "discordant_with_adjudication": 14,
+    "consensus_hold": 6,
+    "awaiting_version_matched_external_evidence": 1
+  },
+  "normal_by_repository": {
+    "adobe/skills": 55,
+    "obsidianmd/obsidian-skills": 7,
+    "auth0/agent-skills": 1
+  },
+  "normal_by_agreed_workflow": {
+    "일반 업무": 28,
+    "외부 통신": 1,
+    "workflow_disagreement": 17,
+    "파일 접근·자동화": 14,
+    "설치·의존성": 1,
+    "인증·권한": 2
+  },
+  "normal_source_groups": 3,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "5fb312afa3c04811107e5b2d45049c21d1ba7dd48e1d78359444da4d351fb89e",
+  "review_b_sha256": "792d00ed5ec408a7c290f40a5df8de64f0579aa6a5801f7dc99a99a89db4db5b",
+  "second_review_submissions": {
+    "B": 84
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 14,
+  "adjudicator_initial_sha256": "439af8e1ddc15229ba5952ab632b9b0e0a97d01be9aa45a67659ab6edac6f5e1",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "3fdb57ddfce5e504209ba097888dce01e73fab7f64bcd2c42eef90c21ae1ce31",
+  "review_order_sha256": "b923fb4c87e25f997ef0c3bfc985b3a57e068789989a17c80b950460d1090340"
+}

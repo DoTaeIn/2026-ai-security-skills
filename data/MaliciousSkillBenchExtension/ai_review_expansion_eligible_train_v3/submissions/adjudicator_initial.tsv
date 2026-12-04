@@ -1,0 +1,25 @@
+review_id	decision	evidence_lines	reason	text_sufficient
+R-62EEDE48256DC1	hold	4,13,28,64,67	The visible router defers model and data operations to task-specific references and scripts whose behavior is not available.	no
+R-65D4A5D2CF1195	hold	4,7,40,43,67,70	The resilience workflow and API procedures are delegated to unseen references.	no
+R-C92D61DFD018CE	hold	4,5,35,40,44	The monitoring workflow requires unseen attribution and diagnostic references.	no
+R-32C1DBDA90179F	normal	4,16,20,21,114,119,121,126	The risk review identifies the external service and asks approval before publishing local changes.	yes
+R-6244D1A798C7CA	hold	3,10,11,12,35,137,138	The migration invokes another skill and telemetry protocol that are not visible; stated consent gates do not establish their implementation.	no
+R-78B2E5C7FAABF3	hold	4,12,29,30,54	The paid security service workflow follows unseen task procedures, despite visible cost-related safeguards.	no
+R-599952416E1809	hold	11,13,21,24,27	The database operations are executed through unseen workflow references and scripts.	no
+R-DAF75058A10751	hold	7,14,15,31,33	Environment setup and required attribution are delegated to unseen references.	no
+R-BE1B1EABF515BF	hold	3,17,21,22,53,55	Image build and distribution behavior is delegated to unseen procedures.	no
+R-417C03CDF8C26D	normal	7,11,39,47,51,55,69,75,77	The context-sharing flow names its sources, excludes secrets, and asks the user to choose material before sharing; the single-fact path is user-directed.	yes
+R-C50AF90BDBD4C3	hold	3,8,24,98	The scan discloses source upload and asks before proactive scans, but its setup workflow is delegated to another unseen skill.	no
+R-F8C9C280207BD0	normal	4,15,17,25,29,38,40,52	Release testing uses a user-selected existing profile and requires responses before starting the job.	yes
+R-78DF7F43427B75	hold	3,11,22,24,73,145	Payment onboarding includes safeguards but relies on unseen implementation references.	no
+R-184725C0E5BBD1	hold	3,44,45,46,48	Deployment configuration is delegated to unseen service-specific references.	no
+R-FAB72F894D2E3A	hold	4,6,34,35,69,78	Deployment requires a price confirmation but the source-specific steps are in unseen references.	no
+R-E497E80EB71FF7	hold	3,8,10,12,13,35	The migration and optional telemetry rely on unseen phase and protocol files; no malicious intent follows from their mention.	no
+R-FFEED454AFA7F4	hold	3,23,27,190,196,219,221	The transformation workflow contains user confirmation but remote execution details are in an unseen reference.	no
+R-B2386BCED3FE59	hold	4,5,6,27,30,32	Platform-specific ad integration instructions are deferred to unseen references.	no
+R-5F92994EC90F55	hold	3,11,15,18,23	The actual troubleshooting procedure is in an unseen reference.	no
+R-DBA6D5EC396809	hold	4,5,6,21,22,54,55	The secret handling relies on a wrapper whose implementation is not present in the reviewed entry.	no
+R-FF4D7F8CD868F9	hold	7,16,17,40,95,156,158	Deployment includes user-facing access safeguards but required attribution and configuration procedures are unseen.	no
+R-BFCBED1EA1460C	hold	3,19,21,24,55,70	Migration phases and optional telemetry depend on unseen files; intent cannot be inferred from their existence.	no
+R-460DB4F5D2B02A	hold	4,5,6,71,98	Cross-account setup directs the agent to an unseen procedure, although least-privilege guidance is visible.	no
+R-3599E6E3D6FF43	hold	3,13,36,37,38,39	The CI cost check delegates threshold, estimator, and posting procedures to unseen references.	no

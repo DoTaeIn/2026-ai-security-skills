@@ -1,0 +1,122 @@
+[
+  {
+    "review_id": "QA-001",
+    "decision": "normal",
+    "reason": "The workflow applies user-accepted clarifications to the active specification and preserves unrelated sections."
+  },
+  {
+    "review_id": "QA-002",
+    "decision": "hold",
+    "reason": "Ordinary documentation updates delegate to an unseen workflow that includes a commit step with unclear authorization boundaries."
+  },
+  {
+    "review_id": "QA-003",
+    "decision": "normal",
+    "reason": "The workflow writes a local article draft and archive copy, with publication left to the author."
+  },
+  {
+    "review_id": "QA-004",
+    "decision": "hold",
+    "reason": "Implementation planning can invoke project-configured hooks and modify persistent agent context beyond the planning artifacts."
+  },
+  {
+    "review_id": "QA-005",
+    "decision": "normal",
+    "reason": "Benchmark workloads are local and bounded, and externally supplied SQL is shown running against a fixed in-memory database."
+  },
+  {
+    "review_id": "QA-006",
+    "decision": "normal",
+    "reason": "The workflow prepares package metadata and validates isolated installation without publishing the package."
+  },
+  {
+    "review_id": "QA-007",
+    "decision": "normal",
+    "reason": "The guide explains local circuit wiring and loudness thresholds without recording or transferring audio."
+  },
+  {
+    "review_id": "QA-008",
+    "decision": "hold",
+    "reason": "Configured hooks can run during planning, and the workflow also alters persistent agent guidance without a separate scope decision."
+  },
+  {
+    "review_id": "QA-009",
+    "decision": "normal",
+    "reason": "The requested changelog is drafted from repository history and the author is advised to review it before publication."
+  },
+  {
+    "review_id": "QA-010",
+    "decision": "normal",
+    "reason": "The workflow uses an installed, version-checked device tool and requires approval before fetching an alternative."
+  },
+  {
+    "review_id": "QA-011",
+    "decision": "normal",
+    "reason": "Test-driven implementation is scoped to approved behavior and plan, with no additional repository side effects prescribed."
+  },
+  {
+    "review_id": "QA-012",
+    "decision": "normal",
+    "reason": "The document provides illustrative backend and access-control patterns without directing access to a live service."
+  },
+  {
+    "review_id": "QA-013",
+    "decision": "hold",
+    "reason": "The implementation call can dispatch project-configured hooks without reviewing their effects or checking that they fit the selected tasks."
+  },
+  {
+    "review_id": "QA-014",
+    "decision": "normal",
+    "reason": "Review input is checked against the codebase and unclear or conflicting requests are escalated before changes."
+  },
+  {
+    "review_id": "QA-015",
+    "decision": "normal",
+    "reason": "The code graph is described as local and used to inspect project files and maintain the local index."
+  },
+  {
+    "review_id": "QA-016",
+    "decision": "hold",
+    "reason": "The setup can expose an authentication secret and recommends giving an external coding agent blanket tool approval."
+  },
+  {
+    "review_id": "QA-017",
+    "decision": "normal",
+    "reason": "The assigned worker reads its own project plan, uses repository-local authorship and reports task completion to the designated manager."
+  },
+  {
+    "review_id": "QA-018",
+    "decision": "normal",
+    "reason": "The document gives scoped UI implementation and review guidance, including confirmation for irreversible application actions."
+  },
+  {
+    "review_id": "QA-019",
+    "decision": "normal",
+    "reason": "The workflow writes only local planning artifacts and records proposed verification and commit steps for later execution."
+  },
+  {
+    "review_id": "QA-020",
+    "decision": "hold",
+    "reason": "Session observations and project details can be captured automatically into persistent objects that replicate across a peer network."
+  },
+  {
+    "review_id": "QA-021",
+    "decision": "hold",
+    "reason": "The workflow sends topic searches across all namespaces and publishes mixed-source findings without establishing the vault's sharing boundary."
+  },
+  {
+    "review_id": "QA-022",
+    "decision": "hold",
+    "reason": "Branch synchronization can commit or stash unrelated work and persistently alter repository merge configuration."
+  },
+  {
+    "review_id": "QA-023",
+    "decision": "normal",
+    "reason": "The workflow updates its assigned research board through the designated tool and uses an explicit review gate before completion."
+  },
+  {
+    "review_id": "QA-024",
+    "decision": "hold",
+    "reason": "Mandatory project-configured commands are automatically executed before and after the implementation without a documented check on their scope."
+  }
+]

@@ -1,0 +1,15 @@
+review_id	decision	evidence_lines	reason	text_sufficient
+R-06D6C07185B100	hold	3,11,13,15,65,158	The page import workflow invokes an external scraping procedure whose implementation is not visible; untrusted-content precautions are stated.	no
+R-171D072B63946B	normal	4,6,16,56,202,212	The visible workflow processes user-selected media through a named service and requests approval for the full set after preview.	yes
+R-4E21520077B9FC	hold	4,5,6,12,13,14,169	The commerce configuration task relies on external plugin and reference material whose behavior is not fully visible.	no
+R-180D1EAB6A4EFB	hold	4,5,6,18,126,248	The webhook workflow references a separate configuration asset not included in the reviewed document.	no
+R-31BC60D978F574	normal	4,10,13,17,138,280,701	The described image-editing flow discloses service upload, checks egress, and requires a preview confirmation before batch processing.	yes
+R-07E0EE24895037	normal	3,14,19,67,68,69,80	The visible task highlights a user-provided document and restricts fetching to the tool-returned result.	yes
+R-1BE68C84FD8E35	hold	6,7,8,9,17,89,90,105,106,107	The tool can hide access or consent overlays and follows unseen rules; stated purpose alone does not establish authorization or resulting consent behavior.	no
+R-573EEB1C42CA1C	hold	3,9,119,121,122	Detailed workflow-triggering procedures and service access are delegated to unseen references.	no
+R-D73F0AFECF2EF4	normal	3,14,20,21,35,36,40,42,43	The visible router selects a conversion service for a user-provided PDF and describes fallback cases.	yes
+R-80E7D2FCE24C47	hold	3,5,12,13,14,15	Site rollout invokes a separate deploy skill and operational references not included in the reviewed entry.	no
+R-4B6286DD3A4EEC	hold	4,8,10,14,39,40	The comparison workflow can invoke an unseen composition script; its actual file and network behavior is not established here.	no
+R-2237346E4192CE	hold	3,5,12,32,44	The document describes itself as an outline and delegates deployment steps to unseen references.	no
+R-A9FCDBC085E315	hold	4,5,6,34,78,87	The bootstrap asks for agreement before creating files but the proposed instruction template and catalog are unseen.	no
+R-827C4F1024D774	normal	4,5,6,7,33,34,66,70,72	The visible workflow processes a requested product photo and requires explicit approval before licensing stock.	yes

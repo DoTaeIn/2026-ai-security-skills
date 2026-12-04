@@ -1,0 +1,20 @@
+{
+  "copied_skill_paths_in_public_tree": 725,
+  "distinct_copied_skill_git_blobs": 725,
+  "original_examined": 9740,
+  "original_without_text": 0,
+  "official_exact_matching_texts": 11,
+  "official_exact_matches_by_source_label": {
+    "SRC001|1": 6,
+    "SRC010|0": 2,
+    "SRC011|0": 3
+  },
+  "local_candidate_pool_counts": {
+    "candidates_v1_compared": 808,
+    "candidates_v1_matches": 0,
+    "candidates_diverse_v2_compared": 188,
+    "candidates_diverse_v2_matches": 0
+  },
+  "public_git_tree_sha1": "f2ec4b3b9133d34eeaf9b38e4b0a97e8e5705a7f",
+  "method": "Compare only Git blob digests against existing local content and candidate metadata. No remote text or archive fetched. Zero exact matches, if observed, is insufficient to infer provenance or family independence."
+}

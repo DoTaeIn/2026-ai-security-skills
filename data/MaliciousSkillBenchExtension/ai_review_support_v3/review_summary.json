@@ -1,0 +1,42 @@
+{
+  "submitted_a": 48,
+  "submitted_b": 48,
+  "both_reviewed": 48,
+  "decisions_in_agreement": 37,
+  "raw_agreement": 0.7708333333333334,
+  "cohen_kappa": 0.48837209302325585,
+  "status_counts": {
+    "ai_consensus_normal": 28,
+    "discordant_with_adjudication": 11,
+    "consensus_hold": 9
+  },
+  "normal_by_repository": {
+    "github/awesome-copilot": 6,
+    "aws/agent-toolkit-for-aws": 4,
+    "MicrosoftDocs/Agent-Skills": 7,
+    "microsoft/skills": 6,
+    "scenario-labs/skills": 3,
+    "google/skills": 2
+  },
+  "normal_by_agreed_workflow": {
+    "파일 접근·자동화": 6,
+    "workflow_disagreement": 16,
+    "외부 통신": 2,
+    "설치·의존성": 1,
+    "일반 업무": 3
+  },
+  "normal_source_groups": 6,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "bd7d4b75b61e067c68c230985147a78a420fe82b686dbea9dea1664eafa4faa7",
+  "review_b_sha256": "aff6ced076f1e726cd02eaa512abaa359c51ba1986089b72a420b4a32f0bf22b",
+  "second_review_submissions": {
+    "B": 48
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 11,
+  "adjudicator_initial_sha256": "075703cf374b0c06fefc2f04effb1d83a4a6809bd8cc70a95e564adc06072c59",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+  "review_order_sha256": "53856562eeefbba944d8862aab1c316b111c941bed42c8c52251ca6298974768"
+}

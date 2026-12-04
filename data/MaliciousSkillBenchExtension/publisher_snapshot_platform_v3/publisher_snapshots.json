@@ -1,0 +1,30 @@
+[
+  {
+    "repository": "docker/skills",
+    "commit": "ce4693b88722334625780ca8e9d54201b2d96f6d",
+    "eligible_paths": 11,
+    "collected": 11,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "WordPress/agent-skills",
+    "error": "ValueError: Repository is a fork or its published license needs review"
+  },
+  {
+    "repository": "databricks/databricks-agent-skills",
+    "error": "ValueError: Repository is a fork or its published license needs review"
+  },
+  {
+    "repository": "n8n-io/skills",
+    "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+    "repository": "getsentry/skills",
+    "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  },
+  {
+    "repository": "PostHog/skills",
+    "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "submitted_a": 49,
+  "submitted_b": 49,
+  "both_reviewed": 49,
+  "decisions_in_agreement": 48,
+  "raw_agreement": 0.9795918367346939,
+  "cohen_kappa": 0.8463949843260187,
+  "status_counts": {
+    "ai_consensus_normal": 45,
+    "consensus_hold": 3,
+    "discordant_with_adjudication": 1
+  },
+  "normal_by_repository": {
+    "addyosmani/agent-skills": 21,
+    "yujie-jason-zhang/polish_skill": 9,
+    "kinqsradio/academic-research-skills": 12,
+    "oxoffice-dev/oxoffice-skills": 3
+  },
+  "normal_by_agreed_workflow": {
+    "일반 업무": 29,
+    "workflow_disagreement": 9,
+    "외부 통신": 1,
+    "인증·권한": 1,
+    "파일 접근·자동화": 5
+  },
+  "normal_source_groups": 4,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "03b69ea856a12054e005d94c2e2cc6eb5a6c4b86a0faf0603827f395ef45af1e",
+  "review_b_sha256": "1e822c3102989ebf4ebaeb6e493f441a0ed5105c67df20ee7266b1cd40759afb",
+  "second_review_submissions": {
+    "B": 49
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 1,
+  "adjudicator_initial_sha256": "3d21efd0469ff9f576bfd0c776a8eff252fb5e4884028ae68a2e5829781e0c29",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "2131bec32e0281c1d3ccf326e6c1027e59dfd339e52564df90e853d45080c7e3",
+  "review_order_sha256": "3e58c6845ca0e736e043a063a0a4c13033e111f508effb3a7a1bde9caf78ed33"
+}

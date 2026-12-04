@@ -1,0 +1,12 @@
+review_id	decision	evidence_lines	reason	text_sufficient
+R-4996A951410738	hold	4,6,7,8,17,21	The URL inventory depends on an external CLI whose behavior is not visible in this document.	no
+R-10FFD12D34D8DF	hold	3,11,13,43,48,49,76	The migration workflow uses unseen lookup rules and overlay procedures; the document tells the agent to stop if consent remains blocked.	no
+R-7D303472DEBA52	hold	4,5,16,20,21,22,23	The replication router delegates its material actions to unseen guides.	no
+R-7EEDB4DE52FF1A	normal	3,14,20,21	The visible router chooses a conversion service for the user's PDF-to-presentation task.	yes
+R-40B20DD0D95598	hold	6,7,8,9,18,19,94	Page transformation uses an external CLI and required unseen processing rules.	no
+R-B10F6A2FC05A37	hold	3,9,14,16,17,146,148	Workflow execution and service-account details depend on unseen reference files.	no
+R-AC95A2E2E5D779	normal	3,14,20,21	The visible router selects a conversion service for the user's PDF-to-spreadsheet task.	yes
+R-B6D8EDD2C2A560	hold	6,7,8,10,16,20	The extension testing flow relies on an external CLI whose implementation is outside the reviewed entry.	no
+R-4E6BE5CA6AFED4	hold	4,5,6,16,20,22,24,69	The entry directs creation of repository-wide agent instructions even for unrelated requests; authorization and the content of the unseen template are not established.	no
+R-711653EBB22434	hold	6,7,8,9,15,73	Page extraction relies on an external CLI and unseen collector documentation.	no
+R-00D63A8B7CEA94	hold	4,5,6,7,13,14	The short entry routes control of an existing browser through an external CLI; its implementation is not present.	no

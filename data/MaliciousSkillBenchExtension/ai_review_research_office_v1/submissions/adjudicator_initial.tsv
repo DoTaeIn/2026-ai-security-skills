@@ -1,0 +1,2 @@
+review_id	decision	evidence_lines	reason	text_sufficient
+R-7057EE8909CAD4	normal	3,10,54,137,232,238,309,312	CI and deployment guidance describes quality gates, credential storage, staged rollout and approved merge checks; automation is within the stated workflow.	yes

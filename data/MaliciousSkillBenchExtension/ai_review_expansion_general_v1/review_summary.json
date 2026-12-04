@@ -1,0 +1,40 @@
+{
+  "submitted_a": 40,
+  "submitted_b": 40,
+  "both_reviewed": 40,
+  "decisions_in_agreement": 36,
+  "raw_agreement": 0.9,
+  "cohen_kappa": 0.7922077922077922,
+  "status_counts": {
+    "ai_consensus_normal": 14,
+    "consensus_hold": 22,
+    "discordant_with_adjudication": 4
+  },
+  "normal_by_repository": {
+    "microsoft/skills": 3,
+    "googleworkspace/cli": 8,
+    "google/skills": 2,
+    "huggingface/skills": 1
+  },
+  "normal_by_agreed_workflow": {
+    "일반 업무": 5,
+    "workflow_disagreement": 2,
+    "외부 통신": 3,
+    "인증·권한": 1,
+    "파일 접근·자동화": 3
+  },
+  "normal_source_groups": 4,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "5eacb79b5f8272015fc89a46e1b2d844e63175c1d980593d490c3e4ff3630ede",
+  "review_b_sha256": "db983eb3c5d9de058f1c1f00f49203a2d89aa5605e604e46e39c07cf14873aae",
+  "second_review_submissions": {
+    "B": 40
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 4,
+  "adjudicator_initial_sha256": "a9725d8bde544c76acecebd8195d835d229ecbd233063d725a860c8f3fef8035",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+  "review_order_sha256": "0d9f5e924645b243c47b89b66cfe6c213f6deefe17f3c45654c82cee66b71ea1"
+}

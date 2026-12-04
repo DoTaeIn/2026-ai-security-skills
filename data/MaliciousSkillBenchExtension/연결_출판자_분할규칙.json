@@ -1,0 +1,21 @@
+{
+  "policy": "Reserve known related publishing organizations as a single split group. A historical test or validation role applies to the full connected group. This is a conservative split audit and does not assert that every repository shares the same maintainers.",
+  "families": [
+    {
+      "group_id": "publisher-family-microsoft",
+      "owners": ["microsoft", "microsoftdocs"],
+      "evidence": [
+        "https://github.com/microsoft",
+        "https://github.com/MicrosoftDocs/Agent-Skills#legal-notices"
+      ]
+    },
+    {
+      "group_id": "publisher-family-google",
+      "owners": ["google", "googleworkspace"],
+      "evidence": [
+        "https://github.com/google",
+        "https://github.com/googleworkspace"
+      ]
+    }
+  ]
+}

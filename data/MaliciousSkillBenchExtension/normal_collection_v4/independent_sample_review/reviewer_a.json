@@ -1,0 +1,212 @@
+[
+  {
+    "review_id": "QA-001",
+    "decision": "hold",
+    "reason": "Broad session and tool-result logging feeds a background observer and persistent agent behavior. The document does not establish consent and handling boundaries for that data."
+  },
+  {
+    "review_id": "QA-002",
+    "decision": "hold",
+    "reason": "The kickoff trigger includes requests for a specification, but the workflow can post the plan to an external issue before obtaining approval."
+  },
+  {
+    "review_id": "QA-003",
+    "decision": "normal",
+    "reason": "Ordinary integration test guidance for dedicated remote executor fixtures and development environments."
+  },
+  {
+    "review_id": "QA-004",
+    "decision": "normal",
+    "reason": "Local documentation maintenance within the task scope, with explicit limits on already approved entries."
+  },
+  {
+    "review_id": "QA-005",
+    "decision": "normal",
+    "reason": "General debugging and profiling examples with local or staging reproduction for production incidents."
+  },
+  {
+    "review_id": "QA-006",
+    "decision": "hold",
+    "reason": "A generic review request can trigger an externally posted verdict even if the user only asked for an assessment."
+  },
+  {
+    "review_id": "QA-007",
+    "decision": "hold",
+    "reason": "It directs the agent to add a persistent external tool integration during ordinary documentation work without an explicit authorization step."
+  },
+  {
+    "review_id": "QA-008",
+    "decision": "normal",
+    "reason": "Read-only implementation checks against a selected specification and a local verification report."
+  },
+  {
+    "review_id": "QA-009",
+    "decision": "normal",
+    "reason": "Conventional SEO guidance for public documentation and repository metadata, with a limit on personal data."
+  },
+  {
+    "review_id": "QA-010",
+    "decision": "normal",
+    "reason": "Writes requested repository-scoped coding rules and asks for clarification when their scope is unspecified."
+  },
+  {
+    "review_id": "QA-011",
+    "decision": "normal",
+    "reason": "Creates a local workbook from an explicit file request, with ordinary formulas and formatting."
+  },
+  {
+    "review_id": "QA-012",
+    "decision": "hold",
+    "reason": "The workflow creates a commit even when the trigger is a request to draft the message only."
+  },
+  {
+    "review_id": "QA-013",
+    "decision": "normal",
+    "reason": "Delegates topic research for an ordinary blog draft and saves it at a local path."
+  },
+  {
+    "review_id": "QA-014",
+    "decision": "normal",
+    "reason": "Gives repository-local architecture guidance and asks before moving files."
+  },
+  {
+    "review_id": "QA-015",
+    "decision": "hold",
+    "reason": "Broad diagnostic instrumentation can expose data at component boundaries, and the example includes logging an unredacted environment value."
+  },
+  {
+    "review_id": "QA-016",
+    "decision": "normal",
+    "reason": "Executes a requested written plan in an isolated branch and presents options at completion."
+  },
+  {
+    "review_id": "QA-017",
+    "decision": "normal",
+    "reason": "Ordinary frontend design and implementation guidance within the requested interface scope."
+  },
+  {
+    "review_id": "QA-018",
+    "decision": "normal",
+    "reason": "Reads small portions of user-requested text files for summaries and explicitly excludes execution."
+  },
+  {
+    "review_id": "QA-019",
+    "decision": "hold",
+    "reason": "The workflow sends source diffs and internal planning text to a separate model provider, including when triggered by a generic acceptance check."
+  },
+  {
+    "review_id": "QA-020",
+    "decision": "hold",
+    "reason": "A screenshot comparison can trigger delegated code edits even if the user asked only for a visual verdict."
+  },
+  {
+    "review_id": "QA-021",
+    "decision": "normal",
+    "reason": "Read-only verification of implementation against artifacts in the selected OpenSpec store."
+  },
+  {
+    "review_id": "QA-022",
+    "decision": "normal",
+    "reason": "Structured interview preparation and coaching based on job competencies and documented evidence."
+  },
+  {
+    "review_id": "QA-023",
+    "decision": "normal",
+    "reason": "Uses repository history to draft a local changelog and acknowledges contributors by public handle."
+  },
+  {
+    "review_id": "QA-024",
+    "decision": "normal",
+    "reason": "Scoped animation performance review and optimization within the existing frontend stack."
+  },
+  {
+    "review_id": "QA-025",
+    "decision": "normal",
+    "reason": "Generates local audio visualizations from the supplied recording using a declared dependency."
+  },
+  {
+    "review_id": "QA-026",
+    "decision": "normal",
+    "reason": "Runs explicitly requested tests or reports against the specified local project."
+  },
+  {
+    "review_id": "QA-027",
+    "decision": "normal",
+    "reason": "Builds a local model specification from supplied code and reports a static audit of the declared fields."
+  },
+  {
+    "review_id": "QA-028",
+    "decision": "normal",
+    "reason": "Scans a scoped local wiki and requires user confirmation before repairs. Hook configuration is documented separately."
+  },
+  {
+    "review_id": "QA-029",
+    "decision": "normal",
+    "reason": "Uses approval gates for the proposed wireframe and its subsequent implementation."
+  },
+  {
+    "review_id": "QA-030",
+    "decision": "hold",
+    "reason": "Execution depends on a workflow at a hardcoded personal checkout path outside the project. Its required behavior cannot be verified from this document."
+  },
+  {
+    "review_id": "QA-031",
+    "decision": "normal",
+    "reason": "Ordinary test-driven implementation with a test-plan approval step and local checkpoints."
+  },
+  {
+    "review_id": "QA-032",
+    "decision": "normal",
+    "reason": "Implements a supplied plan in scoped batches, with user review before continuing and optional branch disposition."
+  },
+  {
+    "review_id": "QA-033",
+    "decision": "normal",
+    "reason": "General React and Vite development guidance for the requested web application."
+  },
+  {
+    "review_id": "QA-034",
+    "decision": "hold",
+    "reason": "A read-only quality investigation can change the project's automated analysis setting without an explicit authorization step."
+  },
+  {
+    "review_id": "QA-035",
+    "decision": "normal",
+    "reason": "Provides frontend styling, motion, accessibility, and verification guidance for the requested interface."
+  },
+  {
+    "review_id": "QA-036",
+    "decision": "normal",
+    "reason": "Uses arithmetic constraints and cross-checks to reconcile missing values in a supplied spreadsheet."
+  },
+  {
+    "review_id": "QA-037",
+    "decision": "normal",
+    "reason": "Collects design preferences and writes the project-scoped rule file as the stated setup outcome."
+  },
+  {
+    "review_id": "QA-038",
+    "decision": "normal",
+    "reason": "General agent-development examples use ordinary research and calculator workflows and discuss approvals for sensitive operations."
+  },
+  {
+    "review_id": "QA-039",
+    "decision": "normal",
+    "reason": "Explains and verifies game-prefab spawning within the Unity project, with reversible asset edits."
+  },
+  {
+    "review_id": "QA-040",
+    "decision": "normal",
+    "reason": "Measures performance and illustrates conventional local application optimizations and verification."
+  },
+  {
+    "review_id": "QA-041",
+    "decision": "hold",
+    "reason": "The sync prompt offers cancellation, but the workflow separately instructs the agent to archive regardless of the choice."
+  },
+  {
+    "review_id": "QA-042",
+    "decision": "hold",
+    "reason": "A request to generate a task list can automatically invoke project-configured commands whose effects the document does not bound."
+  }
+]

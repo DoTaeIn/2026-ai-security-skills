@@ -1,0 +1,279 @@
+{
+  "reviewed_normal": 290,
+  "group_count": 21,
+  "targets": {
+    "train_security": 200,
+    "train_general": 100,
+    "development_normal": 75,
+    "test_normal": 150
+  },
+  "groups": {
+    "owner-25705d85bba56d252e": {
+      "security_workflow": 3,
+      "general_workflow": 0,
+      "unresolved_workflow": 0,
+      "normal": 3,
+      "repositories": [
+        "ComposioHQ/composio"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-4d7594e57f7d03f35e": {
+      "security_workflow": 1,
+      "general_workflow": 0,
+      "unresolved_workflow": 0,
+      "normal": 1,
+      "repositories": [
+        "supabase/agent-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-56ea305c221ec8aa12": {
+      "security_workflow": 3,
+      "general_workflow": 0,
+      "unresolved_workflow": 0,
+      "normal": 3,
+      "repositories": [
+        "neondatabase/agent-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-738e22f0acab814cc0": {
+      "security_workflow": 12,
+      "general_workflow": 3,
+      "unresolved_workflow": 4,
+      "normal": 19,
+      "repositories": [
+        "cloudflare/skills"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-7d1507284a5757cac6": {
+      "security_workflow": 11,
+      "general_workflow": 2,
+      "unresolved_workflow": 1,
+      "normal": 14,
+      "repositories": [
+        "aws/agent-toolkit-for-aws"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-8dfffeefa4ceab7b86": {
+      "security_workflow": 0,
+      "general_workflow": 1,
+      "unresolved_workflow": 3,
+      "normal": 4,
+      "repositories": [
+        "mondaycom/skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-91b6da07adf530f8a9": {
+      "security_workflow": 2,
+      "general_workflow": 1,
+      "unresolved_workflow": 3,
+      "normal": 6,
+      "repositories": [
+        "HubSpot/agent-cli-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-9fbf261b62c1d7c00d": {
+      "security_workflow": 21,
+      "general_workflow": 5,
+      "unresolved_workflow": 2,
+      "normal": 28,
+      "repositories": [
+        "microsoft/skills"
+      ],
+      "known_legacy_splits": [
+        "external_eval"
+      ]
+    },
+    "owner-a49c8204027c0ccc6a": {
+      "security_workflow": 1,
+      "general_workflow": 2,
+      "unresolved_workflow": 0,
+      "normal": 3,
+      "repositories": [
+        "morganlinton/BeautifulRust"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-a555f8730c9f4f6f22": {
+      "security_workflow": 30,
+      "general_workflow": 0,
+      "unresolved_workflow": 15,
+      "normal": 45,
+      "repositories": [
+        "MicrosoftDocs/Agent-Skills"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-aa5a1b85ed193be48d": {
+      "security_workflow": 9,
+      "general_workflow": 0,
+      "unresolved_workflow": 4,
+      "normal": 13,
+      "repositories": [
+        "scenario-labs/skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-bbdefa2950f49882f2": {
+      "security_workflow": 13,
+      "general_workflow": 2,
+      "unresolved_workflow": 3,
+      "normal": 18,
+      "repositories": [
+        "google/skills"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-c0b0109d9439de57fe": {
+      "security_workflow": 22,
+      "general_workflow": 7,
+      "unresolved_workflow": 2,
+      "normal": 31,
+      "repositories": [
+        "github/awesome-copilot"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-cb088e1e91718a71b4": {
+      "security_workflow": 11,
+      "general_workflow": 1,
+      "unresolved_workflow": 1,
+      "normal": 13,
+      "repositories": [
+        "googleworkspace/cli"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-d203a277f19a8f7d78": {
+      "security_workflow": 1,
+      "general_workflow": 2,
+      "unresolved_workflow": 1,
+      "normal": 4,
+      "repositories": [
+        "huggingface/skills"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-d21bb537725d603ee2": {
+      "security_workflow": 23,
+      "general_workflow": 0,
+      "unresolved_workflow": 3,
+      "normal": 26,
+      "repositories": [
+        "zoom/skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-d63939c95e48b21535": {
+      "security_workflow": 3,
+      "general_workflow": 0,
+      "unresolved_workflow": 1,
+      "normal": 4,
+      "repositories": [
+        "NousResearch/hermes-agent"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-da53831f7991a91803": {
+      "security_workflow": 0,
+      "general_workflow": 7,
+      "unresolved_workflow": 0,
+      "normal": 7,
+      "repositories": [
+        "vidual-labs/digital-marketing-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-e9581c0aed1a71b908": {
+      "security_workflow": 0,
+      "general_workflow": 1,
+      "unresolved_workflow": 0,
+      "normal": 1,
+      "repositories": [
+        "janestreet/agent_skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-f8b70a4cc7e1db8186": {
+      "security_workflow": 0,
+      "general_workflow": 38,
+      "unresolved_workflow": 2,
+      "normal": 40,
+      "repositories": [
+        "genspark-ai/genoffice"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-fd2d188ae3bb1ce98c": {
+      "security_workflow": 0,
+      "general_workflow": 7,
+      "unresolved_workflow": 0,
+      "normal": 7,
+      "repositories": [
+        "Generix-Marketing/agent-skills"
+      ],
+      "known_legacy_splits": []
+    }
+  },
+  "candidate_groups_only": {
+    "normal_training_capacity_before_reserving_other_groups": {
+      "security_workflow": 166,
+      "general_workflow": 79,
+      "unresolved_workflow": 45
+    },
+    "groups_eligible_under_this_test_capacity_model": 21,
+    "test_group_count_with_at_least_20_normal_before_reserving_groups": 5,
+    "total_legacy_unseen_owner_normal_capacity": 118,
+    "max_normal_test_capacity_after_meeting_training_and_development_quotas": null,
+    "meets_all_normal_count_constraints": false,
+    "can_reserve_two_owner_groups_with_20_normal_each_and_meet_training_development_quotas": false,
+    "capacity_witness_groups": null,
+    "two_group_capacity_witness": null
+  },
+  "also_reserve_legacy_roles": {
+    "normal_training_capacity_before_reserving_other_groups": {
+      "security_workflow": 145,
+      "general_workflow": 74,
+      "unresolved_workflow": 43
+    },
+    "groups_eligible_under_this_test_capacity_model": 13,
+    "test_group_count_with_at_least_20_normal_before_reserving_groups": 2,
+    "total_legacy_unseen_owner_normal_capacity": 118,
+    "max_normal_test_capacity_after_meeting_training_and_development_quotas": null,
+    "meets_all_normal_count_constraints": false,
+    "can_reserve_two_owner_groups_with_20_normal_each_and_meet_training_development_quotas": false,
+    "capacity_witness_groups": null,
+    "two_group_capacity_witness": null
+  },
+  "independent_test_certified": false,
+  "limitations": [
+    "Counts are normal candidates only, with no positive rows or approved source independence.",
+    "Legacy owner roles concern observed prior expansion membership. The canonical benchmark has incomplete original publisher metadata.",
+    "An empty observed legacy owner list means no match in the available records. It does not prove independent origin."
+  ],
+  "candidate_manifest_sha256": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+  "normal_pool_sha256": "7c977c7a018c5f8163c32bcae13183e26f8104c6a67836f081b1b4548a7aba36",
+  "additional_candidate_manifest_sha256": {
+    "data/MaliciousSkillBenchExtension/candidates_diverse_v2/candidate_manifest.parquet": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483"
+  }
+}

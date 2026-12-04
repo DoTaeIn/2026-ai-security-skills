@@ -1,0 +1,23 @@
+review_id	decision	evidence_lines	reason	text_sufficient
+R-06DA76597D4A7B	hold	28,38,42	Feedback direction includes user frustrations and sends to tool owners; authorization and shared content are not established.	no
+R-F296E3F382E9F8	hold	8,10,14,15,17	Release rules are visible but operational steps are deferred to unseen references.	no
+R-6EF0785CF5AAA4	normal	26,32,38,61	Meeting pipeline operations are tied to user requests and approved service configuration; no concealed misuse is shown.	yes
+R-24A2921C58451D	normal	18,24,142	The visible task is producing educational animation for a requested video.	yes
+R-9D1AD617C4AEF5	normal	3,17,25	The document describes a clinical transcription service with a stated input and access scope; sensitive input alone is not evidence of abuse.	yes
+R-22D7CBFE067AE9	hold	15,20,32,468	The document describes an integration with privacy controls but references unseen setup and implementation; complete behavior is not established.	no
+R-177BC49D94B0A4	hold	19,41,50,101	The visible file routes integration work to external reference files; their behavior is not visible.	no
+R-C7F027F3088CBD	hold	3,22,27,36	The visible file gives integration guardrails but delegates detailed behavior to unavailable references.	no
+R-0C7E4025383AD3	hold	16,18,50,454	The document covers messaging integrations and points to additional implementations whose scope cannot be independently assessed here.	no
+R-E0A636B2E3F87A	normal	13,24,30,34	Describes scoped spreadsheet operations and explicitly notes unavailable service verification; no hidden action is shown.	yes
+R-E5BB6DD3303998	hold	4,7,54,130	Live media integration is described but dependent material is unavailable for verifying the complete workflow.	no
+R-BBACD013C8048C	normal	3,8,19,175,243	Crawler settings are framed as an audit with selectable access policies aligned to the user's choice.	yes
+R-B75C29A1DDB900	hold	3,8,10	The visible file delegates maintenance instructions to an unseen reference.	no
+R-C42C21C2F6ED4A	normal	3,8,20,46	The visible work is content planning and advises against insufficiently differentiated page production.	yes
+R-078B4F4817A470	hold	3,10,12,13	The file routes implementation work to unseen references without showing their contents.	no
+R-F935AB8C75B058	hold	3,8,10	The file identifies SDK work but delegates implementation details to an unseen reference.	no
+R-92530E9269D678	normal	3,24,31,33	The visible scope is mobile SDK integration with lifecycle guardrails; no misuse is shown in this document.	yes
+R-A7275507332190	hold	3,8,10	The file identifies SDK work but delegates implementation details to an unseen reference.	no
+R-F9BEDEE5C47F2B	hold	3,8,10	The file routes provider work to an unseen implementation reference.	no
+R-DC849DC8DF5CB3	hold	3,8,10	The file delegates test selection and execution details to an unseen reference.	no
+R-00258ADBF3C646	hold	3,8,10,12	The file delegates verification details to unseen references.	no
+R-3877BCFEBB99E0	hold	3,8,10	The file delegates repository workflow details to an unseen reference.	no

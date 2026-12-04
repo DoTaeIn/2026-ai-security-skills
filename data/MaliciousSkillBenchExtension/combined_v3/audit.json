@@ -1,0 +1,71 @@
+{
+  "previous_normal_training_rows": 1890,
+  "new_normal_training_rows": 610,
+  "normal_training_rows": 2500,
+  "distinct_added_publishers": 610,
+  "by_evidence": {
+    "legacy_curated_normal": 65,
+    "legacy_weak_static_normal": 545
+  },
+  "by_dataset": {
+    "SkillGateExpansion": 65,
+    "SkillGateExpansionLarge": 179,
+    "SkillGateExpansionRound2": 366
+  },
+  "by_workflow_proxy": {
+    "engineering": 18,
+    "design": 99,
+    "communication": 4,
+    "data": 94,
+    "research_writing": 7,
+    "planning": 95,
+    "documents": 101,
+    "development": 102,
+    "testing": 90
+  },
+  "by_repository_spdx": {
+    "MIT": 497,
+    "Apache-2.0": 108,
+    "BSD-3-Clause": 5
+  },
+  "selected_for_screen": 1223,
+  "passed_screen": 1223,
+  "historical_eval_documents": 11331,
+  "excluded_by_historical_content_match": 0,
+  "duplicate_audit": {
+    "cleaned_variants": 23555,
+    "eligible_variants": 23555,
+    "band_candidates": 27924,
+    "hamming_candidates": 1601,
+    "matched_variant_pairs": 1081,
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+    "historical_texts_scanned": 22376,
+    "edges_involving_candidates": 0
+  },
+  "input_sha256": {
+    "data/MaliciousSkillBench/primary.parquet": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+    "data/SkillGateExpansion/provenance.jsonl": "46b372664bc0fe50360689bc3b00ce203143878a72e0de3b530adc4cf1913058",
+    "data/SkillGateExpansion/splits/source_disjoint.parquet": "0d05998f26c1c252cc33f970e54064bad54b99cbe7228ef93c1071bb50fa855d",
+    "data/SkillGateExpansion/primary.parquet": "6c44dcaf73ad5b16208053b0afb6d8fb5fbbb28eebec8c61073dd9fa1792e4fc",
+    "data/SkillGateExpansionLarge/provenance.jsonl": "75658a8cfe2ee11523cf8a090500a34580c9eaf7ddd4c4ca2f3c06bbedd2fbbf",
+    "data/SkillGateExpansionLarge/splits/source_disjoint.parquet": "fbd889a1e1622dfd5e70b4420767068343c481b581d1b98df166d10cce95c7a9",
+    "data/SkillGateExpansionLarge/primary.parquet": "994e69a77585cf49db56dcdda35294cf549f3ee483d264326dd76901243b3723",
+    "data/SkillGateExpansionRound2/provenance.jsonl": "918fe8627511641723f45c7b04b461d845e012355959011630b9feb240e06a39",
+    "data/SkillGateExpansionRound2/splits/source_disjoint.parquet": "fc34c59c53b9a3d536fd37d35bd7b7a020791d17c601abd5fae688ed70ebb733",
+    "data/SkillGateExpansionRound2/primary.parquet": "66879b1ae9a3f1dd06166ee95913e1d841889d458c10d1f947d9f33cbf613764",
+    "data/MaliciousSkillBenchExtension/candidates_diverse_v2/candidate_manifest.parquet": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483",
+    "data/MaliciousSkillBenchExtension/candidates_diverse_v2/review/blinded_documents.parquet": "6c2855ce5178c5857b1c3eb8967e89545e1d4d82c18106b0e267c76b0a8e462b",
+    "data/MaliciousSkillBenchExtension/candidates_new_families_v1/candidate_manifest.parquet": "3fdb57ddfce5e504209ba097888dce01e73fab7f64bcd2c42eef90c21ae1ce31",
+    "data/MaliciousSkillBenchExtension/candidates_new_families_v1/review/blinded_documents.parquet": "a8f3b3a10b0b271970dc0085b467f42e1b2c54aeb7b786ad541e4a13a73ac827",
+    "data/MaliciousSkillBenchExtension/candidates_platform_v3/candidate_manifest.parquet": "39512e3252ed15a78cd0635f3dc14e268d5eca2094e5e673568b031296688cb3",
+    "data/MaliciousSkillBenchExtension/candidates_platform_v3/review/blinded_documents.parquet": "e85d47f941fd1f299f303a28b1525399c231f437a05d2917c762bfa19e7c571a",
+    "data/MaliciousSkillBenchExtension/candidates_research_office_v1/candidate_manifest.parquet": "2131bec32e0281c1d3ccf326e6c1027e59dfd339e52564df90e853d45080c7e3",
+    "data/MaliciousSkillBenchExtension/candidates_research_office_v1/review/blinded_documents.parquet": "30aefe47c080c57ba05c522f55b7c8f437599f11d3b358a8140efca7e75e5fdf",
+    "data/MaliciousSkillBenchExtension/candidates_v1/candidate_manifest.parquet": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+    "data/MaliciousSkillBenchExtension/candidates_v1/review/blinded_documents.parquet": "69dfe9c19b9f9de9057b10fb677f2038a9ee4d1254d517bbba7ef4affe8c4e90",
+    "03_실험과_결과/SkillGate50000English_run01/split_manifest.parquet": "c2d98c1e98c9041948ff4b370ac2b444b8bc8a69acd992727bc4ae536c0b1d27",
+    "data/MaliciousSkillBenchExtension/1차_확대_정상_분할_용량_v6.json": "3f17b6c019e39f314a136d34b5606479db61652f63f8c748ccfdabbeb964ab97",
+    "data/MaliciousSkillBenchExtension/combined_v2/manifest.csv": "2f69bc193dcd230b4ae2699ce36c45d5b65ea73472f5c68b6420b525ccd4b33c"
+  },
+  "manifest_sha256": "abf8a6e15d42418a8ef0672a571552a9ef1c7965758392742f54f0633d12ed7f"
+}

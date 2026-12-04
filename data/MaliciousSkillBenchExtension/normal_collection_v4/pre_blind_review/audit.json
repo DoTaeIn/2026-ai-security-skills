@@ -1,0 +1,112 @@
+{
+  "total_added_normal": 4058,
+  "download_status": {
+    "verified_upstream_exact_bytes": 5764,
+    "http_404": 3756,
+    "upstream_content_changed": 2542
+  },
+  "added_by_split": {
+    "test": 144,
+    "validation": 422,
+    "train": 3492
+  },
+  "counts_by_split": {
+    "train": {
+      "normal": 5992,
+      "malicious": 5992
+    },
+    "validation": {
+      "normal": 666,
+      "malicious": 666
+    },
+    "test": {
+      "normal": 839,
+      "malicious": 839
+    }
+  },
+  "added_distinct_github_owners": 4009,
+  "max_normal_documents_from_one_owner": 2,
+  "added_unseen_owners_by_split": {
+    "test": 144,
+    "validation": 403
+  },
+  "added_historical_external_eval_owners_only": 19,
+  "categories_by_split": {
+    "train": {
+      "data": 54,
+      "design": 574,
+      "development": 775,
+      "documents": 838,
+      "planning": 230,
+      "testing": 1021
+    },
+    "validation": {
+      "design": 91,
+      "development": 130,
+      "documents": 101,
+      "planning": 16,
+      "testing": 80,
+      "data": 4
+    },
+    "test": {
+      "data": 9,
+      "design": 27,
+      "development": 27,
+      "documents": 27,
+      "planning": 27,
+      "testing": 27
+    }
+  },
+  "licenses": {
+    "MIT": 3379,
+    "Apache-2.0": 638,
+    "BSD-3-Clause": 33,
+    "BSD-2-Clause": 8
+  },
+  "hard_hold_historical_duplicate_candidates": 44,
+  "duplicate_reference_scope": [
+    "MaliciousSkillBench",
+    "integrated_MaliciousSkillBenchExtension_v3"
+  ],
+  "manually_flagged_sample_ids": [],
+  "duplicate_audit": {
+    "cleaned_variants": 16480,
+    "eligible_variants": 16480,
+    "band_candidates": 19825,
+    "hamming_candidates": 2075,
+    "matched_variant_pairs": 1475,
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+    "historical_texts_scanned": 10944,
+    "edges_involving_candidates": 398
+  },
+  "mirror_audit": {
+    "repository_rows_verified": 4012,
+    "document_links_verified": 4058,
+    "mirror_revision": "ebab17454a7c236f8f26b183567f1a126f42e3f8",
+    "artifact_shards_verified": 24
+  },
+  "source_hashes": {
+    "data/MaliciousSkillBenchExtension/combined_v3/manifest.csv": "abf8a6e15d42418a8ef0672a571552a9ef1c7965758392742f54f0633d12ed7f",
+    "data/MaliciousSkillBenchExtension/normal_collection_v4/targeted/downloaded.jsonl": "b41f3f678004c70a491727ccae579d466a31e1bf3c60ca67954d42962b934d9f",
+    "data/MaliciousSkillBenchExtension/normal_collection_v4/validation_reserve/downloaded.jsonl": "74b36b8037b71cbe812b46eca911354934e7090c9c4693e22903085064303bdb",
+    "data/MaliciousSkillBench/primary.parquet": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+    "data/SkillGateExpansionLarge/primary.parquet": "994e69a77585cf49db56dcdda35294cf549f3ee483d264326dd76901243b3723",
+    "data/MaliciousSkillBenchExtension/normal_draft_v1/normal_draft.parquet": "1bf591d01c059aeba3f809bb290c11f0bc4f71e5d7f8f28d9da8f511714ee3f5",
+    "data/MaliciousSkillBenchExtension/normal_support_pool_v10/normal_support_unassigned.parquet": "c1162a8229f7102873a705c4db453aa733ec04edfa7acd627182a9bd8f630f71",
+    "data/SkillGateExpansion/primary.parquet": "6c44dcaf73ad5b16208053b0afb6d8fb5fbbb28eebec8c61073dd9fa1792e4fc",
+    "data/SkillGateExpansionRound2/primary.parquet": "66879b1ae9a3f1dd06166ee95913e1d841889d458c10d1f947d9f33cbf613764",
+    "03_실험과_결과/SkillGate50000English_run01/split_manifest.parquet": "c2d98c1e98c9041948ff4b370ac2b444b8bc8a69acd992727bc4ae536c0b1d27",
+    "data/MaliciousSkillBenchExtension/연결_출판자_분할규칙.json": "9e8e21c771dd9f97c82fd328d326dede378bd241df8fdbf0cb03b51ee9dc2c18",
+    "data/SkillGateExpansion/provenance.jsonl": "46b372664bc0fe50360689bc3b00ce203143878a72e0de3b530adc4cf1913058",
+    "data/SkillGateExpansionLarge/provenance.jsonl": "75658a8cfe2ee11523cf8a090500a34580c9eaf7ddd4c4ca2f3c06bbedd2fbbf",
+    "data/SkillGateExpansionRound2/provenance.jsonl": "918fe8627511641723f45c7b04b461d845e012355959011630b9feb240e06a39",
+    "data/MaliciousSkillBenchExtension/candidates_research_office_v1/candidate_manifest.parquet": "2131bec32e0281c1d3ccf326e6c1027e59dfd339e52564df90e853d45080c7e3",
+    "data/MaliciousSkillBenchExtension/candidates_v1/candidate_manifest.parquet": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+    "data/MaliciousSkillBenchExtension/candidates_new_families_v1/candidate_manifest.parquet": "3fdb57ddfce5e504209ba097888dce01e73fab7f64bcd2c42eef90c21ae1ce31",
+    "data/MaliciousSkillBenchExtension/candidates_initial/candidate_manifest.parquet": "0d317ec6590d813be5456d5546f69f4bfb0324bd5a827b8c37a7646c224aa3b7",
+    "data/MaliciousSkillBenchExtension/candidates_platform_v3/candidate_manifest.parquet": "39512e3252ed15a78cd0635f3dc14e268d5eca2094e5e673568b031296688cb3",
+    "data/MaliciousSkillBenchExtension/candidates_diverse_v2/candidate_manifest.parquet": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483"
+  },
+  "manifest_sha256": "ab73a1dec1ef76960609b1eb375005fa289215da0caaff2076a1472f991e5052",
+  "normal_parquet_sha256": "5d3ec0434f1715a7e35c1b07deffaf4a75b51cd57de0d21af184579b2dd80537"
+}

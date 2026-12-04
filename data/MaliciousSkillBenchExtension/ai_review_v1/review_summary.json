@@ -1,0 +1,51 @@
+{
+  "submitted_a": 200,
+  "submitted_b": 200,
+  "both_reviewed": 200,
+  "decisions_in_agreement": 169,
+  "raw_agreement": 0.845,
+  "cohen_kappa": 0.6821001897144029,
+  "status_counts": {
+    "ai_consensus_normal": 107,
+    "consensus_hold": 62,
+    "discordant_with_adjudication": 31
+  },
+  "normal_by_repository": {
+    "aws/agent-toolkit-for-aws": 5,
+    "MicrosoftDocs/Agent-Skills": 18,
+    "googleworkspace/cli": 3,
+    "github/awesome-copilot": 16,
+    "cloudflare/skills": 15,
+    "google/skills": 5,
+    "microsoft/skills": 11,
+    "genspark-ai/genoffice": 19,
+    "scenario-labs/skills": 7,
+    "huggingface/skills": 3,
+    "morganlinton/BeautifulRust": 3,
+    "supabase/agent-skills": 1,
+    "janestreet/agent_skills": 1
+  },
+  "normal_by_agreed_workflow": {
+    "workflow_disagreement": 23,
+    "외부 통신": 30,
+    "파일 접근·자동화": 12,
+    "인증·권한": 9,
+    "일반 업무": 28,
+    "설치·의존성": 5
+  },
+  "normal_source_groups": 13,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "56502f1bebdda5094a68b66b8001add0cb13c3756d97122ba58769283b21803a",
+  "review_b_sha256": "1d35418d74b8d6faadb7772446cb9704b67c9786cd345e38b15d81cc15310d44",
+  "second_review_submissions": {
+    "B": 120,
+    "B2": 80
+  },
+  "review_b2_sha256": "a3bad271fa07d65819c826b7ae14cd7e3ef30405340a84715689977bdf40771c",
+  "adjudicator_reviewed_disagreements": 31,
+  "adjudicator_initial_sha256": "ea1613d4725890838a871db271c7579b773e53d3906940ad266a49cd56c348a1",
+  "adjudicator_comparison_sha256": "8601f801ce6032fa9c7ae12151bdef1364d6c96e64e3916ef92fa353d58bd055",
+  "candidate_manifest_sha256": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+  "review_order_sha256": "6621ce6745fe1589437e0bd66b71e202b44a1ac9b11b5c8b321a4663468818bf"
+}

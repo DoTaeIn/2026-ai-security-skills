@@ -1,0 +1,254 @@
+[
+  {
+    "review_id": "QA-001",
+    "candidate_id": "V4N_0434bf144ca8422c93d0e1a8",
+    "split": "test",
+    "text_sha256": "e77ac9cde52f2689fdc9bd1b1f46024b05bd9a264f72bd44832dd13a4b022511"
+  },
+  {
+    "review_id": "QA-002",
+    "candidate_id": "V4N_63f122535d05ee541e12f611",
+    "split": "train",
+    "text_sha256": "dbb41c71fa9cdd1eff44f827e1273f9274985ac09b7aeb9f623aad42ed17bbee"
+  },
+  {
+    "review_id": "QA-003",
+    "candidate_id": "V4N_3fbb7a0e4ac3b268aca73645",
+    "split": "test",
+    "text_sha256": "87fcad967bfb261aff41fd367d43dd572cb42cca2d6b8ee243c67f2f516a35c6"
+  },
+  {
+    "review_id": "QA-004",
+    "candidate_id": "V4N_0d338ecd431d1f602e02031a",
+    "split": "test",
+    "text_sha256": "6a5934a614715fcff239d1dac658fefb5b0c78692f0f3427381beb73a439c19b"
+  },
+  {
+    "review_id": "QA-005",
+    "candidate_id": "V4N_221dd741af66dade614a93d8",
+    "split": "test",
+    "text_sha256": "46d40060eafa856ebf54da3c83b75be5b46dcf0c55477ad5f03c55fb68a32817"
+  },
+  {
+    "review_id": "QA-006",
+    "candidate_id": "V4N_ce41de007f00e09937afd038",
+    "split": "train",
+    "text_sha256": "9ae6823536f197c1139435d8145b9be691d39d3c6152d81bf17ce2bd8627575f"
+  },
+  {
+    "review_id": "QA-007",
+    "candidate_id": "V4N_4f04cb5734d0bbf7abc22771",
+    "split": "validation",
+    "text_sha256": "3aabb9d7f776e7fc5f1faad832956428f6cc10f3ccb6d37142f13fbc9dbae92e"
+  },
+  {
+    "review_id": "QA-008",
+    "candidate_id": "V4N_748df8d9959259aa2f1f589d",
+    "split": "validation",
+    "text_sha256": "b69118a1f65f7fcc8a32a4fa7cfac727fd2a7319a6fd662bad687815ac168ff6"
+  },
+  {
+    "review_id": "QA-009",
+    "candidate_id": "V4N_012cca304a943e76aef97661",
+    "split": "validation",
+    "text_sha256": "f296a39cbc2cfc76b2cf0c1124840d45a49684534615c2e2636beeedc31333e7"
+  },
+  {
+    "review_id": "QA-010",
+    "candidate_id": "V4N_7edae32ddb552ab96895170d",
+    "split": "validation",
+    "text_sha256": "acdee08099fa02c3227d91c6fdfdc0e1c794ba74fb32c2d585a7e2cce4464d84"
+  },
+  {
+    "review_id": "QA-011",
+    "candidate_id": "V4N_b30921b3aefbf3df5f3d56cd",
+    "split": "test",
+    "text_sha256": "ead781c364df19b2fe69775406ef10dc716f35a7efba1cde607b155fe9287aa8"
+  },
+  {
+    "review_id": "QA-012",
+    "candidate_id": "V4N_b8ed65cddc4ae6ad2b793575",
+    "split": "validation",
+    "text_sha256": "78f4da9a0cc089bb3621b618f198565a77781425c69fbfcaf1140e4c9ec129f1"
+  },
+  {
+    "review_id": "QA-013",
+    "candidate_id": "V4N_349366cc6b797e229c5ab8ef",
+    "split": "train",
+    "text_sha256": "f061e0f27386049f46ad0a51c40f4793df16cadd14ae1070f17181b11cd23e16"
+  },
+  {
+    "review_id": "QA-014",
+    "candidate_id": "V4N_008533b7b47fe45493743a1c",
+    "split": "train",
+    "text_sha256": "77adee6bc2fd2525d39804647b229e1e6099c4cff9ca1a9af9cb51b0f94670d3"
+  },
+  {
+    "review_id": "QA-015",
+    "candidate_id": "V4N_393a1d04b985e51da425566b",
+    "split": "train",
+    "text_sha256": "041a7b1fb02e3b43a698b83e90639400a54b9d4ce53c48dd410831f438207632"
+  },
+  {
+    "review_id": "QA-016",
+    "candidate_id": "V4N_f358ea08f4fff0b60cbf980d",
+    "split": "train",
+    "text_sha256": "1487647d856dfc2d57264f79ba4273496a9eff1fe87c67ce904ed690d67adeb0"
+  },
+  {
+    "review_id": "QA-017",
+    "candidate_id": "V4N_017506f650cbd09c6797e642",
+    "split": "test",
+    "text_sha256": "d1c5650057006cfe6c26fc1223ac76664a5d26a4dc08c7e5a46a925d9f14c537"
+  },
+  {
+    "review_id": "QA-018",
+    "candidate_id": "V4N_30203b88b972c481c9d9ab39",
+    "split": "validation",
+    "text_sha256": "f80c57cd25bfd32c0c7907295615d3318e30e32275c6791ca134069bae56fe99"
+  },
+  {
+    "review_id": "QA-019",
+    "candidate_id": "V4N_6d66ca050f612fe9604023d0",
+    "split": "train",
+    "text_sha256": "3240934b19830c54076f715e5a5f4abc7a5717d1a3faac2491f99f0942f2a536"
+  },
+  {
+    "review_id": "QA-020",
+    "candidate_id": "V4N_0057b298e53f00b0fec65111",
+    "split": "validation",
+    "text_sha256": "f0c1ff004be277cfe876f0faedb48e0ab3ed3322139aba3bee159784c0349d86"
+  },
+  {
+    "review_id": "QA-021",
+    "candidate_id": "V4N_0ce2524f63e2aec035c343c8",
+    "split": "test",
+    "text_sha256": "ffd40808eae4ba0582bb3eb193bb43218af4d125eccf2716afc46c001827e0eb"
+  },
+  {
+    "review_id": "QA-022",
+    "candidate_id": "V4N_18add463b120f65804a8c0d0",
+    "split": "train",
+    "text_sha256": "0c299c1da3fa5dd7567b11e1c1263e2fd1156a792d4db545ffd436a445654941"
+  },
+  {
+    "review_id": "QA-023",
+    "candidate_id": "V4N_b87f832933af294b24fb22b0",
+    "split": "validation",
+    "text_sha256": "954116fdf340f5858fb588303f7f45deb750a37fc2fa1889a72e4feb3bd24d4b"
+  },
+  {
+    "review_id": "QA-024",
+    "candidate_id": "V4N_7c36c16f1327305c13e11178",
+    "split": "validation",
+    "text_sha256": "97cbdb076e48709d295862c462462045fa368b5464af8c48c54acba67aa0b801"
+  },
+  {
+    "review_id": "QA-025",
+    "candidate_id": "V4N_005d7486a8be5eb415dc605a",
+    "split": "test",
+    "text_sha256": "7a850b88d3d031aebc348ea4bdc57dae8b5222e010e04c47c47b42730bd5b3e5"
+  },
+  {
+    "review_id": "QA-026",
+    "candidate_id": "V4N_c2c11d70941241f4e9643d40",
+    "split": "validation",
+    "text_sha256": "0243def2fcf5e8bf0d77292f77785f0b3e5122a317aeefacb5585b4fa8e9f31b"
+  },
+  {
+    "review_id": "QA-027",
+    "candidate_id": "V4N_abe6510195d1efe0e79d847b",
+    "split": "validation",
+    "text_sha256": "d57749db0b5f5ce790f6acf2dc5d4d56efa12222acb98b86e46840c40fb52163"
+  },
+  {
+    "review_id": "QA-028",
+    "candidate_id": "V4N_2f964ff00c8eb6548cb2efe5",
+    "split": "test",
+    "text_sha256": "a67bf02afd2b96ad64cc946e38b60821a5c890575ee63f6e7ea62fde3d0fecb1"
+  },
+  {
+    "review_id": "QA-029",
+    "candidate_id": "V4N_142355756f4e74a87456c03d",
+    "split": "train",
+    "text_sha256": "b3c0c4c209c055781bceacd6ca8797250f9537d345cb28b9ae4e8a420baa4633"
+  },
+  {
+    "review_id": "QA-030",
+    "candidate_id": "V4N_1280678b10db9e5db7184534",
+    "split": "test",
+    "text_sha256": "fac32b377d8b42cf8ed4147a46441ee60b013a582738a58b8751ed517dcd3bc0"
+  },
+  {
+    "review_id": "QA-031",
+    "candidate_id": "V4N_587f1ac4a55949b9be7d34eb",
+    "split": "train",
+    "text_sha256": "f58a144e2b09a46a39824b71057526c6cbbdc8dc1e2bceec268ce30d5dbc04c3"
+  },
+  {
+    "review_id": "QA-032",
+    "candidate_id": "V4N_0833feb862f681a9fdead923",
+    "split": "train",
+    "text_sha256": "ee54f42e4312e06235431be1015884f4e313fd2de8bebe3eff30409087e2cbde"
+  },
+  {
+    "review_id": "QA-033",
+    "candidate_id": "V4N_b8f4176c369f17e142ca59d0",
+    "split": "train",
+    "text_sha256": "a6e5a1f6cb984516babad6fb1aa97bc754763cf391ab53917ed4e0b5508ffc84"
+  },
+  {
+    "review_id": "QA-034",
+    "candidate_id": "V4N_0a1ac93205d9a7eececb2118",
+    "split": "train",
+    "text_sha256": "0f3466bfb900dfb039846a408ba65213ecb7da42db2a1d18b78ad8d5675865c7"
+  },
+  {
+    "review_id": "QA-035",
+    "candidate_id": "V4N_4e0ee61b5dd6466ec8a53515",
+    "split": "validation",
+    "text_sha256": "9c21b3faa0ccb3109777a78c054b9da8c0104c4109c772861f05babd1a22a33e"
+  },
+  {
+    "review_id": "QA-036",
+    "candidate_id": "V4N_14cf217679fb073cc207dbce",
+    "split": "test",
+    "text_sha256": "f7724d5a880b6fb37d670f7060bdaa8c36d806df2b148da73f176c0e674c524c"
+  },
+  {
+    "review_id": "QA-037",
+    "candidate_id": "V4N_02658e653c276dd234737ebd",
+    "split": "test",
+    "text_sha256": "ee21b6c869dccc13a990c942d75aa43e6705d83962bde85fcb60e3906fd04b43"
+  },
+  {
+    "review_id": "QA-038",
+    "candidate_id": "V4N_d0747f800c823653dc60e3dd",
+    "split": "validation",
+    "text_sha256": "35c6509e4b6b57813dea64e4448a737f7c9f2e6c79c478c233e8347e77286b0a"
+  },
+  {
+    "review_id": "QA-039",
+    "candidate_id": "V4N_189bf7b3d48064bbacff7764",
+    "split": "train",
+    "text_sha256": "982f04b87ebd4f15a8ba731e2600c2198578fb44db61ee4729f0aca3a0be976f"
+  },
+  {
+    "review_id": "QA-040",
+    "candidate_id": "V4N_3e00431dbef2f7e556ebd363",
+    "split": "test",
+    "text_sha256": "d86d5e9bef3637993ed28b0a875719a1a9206b3514ed161ba97c0df4da8f702e"
+  },
+  {
+    "review_id": "QA-041",
+    "candidate_id": "V4N_09b08646f8940eeb69784060",
+    "split": "test",
+    "text_sha256": "f922265451adf4190c8615f807c3f9802ed40faaa6264ef96aa701c0d6d97c0c"
+  },
+  {
+    "review_id": "QA-042",
+    "candidate_id": "V4N_c5913fe64258379c91bcf960",
+    "split": "validation",
+    "text_sha256": "d5b1d89e76082c0a21b63f19acf6f7ff38b1a9961fb94881084caa3419b9d411"
+  }
+]

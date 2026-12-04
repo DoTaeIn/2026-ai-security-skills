@@ -1,0 +1,11 @@
+{
+  "wave": "normal_support_candidates",
+  "selected": 40,
+  "per_topic_requested": null,
+  "topic_counts": {
+    "no_workflow_keyword_hints": 40
+  },
+  "owner_groups": 4,
+  "prior_review_overlap": 0,
+  "split_assigned": false
+}

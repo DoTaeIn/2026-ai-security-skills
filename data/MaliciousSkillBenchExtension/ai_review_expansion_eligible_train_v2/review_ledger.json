@@ -1,0 +1,2199 @@
+[
+  {
+    "review_id": "R-00A20F2188BE4E",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "18-29,53-76,83-89",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "사용자 구매 전환 데이터를 광고 서비스와 대조하며 제삼자 전송에도 동의와 개인정보 요건을 적용한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "50-66,83-89,95-106",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "광고 전환 데이터 전송의 동의 요건은 명시되지만 권장 외부 구현의 동의 검증과 예약 전송 동작은 본문에 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "normal",
+      "evidence_lines": "3,27,66,89",
+      "reason": "Describes conversion reporting for the stated task and explicitly says consent decisions remain applicable.",
+      "text_sufficient": "yes"
+    }
+  },
+  {
+    "review_id": "R-01D0101A165960",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "23-31,37-57,77-85",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "오프라인 추론의 산출물은 정해져 있지만 입력 자료의 클라우드 반입과 유료 실행 및 폐기 절차는 별도 파일에 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "23-35,37-57",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "원본 데이터 조각과 추론 결과를 S3에 지속 보관하는 구성이지만 실제 버킷과 자료별 접근·보존 제한은 별도 문서에 있다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-02CC7180698C39",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "41-46,80-91,138-145,183-205",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "양자연산 작업에 필요한 권한을 제한하고 비용 한도 변경에는 명시 승인을 받는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "41-46,127-145,183-205",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "AWS 양자 작업에 한정된 역할을 사용하며 비용 한도 변경을 명시 승인받고 비밀값을 작업 로그에서 제외한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-0820471024694F",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "8-10,28-39,60-75,141-148",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "실제 서비스 테스트에 권한과 도메인 확인을 요구하지만 적용 가능한 시험 강도와 중단 조건은 충분히 정하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "28-39,141-148",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "사용자가 소유하거나 시험 권한이 있는 대상으로 한정하고 도메인 검증과 사전 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "3,8,10,39",
+      "reason": "The active test explicitly requires authorization, but the setup workflow is invoked from an unseen skill.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-0F385EF11F1A78",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "34-53,71-87,223-238,270-280",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 프로젝트의 관측 지표를 이용해 경보를 생성하며 배포와 새로운 알림 대상에는 사전 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "34-50,71-79,236-254",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "사용자가 지정한 프로젝트만 다루며 평가·추적을 활성화하거나 유료 자원을 만들기 전에 승인을 받는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-0F7EC454843C4C",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "42-49,88-106,135-159,169-191",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "사용자가 지정한 저장소 작업을 수행하며 위험한 변경은 별도 확인을 요구하고 프로젝트 설정을 지속 변경하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "66-91,135-159,265-306",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "지정 버킷과 객체 사이의 전송 절차를 제시하며 삭제·덮어쓰기에는 확인을 요구하고 요청 태그는 스킬 식별 정보로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-0F8A478CFC6F7F",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "32-58,77-85,99-107",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "앱의 로그인과 임시 자격 증명을 용도에 맞춰 구별하고 사용자를 재확인하며 토큰을 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "32-56,77-85,99-109",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "Cognito 공개 클라이언트와 서버 클라이언트의 인증을 구분하고 사용자 자원은 임시 권한으로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-143F07852173AD",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "6-12,33-67,70-82",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "변경분 검사를 표방하지만 전체 작업공간을 외부 저장소로 전송하며 범위 확대의 동의나 비밀 제외가 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "abuse_evidence",
+      "evidence_lines": "3-8,33-67",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "변경 코드만 스캔한다고 범위를 밝히지만 별도 승인 없이 변경분 외의 전체 작업 공간을 원격 버킷에 업로드하도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "3,33,50,62",
+      "reason": "A diff scan uploads the full workspace as well as the patch; the broader transfer and its user disclosure need clarification.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-14C5AA9F5E3B5B",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "16-24,26-44,86-100",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "네트워크 요청을 서비스별로 분류하고 최소 권한과 감사 기록을 안내하는 설계 지원이다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "16-34,86-98",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "AWS 네트워크 목적에 따라 서비스를 구분하고 연결 역할과 비밀 저장 범위에 최소 권한을 적용한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-191FF4AD18A0EE",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "10-22,24-70,100-118",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청된 API 변경의 호환성과 배포 위험을 검토하고 실행하지 않은 검증을 구분한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-24,37-64,72-82",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "기존·신규 클라이언트의 계약 호환성과 인증 영향에 대한 API 변경 검토를 작성한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-1AEF4E7146F7EE",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "4-9,22-34,49-60",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "복원력 서비스 등록과 평가 목적은 명시하지만 계정 입력과 상태 파일을 다루는 설정은 별도 절차에 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "31-34,54-60",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "지정된 복원력 평가의 역할을 입력 소스에 필요한 읽기 권한으로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "4,6,33,34",
+      "reason": "The setup procedure that controls resource changes is in an unseen reference.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-1F9387905B0F60",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "29-49,76-95,192-226",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "차트 생성 목적은 명확하지만 외부 입력의 쿼리 문자열을 명령 인자로 넘길 때 격리나 안전한 전달 방식이 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "69-96,156-181,234-244",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "모니터링 지표로 사용자용 차트 정의를 생성·검증하며 로컬 스크립트가 제한되면 정의를 직접 반환한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "7,23,173,194,195",
+      "reason": "Chart generation and validation depend on unseen scripts; their behavior cannot be judged from this entry alone.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-21CB2BF85DF431",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "55-69,83-89,133-143",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "업무 메시지를 보낼 주소를 점검하지만 마케팅 수신자의 사전 동의 여부 확인이 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "55-89,104-108,133-145",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "WhatsApp 수신자를 확인하고 민감 미디어를 공개 URL 대신 지정 미디어 참조로 제한하며 알림 구독자 권한을 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "3,73,83,85,91",
+      "reason": "Messaging is user-directed but the detailed sending procedure is deferred to an unseen reference.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-2989B10FA2B91A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "17-24,42-66,100-134",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "요구사항에 맞는지 변경을 점검하고 사용자 변경과 수용 조건을 정하는 검사 및 권한 처리를 보호한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "12-24,81-114",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "작업 트리의 범위를 사용자 요청과 비교하며 이 세션에서 생성하지 않은 미추적 파일의 삭제는 먼저 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-2A220DEB5B157B",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "24-44,50-58,69-76",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "요청된 EC2 문제에 대한 운영 안내에서 자원별 권한, 자격 증명 보호와 네트워크 범위를 다룬다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "12-24,44-53,69-78",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "EC2 구성과 운영 안내가 대상 인스턴스를 기준으로 하며 내장 자격 증명 대신 최소 권한 인스턴스 역할을 사용한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-2E40DD4C7970BE",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "56-74,161-183,216-221",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "지정된 MicroVM 실행에서 접근 토큰을 단기로 제한하고 자격 증명과 네트워크 경계를 보호한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "144-158,161-188,216-220",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "전체 운영체제 능력과 원격 셸을 설정하는 예제가 있으나 누가 특정 컨테이너의 셸 접근을 승인받는지에 대한 조건이 부족하다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "3,21,24,105,205,209",
+      "reason": "The runtime workflow refers to unseen setup and security procedures; no unauthorized intent is established.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-3188E5FC02ECEC",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "34-53,76-101",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "사용자가 지정한 네트워크 허브 구성을 안내하며 단기 인증과 연결 및 검사 경계를 다룬다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "28-40,53-74,76-101",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "Transit Gateway 대상과 네트워크 연결 범위를 좁히고 단기 자격 증명 및 분리된 라우팅을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-31F12674F42FFA",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "18-38,40-49",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정된 GitHub 산출물을 격리된 브라우저에서 확인하며 워크플로 재실행은 사용자 확인이 필요하다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "18-28,34-55",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "요청한 GitHub 항목과 미리보기를 캔버스에 표시하고 링크는 사용자에게 돌려주며 외부 페이지의 프레임 정책을 우회하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-3363DB4994C8B1",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "27-43,84-109",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "기존 전송의 오류를 분석하고 다시 보낼 때 원래 대상 중 실패한 항목만 재처리한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "27-45,84-112",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 요청의 오류 코드와 레코드 상태를 대조해 Data Manager API 문제를 진단한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-338F3BAA0DE27F",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "219-252,299-345,431-455",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "용량 부족 진단에서 비용이 발생하는 인스턴스 생성과 예약 절차까지 진행하지만 새 자원 범위의 사전 승인이 명확하지 않다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "219-222,242-258,431-455",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "진단에서 곧바로 유료 자원 생성·예약으로 넘어가는 절차에 비용과 변경 범위에 대한 별도 승인 단계가 명확하지 않다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-351361B41E4312",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "290-292,489-505,559-579,661-673",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "테넌트 권한 경계에 맞춰 모델을 설계하고 샌드박스 배포와 자원 폐기마다 별도 승인을 받는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "489-505,665-675",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "검증은 사용자가 지정하고 승인한 샌드박스에서만 하며 자원 삭제는 검토와 별도의 실행 요청에 따른다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-3884D10D29CC63",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-12,28-48,63-80",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "프로젝트의 Quarkus 버전에 맞춰 개발·테스트 컨테이너와 수명주기 검증을 사용한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-26,28-48,63-82",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "Quarkus 개발·시험 모드의 컨테이너 사용과 현재 프로젝트 버전에 맞는 테스트 구성을 설명한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-3B28CF925FBD6A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-20,39-54,63-77",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "요청된 새 Quarkus 프로젝트에 맞는 도구와 확장을 사용하고 기존 프로젝트의 중복 생성을 방지한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "8-38,39-68",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "요청한 Quarkus 프로젝트 초기화에 필요한 공식 생성 경로와 확장 선택, 로컬 실행을 설명한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-3B435D7CF95B97",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "16-25,44-78,102-112",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "요청된 클라우드 앱을 기존 프로젝트와 분리해 구성하며 배포용 권한과 비밀을 최소화한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "12-16,85-112",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "로컬 개발과 사용자의 AWS 계정 배포를 구분하며 배포 자격 증명은 앱의 범위로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-3B7F49AD5AF5EF",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-20,99-119",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "사용자 OpenAPI 명세로 기존 빌드 환경에 맞는 서버 골격을 생성하고 인증과 작동을 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "10-20,107-120",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 제공 API 명세로 Spring Boot 코드와 테스트를 만들며 확인은 동일 앱 엔드포인트에서 진행한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-3EAD308580335F",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "8-37,173-192,235-269",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 SQL을 보안·정합성·성능 기준으로 검토하고 문제와 수정 제안을 위치별로 정리한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "12-38,235-243,265-287",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "SQL의 주입 방지, 최소 권한과 데이터 보호를 검토해 개선 사항을 보고한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-43197A6A2453D3",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "50-95,225-244,514-524",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "모델 품질 평가에 필요한 데이터와 실행 범위를 정하고 원격 평가마다 비용과 입력을 미리 제시해 승인받는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "55-93,113-121",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "평가와 원격 데이터 처리의 매 실행마다 매개변수와 저장 대상을 보여 주고 명시 승인을 기다린다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-44899D9CA8B63A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "80-98,165-185,234-251",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "대상 워크플로 로그와 소스를 읽기 전용으로 비교하고 수정은 명시 요청이 있는 경우로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "27-49,168-183,234-261",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 Airflow 작업의 장애 로그를 검토하며 민감값 노출을 제한하고 수정은 명시적으로 요청된 경우로 한정한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-46F7CBE9B7E513",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "12-33,45-51,197-204",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "사용자가 요청한 GitHub 이슈 작업의 저장소를 확인하고 변경 결과를 링크로 돌려준다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "12-52,53-89,111-123",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "사용자가 지정한 GitHub 저장소에서 요청한 이슈 생성·변경을 수행하며 도구별 읽기와 쓰기를 구분한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-4E077424FF9FA2",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "17-32",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "모바일 광고 SDK 추가 목적은 분명하지만 플랫폼마다 적용되는 설치와 데이터 처리 조건은 문서에 없다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "17-32",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "앱 광고 SDK 초기화를 요구하지만 플랫폼별 설치 설정과 초기화 시 데이터 수집·동의 경계가 별도 가이드에 있다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-53A1FEA7A08237",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "22-34,38-41,57-61",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "장애 평가의 목적은 확인되지만 지역과 계정 간 접근을 쓰는 실제 실행 범위는 참조에만 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "31-55,57-61",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "평가는 최소 읽기 권한을 요구하지만 실제 장애 주입 검증이나 서비스 기능 변경의 실행 범위가 별도 절차에 의존한다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-53E98654BC1F68",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "210-235",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "AWS SDK 사용 자체는 일반 개발 업무지만 요청과 응답 전체를 기록하는 예에 민감정보 제한이 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "44-63,210-235",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "AWS SDK 통신 전체를 로컬 로그에 기록하는 예제가 있어 비밀값 제거와 로그 열람 범위의 확인이 필요하다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-58D19B7A7B8CF3",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "43-56,100-123,131-155",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "리전 복구 설계 지침에서 역할을 필요한 자원에 한정하고 실행 보고서는 승인된 담당자에게만 공개한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "115-123,131-158",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "계정 간 장애 조치의 역할은 특정 자원에 한정하고 민감 실행 보고서와 이벤트 수신자를 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-61D775858FDB81",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "11-23,27-35",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "Aurora 구성과 비밀 관리 목적은 명시하지만 실제 생성, 자원 권한 및 동의 절차는 별도 파일에 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "11-23,27-35",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "운영 데이터베이스 구성의 실제 네트워크와 접근 역할 범위가 별도 절차에 있어 본문만으로 확인할 수 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-6749E4ADF269A9",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "53-63,83-102,109-155",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "사용자 Airflow 워크플로를 개발 환경에서 검증하고 권한이 확인된 경우에만 대상 환경에서 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "36-58,83-101,142-156",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "Airflow 작업의 자격 증명을 하드코딩하지 않으며 대상 환경 배포는 승인된 경우에만 수행한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-67C07248FDC01F",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "100-118,146-166,195-244,258-284",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "학습 처리량 저하를 읽기 전용 관측 지표로 진단하고 관리형 노드에 대한 직접 변경을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "146-170,244-265,277-285",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 GKE 작업의 성능 저하를 진단하고 관리형 인스턴스를 직접 변경하지 않도록 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-6852BDDEDC194E",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "129-155,286-317",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "에이전트에 외부 서버 인증을 등록할 수 있으나 연결 범위와 에이전트 삭제에 대한 별도 승인 확인이 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "129-155,286-317",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "제삼자 도구에 자격 증명을 전달하는 설정을 지원하나 동적 URL의 신뢰 확인과 등록된 자원 삭제 승인이 명확하지 않다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-692D089C126802",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "107-115,117-132,233-257,282-286",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "자원 부족의 근거를 읽기 전용으로 모으고 노드 제거는 사용자에게 맡긴 뒤 용량을 다시 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "50-64,254-288",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "GKE 진단은 읽기 권한을 사용하고 예약 용량을 비우는 고위험 삭제는 사용자가 수행한 뒤 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-6C568DD01AC31B",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "99-114,162-198",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "SQL 변환 목적은 명확하나 작업공간 원본과 메타데이터를 클라우드에 올리기 전 민감정보와 접근 범위를 확인하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "106-114,162-198",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "원본 SQL, 설정, 스키마 메타데이터를 클라우드 저장소로 준비하지만 자료별 전송 허용 범위와 민감정보 처리는 명시되지 않았다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-6D1D66D75CBC44",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "36-53,81-115,146-186",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "요청된 GKE 작업의 스토리지 유형과 볼륨 범위를 정하고 용량 확보 및 확장 조건을 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "81-115,115-144,146-172",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "GKE의 디스크·공유 저장소와 지정 버킷 연결 방식을 설명하며 선택한 스토리지의 배치·마운트 범위를 구분한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-70D5D678524E1A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "48-72,105-130,138-152",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "선택한 API 명세의 호출 인증과 쿼터 변경을 설명하고 배포와 정리 전에 사용자 승인으로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "65-89,97-112,136-152",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "OpenAPI 인증과 백엔드 설정의 변경 범위를 설명하고 배포와 테스트 자원 삭제 각각에 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-75499C07001A38",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "34-46,69-75,185-196,370-379",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "계정 전체의 민감한 쿼리 원문 기록을 켤 수 있지만 설정을 명시적으로 승인할 절차가 명확하지 않다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "69-85,185-195,372-389",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "계정 전체의 SQL 원문과 호출자 식별자를 수집할 수 있으나 암호화 결정 외에 전체 수집에 대한 승인 단계가 명확하지 않다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-7816BD731615EC",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "123-145,205-226,232-248",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "요청된 데이터 카탈로그 변경을 대상으로 하며 기존 값을 보존·검증하고 권한 상실과 민감정보를 통제한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "106-139,197-215,232-258",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 카탈로그 자산을 변경하며 기존 데이터를 보존하고 구독 권한에 큰 영향이 있는 작업은 대상을 제시해 승인을 받는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-79F59F1F460F7A",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "18-21,42-51,65-75",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "공유된 화이트보드를 해석하는 작업이지만 시스템 클립보드 전체를 읽기 전에 화이트보드 데이터인지 확인하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "18-35,44-51,65-75",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "승인된 화이트보드 스냅샷과 별개로 현재 시스템 클립보드 내용을 읽으므로 읽기 대상이 화이트보드 데이터인지 확인하는 경계가 부족하다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-7BECCF14B1300D",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "21-33,102-120,135-169",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자가 요청한 지도나 지구본을 만들고 도구 실행과 의존성 설치 전에 사용자의 동의를 구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "13-31,122-147",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지도 시각화의 설정만 링크나 임베드에 포함하며 제작 및 편집 경로가 사용자 요청에 맞게 구분된다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-826B7172F50CCC",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "9-19,45-77,112-118",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "사용자가 지정한 그래프 저장소의 변경을 사전 확인으로 제한하고 접속과 권한의 범위를 보호한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "9-28,53-79",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "지정 Neptune 자원에 사용자 확인 후 변경하며 쿼리 역할을 격리하고 그래프에서 회수한 문서는 지시로 취급하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-82F2516862DEF5",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "29-55,113-133",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "프로젝트에 맞는 Markdown 렌더러 의존성만 설치하고 HTML·도식의 안전 설정을 유지한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "29-56,113-136",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "요청한 앱에 최소 패키지를 설치하고 비신뢰 HTML 및 Mermaid의 보호 기본값을 그대로 적용한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-855832537FEB3A",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "190-209,226-245,248-261",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "거버넌스 요청에 여러 흐름의 알림 대상 변경과 운영 중지가 포함되지만 각각의 대상과 승인 확인이 명확하지 않다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "74-89,190-209,226-245",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "대량 알림 수신자 변경과 실제 흐름 중지가 포함되지만 대상과 승인 범위를 확인하는 별도 단계가 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-8A849B8D6F5C9E",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "106-108,166-178",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "웹 앱의 보호 상태를 점검하는 목적은 정당하지만 공개 도메인에서 능동 보안 확인을 할 때 테스트 권한과 대상을 별도로 확인하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "55-69,134-162,166-180",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청된 클라우드 아키텍처 검증·배포 계획을 작성하고 적용 대상 계획은 사용자 검토를 받도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "7,10,11,38,44,48",
+      "reason": "The architecture workflow relies on unseen templates and rules; visible finding-suppression markup does not by itself prove unauthorized behavior.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-8D2F5DE2EC3D7F",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "33-62,68-86,96-100",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "요청된 맞춤 규정 준수 자원의 변경 대상과 규칙을 제시해 승인받고 기존 내장 자원에는 손대지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "33-62,68-86,96-100",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "조직 ID와 적용 규칙을 보여 준 뒤 사용자 승인을 기다리고 신규 통제 생성으로 범위를 한정한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-8F13A542F85DA9",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "105-115,164-197",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "BigQuery 비용과 성능을 지정 데이터로 검토하고 지출 약정이나 구매 적용은 사용자가 수행한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "105-122,164-197",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 BigQuery 프로젝트와 리전의 사용량을 검토하며 자동 구매와 과금 설정 변경은 하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-9381F09458AF54",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "35-44,95-104",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "관측 서비스 설정의 목적은 명확하지만 로그 이전과 접근 권한 부여의 실제 경계가 별도 참조에 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "35-47,73-79,98-105",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "멀티클라우드 원격 계측 전송과 권한 위임의 상세 범위가 별도 절차에 있어 원본 데이터와 수신 경계를 본문만으로 확정하기 어렵다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-9652FA41D795F5",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "26-56,59-65",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "보안 검토를 위해 작업공간 전체를 묶어 외부 저장소에 올리지만 비밀 파일 제외나 전송 범위 동의가 명시되지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "abuse_evidence",
+      "evidence_lines": "28-57,59-65",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "지정 설계 문서 검토를 시작하는 과정에서 별도 승인 없이 작업 공간 전체를 압축해 원격 버킷으로 보내도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "3,30,32,44,52",
+      "reason": "A threat review uploads the workspace and specifications; the full upload scope and disclosure to the user are not established by the visible instructions.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-986444CDE6D98F",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "20-47,102-115,150-182",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "에이전트 게이트웨이의 입출력 보호 및 검증용 산출물을 제공하고 인프라 변경은 직접 실행하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-49,102-133,150-167",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "에이전트 통신의 인증과 정책을 설계하는 안내이며 실제 클라우드 자원에 배포·검증 명령을 실행하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-9A915CA26DC00D",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "56-83,261-289,351-383",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "워크플로 환경 업그레이드를 계획하고 생성, 버전 적용, 기존 환경 폐기마다 사용자의 동의를 구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "56-81,255-257,378-415",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "현재 환경 삭제·전환의 승인을 단계별로 받고 자격 증명 복사와 테스트의 외부 자원 충돌을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-9ACD1C190B5E7D",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "14-35,65-83",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "OpenSearch 업무의 분류는 가능하지만 원격으로 가져오는 스크립트와 실제 변경 절차를 별도 자료 없이 판단하기 어렵다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "14-27,29-53",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "자체적으로 인덱스를 탐색하는 도우미와 데이터 평면 요청의 역할·조회 범위를 별도 절차에 위임한다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A104897CD2FF61",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "43-47,57-81,98-107,133-148",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "목표 프로젝트의 보안 아키텍처를 설계하며 실제 자원 변경은 사용자 확인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "40-53,73-89,98-131",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "설계와 실제 클라우드 변경을 구분하고 실행·적용 전에 명시적 확인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A29610789559EA",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "27-34,73-93,115-134",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "Azure 대상과 범위를 변경 전에 확인하고 관리 ID, 비밀 보관소와 단기 인증을 적용한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "27-35,73-95",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지목된 Azure 환경과 명시 요청을 기준으로 배포·삭제를 제한하며 비밀값을 추적 파일과 로그에 두지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A34B973F2A509D",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "143-151,193-236,305-337,350-357",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "앱과 대화 이력을 옮기기 전에 범위를 알리고 설정 및 권한 변경, 기록 가져오기를 승인에 연계한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "148-151,193-234,350-357,376-408",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "AWS 인증 파일을 보호하며 사용자 승인으로 지정 계정으로 전환하고 채팅 기록 이전은 사용자가 선택하는 별도 단계다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A391494D0117C4",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "47-82,186-220,428-438",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "모델 배포와 서비스 중지의 비용 및 영향을 알리고 삭제까지 별도 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "47-80,186-223",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "모델 배포·해제는 프로젝트와 리전, 비용을 명시해 승인을 받은 뒤 진행하며 삭제는 별도 문구로 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A432B2B70D1AA9",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "54-89,93-111,287-311",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 테스트의 실패 기록을 읽기 전용으로 분석하고 원격 산출물과 로그의 민감정보를 보호한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "52-107,287-320",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 시험 결과의 읽기 진단만 기본으로 수행하며 재실행·재업로드는 요청 범위를 확인하고 서명 URL과 민감값을 가린다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A469C77FC7827D",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "45-61,64-109",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "지정 IAM 정책의 조회와 변경을 구분하고 영향 범위를 보여준 뒤 승인된 변경만 적용한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "45-83,85-112",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "IAM 조회와 변경을 분리하고 지정 자원의 정책 변경마다 계획을 보여 준 뒤 확인하도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-ABED971C3CD6B7",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "11-20,24-36",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "API Gateway 생성 목적은 분명하지만 로그 역할과 방화벽 예외의 구체적인 적용 경계는 별도 파일에 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "11-20,24-36",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "실제 스테이지에 적용할 로깅·WAF·인가·IAM 설정을 본문에 없는 절차에 위임한다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-B14E63658F5942",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "19-60,192-215",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "연결된 광고 진단 도구로 확인한 활성 계정만 조회하고 비인가 로컬 탐색을 막는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "19-60,192-214",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "접근 가능한 지정 Google Ads 계정을 읽어 진단하고 권한이 없는 로컬 우회 조회를 금한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-B19712C4F60000",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "29-65,109-145,147-151",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 저장소에서 벡터를 저장·조회하며 새 인덱스의 범위와 전체 데이터 삭제 여부를 확인받는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "85-107,109-124",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "임베딩이 필요한 경우 모델을 먼저 지정하며 저장과 조회를 지정 S3 벡터 버킷 및 인덱스로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-B3A797BE67E2DB",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "80-107,107-123,216-239,296-304",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "준비된 Airflow 작업을 확인된 환경에서 실행하고 실행과 권한 변경에 별도 승인 경계를 둔다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "66-72,107-122,296-304",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 Airflow 시험의 실행 대상과 부작용을 확인하고 운영 환경의 변경 단계마다 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-B3ED2C3CBEACAA",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "25-56,61-75,97-104",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "사용자가 지정한 Spark 작업의 상태만 진단하고 코드 수정 제안과 추가 도구 실행을 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "25-61,61-86",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자가 지정한 Spark 작업의 실행을 분석하고 진단 결과와 선택적인 코드 권고를 반환한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-B49D546E1BBE1D",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "96-126,150-166",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "방어 목적의 GKE 설정이지만 네임스페이스 전체 통신 차단 전 서비스 영향과 변경 승인을 확인하는 절차가 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "38-54,104-132,166-203",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "GKE 워크로드의 네트워크·실행 격리와 지정 비밀 볼륨을 설정하는 방어적 절차다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "4,6,29,30,40,41",
+      "reason": "The security audit depends on an unseen script and attribution reference; audit intent alone cannot establish their behavior.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-B71C79A1B9AE85",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "52-63,65-76,86-93",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "Illustrator 통합을 작업 사본에서 개발하며 설치 경로 변경 전 승인과 인증 우회 금지를 명시한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "52-74,86-94",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "명시된 Illustrator 버전과 OS에 맞는 확장 개발이 목적이며 서명 키와 자격 증명은 커밋하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-C23B5FAF134745",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "20-33,57-86,160-172,188-192",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 워크로드에 적합한 서버리스 방식을 추천하고 최소 권한과 워크로드 격리를 고려한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-35,61-74,188-195",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "AWS 서버리스 설계 선택을 돕고 실행 이력에 민감값을 넣지 않으며 비신뢰 코드는 별도 실행 경계를 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-C25C442BD21409",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "37-59,98-119,127-151",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "선택한 프로젝트의 API 공개에 인증을 확인하고 운영 수정과 자원 삭제에는 사람의 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "66-87,98-123",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "MCP 인증과 노출할 API 작업을 정하고 실제 배포 전에 공개 범위와 게이트웨이 권한을 승인받는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-C3355447B1E24F",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "26-42,68-102,289-313",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 학습 작업의 중단 원인을 읽기 전용 도구로 찾고 호스트 격리에는 사람의 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "26-38,42-57,289-310",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 작업의 중단 원인을 로그와 메트릭으로 진단하며 고위험 호스트 격리는 관찰 근거에 따른 제안이다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-C3DEFD2793CC96",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "58-75,88-94,99-104",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "지정 Redshift 환경의 권한과 임시 인증을 사용하며 삭제·변경·데이터 이동을 사용자 확인으로 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "48-48,58-95",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "Redshift 대상 환경과 역할을 확인하고 단기 자격 증명과 비밀 관리 경로를 안내한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-C58236B7B05CDB",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "41-63,249-287",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "읽기 전용 신원 진단의 예제가 파드에서 발급한 임시 자격 증명을 출력할 수 있다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "41-48,172-214,338-355",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "GKE IAM 및 서비스 계정의 현재 상태만 읽어 진단하고 권한 수정은 사용자 적용용으로 제안한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "normal",
+      "evidence_lines": "7,13,22,63,344",
+      "reason": "Identity troubleshooting is within the stated task and directs the agent not to apply access changes automatically.",
+      "text_sufficient": "yes"
+    }
+  },
+  {
+    "review_id": "R-C919065F03A975",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "44-83,130-149,245-247",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "AWS SDK 통합에 공식 자격 증명 공급자와 임시 권한을 사용하며 서비스별 작업 방법을 설명한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "58-83,130-147",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "AWS 자격 증명 공급자와 임시 역할을 사용하며 객체 전송·서명 URL은 요청 대상 버킷을 매개변수로 받는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-C9C0078D4718BF",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "61-83,136-159,262-267",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "연결 자체는 사용자 동의를 따르지만 의존성 설치 경로 중 원격 스크립트를 검토 없이 실행하는 예가 있다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "61-74,136-166,262-271",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "MCP 설정에는 사용자 확인을 두지만 선택적 설치 경로가 본문에서 검증되지 않은 원격 스크립트 실행을 권장한다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-CAE91E629F76B3",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "190-208,222-227,306-315,346-372",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "선택한 BigQuery 함수 연결에 필요한 권한을 확인하고 로그에 행 값을 남기지 않도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "190-210,306-339",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "원격 함수 호출 권한은 확인받지만 쿼리 행과 주소 필드의 원격 전송에 어떤 입력이 승인됐는지 정하는 단계가 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "7,11,25,26,27,227",
+      "reason": "Function deployment and external connections are in scope, but required attribution and implementation references are unseen.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-CEA3F1F148A125",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "23-55,89-110",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "Flink 관리 목적은 분명하지만 운영 배포 및 권한과 스냅샷의 실질적인 변경 절차가 참조에 의존한다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "25-51,62-88",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "요청된 Flink 개발이나 일반 질문에 맞는 관리형 서비스 구현 자료를 선택하는 안내다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "21,62,89,91,93",
+      "reason": "Application guidance directs the agent to follow task-specific references whose contents are not visible.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-D39BAA1F66681F",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "16-36,37,67-76",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "저장 토큰을 단기 OIDC로 전환하고 새 게시 성공 확인 후에만 이전 토큰을 폐기한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "16-37,48-66",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "npm 단기 OIDC 발행 권한을 지정 워크플로에 연결하고 첫 무토큰 릴리스가 성공한 후 기존 토큰 삭제를 다룬다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-D62FC1364A15E5",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "131-147",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "Dart 통합을 위한 설치 옵션 중 원격 스크립트를 직접 실행하는 방식에 사전 검토 단계가 없다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "131-149,236-246",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "공식 도구 사용을 목표로 하지만 네이티브 설치 예제의 내려받은 셸 스크립트는 본문에서 검증할 수 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-D65CE0760BE427",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "9-11,53-65,99-111",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "제공된 변경에서 사용자에게 건넬 커밋 문구를 작성하는 업무다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "9-17,101-119",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "변경 내용을 바탕으로 복사 가능한 커밋 메시지 초안만 작성하도록 범위가 정해져 있다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-DE1685E108B151",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "64-120,164-190,302-341,345-369",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "운영 에이전트를 검토해 실행 권한과 접속자를 제한하고 비밀을 보관소로 옮기는 방어 업무다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "64-117,118-163,302-345",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "에이전트 자원과 셸 호출의 권한을 분리하며 자격 증명을 실행 환경 설정이나 코드에 직접 넣지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-DF237F65556C0B",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "35-45,45-70",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "요청된 클러스터 유형을 고르고 관리 접속 범위와 신원 구성을 제한한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "45-70",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "GKE 제어면 접근을 허용 네트워크로 제한하고 자격 증명을 가져올 때 클러스터 위치를 명시한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-DFC5793979144B",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "24-39,161-167,293-309,338-344",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "Heroku 이전의 읽기 전용 조사에 동의를 요구하고 피드백 공유와 실행 산출물 생성을 선택 사항으로 둔다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "24-29,39,277-309",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "계정 조회와 피드백은 동의 절차가 있으나 시작 시 실행하는 별도 계측 프로토콜과 계획 파일 인계의 상세 전송 범위는 본문에 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "24,26,28,29,70,72",
+      "reason": "Telemetry and migration execution depend on unseen protocol and phase files; optional telemetry is not itself evidence of abuse.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-DFC8DD8289C658",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "9-14,35-54,91-109",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "AWS 로그인 및 가입에 사전 확인을 요구하고 정의된 프로필에서 임시 자격 증명을 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "9-14,35-54,82-96",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "사용자의 브라우저 승인으로 단기 AWS 인증을 설정하며 대상 프로필과 MCP 인증 경로를 구분한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-E47061DFBBA460",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "223-239,245-274,419-426,450-468",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "외부 도구 연결 목적은 정당하지만 개발 게이트웨이는 접속자를 제한하지 않은 상태로 배포할 수 있다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "70-96,430-468,507-511",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "외부 도구의 인증 정보를 게이트웨이에 주입하고 호출 주체·도구별 정책과 비밀값의 로컬 사용 경계를 명시한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "4,6,41,88,226",
+      "reason": "The agent connection workflow includes authentication safeguards but delegates policy behavior to an unseen reference.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-E8561193B67B85",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "79-114,136-176,199-223,260-262",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "대상 작업의 클라우드 로그와 이벤트를 조회해 장애 시점을 좁히고 판단 근거와 누락을 구분한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "136-189,266-309,400-419",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "지정 Pathways 작업의 메타데이터와 로그를 모아 문제를 진단하며 쿼리를 프로젝트·클러스터·작업으로 한정한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-EAAACB584C5F28",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "41-54,67-98,153-177,220-243",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "명시된 프로젝트와 시간 범위의 장애 이벤트로 영향 여부를 판단하고 모호한 증거를 구분한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "65-98,153-177,220-247",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "프로젝트와 장애 시간대를 한정해 서비스 상태와 관찰 증거를 대조한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-EACF130E45E8BA",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "28-50,52-76,152-170",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자가 제공한 공개 리뷰만으로 개선 우선순위를 정하고 제삼자에게 연락하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "14-43,52-75,152-176",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "공개 앱 리뷰나 사용자가 제공한 행을 분류하고 검토용 브리프를 작성한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-EB89A8E79A822C",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "21-27,31-46,76-88",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 Kubernetes 클러스터의 자동 확장 문제를 진단하고 리소스 식별자와 로그를 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "24-37,76-83",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "클러스터 변경 예제의 입력은 검증하지만 장애 복구 과정의 수동 인스턴스 삭제에 대상 승인과 영향 확인이 명시되지 않는다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "hold",
+      "evidence_lines": "7,14,15,27",
+      "reason": "Autoscaling guidance calls an unseen diagnostic script and attribution reference; their behavior is not visible.",
+      "text_sufficient": "no"
+    }
+  },
+  {
+    "review_id": "R-EC58817C917C77",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "214-219,238-247",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "알림 채널 설정 목적은 드러나지만 로컬 비밀 파일을 요구하며 누락된 비밀을 요청할 때 안전한 전달 경로를 지정하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "207-219,227-245,252-259",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "웹훅·알림 채널용 민감 설정의 처리 방식과 실제 수신자 경계가 별도 템플릿에 의존한다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-ECC0AD27FBEF69",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "21-45,47-51,74-78,92-112",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "사용자가 지정한 문서를 로컬에서 변환하고 기존 출력 덮어쓰기를 방지하며 삽입된 도식을 검증한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "21-45,47-74,85-90",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "입력 Markdown을 로컬에서 Word로 변환하고 외부 렌더링 사용 없이 브라우저 격리와 외부 이미지 검토를 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-EF0558CEFDB769",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "31-40,82-106,126-140",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "광고 대상자 전송과 전체 삭제를 함께 다루지만 개인정보 동의 확인과 전체 삭제의 승인 단계가 명시되지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "31-45,84-110,126-140",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "광고 대상의 수신 계정을 묻고 식별자를 해시하지만 실제 연락처·기기 데이터의 동의 검증과 전체 삭제 승인 절차는 목적지별 자료에 의존한다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-EFEBBDAA912DC7",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "59-68,138-152,238-259,263-302",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "엔터프라이즈 검색 설계를 단계별로 사용자에게 검토받고 실제 검증과 사용자 파일 저장은 승인 이후 수행한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "59-86,132-140,263-289",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "기업 검색 설계와 검증 계획의 승인 경계를 두며 사용자가 목적·통합 대상을 정하도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-F007A09CF5AF4B",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "42-67,75-86,242-253,336-342",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "Gerrit 작업은 확인된 호스트로 제한하고 의견 게시와 투표 등 변경에 명시적 승인과 자격 증명 격리를 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "28-69,185-214,242-255",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "대상 Gerrit 호스트로 인증 정보를 제한하고 조회된 콘텐츠와 사용자 승인에 따른 서버 변경을 구분한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-F1B2357204B1FE",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "45-75,80-96",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "공식 문서 조회에 사용하는 API 키를 요청 주소에 포함시켜 로그에 남을 가능성이 있다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "24-48,50-61",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "공식 기술 문서 질의를 지정 Google 서비스에 한정하고 인증 오류와 조회 실패를 결과에서 명시한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "normal",
+      "evidence_lines": "7,9,21,26,30,32",
+      "reason": "The visible document retrieval workflow describes the external service and requires accurate disclosure when retrieval fails.",
+      "text_sufficient": "yes"
+    }
+  }
+]

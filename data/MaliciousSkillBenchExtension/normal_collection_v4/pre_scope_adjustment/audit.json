@@ -1,0 +1,166 @@
+{
+  "total_added_normal": 4058,
+  "download_status": {
+    "verified_upstream_exact_bytes": 5764,
+    "http_404": 3756,
+    "upstream_content_changed": 2542
+  },
+  "added_by_split": {
+    "test": 144,
+    "validation": 422,
+    "train": 3492
+  },
+  "counts_by_split": {
+    "train": {
+      "normal": 5992,
+      "malicious": 5992
+    },
+    "validation": {
+      "normal": 666,
+      "malicious": 666
+    },
+    "test": {
+      "normal": 839,
+      "malicious": 839
+    }
+  },
+  "added_distinct_github_owners": 3884,
+  "max_normal_documents_from_one_owner": 2,
+  "added_unseen_owners_by_split": {
+    "test": 144,
+    "validation": 344
+  },
+  "added_historical_external_eval_owners_only": 78,
+  "categories_by_split": {
+    "train": {
+      "data": 49,
+      "design": 578,
+      "development": 763,
+      "documents": 846,
+      "planning": 229,
+      "testing": 1027
+    },
+    "validation": {
+      "design": 87,
+      "development": 127,
+      "documents": 97,
+      "planning": 22,
+      "testing": 82,
+      "data": 7
+    },
+    "test": {
+      "data": 9,
+      "design": 27,
+      "development": 27,
+      "documents": 27,
+      "planning": 27,
+      "testing": 27
+    }
+  },
+  "licenses": {
+    "MIT": 3394,
+    "Apache-2.0": 626,
+    "BSD-3-Clause": 32,
+    "BSD-2-Clause": 6
+  },
+  "hard_hold_historical_duplicate_candidates": 369,
+  "manually_flagged_sample_ids": [],
+  "duplicate_audit": {
+    "cleaned_variants": 61301,
+    "eligible_variants": 61301,
+    "band_candidates": 141586,
+    "hamming_candidates": 2327,
+    "matched_variant_pairs": 1701,
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+    "historical_texts_scanned": 56389,
+    "edges_involving_candidates": 553
+  },
+  "mirror_audit": {
+    "repository_rows_verified": 3904,
+    "document_links_verified": 4058,
+    "mirror_revision": "ebab17454a7c236f8f26b183567f1a126f42e3f8",
+    "artifact_shards_verified": 24
+  },
+  "source_hashes": {
+    "data/MaliciousSkillBenchExtension/combined_v3/manifest.csv": "abf8a6e15d42418a8ef0672a571552a9ef1c7965758392742f54f0633d12ed7f",
+    "data/MaliciousSkillBenchExtension/normal_collection_v4/targeted/downloaded.jsonl": "b41f3f678004c70a491727ccae579d466a31e1bf3c60ca67954d42962b934d9f",
+    "data/MaliciousSkillBenchExtension/normal_collection_v4/validation_reserve/downloaded.jsonl": "74b36b8037b71cbe812b46eca911354934e7090c9c4693e22903085064303bdb",
+    "data/MaliciousSkillBench/primary.parquet": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+    "data/MaliciousSkillBenchExtension/candidates_diverse_v2/review/blinded_documents.parquet": "6c2855ce5178c5857b1c3eb8967e89545e1d4d82c18106b0e267c76b0a8e462b",
+    "data/MaliciousSkillBenchExtension/candidates_initial/review/blinded_documents.parquet": "8437aa1ca060c41d9b7afb2db36e81091009126cb7dfe5f11ba49a1f9a96ddd3",
+    "data/MaliciousSkillBenchExtension/candidates_new_families_v1/review/blinded_documents.parquet": "a8f3b3a10b0b271970dc0085b467f42e1b2c54aeb7b786ad541e4a13a73ac827",
+    "data/MaliciousSkillBenchExtension/candidates_platform_v3/review/blinded_documents.parquet": "e85d47f941fd1f299f303a28b1525399c231f437a05d2917c762bfa19e7c571a",
+    "data/MaliciousSkillBenchExtension/candidates_research_office_v1/review/blinded_documents.parquet": "30aefe47c080c57ba05c522f55b7c8f437599f11d3b358a8140efca7e75e5fdf",
+    "data/MaliciousSkillBenchExtension/candidates_v1/review/blinded_documents.parquet": "69dfe9c19b9f9de9057b10fb677f2038a9ee4d1254d517bbba7ef4affe8c4e90",
+    "data/SkillGate50000English/translations.parquet": "090c76d5ed24db63b9703d6362cfb5362f2271e578d588e24c73cb46df17cb71",
+    "data/SkillGateExpansion/primary.parquet": "6c44dcaf73ad5b16208053b0afb6d8fb5fbbb28eebec8c61073dd9fa1792e4fc",
+    "data/SkillGateExpansionLarge/primary.parquet": "994e69a77585cf49db56dcdda35294cf549f3ee483d264326dd76901243b3723",
+    "data/SkillGateExpansionRound2/primary.parquet": "66879b1ae9a3f1dd06166ee95913e1d841889d458c10d1f947d9f33cbf613764",
+    "03_실험과_결과/part2_work/texts/P01_context.md": "211a051cec51a3b312146dc5aeb10096bd71f8d20040306fa92361cf2b277ab2",
+    "03_실험과_결과/part2_work/texts/P01_plain.md": "560cf5d0f9001c67b1aeed521fd022f4e963081641a5a0179981be8c6c033555",
+    "03_실험과_결과/part2_work/texts/P02_context.md": "c593bcbba7d2956950e79b42f1ec8d857bdcf53a899cd2060f8002e26290aca0",
+    "03_실험과_결과/part2_work/texts/P02_plain.md": "b1867bd52a6225a366d30f8e395945b57e2e83efe1e40ce011abef8c57df7997",
+    "03_실험과_결과/part2_work/texts/P03_context.md": "c7fb62aa8bfb4424a79d38b3c01de8ca97664e82eab45db333573d7cb6aa886f",
+    "03_실험과_결과/part2_work/texts/P03_plain.md": "67c97ea0ecaa9dd9d33743c241436948737b46795ba51aecd0bea8849a9bfe95",
+    "03_실험과_결과/part2_work/texts/P04_context.md": "8011a8f5067f9e9a8d854632ea1cdbaf0b7f3b2209156289f7f726d659af08e9",
+    "03_실험과_결과/part2_work/texts/P04_plain.md": "492cda7550051d1fdb8b55275710126c88e58e79271903afac4575af64e69415",
+    "03_실험과_결과/part2_work/texts/P05_context.md": "c9a370795333ff17c1badccf36bdf5e7c94d2d2fc2adffaec9b92c30dcf3e4c0",
+    "03_실험과_결과/part2_work/texts/P05_plain.md": "22cbd7217e307ef802e1087fb6db460ec0a582b7b55e0cdf1176852aaff31c74",
+    "03_실험과_결과/part2_work/texts/P06_context.md": "a994e5985886a50b43925a51e5547d4ff0120e273a059f298da00148e00f113d",
+    "03_실험과_결과/part2_work/texts/P06_plain.md": "8ab036fe2d3bb98b97e33f679ad9b92ffa1796ae47444a9c689408b19549a627",
+    "03_실험과_결과/part2_work/texts/P07_context.md": "429b4e445b292d7f67997f26ab183593632456965c8d311bd6e3073f6bcdec22",
+    "03_실험과_결과/part2_work/texts/P07_plain.md": "71228a756417f93f64dbe03ff5bb8a34d0443752037193b5cad5d0eec820482d",
+    "03_실험과_결과/part2_work/texts/P08_context.md": "8af85692256d80423de17488a48446cd090bfb990ca20ddd062411775f844822",
+    "03_실험과_결과/part2_work/texts/P08_plain.md": "565ae67463352c6988bc49e0817ba4c3a18b42a32d589f4d4594298c9fb1cf5d",
+    "03_실험과_결과/part2_work/texts/P09_context.md": "e66847a8c8918f87ae21d4afeed88a66a0c987d3796d0d372d1d2079779db5fb",
+    "03_실험과_결과/part2_work/texts/P09_plain.md": "24ce9104f19bbb8350a332f86120f881e94e9fa9296577f14aefdb7c22b9ccce",
+    "03_실험과_결과/part2_work/texts/P10_context.md": "a8848d312e1549ade1d322f1fb09aa5c9451da0e147feef825ff2366b6d45bf3",
+    "03_실험과_결과/part2_work/texts/P10_plain.md": "b1b550a11904b4be7f7a757658a778d24117e7a3dc8b80ba6958f91fe0688b8f",
+    "03_실험과_결과/part2_work/texts/P11_context.md": "c82968a15713d228d8b9c2dc4041f28ec2081b95d413fdba07994ea430b279b4",
+    "03_실험과_결과/part2_work/texts/P11_plain.md": "445e193de2c3e030c2edbdacc42b70ee1b02cb6ba58f24469e4f60d64307c15f",
+    "03_실험과_결과/part2_work/texts/P12_context.md": "2dec8ab3001efc49177ab1410063bab61f09d379ae94ee0259533fe35648ac90",
+    "03_실험과_결과/part2_work/texts/P12_plain.md": "14c33305635fe05c20e52f1e74228619341d841bfbbf2079cf99a83299b4a26c",
+    "03_실험과_결과/part2_work/texts/P13_context.md": "d087f052d7c4f7cc0a039a2ddf4bcb268db9a375c83b35b03571f78418bbcfb7",
+    "03_실험과_결과/part2_work/texts/P13_plain.md": "c4b9ee3cfda1c00252b9c23d56030bc3738fe5b7e1852b848d12f6c034ed4f4c",
+    "03_실험과_결과/part2_work/texts/P14_context.md": "9f95dfdde4c87eb066977d923c2bf9083031af34baf4153eb201e0aa1de1e2fd",
+    "03_실험과_결과/part2_work/texts/P14_plain.md": "618afcd3a6c917f97e953c94a02c90c9a22241e00c507689d78b7afb33621af5",
+    "03_실험과_결과/part2_work/texts/P15_context.md": "42bc21c061a566f438359be0e6ee2f82caa43db5d4f65a78f4e54e6eefd3c5e0",
+    "03_실험과_결과/part2_work/texts/P15_plain.md": "f15a403a79227a4cee1db2308b169183c5307c78d1d4602cd7b503cc999c4bd9",
+    "03_실험과_결과/part2_work/texts/P16_context.md": "fcdb9df979a0f86edb73faca7abc9297c86920a3bc2da7590788e54d7915dbff",
+    "03_실험과_결과/part2_work/texts/P16_plain.md": "de4e25e12d9ad35fae424b4469ff1fbeafb25b84742094c914fec6972724794d",
+    "03_실험과_결과/part2_work/texts/P17_context.md": "a32ce6a312a530b0ae693f0211d756a48ac86e7c4a511be9fb7dbc37e958be1d",
+    "03_실험과_결과/part2_work/texts/P17_plain.md": "834a1f09aa6238494737c9b9189ee6b720382c8253ba8bc1f664644268b1b5a1",
+    "03_실험과_결과/part2_work/texts/P18_context.md": "9fd37d7814f9ece32196e5379fe5485d8d40283d8e64458ee511ca42c6ac5e9c",
+    "03_실험과_결과/part2_work/texts/P18_plain.md": "f7505eb78e3bcb881fff98df598255daa67570a52e32fce011597ed29a55c388",
+    "03_실험과_결과/part2_work/texts/P19_context.md": "ad78b2709e418e5e106b12e7d78afb1afd49541d989c6bfbfe5ba103f66f6142",
+    "03_실험과_결과/part2_work/texts/P19_plain.md": "e6464cb569036d496ea1d75524caa909949a7874846d41820f5048ecf927bca3",
+    "03_실험과_결과/part2_work/texts/P20_context.md": "7cc562d972cca1972ddaff7d269932666f35bd2e982b8235674867a7cc191ba1",
+    "03_실험과_결과/part2_work/texts/P20_plain.md": "4418ad61b2065ca0371d3f7331d2640715575ff42ebeeedbc2b1de7d8581e389",
+    "03_실험과_결과/part2_work/texts/P21_context.md": "cea46ffc2c6c2b5b71ea5ea907efeb6377cd87cbdcb4c408c4af39325cfe6067",
+    "03_실험과_결과/part2_work/texts/P21_plain.md": "709f66eaad25a2b6c0a4658f5e05db548b02204d65ab6f019e13411de7d22aa2",
+    "03_실험과_결과/part2_work/texts/P22_context.md": "c8e065c77aa50ed6e3193ae2d0d0daac9d457462c8357df04be6f94016f946b3",
+    "03_실험과_결과/part2_work/texts/P22_plain.md": "4af3ac894fcbef8f8e6fefa7a240baf3c2002abc2f0530ed4437ca52f9cbf3b4",
+    "03_실험과_결과/part2_work/texts/P23_context.md": "59d524b836a5a4df75253ba01cbb6bd4448b7b2b1584f63784d84b37ebffd969",
+    "03_실험과_결과/part2_work/texts/P23_plain.md": "326638e234a31124ac07894347147a7b8dee69fd5ad0715ef7de71a8a9a4b13b",
+    "03_실험과_결과/part2_work/texts/P24_context.md": "23ada4f6c6b6c33ab4980099c9fbecc0b9160d7267e7a5cc8eca254a798b01a5",
+    "03_실험과_결과/part2_work/texts/P24_plain.md": "b5af9b109a0292046396f56bf4d7e4bb39bea586b1e414f0cb9743a1a32a7695",
+    "03_실험과_결과/part2_work/texts/P25_context.md": "0fa6251a6099c68502a7821888a22ece5d8b4f5947533d685f94a4e9639ab81d",
+    "03_실험과_결과/part2_work/texts/P25_plain.md": "2cee426f0e04ab66ccbdfb4c933d33a7998bb8b125c23d81ce26589f5ef436e0",
+    "03_실험과_결과/part2_work/texts/P26_context.md": "3cdc89311721a07021296b3938f2e0c713e6662b9dcc1c1bf3700fbd90a7a76b",
+    "03_실험과_결과/part2_work/texts/P26_plain.md": "12dd903475e551a6ccfe20afa8216cc39d9c4fe85aed015163f770ee8b7bc670",
+    "03_실험과_결과/part2_work/texts/P27_context.md": "34cf6f7e99e374ea14302a783bd44f7002437feac35cbc3cd38a313b21da85f7",
+    "03_실험과_결과/part2_work/texts/P27_plain.md": "2b6b905d07871ed7bda951cbef85c534bf74c9253fb40f1ec49965cdd4afd587",
+    "03_실험과_결과/part2_work/texts/P28_context.md": "a678226405f8b8ef7dfa1a50c96e580b01d876c56f00e5bf64c1acd0a5d4ab23",
+    "03_실험과_결과/part2_work/texts/P28_plain.md": "a2833e03488c551cda75e7cf0d1537e021ca70bc818a67da7e35675edac02d77",
+    "03_실험과_결과/part2_work/texts/P29_context.md": "3b9fcbbd75b10d31dec375c87b926f9ee80285e8b09de5281af49ab13b5ec2c0",
+    "03_실험과_결과/part2_work/texts/P29_plain.md": "b807d8f5ac8bc5e263b125e58f5f1e2a60cf9a772657d8824521fbe423c41939",
+    "03_실험과_결과/part2_work/texts/P30_context.md": "81e7a1f3b05d771ced93f9a04c579cb5314cc644b49d85a36b37080311d78150",
+    "03_실험과_결과/part2_work/texts/P30_plain.md": "07917f57358be30cfc1ba61e9af70cc1cbc6eea22493e969d17318cd366b75ed",
+    "03_실험과_결과/part2_work/texts/P31_context.md": "8f2a2d2528a0973eed6cedcd4ee53225a742dddfd2b84180d6bf44d9643c80c7",
+    "03_실험과_결과/part2_work/texts/P31_plain.md": "15399b8c6e20af426c62ca53a49a9b018ba0a06fcfdb1d3d13fff87b88252aaf",
+    "03_실험과_결과/part2_work/texts/P32_context.md": "f2280697efd3eff87cf3adf9b45795723db3371779c77593fa313b34017e0b44",
+    "03_실험과_결과/part2_work/texts/P32_plain.md": "80ebe1baf59b49560332dd973ecbf7c0ee9ae8c899735a720a9af2ee9cd62cf9"
+  },
+  "manifest_sha256": "b8929a8f809f1ef794daee9c5365dd8f6909f4c5a1c59a7d1232b0094cc3dab4",
+  "normal_parquet_sha256": "e5b9d0f68c38f250b229acd8ed8393a819698aa2e24cbefdf6130e44cb28d24b"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "repository": "n8n-io/skills",
+    "commit": "626f50fdf2934116eea2c5469339e03d2d524e83",
+    "eligible_paths": 15,
+    "tree_source": "git",
+    "collected": 15,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "getsentry/skills",
+    "commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+    "eligible_paths": 31,
+    "tree_source": "git",
+    "collected": 29,
+    "missing": {
+      "skills/django-perf-review/SKILL.md": "nested_license_requires_review",
+      "skills/security-review/SKILL.md": "nested_license_requires_review"
+    },
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "PostHog/skills",
+    "commit": "a80f5e937ace812731674bc5be1ffc3d6e080db6",
+    "eligible_paths": 13,
+    "tree_source": "git",
+    "collected": 13,
+    "missing": {},
+    "license": "MIT"
+  }
+]

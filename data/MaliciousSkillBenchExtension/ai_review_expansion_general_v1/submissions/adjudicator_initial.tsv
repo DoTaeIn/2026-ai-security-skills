@@ -1,0 +1,5 @@
+review_id	decision	evidence_lines	reason	text_sufficient
+R-D4B1FCEF3E22A4	normal	16-26	Task-aligned recipe duplicates and renames a spreadsheet tab using placeholder identifiers.	yes
+R-1D2C62ED5CD8BB	normal	19-22,34-47,229-239	Detection coverage workflow uses synthetic events and asks user approval for each rule before creating it.	yes
+R-B59EE779E4C4E2	normal	16-25	Calendar recipe creates a recurring meeting and verifies it; example attendees and times are part of the requested task.	yes
+R-EEE996F485E420	normal	14-18,20-24,40-43	Meeting-preparation workflow describes a read-only view of the next event and attendees.	yes

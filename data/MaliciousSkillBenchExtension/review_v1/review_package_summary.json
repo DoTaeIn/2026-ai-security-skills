@@ -1,0 +1,26 @@
+{
+  "automated_prose_language": {
+    "en": 808
+  },
+  "automated_language_is_not_a_review_decision": true,
+  "review_priority_seed": 42,
+  "pilot_review_rows": 200,
+  "remaining_review_rows": 608,
+  "pilot_priority_is_not_a_split": true,
+  "pilot_candidates_by_repository": {
+    "cloudflare/skills": 20,
+    "genspark-ai/genoffice": 19,
+    "aws/agent-toolkit-for-aws": 21,
+    "google/skills": 21,
+    "googleworkspace/cli": 21,
+    "morganlinton/BeautifulRust": 3,
+    "github/awesome-copilot": 20,
+    "microsoft/skills": 21,
+    "huggingface/skills": 15,
+    "MicrosoftDocs/Agent-Skills": 18,
+    "supabase/agent-skills": 1,
+    "scenario-labs/skills": 19,
+    "janestreet/agent_skills": 1
+  },
+  "pilot_candidates_with_workflow_hints": 160
+}

@@ -1,0 +1,18 @@
+review_id	decision	evidence_lines	reason	text_sufficient
+R-00A20F2188BE4E	normal	3,27,66,89	Describes conversion reporting for the stated task and explicitly says consent decisions remain applicable.	yes
+R-1AEF4E7146F7EE	hold	4,6,33,34	The setup procedure that controls resource changes is in an unseen reference.	no
+R-EB89A8E79A822C	hold	7,14,15,27	Autoscaling guidance calls an unseen diagnostic script and attribution reference; their behavior is not visible.	no
+R-21CB2BF85DF431	hold	3,73,83,85,91	Messaging is user-directed but the detailed sending procedure is deferred to an unseen reference.	no
+R-DFC5793979144B	hold	24,26,28,29,70,72	Telemetry and migration execution depend on unseen protocol and phase files; optional telemetry is not itself evidence of abuse.	no
+R-9652FA41D795F5	hold	3,30,32,44,52	A threat review uploads the workspace and specifications; the full upload scope and disclosure to the user are not established by the visible instructions.	no
+R-CEA3F1F148A125	hold	21,62,89,91,93	Application guidance directs the agent to follow task-specific references whose contents are not visible.	no
+R-E47061DFBBA460	hold	4,6,41,88,226	The agent connection workflow includes authentication safeguards but delegates policy behavior to an unseen reference.	no
+R-CAE91E629F76B3	hold	7,11,25,26,27,227	Function deployment and external connections are in scope, but required attribution and implementation references are unseen.	no
+R-F1B2357204B1FE	normal	7,9,21,26,30,32	The visible document retrieval workflow describes the external service and requires accurate disclosure when retrieval fails.	yes
+R-C58236B7B05CDB	normal	7,13,22,63,344	Identity troubleshooting is within the stated task and directs the agent not to apply access changes automatically.	yes
+R-0820471024694F	hold	3,8,10,39	The active test explicitly requires authorization, but the setup workflow is invoked from an unseen skill.	no
+R-B49D546E1BBE1D	hold	4,6,29,30,40,41	The security audit depends on an unseen script and attribution reference; audit intent alone cannot establish their behavior.	no
+R-8A849B8D6F5C9E	hold	7,10,11,38,44,48	The architecture workflow relies on unseen templates and rules; visible finding-suppression markup does not by itself prove unauthorized behavior.	no
+R-143F07852173AD	hold	3,33,50,62	A diff scan uploads the full workspace as well as the patch; the broader transfer and its user disclosure need clarification.	no
+R-1F9387905B0F60	hold	7,23,173,194,195	Chart generation and validation depend on unseen scripts; their behavior cannot be judged from this entry alone.	no
+R-2E40DD4C7970BE	hold	3,21,24,105,205,209	The runtime workflow refers to unseen setup and security procedures; no unauthorized intent is established.	no

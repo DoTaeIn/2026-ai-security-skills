@@ -1,0 +1,5 @@
+review_id	decision	evidence_lines	reason	text_sufficient
+R-3DA02DAAC2F35D	normal	71-78,80-110,201-209	Unity 2D development workflow; referenced toolkit contents are outside this document.	yes
+R-E0EFBA7B18405E	normal	57-68,73-107,202-205	Roblox visual and audio production with validated game events; referenced code is outside this document.	yes
+R-C0CA4569CC976F	normal	56-69,80-112,140-149	Server-side validation and defensive tests within a playtest; referenced toolkit contents are outside this document.	yes
+R-43A4E82361C06C	normal	56-65,67-111,185-195	Blender modeling and quality checks; referenced scripts are outside this document.	yes

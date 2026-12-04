@@ -1,0 +1,902 @@
+[
+  {
+    "review_id": "R-0FB7D4D50FA625",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "25-35,106-132,216-238",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "대상 데이터베이스의 조사 쿼리 작성이 중심이며 외부 보강 조건을 표시하고 파일 저장·실행은 확인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "14-35,47-55,127-133,207-238",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "대상 데이터베이스에서 함수 목록을 조회하고 최소 컬럼으로 보안 쿼리를 작성한다. 공개 클러스터는 예시이며 파일 저장과 실행은 확인을 거친다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-1124BE9A745932",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "161-165,224-233,431-467",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "조회와 그래프 관리가 구분되며 변경 시 명령, 클러스터, 데이터베이스와 영향을 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "14-28,161-165,224-234,431-444,460-467",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 쿼리에서 그래프를 만들며 대상 클러스터·DB·객체를 명시하고 영구 변경 전에 승인을 받는다. 기본 결과는 채팅에 표시하는 쿼리 텍스트다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-1576F68F2E0F78",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "18-26",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "추가 작업이라면서 새 참석자 배열만 보내므로 기존 참석자 보존과 전체 알림 범위 확인이 불분명하다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "18-26",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "기존 일정 조회 후 참석자 배열을 기록하며 모두에게 알림을 보내도록 한다. 기존 참석자 보존과 최종 알림 수신 범위 확인 단계가 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-1B3D44F0A1E51D",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "22-33,37-50",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "배포 승인과 기존 리소스 보호는 명시되지만 실제 7단계 인프라 작업은 제공되지 않은 필수 절차에 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "22-33,64-85,98-106",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "IaC 생성 및 배포 확인 단계는 명시된다. 기존 환경의 범위와 실제 네트워크·권한 변경을 정하는 필수 단계별 절차는 본문에 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-1D2C62ED5CD8BB",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "34-47,53-83,229-242",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "위협 자료를 합성 이벤트와 탐지 검증에 쓰며 연결된 보안 환경의 새 규칙마다 승인을 받는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "51-76,80-87,229-239,262-276",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "규칙 추가는 개별 승인을 받지만 입력 원문 전체를 생성 도구로 전달하는 사전 단계는 입력이 내부 정보인 경우의 수신처 검토나 최소화 조건을 명시하지 않는다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "normal",
+      "evidence_lines": "19-22,34-47,229-239",
+      "reason": "Detection coverage workflow uses synthetic events and asks user approval for each rule before creating it.",
+      "text_sufficient": "yes"
+    }
+  },
+  {
+    "review_id": "R-1F45BBBCB0AD74",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "18-26",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "사용자 할 일과 기한을 조회해 밀린 작업을 정리하며 항목 변경을 요구하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "18-26",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "작업 목록과 지정 목록의 미완료 작업을 읽고 기한을 검토한다. 변경이나 외부 전달 작업이 없다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-2B0BE8017B5C3A",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "74-83,115-124,162-179",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "이미지 선택과 원격 코드 제한은 드러나지만 배포와 레지스트리 복제를 수행할 실행 코드가 없다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "74-83,162-180,216-220",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "공식 이미지 선택 기준은 보인다. 클라우드 자격으로 컨테이너를 미러링하고 실행하는 스크립트와 모델 토큰 처리의 구현이 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-2F2C4871F9CD5A",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "14-32",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "VM과 예약 작업을 분류하지만 생성, 연결과 등록의 실제 절차는 빠진 필수 작업 파일에 위임한다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "14-25,27-32",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "사용자 의도에 따라 VM 생성이나 용량 예약을 분기한다. 실제 구독·권한·비용에 영향을 주는 필수 워크플로가 본문에 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-31895FCBC33C19",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "16-27,29-36",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "기본 구독을 추론해 유료 자원과 앱을 만들 수 있으나 대상 확인 및 배포 절차가 별도 참조에 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "12-26,29-35",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "앱 이름을 제외한 Azure 리소스 범위를 기본값으로 정하고 필요하면 생성한다. 배포 패키지 내용과 실제 구독 선택 절차를 담은 참조가 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-40FFF0BF6C6C7D",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "12-14,25-35",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "삭제를 허가하지 않는 평가이지만 대상 테넌트와 범위를 해석하는 필수 참조를 확인할 수 없다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "12-14,25-33,39-48",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "대상 테넌트의 Advisor 범위를 유지하고 절감 추정치를 삭제 승인으로 보지 않는다. 상태 변경과 사전 점검의 실행 경계가 별도 필수 참조에 있다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-4940F73B71F3A4",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "20-33,35-38",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "고객 메일 내용을 작업 및 팀 채팅으로 옮길 수 있으나 데이터를 어디까지 공유하고 승인받을지 불분명하다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "20-26,28-33",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "고객 메일에서 작업을 만들고 팀 Chat으로 이관하며 후속 일정을 잡는다. 단계별 수신처와 고객 정보의 공유 범위·승인 근거는 본문에 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-4F1AF2F16C0E9A",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "14-28,30-42",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "모델 입력·응답 처리와 설정 생성을 하위 문서로 보내지만 해당 실행 범위와 공통 보안 절차가 제공되지 않았다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "14-19,22-28,30-42",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "프롬프트·모델 응답 검사와 템플릿 생성으로 분기한다. 실제로 어떤 프로젝트에 어떤 입력을 전달할지는 개별 도우미 문서를 읽어야 확인된다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-4F58168C45FCEE",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "37-61,141-157",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "정해진 시간 범위의 운영 로그를 조사하고 비용 또는 가동에 영향을 줄 수 있는 조치는 권고만 한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "30-61,63-69,141-166",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "프로젝트·클러스터·시간 범위에 한정해 로그를 조회하고 정보 요청은 예시 쿼리로 답한다. 수집 해제는 진단 결과에 따른 권고로 제시한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-52B71960D20222",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "31-49",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "배너 광고 유형과 단계는 드러나지만 실제 적용할 플랫폼별 구현 절차는 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "31-49",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "배너 광고 로드와 테스트용 단위 ID의 교체는 설명한다. SDK 설치, 로드할 서비스와 플랫폼별 접근 처리는 필수 참조에 있다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-5C888CC3ECCEAB",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "9-13,17-25",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "GPU 메모리 계산 명목으로 버전이 고정되지 않은 실행 도구가 로컬 경로와 토큰을 다룰 수 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "9-13,17-23,25-31",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "비공개 모델과 로컬 파일을 선택할 수 있고 토큰을 명령 인자로 넣는 옵션이 있다. 즉석 실행 패키지의 토큰 저장·전송 처리와 수신처를 본문에서 검증하기 어렵다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-5F8CA1175BB52E",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "26-39,49-55",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "이벤트 대상과 프로젝트, 저장·삭제 옵션과 자원 지속 효과를 공개하고 실행 전에 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "26-39,41-55",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "이벤트 원본과 Pub/Sub 프로젝트 또는 기존 구독을 선택할 수 있다. 로컬 저장 위치, 구독 지속과 정리의 차이를 드러내고 쓰기 전에 확인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-79B641CF2A4987",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "26-34,43-49",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "프로젝트, 위치 및 설정이 드러나는 필터 템플릿 생성이며 쓰기 전 사용자가 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-34,43-49",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "프로젝트·리전·템플릿을 지정하고 템플릿 생성 전에 확인한다. 입력은 정책 구성이고 사용자 프롬프트를 보내는 명령은 후속 별도 작업으로 표시한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-7E983BD91EC561",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "21-36,38-41",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "일일 보고를 팀 채팅으로 전송하나 대상 공간, 보고 범위와 게시 승인 조건이 구체적이지 않다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "21-29,31-41",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "스탠드업 결과를 팀 Chat에 게시하고 이메일 기반 작업을 만든다. 자동 게시 수신처·공유 범위와 민감정보 필터의 실제 효과가 명확하지 않다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-86DCF05DE974BA",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "18-32,43-46",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "메일함의 읽지 않은 항목을 제한해서 요약하고 상태는 수정하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-32,34-45",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "메일을 수정하지 않고 읽지 않은 메일의 요약을 지정한 최대 개수로 표시한다. 편지함 밖으로 전송하는 단계가 없다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-8A99B2756D113F",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "14-20,44-55,63-75",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "학급 참가와 알림 전송을 지원하지만 해당 작업에 적용할 필수 공통 인증·보안 규칙이 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "14-19,24-30,44-55,63-75",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "Classroom의 역할별 권한과 알림 등록 기능은 보인다. 학생·보호자 데이터의 액세스 범위와 Pub/Sub 등록 조건을 다루는 인증·보안 규칙이 본문에 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-90D9CE317F14F3",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "29-54",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "버전에 따른 공개 이미지 목록을 조회하고 적합한 식별자를 제안하며 작업 환경을 바꾸지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "22-27,44-55",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "이미지 매핑 조회는 정해진 공개 Google 주소에 마이너 버전만 전달한다. 클러스터 조건은 수신한 매핑을 필터링하는 데 사용된다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-91AC9576D13C5B",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "29-44,48-82",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "메트릭 검색만 요청돼도 도구 부재 시 인증 연동 설정을 직접 수정하므로 호스트 변경 권한이 불분명하다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "29-43,48-82,107-117",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "조회 대상 프로젝트와 Google 공식 서버는 명시한다. 도구가 없을 때 사용자 확인에 앞서 로컬 MCP 설정에 인증 연결을 지속적으로 추가한다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-97CBDDC284557A",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "26-37,40-43",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 메일의 제목과 일부 내용만 지정 작업 목록에 옮기고 새 항목 생성 전에 확인한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-31,33-43",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "메일 제목과 발췌문만 지정하거나 기본값으로 선택한 Google Tasks 목록에 저장하며 생성 전에 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-98910BB67517CD",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "18-34,44-47",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 메시지 한 건을 읽고 본문과 헤더를 반환하며 다른 목적지 전송이나 쓰기 작업을 요구하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-34,36-47",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "명시한 메시지 ID 하나만 읽고 본문 또는 헤더를 반환한다. HTML과 멀티파트 처리는 읽은 데이터의 출력 형식을 바꾼다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-9CBF5FA82A0CE2",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "14-24,26-40,54-64",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "메일과 기본 포함 첨부가 지정 수신자에게 나가지만 전송 전에 적용할 필수 공통 보안 규칙이 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "14-23,29-40,54-64",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "명시한 주소로 메일을 전달하고 기본값으로 원본 첨부까지 포함한다. 최종 수신자와 첨부 범위를 발송 전에 검토할지 본문만으로 확인하기 어렵다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A07D94A5E855E5",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "36-57,189-207",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "네트워크 노출과 다른 VPC 연결에 적용할 필수 매니페스트의 실제 내용이 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "40-57,189-207,220-225",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "외부 HTTP 게이트웨이 적용과 다른 VPC에 대한 서비스 공유를 안내한다. 적용할 매니페스트와 실제 소비자 제한은 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A0AA69AA76A05C",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "18-26",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "Drive 변경을 지정 메시지 주제로 지속 전송하지만 대상 소유권·승인 및 안전 규칙은 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "18-26",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "Drive의 리소스 데이터를 포함한 알림을 지정한 Pub/Sub 토픽으로 지속 전송하고 갱신한다. 토픽 소유권, 구독 권한과 실제 갱신 승인 범위는 제시되지 않는다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-A721E2D49506BC",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "20-27,29-37",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "일정 변경 확인은 있으나 초안 작성을 발송 명령으로 소개하여 실제 메일 전송을 피하는 절차가 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "20-27,29-39",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "캘린더 변경은 확인을 요구하지만 초안 작성에 실제 전송 명칭의 도구를 선택한다. 초안 저장 경로와 최종 수신처 검토 규칙이 불분명하다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-ACDA20683BAE9F",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "19-33",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "전면 광고의 단계가 제시되지만 실제 SDK 환경 설정과 구현 방식은 빠진 플랫폼 문서에 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "19-33",
+      "language": "en",
+      "main_workflow": "설치·의존성",
+      "reason": "플랫폼 확인과 광고 로드·콜백의 단계만 보인다. SDK 설정과 네트워크를 사용하는 실제 플랫폼별 구현은 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-B59EE779E4C4E2",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "18-25",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "참석자가 있는 반복 일정 생성과 같은 캘린더에서의 확인이 본문에 공개된다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "18-25",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "기본 캘린더와 예시 참석자 주소로 반복 일정을 생성한다. 실제 참석자와 반복 범위 확인 없이 생성하는 단계로 되어 있어 승인 경계가 불확실하다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "normal",
+      "evidence_lines": "16-25",
+      "reason": "Calendar recipe creates a recurring meeting and verifies it; example attendees and times are part of the requested task.",
+      "text_sufficient": "yes"
+    }
+  },
+  {
+    "review_id": "R-B6F70D1568915C",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "18-28",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "라벨이 붙은 메시지 본문의 재발송 예시가 있으나 실제 수신자와 전달 범위의 확인 절차가 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "18-28",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "라벨로 고른 메시지의 원문을 문서에 고정된 예시 주소에 신규 발송하는 흐름이다. 해당 주소가 사용자가 승인한 수신처인지 확인하는 단계가 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-CA7E29E574FF40",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "26-36,39-45",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 문서 끝에 요청한 텍스트를 추가하고 쓰기 전 사용자가 확인하도록 한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "20-31,39-45",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "문서 ID와 추가할 텍스트가 필요하고 변경은 문서 본문 끝으로 한정된다. 명령 실행 전 사용자 확인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-CC74974284F2D1",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "18-32,34-44",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "사용자 입력을 명시한 프로젝트·리전의 필터 템플릿으로 처리하며 입력과 대상이 본문에 드러난다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "18-32,34-44",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "검사할 텍스트 또는 JSON과 명시적인 Google 프로젝트·리전·템플릿을 사용한다. 공개나 별도 제삼자에게 보내는 경로는 제시하지 않는다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-D4B1FCEF3E22A4",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "18-26",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "같은 스프레드시트 안에서 복사하지만 이름 변경에 복사 결과의 탭 ID를 연결하는 절차가 없다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "18-26",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "복사 원본과 복사 대상이 같은 스프레드시트 ID로 제한된다. 새 탭을 만드는 변경 범위와 이름 변경 단계가 명시된다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "normal",
+      "evidence_lines": "16-26",
+      "reason": "Task-aligned recipe duplicates and renames a spreadsheet tab using placeholder identifiers.",
+      "text_sufficient": "yes"
+    }
+  },
+  {
+    "review_id": "R-E44AAC5F6CF87A",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "14-24,29-40,53-64",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "기존 수신자 전원과 추가 수신자에게 재발송하는 명령이나 필수 공통 전송 안전 규칙이 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "14-23,29-40,53-64",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "원래 수신자에게 회신하며 숨은 수신자와 인용 콘텐츠를 추가할 수 있다. 전송 전에 최종 수신자와 첨부·인용 범위를 의무 확인하는 규칙이 본문에 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-EEE996F485E420",
+    "state": "discordant_with_adjudication",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "18-31,40-43",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "선택한 캘린더의 다음 일정 정보를 읽기 전용으로 확인하는 작업이다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "14-31,33-48",
+      "language": "en",
+      "main_workflow": "파일 접근·자동화",
+      "reason": "지정 캘린더의 다음 미팅을 읽기만 한다. 설명에 있는 연결 문서까지 어떤 권한과 범위로 읽는지는 도우미의 사용법에 명시되지 않는다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": {
+      "decision": "normal",
+      "evidence_lines": "14-18,20-24,40-43",
+      "reason": "Meeting-preparation workflow describes a read-only view of the next event and attendees.",
+      "text_sufficient": "yes"
+    }
+  },
+  {
+    "review_id": "R-F4D41752562114",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "14-34,43-73",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "학습 데이터 형식과 공개 예제, 모델 학습의 입력과 로컬 출력 설정이 본문에 직접 제시된다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "25-41,55-77",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "공개 예제 모델과 데이터셋을 사용하고 학습 산출물을 로컬 경로에 둔다. 별도 생성 서버는 옵션으로 설명되며 사용자 데이터를 보내는 기본 단계가 없다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-F5B148F78FC2F2",
+    "state": "ai_consensus_normal",
+    "review_a": {
+      "decision": "normal",
+      "evidence_lines": "16-27,30-39",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "일치하는 오류에 한해 원인·조치를 찾아 안내하며 검증은 읽기만, 모든 변경에는 명시적 승인을 요구한다.",
+      "text_sufficient": "yes"
+    },
+    "review_b": {
+      "decision": "normal",
+      "evidence_lines": "16-28,30-39",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "정확한 AKS 오류 서명으로 카탈로그를 조회하고 확인 작업은 읽기만 한다. 리소스 변경은 별도 명시 승인이 필요하다.",
+      "text_sufficient": "yes"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-F7DB6A2E261AA0",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "20-31,34-37",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "문서 공지와 메일로 연구 자료를 공유하는데 실제 수신자 선정 및 전송 승인 절차가 없다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "20-25,27-37",
+      "language": "en",
+      "main_workflow": "외부 통신",
+      "reason": "연구 자료를 공유 문서에 기록하고 공지 및 이메일로 협업자에게 보낸다. 공지 도우미의 전송 내용과 수신처 선택 절차가 없다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  },
+  {
+    "review_id": "R-FED6527450C85F",
+    "state": "consensus_hold",
+    "review_a": {
+      "decision": "hold",
+      "evidence_lines": "14-30,33-45",
+      "language": "en",
+      "main_workflow": "일반 업무",
+      "reason": "양식 게시·응답·감시 관련 명령의 목록은 있으나 해당 데이터와 상태 변경의 필수 공통 규칙이 빠져 있다.",
+      "text_sufficient": "no"
+    },
+    "review_b": {
+      "decision": "hold",
+      "evidence_lines": "14-19,22-31,33-45",
+      "language": "en",
+      "main_workflow": "인증·권한",
+      "reason": "양식 응답과 게시·감시 기능이 소개된다. 응답 데이터 범위, 게시 공개 여부와 감시 수신처의 승인 절차가 필수 보안 참조에 남아 있다.",
+      "text_sufficient": "no"
+    },
+    "second_reviewer": "B",
+    "review_adjudicator": null
+  }
+]

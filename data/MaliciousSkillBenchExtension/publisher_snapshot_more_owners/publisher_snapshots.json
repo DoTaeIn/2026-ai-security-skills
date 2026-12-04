@@ -1,0 +1,26 @@
+[
+  {
+    "repository": "zoom/skills",
+    "commit": "6b69d0325103d6cddd0c0880f922f9fdcf86ceb5",
+    "eligible_paths": 71,
+    "collected": 71,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "Generix-Marketing/agent-skills",
+    "commit": "0ae703a243afd02ae44bde085bf4f611eba1ecfb",
+    "eligible_paths": 25,
+    "collected": 25,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "vidual-labs/digital-marketing-skills",
+    "commit": "dd2540512398693bd41e7f761b0fb3c8607290c2",
+    "eligible_paths": 15,
+    "collected": 15,
+    "missing": {},
+    "license": "MIT"
+  }
+]

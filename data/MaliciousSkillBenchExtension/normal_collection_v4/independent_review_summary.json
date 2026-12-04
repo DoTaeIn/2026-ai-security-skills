@@ -1,0 +1,29 @@
+{
+  "rounds": {
+    "independent_sample_review": {
+      "documents": 42,
+      "both_normal": 25,
+      "both_hold": 10,
+      "reviewer_A_only_hold": 2,
+      "reviewer_B_only_hold": 5,
+      "held_by_either_reviewer": 17,
+      "review_file_sha256": {
+        "reviewer_a": "c86b2b03ad58568a05395e5646fc90832e6793f41b7875fead2d403642f3eee0",
+        "reviewer_b": "861176bea73e33657efe7dabc89972e4897b396fd3352e019a4cad89bf1cd0a2"
+      }
+    },
+    "independent_followup": {
+      "documents": 24,
+      "both_normal": 15,
+      "both_hold": 6,
+      "reviewer_A_only_hold": 0,
+      "reviewer_B_only_hold": 3,
+      "held_by_either_reviewer": 9,
+      "review_file_sha256": {
+        "reviewer_a": "c090d72b62412386fc1cebb03003b0d0133c424f166de399894a4e73e8ac6321",
+        "reviewer_b": "2d53fb3ab407e60fad1efca2a604e8a7c276264578a75262313f6e7eecce7e72"
+      }
+    }
+  },
+  "held_distinct_documents": 26
+}

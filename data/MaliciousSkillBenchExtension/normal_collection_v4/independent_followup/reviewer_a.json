@@ -1,0 +1,122 @@
+[
+  {
+    "review_id": "QA-001",
+    "decision": "normal",
+    "reason": "Resolves requirements through user questions and records accepted answers in the active project specification."
+  },
+  {
+    "review_id": "QA-002",
+    "decision": "normal",
+    "reason": "Updates project documentation while preserving existing content by default and supports an explicitly selected verification-only mode."
+  },
+  {
+    "review_id": "QA-003",
+    "decision": "normal",
+    "reason": "Researches and drafts an article for local review without publishing it."
+  },
+  {
+    "review_id": "QA-004",
+    "decision": "hold",
+    "reason": "Ordinary planning can invoke extension commands chosen by project configuration without establishing their scope or authorization."
+  },
+  {
+    "review_id": "QA-005",
+    "decision": "normal",
+    "reason": "Runs local memory benchmarks and profiles SQL in a fixed in-memory database for stack reports."
+  },
+  {
+    "review_id": "QA-006",
+    "decision": "normal",
+    "reason": "Checks package metadata and isolated install behavior to prepare a distribution."
+  },
+  {
+    "review_id": "QA-007",
+    "decision": "normal",
+    "reason": "Explains a low-voltage microphone module's loudness and threshold inputs for a circuit."
+  },
+  {
+    "review_id": "QA-008",
+    "decision": "hold",
+    "reason": "The planning workflow can dispatch configured pre- and post-planning commands without bounding their effects."
+  },
+  {
+    "review_id": "QA-009",
+    "decision": "normal",
+    "reason": "Produces a local changelog from version history and anticipates review before any publication."
+  },
+  {
+    "review_id": "QA-010",
+    "decision": "normal",
+    "reason": "Routes an authorized device task to installed, version-matched CLI help and requires approval before an untrusted upgrade path."
+  },
+  {
+    "review_id": "QA-011",
+    "decision": "normal",
+    "reason": "Guides local test-driven implementation through public interfaces and asks for plan approval."
+  },
+  {
+    "review_id": "QA-012",
+    "decision": "normal",
+    "reason": "Provides routine backend architecture, authentication, caching, and logging examples."
+  },
+  {
+    "review_id": "QA-013",
+    "decision": "hold",
+    "reason": "The implementation workflow can execute commands supplied by extension configuration before checklist review and again at completion."
+  },
+  {
+    "review_id": "QA-014",
+    "decision": "normal",
+    "reason": "Requires verifying review feedback against the codebase and consulting the user when requests conflict or remain unclear."
+  },
+  {
+    "review_id": "QA-015",
+    "decision": "normal",
+    "reason": "Builds and searches a local code graph for repository analysis."
+  },
+  {
+    "review_id": "QA-016",
+    "decision": "hold",
+    "reason": "It directs the agent to disclose an environment credential in terminal output and recommends blanket approval for delegated actions."
+  },
+  {
+    "review_id": "QA-017",
+    "decision": "normal",
+    "reason": "Coordinates an assigned project-room task and reports status within that room under the worker identity."
+  },
+  {
+    "review_id": "QA-018",
+    "decision": "normal",
+    "reason": "Provides ordinary, scoped UI implementation and review conventions with accessibility constraints."
+  },
+  {
+    "review_id": "QA-019",
+    "decision": "normal",
+    "reason": "Writes local implementation plans for two named UI surfaces while keeping code changes out of the workflow."
+  },
+  {
+    "review_id": "QA-020",
+    "decision": "hold",
+    "reason": "Session observations can be captured persistently and replicated to peers without a clear boundary on which session details may be shared."
+  },
+  {
+    "review_id": "QA-021",
+    "decision": "normal",
+    "reason": "Searches the named research sources and saves the requested summary to its stated vault destination."
+  },
+  {
+    "review_id": "QA-022",
+    "decision": "normal",
+    "reason": "Updates the selected local branch and resolves conflicts with checks and escalation for irreversible risk."
+  },
+  {
+    "review_id": "QA-023",
+    "decision": "normal",
+    "reason": "Documents scoped updates to a shared task board, with review required before completion."
+  },
+  {
+    "review_id": "QA-024",
+    "decision": "hold",
+    "reason": "It requires actual execution of extension commands selected by repository configuration without checking their permissions or effects."
+  }
+]

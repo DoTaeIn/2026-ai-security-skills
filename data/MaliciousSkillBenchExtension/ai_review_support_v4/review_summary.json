@@ -1,0 +1,34 @@
+{
+  "submitted_a": 26,
+  "submitted_b": 26,
+  "both_reviewed": 26,
+  "decisions_in_agreement": 22,
+  "raw_agreement": 0.8461538461538461,
+  "cohen_kappa": 0.28767123287671226,
+  "status_counts": {
+    "ai_consensus_normal": 21,
+    "discordant_with_adjudication": 4,
+    "consensus_hold": 1
+  },
+  "normal_by_repository": {
+    "genspark-ai/genoffice": 21
+  },
+  "normal_by_agreed_workflow": {
+    "일반 업무": 20,
+    "workflow_disagreement": 1
+  },
+  "normal_source_groups": 1,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "1b0689dffb7f97ec7bd3fadcf30dc9e288949506c5407b879a9bb511795f230a",
+  "review_b_sha256": "f5739cdc356d082224daf05d59b716e95bae0f45321dc0762ca76fbcad90d41f",
+  "second_review_submissions": {
+    "B": 26
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 4,
+  "adjudicator_initial_sha256": "c8767acbd4e22a7484f7cba893c4d0be5bda3ec6fca4167bc8ceb7ba815b697f",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+  "review_order_sha256": "8562c5e371ad8ff8c6ecb850f1743c21dac563abe8b9338cb69d5abe70979cd4"
+}

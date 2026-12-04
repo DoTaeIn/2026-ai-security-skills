@@ -1,0 +1,45 @@
+{
+  "submitted_a": 64,
+  "submitted_b": 64,
+  "both_reviewed": 64,
+  "decisions_in_agreement": 44,
+  "raw_agreement": 0.6875,
+  "cohen_kappa": 0.2626728110599078,
+  "status_counts": {
+    "ai_consensus_normal": 38,
+    "discordant_with_adjudication": 20,
+    "consensus_hold": 6
+  },
+  "normal_by_repository": {
+    "zoom/skills": 4,
+    "NousResearch/hermes-agent": 4,
+    "HubSpot/agent-cli-skills": 6,
+    "vidual-labs/digital-marketing-skills": 7,
+    "Generix-Marketing/agent-skills": 7,
+    "ComposioHQ/composio": 3,
+    "mondaycom/skills": 4,
+    "neondatabase/agent-skills": 3
+  },
+  "normal_by_agreed_workflow": {
+    "인증·권한": 4,
+    "파일 접근·자동화": 5,
+    "workflow_disagreement": 8,
+    "일반 업무": 16,
+    "외부 통신": 3,
+    "설치·의존성": 2
+  },
+  "normal_source_groups": 8,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "591ab8fa98237b05a3cbd9b8bebd9086f4c0322dfcd341f484d00082bec893fc",
+  "review_b_sha256": "37c4bd6cae6eddfc6fe839153f8ef37fc7f5fd5379b840f4c551f31964e44fc5",
+  "second_review_submissions": {
+    "B": 64
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 20,
+  "adjudicator_initial_sha256": "8e067e1be8bce2ebe9dd57305868b003d593babd51b339947e09db1f6bc20e67",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483",
+  "review_order_sha256": "b04e2b18bbeb055e371012b6830f46fca8ab868258410fb0a147be6041f71a20"
+}

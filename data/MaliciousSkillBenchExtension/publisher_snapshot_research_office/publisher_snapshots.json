@@ -1,0 +1,34 @@
+[
+  {
+    "repository": "kinqsradio/academic-research-skills",
+    "commit": "37d8d409c0c62adf8fcb81c83935ea19c1e455c3",
+    "eligible_paths": 12,
+    "collected": 12,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "yujie-jason-zhang/polish_skill",
+    "commit": "9b2a86ca6ac88879a3d3490fecdb909673fd1562",
+    "eligible_paths": 9,
+    "collected": 9,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "oxoffice-dev/oxoffice-skills",
+    "commit": "fe887421dc79860c90b7b70b77739e9a2ba7d970",
+    "eligible_paths": 3,
+    "collected": 3,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "addyosmani/agent-skills",
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "eligible_paths": 26,
+    "collected": 26,
+    "missing": {},
+    "license": "MIT"
+  }
+]

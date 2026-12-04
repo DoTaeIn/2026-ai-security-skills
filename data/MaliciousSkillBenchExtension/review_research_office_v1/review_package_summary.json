@@ -1,0 +1,17 @@
+{
+  "automated_prose_language": {
+    "en": 49
+  },
+  "automated_language_is_not_a_review_decision": true,
+  "review_priority_seed": 42,
+  "pilot_review_rows": 49,
+  "remaining_review_rows": 0,
+  "pilot_priority_is_not_a_split": true,
+  "pilot_candidates_by_repository": {
+    "oxoffice-dev/oxoffice-skills": 3,
+    "yujie-jason-zhang/polish_skill": 9,
+    "kinqsradio/academic-research-skills": 12,
+    "addyosmani/agent-skills": 25
+  },
+  "pilot_candidates_with_workflow_hints": 37
+}

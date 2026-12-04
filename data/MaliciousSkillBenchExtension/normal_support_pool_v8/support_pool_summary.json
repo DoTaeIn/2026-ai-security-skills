@@ -1,0 +1,418 @@
+{
+  "paired_reviewed": 891,
+  "normal_agreed": 531,
+  "workflow_bands": {
+    "security_workflow": 279,
+    "general_workflow": 163,
+    "unresolved_workflow": 89
+  },
+  "owner_groups": 25,
+  "review_status_by_repository": {
+    "ComposioHQ/composio": {
+      "candidates": 26,
+      "paired_reviewed": 26,
+      "decision_agreed": 15,
+      "ai_consensus_normal": 9,
+      "consensus_hold": 6,
+      "discordant_with_adjudication": 11,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.5769230769230769,
+      "consensus_hold_rate": 0.23076923076923078,
+      "not_admitted_to_normal_pool_rate": 0.6538461538461539
+    },
+    "ComposioHQ/skills": {
+      "candidates": 1,
+      "paired_reviewed": 1,
+      "decision_agreed": 0,
+      "discordant_with_adjudication": 1,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 1.0
+    },
+    "Generix-Marketing/agent-skills": {
+      "candidates": 25,
+      "paired_reviewed": 25,
+      "decision_agreed": 22,
+      "discordant_with_adjudication": 3,
+      "ai_consensus_normal": 22,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.88,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.12
+    },
+    "HubSpot/agent-cli-skills": {
+      "candidates": 19,
+      "paired_reviewed": 19,
+      "decision_agreed": 16,
+      "ai_consensus_normal": 16,
+      "discordant_with_adjudication": 3,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.8421052631578947,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.15789473684210525
+    },
+    "MicrosoftDocs/Agent-Skills": {
+      "candidates": 54,
+      "paired_reviewed": 45,
+      "decision_agreed": 45,
+      "ai_consensus_normal": 45,
+      "unreviewed": 9,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "NousResearch/hermes-agent": {
+      "candidates": 15,
+      "paired_reviewed": 15,
+      "decision_agreed": 10,
+      "discordant_with_adjudication": 5,
+      "ai_consensus_normal": 8,
+      "consensus_hold": 2,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.6666666666666666,
+      "consensus_hold_rate": 0.13333333333333333,
+      "not_admitted_to_normal_pool_rate": 0.4666666666666667
+    },
+    "PostHog/skills": {
+      "candidates": 13,
+      "unreviewed": 13,
+      "initial_decision_agreement_rate": null,
+      "consensus_hold_rate": null,
+      "not_admitted_to_normal_pool_rate": null
+    },
+    "addyosmani/agent-skills": {
+      "candidates": 25,
+      "paired_reviewed": 25,
+      "decision_agreed": 24,
+      "ai_consensus_normal": 21,
+      "consensus_hold": 3,
+      "discordant_with_adjudication": 1,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.96,
+      "consensus_hold_rate": 0.12,
+      "not_admitted_to_normal_pool_rate": 0.16
+    },
+    "aws/agent-toolkit-for-aws": {
+      "candidates": 183,
+      "paired_reviewed": 150,
+      "decision_agreed": 116,
+      "ai_consensus_normal": 64,
+      "consensus_hold": 52,
+      "discordant_with_adjudication": 34,
+      "unreviewed": 33,
+      "initial_decision_agreement_rate": 0.7733333333333333,
+      "consensus_hold_rate": 0.3466666666666667,
+      "not_admitted_to_normal_pool_rate": 0.5733333333333334
+    },
+    "cloudflare/skills": {
+      "candidates": 24,
+      "paired_reviewed": 24,
+      "decision_agreed": 22,
+      "ai_consensus_normal": 19,
+      "consensus_hold": 3,
+      "discordant_with_adjudication": 2,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.9166666666666666,
+      "consensus_hold_rate": 0.125,
+      "not_admitted_to_normal_pool_rate": 0.20833333333333334
+    },
+    "docker/skills": {
+      "candidates": 11,
+      "unreviewed": 11,
+      "initial_decision_agreement_rate": null,
+      "consensus_hold_rate": null,
+      "not_admitted_to_normal_pool_rate": null
+    },
+    "genspark-ai/genoffice": {
+      "candidates": 40,
+      "paired_reviewed": 40,
+      "decision_agreed": 40,
+      "ai_consensus_normal": 40,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "getsentry/skills": {
+      "candidates": 28,
+      "unreviewed": 28,
+      "initial_decision_agreement_rate": null,
+      "consensus_hold_rate": null,
+      "not_admitted_to_normal_pool_rate": null
+    },
+    "github/awesome-copilot": {
+      "candidates": 68,
+      "paired_reviewed": 68,
+      "decision_agreed": 62,
+      "ai_consensus_normal": 47,
+      "consensus_hold": 15,
+      "discordant_with_adjudication": 6,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.9117647058823529,
+      "consensus_hold_rate": 0.22058823529411764,
+      "not_admitted_to_normal_pool_rate": 0.3088235294117647
+    },
+    "google/skills": {
+      "candidates": 221,
+      "paired_reviewed": 156,
+      "decision_agreed": 133,
+      "consensus_hold": 40,
+      "ai_consensus_normal": 93,
+      "discordant_with_adjudication": 23,
+      "unreviewed": 65,
+      "initial_decision_agreement_rate": 0.8525641025641025,
+      "consensus_hold_rate": 0.2564102564102564,
+      "not_admitted_to_normal_pool_rate": 0.40384615384615385
+    },
+    "googleworkspace/cli": {
+      "candidates": 86,
+      "paired_reviewed": 54,
+      "decision_agreed": 38,
+      "consensus_hold": 25,
+      "ai_consensus_normal": 13,
+      "discordant_with_adjudication": 16,
+      "unreviewed": 32,
+      "initial_decision_agreement_rate": 0.7037037037037037,
+      "consensus_hold_rate": 0.46296296296296297,
+      "not_admitted_to_normal_pool_rate": 0.7592592592592593
+    },
+    "huggingface/skills": {
+      "candidates": 18,
+      "paired_reviewed": 18,
+      "decision_agreed": 12,
+      "discordant_with_adjudication": 6,
+      "consensus_hold": 8,
+      "ai_consensus_normal": 4,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.6666666666666666,
+      "consensus_hold_rate": 0.4444444444444444,
+      "not_admitted_to_normal_pool_rate": 0.7777777777777778
+    },
+    "janestreet/agent_skills": {
+      "candidates": 1,
+      "paired_reviewed": 1,
+      "decision_agreed": 1,
+      "ai_consensus_normal": 1,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "kinqsradio/academic-research-skills": {
+      "candidates": 12,
+      "paired_reviewed": 12,
+      "decision_agreed": 12,
+      "ai_consensus_normal": 12,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "makenotion/skills": {
+      "candidates": 1,
+      "paired_reviewed": 1,
+      "decision_agreed": 0,
+      "discordant_with_adjudication": 1,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 1.0
+    },
+    "microsoft/skills": {
+      "candidates": 69,
+      "paired_reviewed": 54,
+      "decision_agreed": 44,
+      "discordant_with_adjudication": 10,
+      "ai_consensus_normal": 28,
+      "consensus_hold": 16,
+      "unreviewed": 15,
+      "initial_decision_agreement_rate": 0.8148148148148148,
+      "consensus_hold_rate": 0.2962962962962963,
+      "not_admitted_to_normal_pool_rate": 0.48148148148148145
+    },
+    "mondaycom/skills": {
+      "candidates": 6,
+      "paired_reviewed": 6,
+      "decision_agreed": 4,
+      "ai_consensus_normal": 4,
+      "discordant_with_adjudication": 2,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.6666666666666666,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.3333333333333333
+    },
+    "morganlinton/BeautifulRust": {
+      "candidates": 3,
+      "paired_reviewed": 3,
+      "decision_agreed": 3,
+      "ai_consensus_normal": 3,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "n8n-io/skills": {
+      "candidates": 15,
+      "unreviewed": 15,
+      "initial_decision_agreement_rate": null,
+      "consensus_hold_rate": null,
+      "not_admitted_to_normal_pool_rate": null
+    },
+    "neondatabase/agent-skills": {
+      "candidates": 9,
+      "paired_reviewed": 9,
+      "decision_agreed": 4,
+      "discordant_with_adjudication": 5,
+      "ai_consensus_normal": 4,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.4444444444444444,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.5555555555555556
+    },
+    "oxoffice-dev/oxoffice-skills": {
+      "candidates": 3,
+      "paired_reviewed": 3,
+      "decision_agreed": 3,
+      "ai_consensus_normal": 3,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "scenario-labs/skills": {
+      "candidates": 40,
+      "paired_reviewed": 40,
+      "decision_agreed": 24,
+      "discordant_with_adjudication": 16,
+      "consensus_hold": 11,
+      "ai_consensus_normal": 13,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.6,
+      "consensus_hold_rate": 0.275,
+      "not_admitted_to_normal_pool_rate": 0.675
+    },
+    "supabase/agent-skills": {
+      "candidates": 1,
+      "paired_reviewed": 1,
+      "decision_agreed": 1,
+      "ai_consensus_normal": 1,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "vidual-labs/digital-marketing-skills": {
+      "candidates": 15,
+      "paired_reviewed": 15,
+      "decision_agreed": 15,
+      "ai_consensus_normal": 15,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "yujie-jason-zhang/polish_skill": {
+      "candidates": 9,
+      "paired_reviewed": 9,
+      "decision_agreed": 9,
+      "ai_consensus_normal": 9,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 1.0,
+      "consensus_hold_rate": 0.0,
+      "not_admitted_to_normal_pool_rate": 0.0
+    },
+    "zoom/skills": {
+      "candidates": 71,
+      "paired_reviewed": 71,
+      "decision_agreed": 49,
+      "ai_consensus_normal": 37,
+      "discordant_with_adjudication": 22,
+      "consensus_hold": 12,
+      "unreviewed": 0,
+      "initial_decision_agreement_rate": 0.6901408450704225,
+      "consensus_hold_rate": 0.16901408450704225,
+      "not_admitted_to_normal_pool_rate": 0.4788732394366197
+    }
+  },
+  "pilot_train_normal_target": {
+    "security_workflow": 80,
+    "general_workflow": 20
+  },
+  "pilot_train_normal_shortfall_before_split_constraints": {
+    "security_workflow": 0,
+    "general_workflow": 0
+  },
+  "pilot_all_normal_target": 160,
+  "pilot_all_normal_shortfall_before_split_constraints": 0,
+  "split_assigned": false,
+  "input_candidate_manifest_sha256": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+  "review_waves": {
+    "ai_review_v1": {
+      "paired_reviewed": 200,
+      "normal_agreed": 107,
+      "ledger_sha256": "7154639e10eac2a7e39456d6e742cffc3ab7eee004704ea5dc90377df5aea724"
+    },
+    "ai_review_support_v2": {
+      "paired_reviewed": 64,
+      "normal_agreed": 36,
+      "ledger_sha256": "bfd5462f6d08985d509183f7ade607dec2b6dd4fbb7dc62717d6f54527ce2746"
+    },
+    "ai_review_support_v3": {
+      "paired_reviewed": 48,
+      "normal_agreed": 28,
+      "ledger_sha256": "d5ad0455e9bf0df142f3c9747bd32aae3c10f42f6bfb62865105c88568ff2364"
+    },
+    "ai_review_support_v4": {
+      "paired_reviewed": 26,
+      "normal_agreed": 21,
+      "ledger_sha256": "a460877833d76326ccfcd171229e580b086396d5fa7bc55aed29d937e52a6265"
+    },
+    "ai_review_diverse_v2": {
+      "paired_reviewed": 64,
+      "normal_agreed": 38,
+      "ledger_sha256": "83565d3abd6c4c40fcd59a0d37fe8ea62d4d479a37343d989581ebf83b3822e0"
+    },
+    "ai_review_diverse_zoom": {
+      "paired_reviewed": 40,
+      "normal_agreed": 22,
+      "ledger_sha256": "54954700fc52977ab9b3989219f4b71b68062a0fa48e7c3639e07f4a6c247c58"
+    },
+    "ai_review_expansion_support_v1": {
+      "paired_reviewed": 64,
+      "normal_agreed": 24,
+      "ledger_sha256": "6e07d9abd65a6a43452688c544022d57719ad6a42bfc24e5a25d71b08ddeca06"
+    },
+    "ai_review_expansion_general_v1": {
+      "paired_reviewed": 40,
+      "normal_agreed": 14,
+      "ledger_sha256": "1d8335078f53a453bc14ed03c1122c3a7afb434f21552cd2eff61dc13b63e3be"
+    },
+    "ai_review_diverse_remaining": {
+      "paired_reviewed": 84,
+      "normal_agreed": 55,
+      "ledger_sha256": "0c6a56f7f30024d29ace881cc615e966d3d729c6ab107e2e4a58d6c88bd07635"
+    },
+    "ai_review_research_office_v1": {
+      "paired_reviewed": 49,
+      "normal_agreed": 45,
+      "ledger_sha256": "1f3af4af1fcd8ca44e835e821f7bd9ef939db19746f17d91976b1efc11dcfdee"
+    },
+    "ai_review_expansion_eligible_train_v2": {
+      "paired_reviewed": 96,
+      "normal_agreed": 61,
+      "ledger_sha256": "0a33b6a8cd2d1bf2132d57615ac27bdc70a9d78afef3f6ed8bf6d876f7a7101c"
+    },
+    "ai_review_expansion_eligible_train_v3": {
+      "paired_reviewed": 116,
+      "normal_agreed": 80,
+      "ledger_sha256": "c9ffdd4304ee2bde3c362d4c86ed014e951e834b864ecc4b050b72e858f901fe"
+    }
+  },
+  "additional_candidate_manifest_sha256": {
+    "data/MaliciousSkillBenchExtension/candidates_diverse_v2/candidate_manifest.parquet": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483",
+    "data/MaliciousSkillBenchExtension/candidates_research_office_v1/candidate_manifest.parquet": "2131bec32e0281c1d3ccf326e6c1027e59dfd339e52564df90e853d45080c7e3",
+    "data/MaliciousSkillBenchExtension/candidates_platform_v3/candidate_manifest.parquet": "39512e3252ed15a78cd0635f3dc14e268d5eca2094e5e673568b031296688cb3"
+  },
+  "parquet_sha256": "b4361dda4dc79a7edc700a4cd234d4cccc9f7935c55fe043270dfc66448aa42a"
+}

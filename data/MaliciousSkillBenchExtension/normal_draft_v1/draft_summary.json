@@ -1,0 +1,21 @@
+{
+  "status": "uncommitted_normal_preview",
+  "normal_rows_by_preview_role": {
+    "train": 300,
+    "development": 75,
+    "test": 150
+  },
+  "pilot_rows_by_preview_role": {
+    "train": 100,
+    "development": 20,
+    "test": 40
+  },
+  "row_count": 525,
+  "inputs": {
+    "normal_pool_sha256": "c1162a8229f7102873a705c4db453aa733ec04edfa7acd627182a9bd8f630f71",
+    "nested_pilot_normal_preview_sha256": "fa848eb9c0e1283fa1dab9942a3b7c0c2c9bec01e87bf100fe2a734d56f19362",
+    "uncommitted_normal_preview_sha256": "d5a2a9607ff68a72088c8209e2197669a0834ec0d963a54c274f2b8de2bbdf52",
+    "capacity_audit_sha256": "3f17b6c019e39f314a136d34b5606479db61652f63f8c748ccfdabbeb964ab97"
+  },
+  "normal_draft_parquet_sha256": "1bf591d01c059aeba3f809bb290c11f0bc4f71e5d7f8f28d9da8f511714ee3f5"
+}

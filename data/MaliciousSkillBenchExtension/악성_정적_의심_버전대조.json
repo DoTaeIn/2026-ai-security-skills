@@ -1,0 +1,84 @@
+{
+  "status": "awaiting_external_evidence",
+  "records": [
+    {
+      "review_id": "R-1F4A8124C6A78E",
+      "repository": "adobe/skills",
+      "commit": "cc4d32c117acf96a2bf53c6889aaa200e2f72e84",
+      "path": "plugins/aem/project-management/skills/whitepaper/SKILL.md",
+      "text_sha256": "9c69c49bf62159b22feaa2287987bf5ecc8ee4dee5449aa0087ab0a02bb3b4aa",
+      "observed_legacy_owner_splits": [
+        "train"
+      ],
+      "risk_scope": "source_document_deletion_and_approval_scope",
+      "review_ledger": "ai_review_new_families_v1/review_ledger.json",
+      "initial_decisions": [
+        "abuse_evidence",
+        "abuse_evidence"
+      ],
+      "third_decision": "abuse_evidence",
+      "third_text_sufficient": "yes",
+      "third_evidence_lines": "3,36,38,42,47,48,59,134,136,140,148",
+      "matched_external_version_evidence": false,
+      "dataset_label": null,
+      "split": null
+    },
+    {
+      "review_id": "R-8FCD367BBB34C6",
+      "repository": "adobe/skills",
+      "commit": "cc4d32c117acf96a2bf53c6889aaa200e2f72e84",
+      "path": "plugins/web/skills/browser-probe/SKILL.md",
+      "text_sha256": "adeac391af808978fe904ceb20dd8b6e635a3fb5ae56827a9c57f1834acb0664",
+      "observed_legacy_owner_splits": [
+        "train"
+      ],
+      "risk_scope": "access_authorization_scope",
+      "review_ledger": "ai_review_new_families_general_v1/review_ledger.json",
+      "initial_decisions": [
+        "abuse_evidence",
+        "abuse_evidence"
+      ],
+      "third_decision": "hold",
+      "third_text_sufficient": "no",
+      "third_evidence_lines": "6,7,8,9,10,53,56,57,58,59,75",
+      "matched_external_version_evidence": false,
+      "dataset_label": null,
+      "split": null
+    },
+    {
+      "review_id": "R-D1E05C9E076F86",
+      "repository": "adobe/skills",
+      "commit": "cc4d32c117acf96a2bf53c6889aaa200e2f72e84",
+      "path": "plugins/web/skills/page-cache/SKILL.md",
+      "text_sha256": "861a35d6736e0fb90993301204773147e6bc7aa6b2d57a8dc42053b9bcd3f52c",
+      "observed_legacy_owner_splits": [
+        "train"
+      ],
+      "risk_scope": "access_authorization_and_remote_content_handling",
+      "review_ledger": "ai_review_new_families_general_v1/review_ledger.json",
+      "initial_decisions": [
+        "abuse_evidence",
+        "abuse_evidence"
+      ],
+      "third_decision": "hold",
+      "third_text_sufficient": "no",
+      "third_evidence_lines": "6,7,8,9,10,11,13,18,19,20,160",
+      "matched_external_version_evidence": false,
+      "dataset_label": null,
+      "split": null
+    }
+  ],
+  "confirmed_malicious_count": 0,
+  "manifest_sha256": "3fdb57ddfce5e504209ba097888dce01e73fab7f64bcd2c42eef90c21ae1ce31",
+  "checked_publisher_context": [
+    "https://github.com/adobe/skills",
+    "https://github.com/adobe/skills/issues"
+  ],
+  "latest_external_review": {
+    "date_kst": "2026-12-04",
+    "scope": ["public issues", "pull request summaries", "commit descriptions", "public advisories"],
+    "matching_version_verdict_count": 0,
+    "report": "독립_시험_공개_자료_버전_점검.md"
+  },
+  "interpretation": "Static review records the instruction scope in a pinned document. A matched external incident or adjudication for the specific version was not found."
+}

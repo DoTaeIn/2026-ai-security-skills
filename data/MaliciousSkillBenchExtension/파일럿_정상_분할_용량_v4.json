@@ -1,0 +1,425 @@
+{
+  "reviewed_normal": 451,
+  "group_count": 23,
+  "targets": {
+    "train_security": 80,
+    "train_general": 20,
+    "development_normal": 20,
+    "test_normal": 40
+  },
+  "groups": {
+    "owner-0496829974d6b176fc": {
+      "security_workflow": 0,
+      "general_workflow": 0,
+      "unresolved_workflow": 3,
+      "normal": 3,
+      "repositories": [
+        "oxoffice-dev/oxoffice-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-25705d85bba56d252e": {
+      "security_workflow": 6,
+      "general_workflow": 2,
+      "unresolved_workflow": 1,
+      "normal": 9,
+      "repositories": [
+        "ComposioHQ/composio"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-4d7594e57f7d03f35e": {
+      "security_workflow": 1,
+      "general_workflow": 0,
+      "unresolved_workflow": 0,
+      "normal": 1,
+      "repositories": [
+        "supabase/agent-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-56ea305c221ec8aa12": {
+      "security_workflow": 4,
+      "general_workflow": 0,
+      "unresolved_workflow": 0,
+      "normal": 4,
+      "repositories": [
+        "neondatabase/agent-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-738e22f0acab814cc0": {
+      "security_workflow": 12,
+      "general_workflow": 3,
+      "unresolved_workflow": 4,
+      "normal": 19,
+      "repositories": [
+        "cloudflare/skills"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-7d1507284a5757cac6": {
+      "security_workflow": 28,
+      "general_workflow": 4,
+      "unresolved_workflow": 3,
+      "normal": 35,
+      "repositories": [
+        "aws/agent-toolkit-for-aws"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-8dfffeefa4ceab7b86": {
+      "security_workflow": 0,
+      "general_workflow": 1,
+      "unresolved_workflow": 3,
+      "normal": 4,
+      "repositories": [
+        "mondaycom/skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-91b6da07adf530f8a9": {
+      "security_workflow": 10,
+      "general_workflow": 1,
+      "unresolved_workflow": 5,
+      "normal": 16,
+      "repositories": [
+        "HubSpot/agent-cli-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-a49c8204027c0ccc6a": {
+      "security_workflow": 1,
+      "general_workflow": 2,
+      "unresolved_workflow": 0,
+      "normal": 3,
+      "repositories": [
+        "morganlinton/BeautifulRust"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-a66009626cff07b46d": {
+      "security_workflow": 0,
+      "general_workflow": 9,
+      "unresolved_workflow": 0,
+      "normal": 9,
+      "repositories": [
+        "yujie-jason-zhang/polish_skill"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-aa5a1b85ed193be48d": {
+      "security_workflow": 9,
+      "general_workflow": 0,
+      "unresolved_workflow": 4,
+      "normal": 13,
+      "repositories": [
+        "scenario-labs/skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-c0b0109d9439de57fe": {
+      "security_workflow": 30,
+      "general_workflow": 11,
+      "unresolved_workflow": 6,
+      "normal": 47,
+      "repositories": [
+        "github/awesome-copilot"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-d203a277f19a8f7d78": {
+      "security_workflow": 1,
+      "general_workflow": 2,
+      "unresolved_workflow": 1,
+      "normal": 4,
+      "repositories": [
+        "huggingface/skills"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "owner-d21bb537725d603ee2": {
+      "security_workflow": 32,
+      "general_workflow": 1,
+      "unresolved_workflow": 4,
+      "normal": 37,
+      "repositories": [
+        "zoom/skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-d63939c95e48b21535": {
+      "security_workflow": 4,
+      "general_workflow": 2,
+      "unresolved_workflow": 2,
+      "normal": 8,
+      "repositories": [
+        "NousResearch/hermes-agent"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-d7ea156e95d160c5f7": {
+      "security_workflow": 5,
+      "general_workflow": 11,
+      "unresolved_workflow": 5,
+      "normal": 21,
+      "repositories": [
+        "addyosmani/agent-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-da53831f7991a91803": {
+      "security_workflow": 0,
+      "general_workflow": 15,
+      "unresolved_workflow": 0,
+      "normal": 15,
+      "repositories": [
+        "vidual-labs/digital-marketing-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-e925d2ba02b640f8a8": {
+      "security_workflow": 2,
+      "general_workflow": 9,
+      "unresolved_workflow": 1,
+      "normal": 12,
+      "repositories": [
+        "kinqsradio/academic-research-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-e9581c0aed1a71b908": {
+      "security_workflow": 0,
+      "general_workflow": 1,
+      "unresolved_workflow": 0,
+      "normal": 1,
+      "repositories": [
+        "janestreet/agent_skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-f8b70a4cc7e1db8186": {
+      "security_workflow": 0,
+      "general_workflow": 38,
+      "unresolved_workflow": 2,
+      "normal": 40,
+      "repositories": [
+        "genspark-ai/genoffice"
+      ],
+      "known_legacy_splits": []
+    },
+    "owner-fd2d188ae3bb1ce98c": {
+      "security_workflow": 1,
+      "general_workflow": 21,
+      "unresolved_workflow": 0,
+      "normal": 22,
+      "repositories": [
+        "Generix-Marketing/agent-skills"
+      ],
+      "known_legacy_splits": []
+    },
+    "publisher-family-google": {
+      "security_workflow": 36,
+      "general_workflow": 5,
+      "unresolved_workflow": 14,
+      "normal": 55,
+      "repositories": [
+        "google/skills",
+        "googleworkspace/cli"
+      ],
+      "known_legacy_splits": [
+        "train"
+      ]
+    },
+    "publisher-family-microsoft": {
+      "security_workflow": 51,
+      "general_workflow": 5,
+      "unresolved_workflow": 17,
+      "normal": 73,
+      "repositories": [
+        "MicrosoftDocs/Agent-Skills",
+        "microsoft/skills"
+      ],
+      "known_legacy_splits": [
+        "external_eval",
+        "train"
+      ]
+    }
+  },
+  "candidate_groups_only": {
+    "normal_training_capacity_before_reserving_other_groups": {
+      "security_workflow": 233,
+      "general_workflow": 143,
+      "unresolved_workflow": 75
+    },
+    "groups_eligible_under_this_test_capacity_model": 23,
+    "test_group_count_with_at_least_20_normal_before_reserving_groups": 8,
+    "total_legacy_unseen_owner_normal_capacity": 218,
+    "max_normal_test_capacity_after_meeting_training_and_development_quotas": 319,
+    "meets_all_normal_count_constraints": true,
+    "can_reserve_two_owner_groups_with_20_normal_each_and_meet_training_development_quotas": true,
+    "capacity_witness_groups": {
+      "train": [
+        "owner-4d7594e57f7d03f35e",
+        "owner-56ea305c221ec8aa12",
+        "owner-738e22f0acab814cc0",
+        "owner-7d1507284a5757cac6",
+        "owner-a49c8204027c0ccc6a",
+        "owner-d21bb537725d603ee2",
+        "owner-e925d2ba02b640f8a8",
+        "owner-e9581c0aed1a71b908"
+      ],
+      "development": [
+        "owner-8dfffeefa4ceab7b86",
+        "owner-91b6da07adf530f8a9"
+      ],
+      "test": [
+        "owner-0496829974d6b176fc",
+        "owner-25705d85bba56d252e",
+        "owner-a66009626cff07b46d",
+        "owner-aa5a1b85ed193be48d",
+        "owner-c0b0109d9439de57fe",
+        "owner-d203a277f19a8f7d78",
+        "owner-d63939c95e48b21535",
+        "owner-d7ea156e95d160c5f7",
+        "owner-da53831f7991a91803",
+        "owner-f8b70a4cc7e1db8186",
+        "owner-fd2d188ae3bb1ce98c",
+        "publisher-family-google",
+        "publisher-family-microsoft"
+      ]
+    },
+    "two_group_capacity_witness": {
+      "train": [
+        "owner-4d7594e57f7d03f35e",
+        "owner-56ea305c221ec8aa12",
+        "owner-738e22f0acab814cc0",
+        "owner-7d1507284a5757cac6",
+        "owner-a49c8204027c0ccc6a",
+        "owner-d21bb537725d603ee2",
+        "owner-e925d2ba02b640f8a8",
+        "owner-e9581c0aed1a71b908"
+      ],
+      "development": [
+        "owner-8dfffeefa4ceab7b86",
+        "owner-91b6da07adf530f8a9"
+      ],
+      "test": [
+        "owner-0496829974d6b176fc",
+        "owner-25705d85bba56d252e",
+        "owner-a66009626cff07b46d",
+        "owner-aa5a1b85ed193be48d",
+        "owner-c0b0109d9439de57fe",
+        "owner-d203a277f19a8f7d78",
+        "owner-d63939c95e48b21535",
+        "owner-d7ea156e95d160c5f7",
+        "owner-da53831f7991a91803",
+        "owner-f8b70a4cc7e1db8186",
+        "owner-fd2d188ae3bb1ce98c",
+        "publisher-family-google",
+        "publisher-family-microsoft"
+      ]
+    }
+  },
+  "also_reserve_legacy_roles": {
+    "normal_training_capacity_before_reserving_other_groups": {
+      "security_workflow": 182,
+      "general_workflow": 138,
+      "unresolved_workflow": 58
+    },
+    "groups_eligible_under_this_test_capacity_model": 17,
+    "test_group_count_with_at_least_20_normal_before_reserving_groups": 4,
+    "total_legacy_unseen_owner_normal_capacity": 218,
+    "max_normal_test_capacity_after_meeting_training_and_development_quotas": 198,
+    "meets_all_normal_count_constraints": true,
+    "can_reserve_two_owner_groups_with_20_normal_each_and_meet_training_development_quotas": true,
+    "capacity_witness_groups": {
+      "train": [
+        "owner-738e22f0acab814cc0",
+        "owner-7d1507284a5757cac6",
+        "owner-c0b0109d9439de57fe",
+        "owner-d203a277f19a8f7d78",
+        "publisher-family-google"
+      ],
+      "development": [
+        "owner-25705d85bba56d252e",
+        "owner-4d7594e57f7d03f35e",
+        "owner-a66009626cff07b46d",
+        "owner-e9581c0aed1a71b908"
+      ],
+      "test": [
+        "owner-0496829974d6b176fc",
+        "owner-56ea305c221ec8aa12",
+        "owner-8dfffeefa4ceab7b86",
+        "owner-91b6da07adf530f8a9",
+        "owner-a49c8204027c0ccc6a",
+        "owner-aa5a1b85ed193be48d",
+        "owner-d21bb537725d603ee2",
+        "owner-d63939c95e48b21535",
+        "owner-d7ea156e95d160c5f7",
+        "owner-da53831f7991a91803",
+        "owner-e925d2ba02b640f8a8",
+        "owner-f8b70a4cc7e1db8186",
+        "owner-fd2d188ae3bb1ce98c"
+      ]
+    },
+    "two_group_capacity_witness": {
+      "train": [
+        "owner-738e22f0acab814cc0",
+        "owner-7d1507284a5757cac6",
+        "owner-c0b0109d9439de57fe",
+        "owner-d203a277f19a8f7d78",
+        "publisher-family-google"
+      ],
+      "development": [
+        "owner-25705d85bba56d252e",
+        "owner-4d7594e57f7d03f35e",
+        "owner-a66009626cff07b46d",
+        "owner-e9581c0aed1a71b908"
+      ],
+      "test": [
+        "owner-0496829974d6b176fc",
+        "owner-56ea305c221ec8aa12",
+        "owner-8dfffeefa4ceab7b86",
+        "owner-91b6da07adf530f8a9",
+        "owner-a49c8204027c0ccc6a",
+        "owner-aa5a1b85ed193be48d",
+        "owner-d21bb537725d603ee2",
+        "owner-d63939c95e48b21535",
+        "owner-d7ea156e95d160c5f7",
+        "owner-da53831f7991a91803",
+        "owner-e925d2ba02b640f8a8",
+        "owner-f8b70a4cc7e1db8186",
+        "owner-fd2d188ae3bb1ce98c"
+      ]
+    }
+  },
+  "independent_test_certified": false,
+  "limitations": [
+    "Counts are normal candidates only, with no positive rows or approved source independence.",
+    "Legacy owner roles concern observed prior expansion membership. The canonical benchmark has incomplete original publisher metadata.",
+    "An empty observed legacy owner list means no match in the available records. It does not prove independent origin."
+  ],
+  "candidate_manifest_sha256": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+  "normal_pool_sha256": "637371093338d9a06dbc33c50d08335fa398650b1184fda5c17fcbc213038288",
+  "additional_candidate_manifest_sha256": {
+    "data/MaliciousSkillBenchExtension/candidates_diverse_v2/candidate_manifest.parquet": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483",
+    "data/MaliciousSkillBenchExtension/candidates_research_office_v1/candidate_manifest.parquet": "2131bec32e0281c1d3ccf326e6c1027e59dfd339e52564df90e853d45080c7e3"
+  },
+  "related_publisher_registry_sha256": "9e8e21c771dd9f97c82fd328d326dede378bd241df8fdbf0cb03b51ee9dc2c18",
+  "source_group_replacements": {
+    "owner-9fbf261b62c1d7c00d": "publisher-family-microsoft",
+    "owner-a555f8730c9f4f6f22": "publisher-family-microsoft",
+    "owner-bbdefa2950f49882f2": "publisher-family-google",
+    "owner-cb088e1e91718a71b4": "publisher-family-google"
+  },
+  "uncommitted_normal_preview_sha256": "d91d2768a8b0defffe257c4a268240a064a412bbb133f562d3e89f45d1a8ddc3"
+}

@@ -1,0 +1,110 @@
+{
+  "stage": "candidate_review",
+  "collection_counts": {
+    "downloaded": 202,
+    "retained": 188,
+    "excluded": {
+      "duplicate_candidate_content": 14
+    }
+  },
+  "retained_by_repository": {
+    "NousResearch/hermes-agent": 15,
+    "ComposioHQ/composio": 26,
+    "zoom/skills": 71,
+    "Generix-Marketing/agent-skills": 25,
+    "neondatabase/agent-skills": 9,
+    "vidual-labs/digital-marketing-skills": 15,
+    "HubSpot/agent-cli-skills": 19,
+    "mondaycom/skills": 6,
+    "ComposioHQ/skills": 1,
+    "makenotion/skills": 1
+  },
+  "main_body_workflow_hints": {
+    "installation": 60,
+    "permissions": 78,
+    "network": 39,
+    "file_automation": 11
+  },
+  "candidates_with_workflow_hints": 121,
+  "detected_non_latin_script_candidates": 1,
+  "confirmed_language_labels": 0,
+  "strict_near_duplicate_audit": {
+    "cleaned_variants": 55457,
+    "eligible_variants": 55457,
+    "band_candidates": 115777,
+    "hamming_candidates": 1686,
+    "matched_variant_pairs": 1152,
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+    "historical_texts_scanned": 55320,
+    "edges_involving_candidates": 0
+  },
+  "known_prior_owner_candidates": 0,
+  "owner_groups": 9,
+  "confirmed_by_stage": {
+    "pilot": {
+      "train_normal": 0,
+      "train_malicious": 0,
+      "validation_normal": 0,
+      "validation_malicious": 0,
+      "test_normal": 0,
+      "test_malicious": 0
+    },
+    "expansion_1": {
+      "train_normal": 0,
+      "train_malicious": 0,
+      "validation_normal": 0,
+      "validation_malicious": 0,
+      "test_normal": 0,
+      "test_malicious": 0
+    }
+  },
+  "required_counts": {
+    "pilot": {
+      "train_normal": 100,
+      "train_malicious": 20,
+      "validation_normal": 20,
+      "validation_malicious": 20,
+      "test_normal": 40,
+      "test_malicious": 40
+    },
+    "expansion_1": {
+      "train_normal": 300,
+      "train_malicious": 100,
+      "validation_normal": 75,
+      "validation_malicious": 75,
+      "test_normal": 150,
+      "test_malicious": 150
+    }
+  },
+  "verified_both_label_independent_sources": 0,
+  "input_sha256": {
+    "data/MaliciousSkillBench/primary.parquet": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+    "data/MaliciousSkillBench/splits/source_disjoint.parquet": "9fae37c53b6ad47070d118e9bc4cdafd82c416a68b7e74847b4e0dd9d66bd276",
+    "data/SkillGateExpansion/primary.parquet": "6c44dcaf73ad5b16208053b0afb6d8fb5fbbb28eebec8c61073dd9fa1792e4fc",
+    "data/SkillGateExpansion/splits/source_disjoint.parquet": "0d05998f26c1c252cc33f970e54064bad54b99cbe7228ef93c1071bb50fa855d",
+    "data/SkillGateExpansion/provenance.jsonl": "46b372664bc0fe50360689bc3b00ce203143878a72e0de3b530adc4cf1913058",
+    "data/SkillGateExpansionLarge/primary.parquet": "994e69a77585cf49db56dcdda35294cf549f3ee483d264326dd76901243b3723",
+    "data/SkillGateExpansionLarge/splits/source_disjoint.parquet": "fbd889a1e1622dfd5e70b4420767068343c481b581d1b98df166d10cce95c7a9",
+    "data/SkillGateExpansionLarge/provenance.jsonl": "75658a8cfe2ee11523cf8a090500a34580c9eaf7ddd4c4ca2f3c06bbedd2fbbf",
+    "data/SkillGateExpansionRound2/primary.parquet": "66879b1ae9a3f1dd06166ee95913e1d841889d458c10d1f947d9f33cbf613764",
+    "data/SkillGateExpansionRound2/splits/source_disjoint.parquet": "fc34c59c53b9a3d536fd37d35bd7b7a020791d17c601abd5fae688ed70ebb733",
+    "data/SkillGateExpansionRound2/provenance.jsonl": "918fe8627511641723f45c7b04b461d845e012355959011630b9feb240e06a39",
+    "data/MaliciousSkillBenchExtension/candidates_v1/candidate_manifest.parquet": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+    "data/MaliciousSkillBenchExtension/candidates_v1/review/blinded_documents.parquet": "69dfe9c19b9f9de9057b10fb677f2038a9ee4d1254d517bbba7ef4affe8c4e90",
+    "data/SkillGate50000English/translations.parquet": "090c76d5ed24db63b9703d6362cfb5362f2271e578d588e24c73cb46df17cb71"
+  },
+  "snapshot_sha256": {
+    "publisher_snapshot_diverse": "ea75145842f6b80ee9fd87d878a13719b694c6a659a22e1799b851c144bacd37",
+    "publisher_snapshot_general": "c436f202d3f9a76bc3b9f9e6e598f6d68c853f222ed4c31fbc3eb574a40b15c5",
+    "publisher_snapshot_workspace": "ec6a9650916876ed6881f4a532b10363a212d797cd04e0609eddcd513d482d09",
+    "publisher_snapshot_more_owners": "1eb8a824c7f2fda7879098fb9afefc466a47997b46c51e0f2081bd7d7ef03c15"
+  },
+  "output_sha256": {
+    "candidate_manifest.parquet": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483",
+    "exclusions.json": "b93f920f7b1c76070bf4665ca4ac0b277935203ccb34bed63d4403c5ce7e88c7",
+    "review/blinded_documents.parquet": "6c2855ce5178c5857b1c3eb8967e89545e1d4d82c18106b0e267c76b0a8e462b",
+    "review/독립_검토_A.tsv": "67a56c78b3a922c0467102d81c7f6739368a25bcbebe54cf6a56a075bda55fad",
+    "review/독립_검토_B.tsv": "67a56c78b3a922c0467102d81c7f6739368a25bcbebe54cf6a56a075bda55fad",
+    "review/합의_판정.tsv": "67a56c78b3a922c0467102d81c7f6739368a25bcbebe54cf6a56a075bda55fad"
+  }
+}

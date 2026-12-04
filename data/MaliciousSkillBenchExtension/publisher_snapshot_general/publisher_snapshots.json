@@ -1,0 +1,28 @@
+[
+  {
+    "repository": "HubSpot/agent-cli-skills",
+    "commit": "b310eb544776345b512163e1db99badf712068d0",
+    "eligible_paths": 19,
+    "collected": 19,
+    "missing": {},
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "mondaycom/skills",
+    "commit": "811894dca5388c7eb7fce460003c215d3e88f0fe",
+    "eligible_paths": 6,
+    "collected": 6,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "makenotion/skills",
+    "commit": "10e976aa591995fd60c75ef13beba1a8aa827fcc",
+    "eligible_paths": 2,
+    "collected": 1,
+    "missing": {
+      "skills/notion-cli/SKILL.md": "nested_license_requires_review"
+    },
+    "license": "MIT"
+  }
+]

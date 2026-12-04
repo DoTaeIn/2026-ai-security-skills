@@ -1,0 +1,24 @@
+{
+  "input": "data/SkillGateExpansion/malicious_metadata.parquet",
+  "sha256": "389195e0ec44a7cf231d3ce38f80683c00c1f0f0b814fe1db5faf65bc3c50ce6",
+  "rows": 240,
+  "source_counts": [
+    {
+      "source_id": "SRC002",
+      "label": "1",
+      "evidence_type": "human+runtime",
+      "rows": 157
+    },
+    {
+      "source_id": "SRC004",
+      "label": "1",
+      "evidence_type": "static",
+      "rows": 83
+    }
+  ],
+  "nonempty_exact_hash": 0,
+  "nonempty_public_text_sha256": 0,
+  "nonempty_text_rows": 0,
+  "rows_with_original_commit_field": 0,
+  "new_admissible_rows": 0
+}

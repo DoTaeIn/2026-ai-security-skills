@@ -1,0 +1,14 @@
+{
+  "wave": "normal_support_candidates",
+  "selected": 64,
+  "per_topic_requested": 16,
+  "topic_counts": {
+    "installation": 16,
+    "permissions": 16,
+    "file_automation": 16,
+    "network": 16
+  },
+  "owner_groups": 8,
+  "prior_review_overlap": 0,
+  "split_assigned": false
+}

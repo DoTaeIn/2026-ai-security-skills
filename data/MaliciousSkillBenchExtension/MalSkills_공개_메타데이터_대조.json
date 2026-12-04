@@ -1,0 +1,30 @@
+{
+  "dataset": "MalSkills controlled benchmark",
+  "commit": "46d60f09cef00fd3a9c01272be63dbd273ab4444",
+  "metadata_only": true,
+  "csv_sha256": "326552728e51e4ae2cd48eafa45a106e8f95af3073633711dbd05b67102119c3",
+  "fields": [
+    "Source",
+    "Registry",
+    "Skill_name",
+    "Label",
+    "Ground_truth_path"
+  ],
+  "documents": 200,
+  "by_registry_source_label": [
+    {
+      "Registry": "clawhub",
+      "Source": "ClawHub",
+      "Label": "benign",
+      "records": 100
+    },
+    {
+      "Registry": "clawhub",
+      "Source": "Koi Security",
+      "Label": "malicious",
+      "records": 100
+    }
+  ],
+  "independent_new_source": false,
+  "reason": "All rows are from ClawHub. The original MaliciousSkillBench already uses ClawHub (SRC007 and within SRC001). This table is not the paper's Wild-Skills-150K review ledger."
+}

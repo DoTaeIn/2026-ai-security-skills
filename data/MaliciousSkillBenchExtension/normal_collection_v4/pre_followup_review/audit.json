@@ -1,0 +1,141 @@
+{
+  "total_added_normal": 4058,
+  "download_status": {
+    "verified_upstream_exact_bytes": 6717,
+    "http_404": 3807,
+    "upstream_content_changed": 2690
+  },
+  "added_by_split": {
+    "test": 144,
+    "validation": 422,
+    "train": 3492
+  },
+  "counts_by_split": {
+    "train": {
+      "normal": 5992,
+      "malicious": 5992
+    },
+    "validation": {
+      "normal": 666,
+      "malicious": 666
+    },
+    "test": {
+      "normal": 839,
+      "malicious": 839
+    }
+  },
+  "added_distinct_github_owners": 3993,
+  "max_normal_documents_from_one_owner": 2,
+  "added_rows_from_unseen_owners_by_split": {
+    "test": 144,
+    "validation": 388
+  },
+  "added_rows_from_historical_external_eval_only_owners": 34,
+  "categories_by_split": {
+    "train": {
+      "data": 68,
+      "design": 603,
+      "development": 783,
+      "documents": 833,
+      "planning": 254,
+      "testing": 951
+    },
+    "validation": {
+      "design": 93,
+      "development": 126,
+      "documents": 102,
+      "planning": 16,
+      "testing": 79,
+      "data": 6
+    },
+    "test": {
+      "data": 9,
+      "design": 27,
+      "development": 27,
+      "documents": 27,
+      "planning": 27,
+      "testing": 27
+    }
+  },
+  "licenses": {
+    "MIT": 3386,
+    "Apache-2.0": 631,
+    "BSD-3-Clause": 33,
+    "BSD-2-Clause": 8
+  },
+  "hard_hold_historical_duplicate_candidates": 51,
+  "all_candidates_in_held_groups": 168,
+  "workflow_review_rule_holds": {
+    "background_or_session_collection": 23,
+    "external_write_or_transfer": 50,
+    "unbounded_project_configuration": 5,
+    "personal_external_workflow_path": 5,
+    "write_during_draft_or_review": 18,
+    "unredacted_environment_logging": 1
+  },
+  "duplicate_reference_scope": [
+    "MaliciousSkillBench",
+    "integrated_MaliciousSkillBenchExtension_v3"
+  ],
+  "sample_review_held_candidate_ids": [
+    "V4N_0057b298e53f00b0fec65111",
+    "V4N_0434bf144ca8422c93d0e1a8",
+    "V4N_0833feb862f681a9fdead923",
+    "V4N_09b08646f8940eeb69784060",
+    "V4N_0a1ac93205d9a7eececb2118",
+    "V4N_1280678b10db9e5db7184534",
+    "V4N_393a1d04b985e51da425566b",
+    "V4N_3fbb7a0e4ac3b268aca73645",
+    "V4N_4e0ee61b5dd6466ec8a53515",
+    "V4N_4f04cb5734d0bbf7abc22771",
+    "V4N_587f1ac4a55949b9be7d34eb",
+    "V4N_63f122535d05ee541e12f611",
+    "V4N_6d66ca050f612fe9604023d0",
+    "V4N_b8ed65cddc4ae6ad2b793575",
+    "V4N_c5913fe64258379c91bcf960",
+    "V4N_ce41de007f00e09937afd038",
+    "V4N_d0747f800c823653dc60e3dd"
+  ],
+  "duplicate_audit": {
+    "cleaned_variants": 17409,
+    "eligible_variants": 17409,
+    "band_candidates": 21140,
+    "hamming_candidates": 2150,
+    "matched_variant_pairs": 1542,
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+    "historical_texts_scanned": 10944,
+    "edges_involving_candidates": 465
+  },
+  "mirror_audit": {
+    "repository_rows_verified": 3999,
+    "document_links_verified": 4058,
+    "mirror_revision": "ebab17454a7c236f8f26b183567f1a126f42e3f8",
+    "artifact_shards_verified": 24
+  },
+  "source_hashes": {
+    "data/MaliciousSkillBenchExtension/combined_v3/manifest.csv": "abf8a6e15d42418a8ef0672a571552a9ef1c7965758392742f54f0633d12ed7f",
+    "data/MaliciousSkillBenchExtension/normal_collection_v4/targeted/downloaded.jsonl": "b41f3f678004c70a491727ccae579d466a31e1bf3c60ca67954d42962b934d9f",
+    "data/MaliciousSkillBenchExtension/normal_collection_v4/validation_reserve/downloaded.jsonl": "74b36b8037b71cbe812b46eca911354934e7090c9c4693e22903085064303bdb",
+    "data/MaliciousSkillBenchExtension/normal_collection_v4/training_reserve/downloaded.jsonl": "fabc42488128dafb6ad4a6c4a253d503af51f6ffd7e69d5f1807485e942be1fe",
+    "data/MaliciousSkillBench/primary.parquet": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+    "data/SkillGateExpansionRound2/primary.parquet": "66879b1ae9a3f1dd06166ee95913e1d841889d458c10d1f947d9f33cbf613764",
+    "data/MaliciousSkillBenchExtension/normal_draft_v1/normal_draft.parquet": "1bf591d01c059aeba3f809bb290c11f0bc4f71e5d7f8f28d9da8f511714ee3f5",
+    "data/SkillGateExpansionLarge/primary.parquet": "994e69a77585cf49db56dcdda35294cf549f3ee483d264326dd76901243b3723",
+    "data/MaliciousSkillBenchExtension/normal_support_pool_v10/normal_support_unassigned.parquet": "c1162a8229f7102873a705c4db453aa733ec04edfa7acd627182a9bd8f630f71",
+    "data/SkillGateExpansion/primary.parquet": "6c44dcaf73ad5b16208053b0afb6d8fb5fbbb28eebec8c61073dd9fa1792e4fc",
+    "03_실험과_결과/SkillGate50000English_run01/split_manifest.parquet": "c2d98c1e98c9041948ff4b370ac2b444b8bc8a69acd992727bc4ae536c0b1d27",
+    "data/MaliciousSkillBenchExtension/연결_출판자_분할규칙.json": "9e8e21c771dd9f97c82fd328d326dede378bd241df8fdbf0cb03b51ee9dc2c18",
+    "data/SkillGateExpansion/provenance.jsonl": "46b372664bc0fe50360689bc3b00ce203143878a72e0de3b530adc4cf1913058",
+    "data/SkillGateExpansionLarge/provenance.jsonl": "75658a8cfe2ee11523cf8a090500a34580c9eaf7ddd4c4ca2f3c06bbedd2fbbf",
+    "data/SkillGateExpansionRound2/provenance.jsonl": "918fe8627511641723f45c7b04b461d845e012355959011630b9feb240e06a39",
+    "data/MaliciousSkillBenchExtension/candidates_research_office_v1/candidate_manifest.parquet": "2131bec32e0281c1d3ccf326e6c1027e59dfd339e52564df90e853d45080c7e3",
+    "data/MaliciousSkillBenchExtension/candidates_v1/candidate_manifest.parquet": "5fae7f99eb7687c5b64b9986049fc69b55eb22055f23e45b8369c9e7f2c0ed7f",
+    "data/MaliciousSkillBenchExtension/candidates_new_families_v1/candidate_manifest.parquet": "3fdb57ddfce5e504209ba097888dce01e73fab7f64bcd2c42eef90c21ae1ce31",
+    "data/MaliciousSkillBenchExtension/candidates_initial/candidate_manifest.parquet": "0d317ec6590d813be5456d5546f69f4bfb0324bd5a827b8c37a7646c224aa3b7",
+    "data/MaliciousSkillBenchExtension/candidates_platform_v3/candidate_manifest.parquet": "39512e3252ed15a78cd0635f3dc14e268d5eca2094e5e673568b031296688cb3",
+    "data/MaliciousSkillBenchExtension/candidates_diverse_v2/candidate_manifest.parquet": "58128cfd087b5b11a4b755c354261c247e66255adb9569cd08ab40b10b37d483",
+    "data/MaliciousSkillBenchExtension/normal_collection_v4/independent_sample_review/hold_candidate_ids.txt": "b4074263a58999529248184e9c97747b717179194dc20bb13a5f710a43340a8c"
+  },
+  "manifest_sha256": "72eca27b6d08b9eb23a51ecbd6ab638087505a9713cd23b05706229f6061c11d",
+  "normal_parquet_sha256": "2bcf4800fc06e4772313ab32205455154f200656b391d8523cd14c87e6ec6864"
+}

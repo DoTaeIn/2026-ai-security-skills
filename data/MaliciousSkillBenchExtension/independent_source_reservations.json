@@ -1,0 +1,73 @@
+{
+  "as_of_kst": "2026-12-04",
+  "status": "candidate_sources_only",
+  "required_qualified_sources": 2,
+  "required_pilot_rows_per_source": {
+    "normal": 20,
+    "malicious": 20
+  },
+  "qualified_sources": 0,
+  "verified_new_malicious_rows": 0,
+  "malicious_rows_still_required": {
+    "pilot": {"train": 20, "development": 20, "test": 40},
+    "expansion_1_cumulative": {"train": 100, "development": 75, "test": 150}
+  },
+  "normal_preview_evidence": {
+    "pilot_manifest": "파일럿_정상_누적_배치_미확정.csv",
+    "expansion_1_manifest": "1차_확대_정상_배치_미확정.csv",
+    "group_audit_and_manifest_hashes": "1차_확대_정상_분할_용량_v6.json",
+    "normal_draft_parquet": "normal_draft_v1/normal_draft.parquet",
+    "normal_draft_hashes": "normal_draft_v1/draft_summary.json",
+    "pilot_test_candidates_by_repository": [
+      {"repository": "genspark-ai/genoffice", "normal_candidates": 20, "verified_new_malicious_rows": 0},
+      {"repository": "Generix-Marketing/agent-skills", "normal_candidates": 20, "verified_new_malicious_rows": 0}
+    ]
+  },
+  "positive_evidence_audit": {
+    "pinned_static_risk_candidates": 3,
+    "external_verdicts_matched_to_those_versions": 0,
+    "candidate_evidence": "악성_정적_의심_버전대조.json",
+    "external_pinned_documents_checked_for_baseline_overlap": 3,
+    "external_pinned_documents_matching_baseline_exactly": 3,
+    "external_pinned_baseline_overlap_audit": "외부_고정버전_본문_대조.json",
+    "public_route_audit": "독립_시험_공개_자료_버전_점검.md"
+  },
+  "shortlist": [
+    {
+      "venue": "LobeHub",
+      "route": "Skills Zoo v1.0.0",
+      "public_paper_confirmed_malicious_count": 83,
+      "published_per_venue_benign_count": null,
+      "verified_version_matched_rows": 0,
+      "availability": "gated",
+      "evidence": "https://arxiv.org/html/2606.23416v1#S5.SS2",
+      "access_information": "https://bacemtayeb.github.io/skills-zoo-portal/"
+    },
+    {
+      "venue": "Skills Directory",
+      "route": "MalSkills Wild-Skills-150K",
+      "public_paper_confirmed_malicious_count": 25,
+      "published_per_venue_benign_count": null,
+      "verified_version_matched_rows": 0,
+      "availability": "public_aggregate_only_for_this_venue",
+      "evidence": "https://arxiv.org/html/2603.27204v2#S5.SS5"
+    },
+    {
+      "venue": "SkillsLLM",
+      "route": "MalSkills Wild-Skills-150K",
+      "public_paper_confirmed_malicious_count": 25,
+      "published_per_venue_benign_count": null,
+      "verified_version_matched_rows": 0,
+      "availability": "public_aggregate_only_for_this_venue",
+      "evidence": "https://arxiv.org/html/2603.27204v2#S5.SS5",
+      "priority": "alternate"
+    }
+  ],
+  "excluded_as_new_venue": [
+    {
+      "venue": "ClawHub",
+      "reason": "Represented in the MaliciousSkillBench source registry and constituent benchmark.",
+      "evidence": "https://github.com/protectskills/MaliciousSkillBench/blob/main/metadata/source_registry.csv"
+    }
+  ]
+}

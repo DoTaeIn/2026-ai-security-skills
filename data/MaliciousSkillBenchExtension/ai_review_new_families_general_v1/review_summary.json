@@ -1,0 +1,36 @@
+{
+  "submitted_a": 53,
+  "submitted_b": 53,
+  "both_reviewed": 53,
+  "decisions_in_agreement": 42,
+  "raw_agreement": 0.7924528301886793,
+  "cohen_kappa": 0.24871134020618582,
+  "status_counts": {
+    "discordant_with_adjudication": 11,
+    "ai_consensus_normal": 40,
+    "awaiting_version_matched_external_evidence": 2
+  },
+  "normal_by_repository": {
+    "adobe/skills": 40
+  },
+  "normal_by_agreed_workflow": {
+    "일반 업무": 22,
+    "파일 접근·자동화": 6,
+    "workflow_disagreement": 11,
+    "인증·권한": 1
+  },
+  "normal_source_groups": 1,
+  "independent_test_committed": 0,
+  "published_training_rows": 0,
+  "review_a_sha256": "82d7bc9975b1137fc85fe51713b4ba7fa212193456c105b4112b87dfd59acf3f",
+  "review_b_sha256": "35d6c4d028f1c205c07392a4504669fe1dd6345d5812be74eec52d1da6841226",
+  "second_review_submissions": {
+    "B": 53
+  },
+  "review_b2_sha256": null,
+  "adjudicator_reviewed_disagreements": 11,
+  "adjudicator_initial_sha256": "ce6200d5ff7718199fab8289955d67f7bd3574d689ad0aa3816c90ce06617a36",
+  "adjudicator_comparison_sha256": null,
+  "candidate_manifest_sha256": "3fdb57ddfce5e504209ba097888dce01e73fab7f64bcd2c42eef90c21ae1ce31",
+  "review_order_sha256": "3279c62798cae5552a252a36943c848421e0afafa7b10d76e5522ec0f3c97400"
+}

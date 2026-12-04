@@ -1,0 +1,22 @@
+[
+  {
+    "repository": "zoom/skills",
+    "commit": "6b69d0325103d6cddd0c0880f922f9fdcf86ceb5",
+    "eligible_paths": 0,
+    "collected": 0,
+    "missing": {},
+    "license": "MIT"
+  },
+  {
+    "repository": "NousResearch/hermes-agent",
+    "commit": "82d59654ddc805afa47f9a05fdb413fd0e07e186",
+    "eligible_paths": 18,
+    "collected": 15,
+    "missing": {
+      "skills/creative/humanizer/SKILL.md": "nested_license_requires_review",
+      "skills/productivity/microsoft-office/SKILL.md": "nested_license_requires_review",
+      "skills/productivity/pdf/SKILL.md": "nested_license_requires_review"
+    },
+    "license": "MIT"
+  }
+]

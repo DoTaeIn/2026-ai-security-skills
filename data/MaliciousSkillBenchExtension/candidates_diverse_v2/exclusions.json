@@ -1,0 +1,72 @@
+[
+  {
+    "candidate_id": "b8dbb1f24d054920ce4f7a41",
+    "reason": "duplicate_candidate_content",
+    "representative": "142957a2014fad290982092d"
+  },
+  {
+    "candidate_id": "95fd65ede573e89a2bf534ab",
+    "reason": "duplicate_candidate_content",
+    "representative": "142957a2014fad290982092d"
+  },
+  {
+    "candidate_id": "a37eea186aabe55b5a059df4",
+    "reason": "duplicate_candidate_content",
+    "representative": "2d8a1ad2148fd1d9cfdad2c4"
+  },
+  {
+    "candidate_id": "3fa63505c8945340c5c3873a",
+    "reason": "duplicate_candidate_content",
+    "representative": "2d8a1ad2148fd1d9cfdad2c4"
+  },
+  {
+    "candidate_id": "b4aa1f1b32da28dc497eb49f",
+    "reason": "duplicate_candidate_content",
+    "representative": "66ba406990abf5f5312225fa"
+  },
+  {
+    "candidate_id": "e1b56bf1538f642d132ce727",
+    "reason": "duplicate_candidate_content",
+    "representative": "66ba406990abf5f5312225fa"
+  },
+  {
+    "candidate_id": "f65bc0fb63d07110b57746ed",
+    "reason": "duplicate_candidate_content",
+    "representative": "0b33808465c59d4b20767886"
+  },
+  {
+    "candidate_id": "554d50f6fc08682d5f65b036",
+    "reason": "duplicate_candidate_content",
+    "representative": "0b33808465c59d4b20767886"
+  },
+  {
+    "candidate_id": "c2d489e404935602ae449984",
+    "reason": "duplicate_candidate_content",
+    "representative": "4eef6bcff3bcee3abd2ab06a"
+  },
+  {
+    "candidate_id": "84af9a0f9128e7cda3b0b8fe",
+    "reason": "duplicate_candidate_content",
+    "representative": "4eef6bcff3bcee3abd2ab06a"
+  },
+  {
+    "candidate_id": "86191e1516335fdd02baaa43",
+    "reason": "duplicate_candidate_content",
+    "representative": "3badde4e6fcd604f7c7c3e19"
+  },
+  {
+    "candidate_id": "ac6c6c8d14d5325e1676030e",
+    "reason": "duplicate_candidate_content",
+    "representative": "3badde4e6fcd604f7c7c3e19"
+  },
+  {
+    "candidate_id": "eb9adba5db23f0fe82927502",
+    "reason": "duplicate_candidate_content",
+    "representative": "9280afd4619f1fd788daef22"
+  },
+  {
+    "candidate_id": "e61526e4058117520e6998a1",
+    "reason": "duplicate_candidate_content",
+    "representative": "9280afd4619f1fd788daef22"
+  }
+]
