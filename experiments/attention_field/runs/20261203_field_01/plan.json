@@ -1,0 +1,78 @@
+{
+  "seed": 42,
+  "device": "mps",
+  "input": "Original ExData prepared text and existing frozen token cache, NOT translated English corpus; max100k chars,128-token windows,stride110,uniform cap16chunks",
+  "encoder": "Security-pretrained MiniLM backbone384 frozen before any benchmark-label training",
+  "trainable": "384->128 projection + positional embeddings + two 4-head Transformer encoder layers + gated attention pooling + normalized document128 + classifier",
+  "class_counts_train": [
+    30464,
+    5874
+  ],
+  "loss_class_weights": [
+    0.5964089035987854,
+    3.0931222438812256
+  ],
+  "class_balance": "Natural document counts, inverse-frequency weighted CE; no oversampling",
+  "warmup": "1 shared linear-head attention epoch, identical warm-start for both arms",
+  "variants": [
+    "linear",
+    "gravity"
+  ],
+  "epochs_max": 4,
+  "early_stopping": 2,
+  "batch_size": 128,
+  "lr": 0.0003,
+  "gravity": {
+    "prototypes_per_class": 16,
+    "class_mass_sum": 1,
+    "epsilon": 0.05,
+    "alpha_bounds": [
+      0.5,
+      4
+    ],
+    "initialization": "KMeans on up to2048 TRAIN vectors per class from shared warm-start",
+    "extra_loss": ".05 prototype distance margin(.2) + .001 within-class diversity hinge(.3)"
+  },
+  "selection": "Lowest real validation FPR at validation target TPR .956; ties highest macro F1; checkpoints and thresholds fixed before test predictions",
+  "test_policy": "Final predictions only after both checkpoints fixed; no abstention/Unknown applied to hide false positives",
+  "limits": "Single seed, reused exploratory official holdout; additional normal labels weak_static. Frozen English encoder with multilingual original text, cap16 can omit content. This compares trained systems, not only heads on identical final embeddings.",
+  "source_hashes": {
+    "predict.py": "f61fedc2a07bb6d5fa71ee7829827df3843558ff0a350702c89c2572dd257261",
+    "cache.py": "64759b39faf159bd5ff3780c84d7dd981543915e2132766f8a30c04ce175c55a",
+    "network.py": "bda2f8f0aa22f803f768743c130f9f909d86fdfaf42a9da537a6672298db25aa",
+    "train.py": "c88ef4c320770d67bfc155f79c4b3859cb51986d509528e956c19a6dd62264b4",
+    "analyze.py": "f61d73a196fe187df8b0a9544872f95ec490b4f02f54bf51bb9bc7056823d81b"
+  },
+  "input_manifest": {
+    "rows": 49860,
+    "chunks": 553342,
+    "unique_chunks": 546094,
+    "dimension": 384,
+    "dtype": "float16, converted to float32 during training",
+    "device": "mps",
+    "encoder": "all-MiniLM-L6-v2 security backbone, finetune_external.pt before any benchmark-label training",
+    "encoder_sha256": "0ca7c91a4975ca94644db08e406581824a43ae5c0409d5938f32220881a1eb59",
+    "encoder_trainable": false,
+    "ids_sha256": "2832c85c646e0b6d659fed170cfe1f5b7d63b8512c2293eb7f03943983bff9c5",
+    "input_manifest": {
+      "rows": 49860,
+      "ids_sha256": "2832c85c646e0b6d659fed170cfe1f5b7d63b8512c2293eb7f03943983bff9c5",
+      "prepared_sha256": "fa2e4032e1d3d4c1cd2ae5e02037408228d18b0efe181b44a3df452a1eedb15d",
+      "ft_vocabulary": 943357,
+      "new_fixed_ft_words": 756166,
+      "max_chunks": 16,
+      "slots": 32,
+      "max_chars": 100000,
+      "ft_window": 512,
+      "ft_stride": 448,
+      "minilm_window": 128,
+      "minilm_stride": 110,
+      "lookup_policy": "Full input text supplies ID lookup into fixed externally pretrained fastText vectors; no learned token ID parameters or fitted vocabulary/IDF statistics. Includes heldout text for deterministic frozen lookup only.",
+      "float_dtype": "float32",
+      "source_sha256": "f32e3ac75d4d2edb2e77a4318b7ac0988c0f821134b8c91317cbd82b41a59c7c"
+    },
+    "labels_used": false,
+    "normalized_mean_pooling": "mean of visible tokens including CLS/SEP, same as original security backbone",
+    "seconds": 357.0
+  }
+}

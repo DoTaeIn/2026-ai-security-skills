@@ -1,0 +1,7 @@
+protocol,split,n,exact_text_matches_train,known_source_fraction,benign,malicious
+random,validation,974,0,1.0,224,750
+random,test,1947,0,1.0,447,1500
+m_structural_disjoint,validation,974,0,1.0,224,750
+m_structural_disjoint,test,1947,0,1.0,447,1500
+source_disjoint,validation,833,0,1.0,169,664
+source_disjoint,test,1384,0,0.0,545,839

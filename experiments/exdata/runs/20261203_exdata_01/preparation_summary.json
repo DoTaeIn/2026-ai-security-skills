@@ -1,0 +1,199 @@
+{
+  "rows": 50000,
+  "selected_group_split_seed": 61,
+  "counts": [
+    {
+      "split": "excluded",
+      "label": 0,
+      "n": 1
+    },
+    {
+      "split": "excluded",
+      "label": 1,
+      "n": 139
+    },
+    {
+      "split": "external_eval",
+      "label": 0,
+      "n": 8103
+    },
+    {
+      "split": "test",
+      "label": 0,
+      "n": 545
+    },
+    {
+      "split": "test",
+      "label": 1,
+      "n": 839
+    },
+    {
+      "split": "train",
+      "label": 0,
+      "n": 30464
+    },
+    {
+      "split": "train",
+      "label": 1,
+      "n": 5874
+    },
+    {
+      "split": "validation",
+      "label": 0,
+      "n": 3382
+    },
+    {
+      "split": "validation",
+      "label": 1,
+      "n": 653
+    }
+  ],
+  "link_edges": {
+    "structural_family": 2930,
+    "canonical_body": 42,
+    "normalized_text": 1,
+    "owner_family": 40260,
+    "owner": 15822,
+    "strict_near_duplicate": 164
+  },
+  "exact_label_conflict_groups": 0,
+  "exclusions": {
+    "candidate_group_shared_with_locked_holdout": 131,
+    "upstream_excluded": 8,
+    "normalized_text_duplicate": 1
+  },
+  "groups": {
+    "excluded": 38,
+    "external_eval": 4922,
+    "test": 849,
+    "train": 22775,
+    "validation": 2531
+  },
+  "near_duplicate_policy": "Conservative SimHash<=3 plus >=.9 256-shingle sketch Jaccard, metadata/owner/family union; no claim of exhaustive semantic-duplicate detection",
+  "max_model_chars": 100000,
+  "oversize_documents": 1,
+  "scope": "New ExData protocol, not the original official source-disjoint training protocol",
+  "evaluation": "Official test and external weak-normal holdout reported separately, plus pooled holdout as descriptive only",
+  "split_search": [
+    {
+      "seed": 42,
+      "score": 0.0044316498645381175,
+      "validation_rows": 3987,
+      "validation_malicious": 662
+    },
+    {
+      "seed": 43,
+      "score": 0.012063298877087847,
+      "validation_rows": 4008,
+      "validation_malicious": 710
+    },
+    {
+      "seed": 44,
+      "score": 0.011274571077059259,
+      "validation_rows": 4037,
+      "validation_malicious": 591
+    },
+    {
+      "seed": 45,
+      "score": 0.004404309442626833,
+      "validation_rows": 4079,
+      "validation_malicious": 670
+    },
+    {
+      "seed": 46,
+      "score": 0.012415338166863493,
+      "validation_rows": 4008,
+      "validation_malicious": 584
+    },
+    {
+      "seed": 47,
+      "score": 0.013870749286163914,
+      "validation_rows": 3952,
+      "validation_malicious": 578
+    },
+    {
+      "seed": 48,
+      "score": 0.002703191350547751,
+      "validation_rows": 4021,
+      "validation_malicious": 638
+    },
+    {
+      "seed": 49,
+      "score": 0.005668580568572251,
+      "validation_rows": 4100,
+      "validation_malicious": 671
+    },
+    {
+      "seed": 50,
+      "score": 0.009008567531960623,
+      "validation_rows": 3955,
+      "validation_malicious": 616
+    },
+    {
+      "seed": 51,
+      "score": 0.0011105922516941175,
+      "validation_rows": 4023,
+      "validation_malicious": 650
+    },
+    {
+      "seed": 52,
+      "score": 0.002441820491522792,
+      "validation_rows": 4027,
+      "validation_malicious": 663
+    },
+    {
+      "seed": 53,
+      "score": 0.002595415102108631,
+      "validation_rows": 4076,
+      "validation_malicious": 650
+    },
+    {
+      "seed": 54,
+      "score": 0.006563803154747333,
+      "validation_rows": 4052,
+      "validation_malicious": 689
+    },
+    {
+      "seed": 55,
+      "score": 0.009667113306995975,
+      "validation_rows": 4091,
+      "validation_malicious": 707
+    },
+    {
+      "seed": 56,
+      "score": 0.004364201801609208,
+      "validation_rows": 4048,
+      "validation_malicious": 632
+    },
+    {
+      "seed": 57,
+      "score": 0.003894617901446046,
+      "validation_rows": 4081,
+      "validation_malicious": 665
+    },
+    {
+      "seed": 58,
+      "score": 0.00817045445702061,
+      "validation_rows": 3972,
+      "validation_malicious": 678
+    },
+    {
+      "seed": 59,
+      "score": 0.012194370353582534,
+      "validation_rows": 4000,
+      "validation_malicious": 585
+    },
+    {
+      "seed": 60,
+      "score": 0.009449676002182703,
+      "validation_rows": 4060,
+      "validation_malicious": 705
+    },
+    {
+      "seed": 61,
+      "score": 0.0001797502204899104,
+      "validation_rows": 4035,
+      "validation_malicious": 653
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "state": "interrupted",
+  "pid": 25732,
+  "test_used": false,
+  "smoke_only": false,
+  "runs": 27,
+  "previous": "/Users/dotaein/Downloads/School/AISec/experiments/skillgate/runs/20261202_all_02",
+  "seconds": 25.51,
+  "processed": 9500,
+  "total": 9735,
+  "experiment": "C_context_svm",
+  "protocol": "random",
+  "seed": 42,
+  "macro_f1": 0.6676502356637863,
+  "fpr": 0.26339285714285715,
+  "reason": "Restarted before further measurements to ensure bounded solver source snapshot actually applied"
+}

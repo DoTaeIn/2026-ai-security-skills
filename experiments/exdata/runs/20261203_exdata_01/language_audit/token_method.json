@@ -1,0 +1,6 @@
+{
+  "unknown_id": 100,
+  "input": "actual max16 selected128-WordPiece chunks; padding and CLS/SEP excluded",
+  "overlap": "Overlapping token occurrences counted as model receives them, not unique text tokens",
+  "interpretation": "UNK documents information loss, not a causal error estimate; low false-positive rate does not establish non-English comprehension"
+}

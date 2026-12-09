@@ -1,0 +1,34 @@
+\section{Data Characteristics and Feature Analysis}
+\subsection{Class imbalance and device concentration}
+At one second, benign observations contribute 136,800 rows, while brute force contributes only 1,868. Reconnaissance occurs on all 38 devices; web attacks occur only on \texttt{edge1}. Thus class imbalance and device concentration both affect interpretation.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figs/composition.pdf}
+\caption{\textbf{One-second data composition.} Left: row counts on a logarithmic axis. Right: devices with at least one observation in each class. Counts describe the supplied CSV, not independent attacks.}
+\end{figure}
+
+Accuracy weights each test row equally and can obscure minority-class errors. We therefore also report \textbf{macro-F1}, which averages class-specific F1 scores equally, and class-wise recall. F1 combines precision and recall; recall measures the fraction of actual class members correctly identified.
+
+\subsection{Value concentration: a finding from the initial audit}
+We counted unique values and the most frequent value in each column, then separately checked missingness and zero frequency. The supplied-file audit found these zero proportions across all aggregation lengths:
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Numeric measurement & Zero rows (\%)\\
+\midrule
+Header-length standard deviation & 99.82\\
+TCP URG count & 99.64\\
+MSS standard deviation & 99.06\\
+Fragmented-packet count & 96.00\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are concentrated, not constant, features. Header-length standard deviation has 753 distinct values in the stored audit despite being almost always zero. Rare nonzero observations may matter for attacks; concentration alone is not a deletion rule. This descriptive audit pools lengths and is not used to fit the final selection rule.
+
+\subsection{From concentration to feature reduction}
+The audit motivates checking whether correlations are driven by joint zeros. At ten seconds, maximum IP length and packet size remain correlated above 0.999 after joint-zero rows are excluded. For MSS mean and maximum, overall correlation exceeds 0.999 but active-only correlation is 0.319; 73.11\% of rows are joint zeros. High correlation alone does not prove interchangeable measurements.
+Our new rule combines predefined measurement groups with an absolute Pearson correlation threshold of 0.995, calculated using training data only. It retains 63 of the 71 features at both one and ten seconds. FIN and RST counts remain separate because they express different protocol behavior.
+
+The reduced set is evaluated against Full71 on identical test rows within each window length. The older 47-feature set was selected during earlier exploration; it does not have the same training-only selection guarantee and remains an exploratory comparator.
+

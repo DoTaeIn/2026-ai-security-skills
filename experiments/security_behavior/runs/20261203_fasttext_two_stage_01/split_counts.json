@@ -1,0 +1,17 @@
+{
+  "train": {
+    "n": 7510,
+    "normal": 1521,
+    "malicious": 5989
+  },
+  "validation": {
+    "n": 833,
+    "normal": 169,
+    "malicious": 664
+  },
+  "test": {
+    "n": 1384,
+    "normal": 545,
+    "malicious": 839
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bootstrap": "pointwise stratified document intervals; no family dependence or multiple-testing correction",
+  "refit": "SVM and legacy B refit fixed configurations; inspect max_validation_score_delta before treating as exact checkpoint inference",
+  "roc": "test ROC operating point is descriptive only; deployable thresholds were selected on validation",
+  "graph_gold_review": "still unreviewed; no extraction precision claim",
+  "contrastive": "dropout views only; no reviewed semantic paraphrase hard negatives"
+}

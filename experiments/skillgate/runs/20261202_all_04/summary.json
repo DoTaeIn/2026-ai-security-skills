@@ -1,0 +1,9 @@
+{
+  "completed_runs": 297,
+  "failures": 0,
+  "test_used": false,
+  "reviewed_graphs": 0,
+  "review_status": "50-document worksheet pending human review",
+  "contrastive_scope": "dropout views only; reviewed semantic paraphrase/negation pairs not run",
+  "runtime_seconds": 765.1145830154419
+}

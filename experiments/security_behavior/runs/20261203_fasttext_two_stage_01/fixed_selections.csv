@@ -1,0 +1,3 @@
+arm,selected_epoch,threshold,validation_target_fpr,validation_macro_f1
+direct_skill_training,2,-1.1654162406921387,0.8816568047337278,0.5976164952819576
+security_pretrain_then_skill,2,-1.2391448020935059,0.8875739644970414,0.5972876717370176

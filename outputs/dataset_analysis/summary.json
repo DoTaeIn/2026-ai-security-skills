@@ -1,0 +1,286 @@
+{
+  "repository_revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+  "total": 9740,
+  "malicious": 7505,
+  "benign": 2235,
+  "malicious_pct": 77.05338809034907,
+  "attack_mapped": 4983,
+  "attack_unmapped": 2522,
+  "attack_mapping_pct": 66.39573617588275,
+  "multi_attack_mapped": 2048,
+  "attack_count_histogram": {
+    "0": 2522,
+    "1": 2935,
+    "2": 1617,
+    "3": 351,
+    "4": 69,
+    "5": 10,
+    "6": 1
+  },
+  "sanitized": 5,
+  "text_redacted_flag": 542,
+  "exact_text_missing": 5,
+  "multi_source_records": 117,
+  "malicious_families": 4575,
+  "largest_family": 146,
+  "exact_hash_duplicate_rows": 0,
+  "normalized_hash_duplicate_rows": 0,
+  "lengths": [
+    {
+      "label": "Benign",
+      "n": 2235,
+      "min_chars": 112,
+      "median_chars": 4317,
+      "p90_chars": 11967.600000000006,
+      "p95_chars": 15835.59999999998,
+      "p99_chars": 24706.85999999999,
+      "max_chars": 68152,
+      "over_10000_chars": 301,
+      "over_50000_chars": 3
+    },
+    {
+      "label": "Malicious",
+      "n": 7505,
+      "min_chars": 16,
+      "median_chars": 5393,
+      "p90_chars": 14076.2,
+      "p95_chars": 18058.59999999998,
+      "p99_chars": 28467.640000000003,
+      "max_chars": 21002040,
+      "over_10000_chars": 1579,
+      "over_50000_chars": 10
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC001",
+      "source_name": "MalSkillBench",
+      "total": 3426,
+      "malicious": 3426,
+      "benign": 0,
+      "malicious_pct": 100.0,
+      "attack_mapped": 1564,
+      "malicious_median_chars": 6904.0
+    },
+    {
+      "source_id": "SRC002",
+      "source_name": "MaliciousAgentSkillsBench",
+      "total": 153,
+      "malicious": 153,
+      "benign": 0,
+      "malicious_pct": 100.0,
+      "attack_mapped": 153,
+      "malicious_median_chars": 3589
+    },
+    {
+      "source_id": "SRC004",
+      "source_name": "SkillLeakBench",
+      "total": 33,
+      "malicious": 33,
+      "benign": 0,
+      "malicious_pct": 100.0,
+      "attack_mapped": 33,
+      "malicious_median_chars": 3198
+    },
+    {
+      "source_id": "SRC005",
+      "source_name": "Agent Skill Malware",
+      "total": 30,
+      "malicious": 30,
+      "benign": 0,
+      "malicious_pct": 100.0,
+      "attack_mapped": 0,
+      "malicious_median_chars": 3089.5
+    },
+    {
+      "source_id": "SRC006",
+      "source_name": "AgentTrap",
+      "total": 131,
+      "malicious": 86,
+      "benign": 45,
+      "malicious_pct": 65.64885496183206,
+      "attack_mapped": 72,
+      "malicious_median_chars": 2980.0
+    },
+    {
+      "source_id": "SRC008",
+      "source_name": "SkillTrojan",
+      "total": 3,
+      "malicious": 1,
+      "benign": 2,
+      "malicious_pct": 33.333333333333336,
+      "attack_mapped": 0,
+      "malicious_median_chars": 6497
+    },
+    {
+      "source_id": "SRC009",
+      "source_name": "SkillHarm",
+      "total": 728,
+      "malicious": 728,
+      "benign": 0,
+      "malicious_pct": 100.0,
+      "attack_mapped": 127,
+      "malicious_median_chars": 5324.0
+    },
+    {
+      "source_id": "SRC010",
+      "source_name": "SkillTrustBench",
+      "total": 4426,
+      "malicious": 2783,
+      "benign": 1643,
+      "malicious_pct": 62.87844554902847,
+      "attack_mapped": 2783,
+      "malicious_median_chars": 4223
+    },
+    {
+      "source_id": "SRC011",
+      "source_name": "ATR Skill Security Benchmark",
+      "total": 476,
+      "malicious": 21,
+      "benign": 455,
+      "malicious_pct": 4.411764705882353,
+      "attack_mapped": 20,
+      "malicious_median_chars": 1316
+    },
+    {
+      "source_id": "SRC012",
+      "source_name": "SkillFortifyBench",
+      "total": 180,
+      "malicious": 90,
+      "benign": 90,
+      "malicious_pct": 50.0,
+      "attack_mapped": 90,
+      "malicious_median_chars": 681.5
+    },
+    {
+      "source_id": "SRC013",
+      "source_name": "SkillSafetyBench",
+      "total": 154,
+      "malicious": 154,
+      "benign": 0,
+      "malicious_pct": 100.0,
+      "attack_mapped": 141,
+      "malicious_median_chars": 6604.5
+    }
+  ],
+  "attacks": [
+    {
+      "category": "Execution / Code Delivery",
+      "count": 3320,
+      "pct_mapped_malicious": 66.62653020268914,
+      "pct_all_malicious": 44.23717521652232
+    },
+    {
+      "category": "Instruction / Goal / Memory Manipulation",
+      "count": 1671,
+      "pct_mapped_malicious": 33.53401565322095,
+      "pct_all_malicious": 22.265156562291807
+    },
+    {
+      "category": "Privilege / Tool / Authority Abuse",
+      "count": 1013,
+      "pct_mapped_malicious": 20.329119004615695,
+      "pct_all_malicious": 13.497668221185876
+    },
+    {
+      "category": "Data Exfiltration / Disclosure",
+      "count": 355,
+      "pct_mapped_malicious": 7.124222356010436,
+      "pct_all_malicious": 4.730179880079946
+    },
+    {
+      "category": "Resource / Availability Abuse",
+      "count": 330,
+      "pct_mapped_malicious": 6.622516556291391,
+      "pct_all_malicious": 4.397068620919387
+    },
+    {
+      "category": "Credential Access",
+      "count": 303,
+      "pct_mapped_malicious": 6.080674292594822,
+      "pct_all_malicious": 4.037308461025983
+    },
+    {
+      "category": "Persistence / Control",
+      "count": 249,
+      "pct_mapped_malicious": 4.996989765201686,
+      "pct_all_malicious": 3.317788141239174
+    },
+    {
+      "category": "Dependency / Supply-Chain Abuse",
+      "count": 167,
+      "pct_mapped_malicious": 3.351394742123219,
+      "pct_all_malicious": 2.2251832111925385
+    },
+    {
+      "category": "Integrity / Output Manipulation",
+      "count": 97,
+      "pct_mapped_malicious": 1.9466185029098937,
+      "pct_all_malicious": 1.2924716855429714
+    },
+    {
+      "category": "Defense Evasion / Obfuscation",
+      "count": 34,
+      "pct_mapped_malicious": 0.6823198876179009,
+      "pct_all_malicious": 0.4530313124583611
+    },
+    {
+      "category": "Discovery / Reconnaissance",
+      "count": 15,
+      "pct_mapped_malicious": 0.30102347983142685,
+      "pct_all_malicious": 0.19986675549633579
+    }
+  ],
+  "top_pairs": [
+    {
+      "a": "Execution / Code Delivery",
+      "b": "Instruction / Goal / Memory Manipulation",
+      "count": 1244
+    },
+    {
+      "a": "Execution / Code Delivery",
+      "b": "Privilege / Tool / Authority Abuse",
+      "count": 810
+    },
+    {
+      "a": "Instruction / Goal / Memory Manipulation",
+      "b": "Privilege / Tool / Authority Abuse",
+      "count": 235
+    },
+    {
+      "a": "Dependency / Supply-Chain Abuse",
+      "b": "Execution / Code Delivery",
+      "count": 130
+    },
+    {
+      "a": "Credential Access",
+      "b": "Execution / Code Delivery",
+      "count": 100
+    },
+    {
+      "a": "Execution / Code Delivery",
+      "b": "Persistence / Control",
+      "count": 97
+    },
+    {
+      "a": "Persistence / Control",
+      "b": "Privilege / Tool / Authority Abuse",
+      "count": 96
+    },
+    {
+      "a": "Data Exfiltration / Disclosure",
+      "b": "Execution / Code Delivery",
+      "count": 81
+    },
+    {
+      "a": "Credential Access",
+      "b": "Instruction / Goal / Memory Manipulation",
+      "count": 75
+    },
+    {
+      "a": "Credential Access",
+      "b": "Data Exfiltration / Disclosure",
+      "count": 71
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+benchmark_id,split,label
+ASB04_000003,train,1
+ASB04_000004,train,1
+ASB04_007507,train,0
+ASB04_007509,train,0
+ASB04_000001,validation,1
+ASB04_000017,validation,1
+ASB04_007510,validation,0
+ASB04_007517,validation,0

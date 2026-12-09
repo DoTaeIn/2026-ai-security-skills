@@ -1,0 +1,33 @@
+{
+  "protocol": "source_disjoint",
+  "seed": 42,
+  "arms": [
+    "direct_skill_training",
+    "security_pretrain_then_skill"
+  ],
+  "architecture": "Original scripts/skill_model.py: frozen fastText300 -> learned Linear300to128 -> learned512-position embeddings -> 2layer128D Transformer,4heads,FFN512 -> token attention -> chunk attention -> Linear128to1",
+  "pretrained_transformer": false,
+  "fasttext_trainable": false,
+  "tokens": "original case-sensitive regex;512-token chunks,stride448,max32 uniformly selected;trim padding only",
+  "pretrain": "same synthetic attributes + deepset injection + MITRE title-description alignment used in prior behavior study",
+  "pretrain_epochs_max": 12,
+  "pretrain_patience": 3,
+  "pretrain_lr": 0.0003,
+  "pretrain_batch": 24,
+  "pretrain_loss": "mean4attributeCE + .5 cosine triplet hinge margin.2 + .05 positive alignment + .2 injectionCE + .1 symmetric MITRE InfoNCE temp.1",
+  "pretrain_selection": "mean of polarity/authority/target macroF1 and matched-order triplet accuracy, equal weight; validation only",
+  "skill_epochs_max": 3,
+  "skill_lr": 0.0003,
+  "skill_effective_batch": 16,
+  "skill_microbatch_docs": 2,
+  "skill_loss": "class-balanced BCE; AdamW weight_decay.01;gradclip1",
+  "skill_selection": "minimum validation FPR at validation TPR>=.956, ties greater macroF1 then earlier epoch; choose trained epoch1..3",
+  "comparison": "same randomly initialized document classifier head, architecture, fastText table, training split and training budget; pretrained body vs random body",
+  "test_policy": "Only after both arms fixed; previously inspected test reused, single-seed exploratory comparison",
+  "source_sha256": {
+    "fasttext_train.py": "c7c7708aae4c6be010beb206cc814c4d4e6795d71a6fc084a22542e24fff4f0e",
+    "fasttext_model.py": "3a4a1bd75aa7fecfb49be3ec06bf00102d7fa0d657a3d320c16ba0f282a4dd09",
+    "fasttext_prepare.py": "df04177b39ef7d8645ef37b38ba21099aaa31f0dfb1741e69e2341fefa590ea5",
+    "skill_model.py": "f633053642e6ec8e1af4a4dbfac171e8f816f1fef8063331f01fc8bf0be4bb24"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "SkillGate research suite",
+  "created": "2026-12-02",
+  "protocols": ["random", "m_structural_disjoint", "source_disjoint"],
+  "seeds": [42, 43, 44],
+  "selection": "validation macro-F1; thresholds for 95.6% TPR selected on validation only",
+  "primary_endpoint": "source_disjoint validation; final test only after experiment configuration is fixed",
+  "experiments": {
+    "A": "Official word TF-IDF + balanced Linear SVM, exact text only",
+    "B": "Same word TF-IDF + balanced RF and MLP",
+    "C": "Frozen MiniLM chunk mean embedding + SVM",
+    "D": "Dependency-assisted security-role vectors + SVM",
+    "E": "Co-occurrence and grammatical dependency path controls + SVM",
+    "F": "Directed behavioral semantic path features + SVM",
+    "G": "Typed R-GCN and edge-attribute-aware GNN + MLP",
+    "H": "Frozen chunk embeddings + inter-chunk attention MIL; mean/max/top-k/attention controls",
+    "I": "Text + graph representation MLP; concatenated roles vs cross-attention",
+    "J": "Dropout-view contrastive objective + classification; semantically reviewed paraphrase/negation pairs require separate review"
+  },
+  "additional": ["domain-adversarial source head", "relation/direction/polarity/condition/cross-sentence/text-view ablations", "10/25/50/75/100 percent learning curves", "source probes", "paired bootstrap confidence intervals", "source-stratified errors", "graph extraction review of 50 train documents"],
+  "limits": ["Initial graph is dependency-assisted, not a complete SRL/OpenIE/coreference system", "text described behavior is not observed runtime behavior", "same-label documents are not assumed semantically equivalent", "no proof of novelty or superiority before results", "full source artifacts AST/dataflow unavailable in current static text table; embedded Python code blocks only for code view"]
+}

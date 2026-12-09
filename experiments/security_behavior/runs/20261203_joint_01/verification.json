@@ -1,0 +1,20 @@
+{
+  "train_documents": 7510,
+  "epochs_per_view": 2,
+  "views_jointly_trained": 3,
+  "all_six_transformer_layers_updated_each_view": true,
+  "nonzero_encoder_gradients_each_view": true,
+  "validation_only_checkpoint_selection": true,
+  "max_validation_reconstruction_difference": 0.0,
+  "test_rows": 20,
+  "overfit_diagnostic_train_sample": 512,
+  "overfit_diagnostic_used_for_selection": false,
+  "notebook_executed_cells": 9,
+  "selected_security_384_vs_svm": {
+    "additional_malicious_detected": 6,
+    "fewer_benign_false_alarms": 39,
+    "delta_recall": 0.007151370679379987,
+    "delta_fpr": -0.071559633027523
+  },
+  "limits": "single seed42, source-disjoint only, previously inspected test reused; MIL warm-starts differ by view"
+}

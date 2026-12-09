@@ -1,0 +1,9 @@
+{"protocol": "random", "seed": 42, "view": "context", "known_source_fraction": 1.0, "source_accuracy_known": 0.8459958932238193}
+{"protocol": "random", "seed": 42, "view": "roles", "known_source_fraction": 1.0, "source_accuracy_known": 0.8347022587268994}
+{"protocol": "random", "seed": 42, "view": "text_graph", "known_source_fraction": 1.0, "source_accuracy_known": 0.8480492813141683}
+{"protocol": "random", "seed": 43, "view": "context", "known_source_fraction": 1.0, "source_accuracy_known": 0.8459958932238193}
+{"protocol": "random", "seed": 43, "view": "roles", "known_source_fraction": 1.0, "source_accuracy_known": 0.8347022587268994}
+{"protocol": "random", "seed": 43, "view": "text_graph", "known_source_fraction": 1.0, "source_accuracy_known": 0.8480492813141683}
+{"protocol": "random", "seed": 44, "view": "context", "known_source_fraction": 1.0, "source_accuracy_known": 0.8459958932238193}
+{"protocol": "random", "seed": 44, "view": "roles", "known_source_fraction": 1.0, "source_accuracy_known": 0.8347022587268994}
+{"protocol": "random", "seed": 44, "view": "text_graph", "known_source_fraction": 1.0, "source_accuracy_known": 0.8480492813141683}

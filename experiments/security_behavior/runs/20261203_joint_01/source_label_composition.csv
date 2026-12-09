@@ -1,0 +1,26 @@
+split,source_id,source_name,label,documents
+test,SRC009,SkillHarm,1,728
+test,SRC011,ATR Skill Security Benchmark,0,455
+test,SRC011,ATR Skill Security Benchmark,1,21
+test,SRC012,SkillFortifyBench,0,90
+test,SRC012,SkillFortifyBench,1,90
+train,SRC001,MalSkillBench,1,3085
+train,SRC002,MaliciousAgentSkillsBench,1,134
+train,SRC004,SkillLeakBench,1,31
+train,SRC005,Agent Skill Malware,1,27
+train,SRC006,AgentTrap,0,41
+train,SRC006,AgentTrap,1,75
+train,SRC008,SkillTrojan,0,2
+train,SRC008,SkillTrojan,1,1
+train,SRC010,SkillTrustBench,0,1478
+train,SRC010,SkillTrustBench,1,2495
+train,SRC013,SkillSafetyBench,1,141
+validation,SRC001,MalSkillBench,1,330
+validation,SRC002,MaliciousAgentSkillsBench,1,19
+validation,SRC004,SkillLeakBench,1,2
+validation,SRC005,Agent Skill Malware,1,3
+validation,SRC006,AgentTrap,0,4
+validation,SRC006,AgentTrap,1,11
+validation,SRC010,SkillTrustBench,0,165
+validation,SRC010,SkillTrustBench,1,286
+validation,SRC013,SkillSafetyBench,1,13

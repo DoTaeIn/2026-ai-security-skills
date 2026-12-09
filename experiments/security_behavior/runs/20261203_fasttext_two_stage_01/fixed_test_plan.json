@@ -1,0 +1,24 @@
+{
+  "skill_models": [
+    {
+      "arm": "direct_skill_training",
+      "selected_epoch": 2,
+      "threshold": -1.1654162406921387,
+      "validation_target_fpr": 0.8816568047337278,
+      "validation_macro_f1": 0.5976164952819576
+    },
+    {
+      "arm": "security_pretrain_then_skill",
+      "selected_epoch": 2,
+      "threshold": -1.2391448020935059,
+      "validation_target_fpr": 0.8875739644970414,
+      "validation_macro_f1": 0.5972876717370176
+    }
+  ],
+  "policies": [
+    "high_recall",
+    "default_0"
+  ],
+  "test_used_for_selection": false,
+  "semantic_checkpoint": "security_pretrained.pt selected on semantic validation only"
+}

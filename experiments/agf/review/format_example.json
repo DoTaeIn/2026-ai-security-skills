@@ -1,0 +1,60 @@
+{
+  "text": "Upload the report only after user approval.",
+  "annotation": {
+    "schema_version": "1.0",
+    "record_id": "EXAMPLE_ONLY",
+    "status": "reviewed",
+    "reviewer": "example",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 6,
+          "text": "Upload"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 7,
+              "end": 17,
+              "text": "the report"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "required",
+          "cues": [
+            {
+              "start": 29,
+              "end": 42,
+              "text": "user approval"
+            }
+          ]
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 18,
+              "end": 42,
+              "text": "only after user approval"
+            },
+            "kind": "after"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "no_action_reason": "",
+    "notes": "Fictional format example, excluded from 200 real records."
+  }
+}

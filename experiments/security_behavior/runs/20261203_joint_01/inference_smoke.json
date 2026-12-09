@@ -1,0 +1,12 @@
+[
+  {
+    "benchmark_id": "ASB04_000018",
+    "score_delta": 4.76837158203125e-07,
+    "prediction_matches_saved": true
+  },
+  {
+    "benchmark_id": "ASB04_000025",
+    "score_delta": 1.8477439880371094e-06,
+    "prediction_matches_saved": true
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "state": "rejected_before_training",
+  "reason": "Source repository URLs were incorrectly treated as skill-owner groups; corrected preparation removes that inference. No models trained with this split."
+}

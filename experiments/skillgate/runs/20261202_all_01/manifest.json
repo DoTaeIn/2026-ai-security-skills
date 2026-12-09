@@ -1,0 +1,133 @@
+{
+  "device": "mps",
+  "source_hashes": {
+    "neural.py": "0fe33acfd491845c65fd0edbd891fe35ecfa13d1135788d606f42c384499024b",
+    "features.py": "da5bcc10734cc6cdf10f2177e63938673afeabceaadf899c016efa2d0ea43ba7",
+    "summarize.py": "21c42dcebe8dba579d873fc7e5f298891b7e012bdd2f26e0b112de7398d80094",
+    "check_components.py": "1cfcabf9d0cb863def1f74c28df5eba5513c95c520e0e9601ca7dc61babdf6ea",
+    "run_suite.py": "35fbd58c6679cf1092e1e56f7c22c8c9c9a627a5fb677772d9ef3a982f4e5c57"
+  },
+  "plan_sha256": "62f27d630bf87c03dedc34a50849855cfa752c6b2534d2e37cd8a36b85f0d284",
+  "dataset": {
+    "repository": "ProtectSkills/MaliciousSkillBench",
+    "revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "bytes": 2504,
+        "sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb"
+      },
+      {
+        "path": "README.md",
+        "bytes": 10091,
+        "sha256": "77efbc84cce3873b7a394b01429e838f9d0f6ee090e4b1331eaa173fe936d7b5"
+      },
+      {
+        "path": "attack_taxonomy.parquet",
+        "bytes": 205714,
+        "sha256": "1194229b60984a0d238797d99d34572e94a9dcb5964caebe2e79c39b619fe00d"
+      },
+      {
+        "path": "impact_taxonomy.parquet",
+        "bytes": 91025,
+        "sha256": "5a6e30443666ab03ca3f6974186c4e805a089f20151d8e0ee19c2a2394c323c5"
+      },
+      {
+        "path": "metadata.parquet",
+        "bytes": 776262,
+        "sha256": "4ef1d5d7a7769f11c961c95f8571cb3c9d8fa7b1d09b93dcb11b85de641f742b"
+      },
+      {
+        "path": "package_manifest.csv",
+        "bytes": 4101527,
+        "sha256": "0225ebe52782dae384ca6eb622566021c9c6b309867d65a8f1007d516242096a"
+      },
+      {
+        "path": "primary.parquet",
+        "bytes": 28600360,
+        "sha256": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06"
+      },
+      {
+        "path": "schema.json",
+        "bytes": 22795,
+        "sha256": "2165cc30c6555873b31800869734637fd571148bbf12c40315ce4600ae602378"
+      },
+      {
+        "path": "source_registry.csv",
+        "bytes": 4072,
+        "sha256": "b0f776d222097c6c33b98fa4d120c44014f2eef1ece5a73a1d1769b95f7ce8a6"
+      },
+      {
+        "path": "splits/m_structural_disjoint.csv",
+        "bytes": 285418,
+        "sha256": "8254007b5bd17e0ee8eed8cf0b6ac89eee7a31b1b6dfde6e7098f98f45230afb"
+      },
+      {
+        "path": "splits/m_structural_disjoint.parquet",
+        "bytes": 27942,
+        "sha256": "f6456f678910170bc2203998d1823842112bba5d5036859f58ea409c292a34d8"
+      },
+      {
+        "path": "splits/random.csv",
+        "bytes": 285418,
+        "sha256": "a118d93b5083f443f0ce2cc40b0b29e05e3dd6760a6a6a93a7f644486c031bd7"
+      },
+      {
+        "path": "splits/random.parquet",
+        "bytes": 27889,
+        "sha256": "e5820606dcff84db3d7a9a152cb9f42606d1a8675f156b4aa36d5194428903a1"
+      },
+      {
+        "path": "splits/source_balanced_random.csv",
+        "bytes": 285411,
+        "sha256": "e834ccc3f390ae4e7eb2b55e65f574fe678ae8f0804327e4d3b24e0d0e06d333"
+      },
+      {
+        "path": "splits/source_balanced_random.parquet",
+        "bytes": 27927,
+        "sha256": "a57a7971d40a63009ddf3a2f7291d7e72d87e65bd6eeadb669ac422cd34dc8b7"
+      },
+      {
+        "path": "splits/source_disjoint.csv",
+        "bytes": 285311,
+        "sha256": "b39846be5adde9b5a9d79019833b2990a3cc71965f5229e5789c6a1da6a20b43"
+      },
+      {
+        "path": "splits/source_disjoint.parquet",
+        "bytes": 27820,
+        "sha256": "9fae37c53b6ad47070d118e9bc4cdafd82c416a68b7e74847b4e0dd9d66bd276"
+      },
+      {
+        "path": "structural_families.csv",
+        "bytes": 96469,
+        "sha256": "3192cbaa850e7ba6729e8d5f39a9a1ede59e5d591ade60306eb2a86eeae97b8e"
+      }
+    ]
+  },
+  "text_policy": "exact publicly available skill_text only; five fallback records excluded",
+  "preprocessing": {
+    "official_A_full": "all exact text",
+    "other_views_max_chars": 100000,
+    "context_window": 256,
+    "overlap": 32,
+    "max_context_chunks": 32,
+    "graph_event_cap": 48,
+    "graph_nodes_for_GNN": 96
+  },
+  "warnings": [
+    "All outputs are validation explorations, not held-out test claims",
+    "Graphs are dependency-assisted candidates, not runtime traces",
+    "Human graph review and semantic paraphrase-pair review are not auto-certified",
+    "B MLP uses train-only SVD of the same TF-IDF for tractable compute; not a strict classifier-only control"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "protocols": [
+    "random",
+    "m_structural_disjoint",
+    "source_disjoint"
+  ]
+}

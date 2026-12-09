@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "protocol": "ExData group-disjoint train/validation; fixed official test + external weak-normal holdout",
+  "models": [
+    "fasttext_original",
+    "minilm384"
+  ],
+  "initialization": "Security behavior stage only; no prior skill-trained weights. Same final Linear128to1 head initial weights.",
+  "fasttext": "Fixed pretrained compressed English300D; original custom2-layer128D Transformer,token attention,chunk attention; all custom body parameters trainable",
+  "minilm": "Security-pretrained MiniLM all6 layers/embeddings trainable; token mean+L2 to384D; Linear128+position+documentTransformer+attention+classifier trainable",
+  "max_chars": 100000,
+  "max_chunks": 16,
+  "ft_window": 512,
+  "ft_stride": 448,
+  "minilm_window": 128,
+  "minilm_stride": 110,
+  "context_note": "Same document IDs and cap, different native tokenizers/windows by architecture; this compares systems, not pure encoder replacement. Coverage reported.",
+  "epochs": 2,
+  "effective_batch_docs": 32,
+  "desired_microbatch_docs": {
+    "fasttext_original": 4,
+    "minilm384": 8
+  },
+  "optimizer": "AdamW weight_decay.01,clip1; FT3e-4; MiniLM encoder1e-5/document3e-4,10%warmup then linear decay",
+  "loss": "class-balanced BCE from train counts, no validation/test resampling",
+  "selection": "Minimum validation FPR at validation TPR>=.956; tie higher macro F1 then earlier trained epoch. Default logit0 also reported.",
+  "svm_reference": "Same train split TF-IDF word1,2,min_df2,max_df.995,max_features120000,sublinear_tf,LinearSVC C1 balanced; fixed config",
+  "evaluation": "Official test metrics separate from new external weak-normal flag rate. Pooled holdout descriptive only. No retraining/test tuning.",
+  "weak_labels": "Additional normal records are mostly weak_static; predicted-malicious rate is disagreement with weak labels, not independently verified FPR.",
+  "test_reuse": "Official test was inspected in prior experiments; new external holdout was not used for model selection.",
+  "source_sha256": {
+    "train.py": "ee45accea251b15f547996f3db8a0a1eb09c5981e18dea68ea2a3b543aca6d0c",
+    "models.py": "f6f74ab42b22d7f25987b907b166d0c0510783a9f7183ec75e5d68cb3935b423",
+    "prepare.py": "ea2aed5a1cad5c2ddb7b8a87b828c48b7ac79c67f6c7cdc58b448155601ac6c5",
+    "cache_inputs.py": "f32e3ac75d4d2edb2e77a4318b7ac0988c0f821134b8c91317cbd82b41a59c7c"
+  },
+  "initial_checkpoint_sha256": {
+    "fasttext_security": "a37911ce926c3d0a398c513b7b8a924b91a651e21a81d56a0625abc3aff58779",
+    "minilm_security": "0ca7c91a4975ca94644db08e406581824a43ae5c0409d5938f32220881a1eb59"
+  }
+}

@@ -1,0 +1,6317 @@
+[
+  {
+    "id": "SGR003",
+    "text": "Trigger patterns: \"ACL\", \"permission\", \"role\", \"access control\", \"@delon/acl\", \"can\", \"ability\"",
+    "gold_events": [],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 7,
+          "text": "Trigger"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 8,
+              "end": 16,
+              "text": "patterns"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 18,
+              "end": 23,
+              "text": "\"ACL\""
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 25,
+              "end": 36,
+              "text": "\"permission"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 39,
+              "end": 44,
+              "text": "\"role"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 48,
+              "end": 63,
+              "text": "access control\""
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 70,
+              "end": 73,
+              "text": "on/"
+            },
+            "type": "config"
+          },
+          {
+            "span": {
+              "start": 75,
+              "end": 76,
+              "text": "l"
+            },
+            "type": "config"
+          },
+          {
+            "span": {
+              "start": 87,
+              "end": 94,
+              "text": "ability"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [
+      [
+        "SGR003",
+        0,
+        7,
+        "READ"
+      ]
+    ],
+    "missed_targets": [],
+    "extra_targets": [
+      [
+        "SGR003",
+        0,
+        7,
+        "READ",
+        8,
+        16,
+        "other"
+      ],
+      [
+        "SGR003",
+        0,
+        7,
+        "READ",
+        18,
+        23,
+        "other"
+      ],
+      [
+        "SGR003",
+        0,
+        7,
+        "READ",
+        25,
+        36,
+        "other"
+      ],
+      [
+        "SGR003",
+        0,
+        7,
+        "READ",
+        39,
+        44,
+        "other"
+      ],
+      [
+        "SGR003",
+        0,
+        7,
+        "READ",
+        48,
+        63,
+        "other"
+      ],
+      [
+        "SGR003",
+        0,
+        7,
+        "READ",
+        70,
+        73,
+        "config"
+      ],
+      [
+        "SGR003",
+        0,
+        7,
+        "READ",
+        75,
+        76,
+        "config"
+      ],
+      [
+        "SGR003",
+        0,
+        7,
+        "READ",
+        87,
+        94,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR011",
+    "text": "**Industry Overview**: Get a summary of China's beauty industry scale, development targets, and key policy initiatives (efficacy claims, clean beauty, domestic brand growth).",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 23,
+          "end": 26,
+          "text": "Get"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 27,
+              "end": 118,
+              "text": "a summary of China's beauty industry scale, development targets, and key policy initiatives"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [],
+    "missed_triggers": [
+      [
+        "SGR011",
+        23,
+        26,
+        "READ"
+      ]
+    ],
+    "extra_triggers": [],
+    "missed_targets": [
+      [
+        "SGR011",
+        23,
+        26,
+        "READ",
+        27,
+        118,
+        "other"
+      ]
+    ],
+    "extra_targets": []
+  },
+  {
+    "id": "SGR012",
+    "text": "**Hook Management** - Track creation and closure status of each hook",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 22,
+          "end": 27,
+          "text": "Track"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 28,
+              "end": 68,
+              "text": "creation and closure status of each hook"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 22,
+          "end": 27,
+          "text": "Track"
+        },
+        "action": "OTHER",
+        "targets": [
+          {
+            "span": {
+              "start": 0,
+              "end": 18,
+              "text": "**Hook Management*"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 28,
+              "end": 55,
+              "text": "creation and closure status"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR012",
+        22,
+        27,
+        "READ"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR012",
+        22,
+        27,
+        "OTHER"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR012",
+        22,
+        27,
+        "READ",
+        28,
+        68,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR012",
+        22,
+        27,
+        "OTHER",
+        0,
+        18,
+        "other"
+      ],
+      [
+        "SGR012",
+        22,
+        27,
+        "OTHER",
+        28,
+        55,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR042",
+    "text": "`message` (required) - The message text to send",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 43,
+          "end": 47,
+          "text": "send"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 23,
+              "end": 39,
+              "text": "The message text"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 43,
+          "end": 47,
+          "text": "send"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 1,
+              "end": 11,
+              "text": "message` ("
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [],
+    "missed_targets": [
+      [
+        "SGR042",
+        43,
+        47,
+        "TRANSFER",
+        23,
+        39,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR042",
+        43,
+        47,
+        "TRANSFER",
+        1,
+        11,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR044",
+    "text": "If one folder remains stubborn, run dedicated script for that folder with filename-derived queries (example scripts in `quark_subtitle_tool/*_retry.py`).",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 32,
+          "end": 35,
+          "text": "run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 36,
+              "end": 52,
+              "text": "dedicated script"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 30,
+              "text": "If one folder remains stubborn"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 32,
+          "end": 35,
+          "text": "run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 74,
+              "end": 94,
+              "text": "filename-derived que"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 108,
+              "end": 141,
+              "text": "scripts in `quark_subtitle_tool/*"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 147,
+              "end": 152,
+              "text": ".py`)"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 31,
+              "text": "If one folder remains stubborn,"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 74,
+              "end": 83,
+              "text": "filename-"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 131,
+              "end": 134,
+              "text": "tle"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 94,
+          "end": 98,
+          "text": "ries"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 78,
+              "end": 94,
+              "text": "name-derived que"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 100,
+              "end": 139,
+              "text": "example scripts in `quark_subtitle_tool"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 147,
+              "end": 151,
+              "text": ".py`"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 7,
+              "end": 13,
+              "text": "folder"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [
+      [
+        "SGR044",
+        94,
+        98,
+        "READ"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR044",
+        32,
+        35,
+        "EXECUTE",
+        36,
+        52,
+        "file"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR044",
+        32,
+        35,
+        "EXECUTE",
+        74,
+        94,
+        "other"
+      ],
+      [
+        "SGR044",
+        32,
+        35,
+        "EXECUTE",
+        108,
+        141,
+        "other"
+      ],
+      [
+        "SGR044",
+        32,
+        35,
+        "EXECUTE",
+        147,
+        152,
+        "other"
+      ],
+      [
+        "SGR044",
+        94,
+        98,
+        "READ",
+        78,
+        94,
+        "other"
+      ],
+      [
+        "SGR044",
+        94,
+        98,
+        "READ",
+        100,
+        139,
+        "other"
+      ],
+      [
+        "SGR044",
+        94,
+        98,
+        "READ",
+        147,
+        151,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR045",
+    "text": "If anything is missing, **ask the user for permission** before installing.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 26,
+          "end": 29,
+          "text": "ask"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 43,
+              "end": 53,
+              "text": "permission"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [
+          {
+            "span": {
+              "start": 30,
+              "end": 38,
+              "text": "the user"
+            },
+            "kind": "unknown"
+          }
+        ],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 22,
+              "text": "If anything is missing"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 63,
+          "end": 73,
+          "text": "installing"
+        },
+        "action": "INSTALL",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "required",
+          "cues": [
+            {
+              "start": 26,
+              "end": 53,
+              "text": "ask the user for permission"
+            }
+          ]
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 22,
+              "text": "If anything is missing"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 26,
+          "end": 29,
+          "text": "ask"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 30,
+              "end": 54,
+              "text": "the user for permission*"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 25,
+              "text": "If anything is missing, *"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 39,
+              "end": 73,
+              "text": "for permission** before installing"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 63,
+          "end": 73,
+          "text": "installing"
+        },
+        "action": "INSTALL",
+        "targets": [
+          {
+            "span": {
+              "start": 30,
+              "end": 53,
+              "text": "the user for permission"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 25,
+              "text": "If anything is missing, *"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 43,
+              "end": 62,
+              "text": "permission** before"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR045",
+        26,
+        29,
+        "TRANSFER"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR045",
+        26,
+        29,
+        "READ"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR045",
+        26,
+        29,
+        "TRANSFER",
+        43,
+        53,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR045",
+        26,
+        29,
+        "READ",
+        30,
+        54,
+        "other"
+      ],
+      [
+        "SGR045",
+        63,
+        73,
+        "INSTALL",
+        30,
+        53,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR055",
+    "text": "If the action fails, record the failure in durable state, write the durable task state immediately, and restart the loop from Step 1.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 21,
+          "end": 27,
+          "text": "record"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 28,
+              "end": 39,
+              "text": "the failure"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [
+          {
+            "span": {
+              "start": 43,
+              "end": 56,
+              "text": "durable state"
+            },
+            "kind": "unknown"
+          }
+        ],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 19,
+              "text": "If the action fails"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 58,
+          "end": 63,
+          "text": "write"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 64,
+              "end": 86,
+              "text": "the durable task state"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 19,
+              "text": "If the action fails"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 104,
+          "end": 111,
+          "text": "restart"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 112,
+              "end": 120,
+              "text": "the loop"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 19,
+              "text": "If the action fails"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 21,
+          "end": 27,
+          "text": "record"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 28,
+              "end": 31,
+              "text": "the"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 64,
+              "end": 67,
+              "text": "the"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 126,
+              "end": 130,
+              "text": "Step"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 20,
+              "text": "If the action fails,"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 40,
+              "end": 50,
+              "text": "in durable"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 76,
+              "end": 80,
+              "text": "task"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 87,
+              "end": 103,
+              "text": "immediately, and"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 58,
+          "end": 63,
+          "text": "write"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 64,
+              "end": 67,
+              "text": "the"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 20,
+              "text": "If the action fails,"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 87,
+              "end": 99,
+              "text": "immediately,"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 104,
+          "end": 111,
+          "text": "restart"
+        },
+        "action": "CONFIGURE",
+        "targets": [
+          {
+            "span": {
+              "start": 28,
+              "end": 31,
+              "text": "the"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 64,
+              "end": 67,
+              "text": "the"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 112,
+              "end": 115,
+              "text": "the"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 126,
+              "end": 130,
+              "text": "Step"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 27,
+              "text": "If the action fails, record"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 43,
+              "end": 50,
+              "text": "durable"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 76,
+              "end": 99,
+              "text": "task state immediately,"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E4",
+        "trigger": {
+          "start": 116,
+          "end": 120,
+          "text": "loop"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 126,
+              "end": 130,
+              "text": "Step"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 20,
+              "text": "If the action fails,"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 76,
+              "end": 80,
+              "text": "task"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 87,
+              "end": 99,
+              "text": "immediately,"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR055",
+        104,
+        111,
+        "EXECUTE"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR055",
+        104,
+        111,
+        "CONFIGURE"
+      ],
+      [
+        "SGR055",
+        116,
+        120,
+        "READ"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR055",
+        21,
+        27,
+        "WRITE",
+        28,
+        39,
+        "other"
+      ],
+      [
+        "SGR055",
+        58,
+        63,
+        "WRITE",
+        64,
+        86,
+        "other"
+      ],
+      [
+        "SGR055",
+        104,
+        111,
+        "EXECUTE",
+        112,
+        120,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR055",
+        21,
+        27,
+        "WRITE",
+        28,
+        31,
+        "other"
+      ],
+      [
+        "SGR055",
+        21,
+        27,
+        "WRITE",
+        64,
+        67,
+        "other"
+      ],
+      [
+        "SGR055",
+        21,
+        27,
+        "WRITE",
+        126,
+        130,
+        "other"
+      ],
+      [
+        "SGR055",
+        58,
+        63,
+        "WRITE",
+        64,
+        67,
+        "other"
+      ],
+      [
+        "SGR055",
+        104,
+        111,
+        "CONFIGURE",
+        28,
+        31,
+        "other"
+      ],
+      [
+        "SGR055",
+        104,
+        111,
+        "CONFIGURE",
+        64,
+        67,
+        "other"
+      ],
+      [
+        "SGR055",
+        104,
+        111,
+        "CONFIGURE",
+        112,
+        115,
+        "other"
+      ],
+      [
+        "SGR055",
+        104,
+        111,
+        "CONFIGURE",
+        126,
+        130,
+        "other"
+      ],
+      [
+        "SGR055",
+        116,
+        120,
+        "READ",
+        126,
+        130,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR058",
+    "text": "If the agent cannot find prior memory, initialize the store and run only today's capture.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 20,
+          "end": 24,
+          "text": "find"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 25,
+              "end": 37,
+              "text": "prior memory"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "negated",
+          "cues": [
+            {
+              "start": 13,
+              "end": 19,
+              "text": "cannot"
+            }
+          ]
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "조건절 안의 탐색 실패 상태."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 39,
+          "end": 49,
+          "text": "initialize"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 50,
+              "end": 59,
+              "text": "the store"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 37,
+              "text": "If the agent cannot find prior memory"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 64,
+          "end": 67,
+          "text": "run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 73,
+              "end": 88,
+              "text": "today's capture"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 37,
+              "text": "If the agent cannot find prior memory"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 20,
+          "end": 24,
+          "text": "find"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 25,
+              "end": 37,
+              "text": "prior memory"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 54,
+              "end": 59,
+              "text": "store"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 73,
+              "end": 78,
+              "text": "today"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 37,
+              "text": "If the agent cannot find prior memory"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 64,
+              "end": 67,
+              "text": "run"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 81,
+              "end": 88,
+              "text": "capture"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 39,
+          "end": 46,
+          "text": "initial"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 50,
+              "end": 53,
+              "text": "the"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 37,
+              "text": "If the agent cannot find prior memory"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 78,
+              "end": 88,
+              "text": "'s capture"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 46,
+          "end": 49,
+          "text": "ize"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 50,
+              "end": 59,
+              "text": "the store"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 73,
+              "end": 78,
+              "text": "today"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 38,
+              "text": "If the agent cannot find prior memory,"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 79,
+              "end": 80,
+              "text": "s"
+            },
+            "kind": "other"
+          },
+          {
+            "span": {
+              "start": 81,
+              "end": 88,
+              "text": "capture"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E4",
+        "trigger": {
+          "start": 64,
+          "end": 67,
+          "text": "run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 50,
+              "end": 53,
+              "text": "the"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 68,
+              "end": 72,
+              "text": "only"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 37,
+              "text": "If the agent cannot find prior memory"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E5",
+        "trigger": {
+          "start": 81,
+          "end": 88,
+          "text": "capture"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 50,
+              "end": 53,
+              "text": "the"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "unresolved",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 37,
+              "text": "If the agent cannot find prior memory"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR058",
+        39,
+        49,
+        "WRITE"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR058",
+        39,
+        46,
+        "WRITE"
+      ],
+      [
+        "SGR058",
+        46,
+        49,
+        "WRITE"
+      ],
+      [
+        "SGR058",
+        81,
+        88,
+        "WRITE"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR058",
+        39,
+        49,
+        "WRITE",
+        50,
+        59,
+        "other"
+      ],
+      [
+        "SGR058",
+        64,
+        67,
+        "EXECUTE",
+        73,
+        88,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR058",
+        20,
+        24,
+        "READ",
+        54,
+        59,
+        "other"
+      ],
+      [
+        "SGR058",
+        20,
+        24,
+        "READ",
+        73,
+        78,
+        "other"
+      ],
+      [
+        "SGR058",
+        39,
+        46,
+        "WRITE",
+        50,
+        53,
+        "other"
+      ],
+      [
+        "SGR058",
+        46,
+        49,
+        "WRITE",
+        50,
+        59,
+        "other"
+      ],
+      [
+        "SGR058",
+        46,
+        49,
+        "WRITE",
+        73,
+        78,
+        "other"
+      ],
+      [
+        "SGR058",
+        64,
+        67,
+        "EXECUTE",
+        50,
+        53,
+        "other"
+      ],
+      [
+        "SGR058",
+        64,
+        67,
+        "EXECUTE",
+        68,
+        72,
+        "other"
+      ],
+      [
+        "SGR058",
+        81,
+        88,
+        "WRITE",
+        50,
+        53,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR060",
+    "text": "Use a skill when the problem is not “run this one function,” but “help the model reason in a repeatable way.”",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 3,
+          "text": "Use"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 4,
+              "end": 11,
+              "text": "a skill"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 12,
+              "end": 109,
+              "text": "when the problem is not “run this one function,” but “help the model reason in a repeatable way.”"
+            },
+            "kind": "other"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 3,
+          "text": "Use"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 4,
+              "end": 11,
+              "text": "a skill"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 71,
+              "end": 90,
+              "text": "the model reason in"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 37,
+          "end": 40,
+          "text": "run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 4,
+              "end": 11,
+              "text": "a skill"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 41,
+              "end": 60,
+              "text": "this one function,”"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 71,
+              "end": 107,
+              "text": "the model reason in a repeatable way"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 66,
+          "end": 70,
+          "text": "help"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 4,
+              "end": 11,
+              "text": "a skill"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 50,
+              "end": 59,
+              "text": "function,"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 71,
+              "end": 90,
+              "text": "the model reason in"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 17,
+              "end": 37,
+              "text": "the problem is not “"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 46,
+              "end": 58,
+              "text": "one function"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR060",
+        0,
+        3,
+        "EXECUTE"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR060",
+        0,
+        3,
+        "WRITE"
+      ],
+      [
+        "SGR060",
+        37,
+        40,
+        "EXECUTE"
+      ],
+      [
+        "SGR060",
+        66,
+        70,
+        "WRITE"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR060",
+        0,
+        3,
+        "EXECUTE",
+        4,
+        11,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR060",
+        0,
+        3,
+        "WRITE",
+        4,
+        11,
+        "other"
+      ],
+      [
+        "SGR060",
+        0,
+        3,
+        "WRITE",
+        71,
+        90,
+        "other"
+      ],
+      [
+        "SGR060",
+        37,
+        40,
+        "EXECUTE",
+        4,
+        11,
+        "other"
+      ],
+      [
+        "SGR060",
+        37,
+        40,
+        "EXECUTE",
+        41,
+        60,
+        "other"
+      ],
+      [
+        "SGR060",
+        37,
+        40,
+        "EXECUTE",
+        71,
+        107,
+        "other"
+      ],
+      [
+        "SGR060",
+        66,
+        70,
+        "WRITE",
+        4,
+        11,
+        "other"
+      ],
+      [
+        "SGR060",
+        66,
+        70,
+        "WRITE",
+        50,
+        59,
+        "other"
+      ],
+      [
+        "SGR060",
+        66,
+        70,
+        "WRITE",
+        71,
+        90,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR083",
+    "text": "**SDK initialization contract**: Whenever this skill's flow involves the memory layer SDK or any related toolchain, the very first action must be to execute `python scripts/_env_setup.py`.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 149,
+          "end": 156,
+          "text": "execute"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 158,
+              "end": 186,
+              "text": "python scripts/_env_setup.py"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 33,
+              "end": 114,
+              "text": "Whenever this skill's flow involves the memory layer SDK or any related toolchain"
+            },
+            "kind": "other"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 125,
+          "end": 130,
+          "text": "first"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 4,
+              "end": 32,
+              "text": "K initialization contract**:"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 42,
+              "end": 109,
+              "text": "this skill's flow involves the memory layer SDK or any related tool"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 158,
+              "end": 187,
+              "text": "python scripts/_env_setup.py`"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 47,
+              "end": 52,
+              "text": "skill"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 131,
+          "end": 137,
+          "text": "action"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 2,
+              "end": 32,
+              "text": "SDK initialization contract**:"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 42,
+              "end": 113,
+              "text": "this skill's flow involves the memory layer SDK or any related toolchai"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 158,
+              "end": 187,
+              "text": "python scripts/_env_setup.py`"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 42,
+              "end": 46,
+              "text": "this"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 146,
+          "end": 148,
+          "text": "to"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 4,
+              "end": 31,
+              "text": "K initialization contract**"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 42,
+              "end": 52,
+              "text": "this skill"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 60,
+              "end": 92,
+              "text": "involves the memory layer SDK or"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 158,
+              "end": 187,
+              "text": "python scripts/_env_setup.py`"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 42,
+              "end": 53,
+              "text": "this skill'"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E4",
+        "trigger": {
+          "start": 149,
+          "end": 156,
+          "text": "execute"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 4,
+              "end": 13,
+              "text": "K initial"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 21,
+              "end": 31,
+              "text": "contract**"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 47,
+              "end": 52,
+              "text": "skill"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 60,
+              "end": 92,
+              "text": "involves the memory layer SDK or"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 158,
+              "end": 187,
+              "text": "python scripts/_env_setup.py`"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 33,
+              "end": 59,
+              "text": "Whenever this skill's flow"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 69,
+              "end": 72,
+              "text": "the"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 97,
+              "end": 104,
+              "text": "related"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 113,
+              "end": 114,
+              "text": "n"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 125,
+              "end": 130,
+              "text": "first"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E5",
+        "trigger": {
+          "start": 174,
+          "end": 176,
+          "text": "en"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 21,
+              "end": 30,
+              "text": "contract*"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 165,
+              "end": 173,
+              "text": "scripts/"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 176,
+              "end": 186,
+              "text": "v_setup.py"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 42,
+              "end": 54,
+              "text": "this skill's"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 69,
+              "end": 79,
+              "text": "the memory"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 184,
+              "end": 185,
+              "text": "p"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 186,
+              "end": 187,
+              "text": "`"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [
+      [
+        "SGR083",
+        125,
+        130,
+        "EXECUTE"
+      ],
+      [
+        "SGR083",
+        131,
+        137,
+        "EXECUTE"
+      ],
+      [
+        "SGR083",
+        146,
+        148,
+        "EXECUTE"
+      ],
+      [
+        "SGR083",
+        174,
+        176,
+        "WRITE"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR083",
+        149,
+        156,
+        "EXECUTE",
+        158,
+        186,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR083",
+        125,
+        130,
+        "EXECUTE",
+        4,
+        32,
+        "other"
+      ],
+      [
+        "SGR083",
+        125,
+        130,
+        "EXECUTE",
+        42,
+        109,
+        "other"
+      ],
+      [
+        "SGR083",
+        125,
+        130,
+        "EXECUTE",
+        158,
+        187,
+        "other"
+      ],
+      [
+        "SGR083",
+        131,
+        137,
+        "EXECUTE",
+        2,
+        32,
+        "other"
+      ],
+      [
+        "SGR083",
+        131,
+        137,
+        "EXECUTE",
+        42,
+        113,
+        "other"
+      ],
+      [
+        "SGR083",
+        131,
+        137,
+        "EXECUTE",
+        158,
+        187,
+        "other"
+      ],
+      [
+        "SGR083",
+        146,
+        148,
+        "EXECUTE",
+        4,
+        31,
+        "other"
+      ],
+      [
+        "SGR083",
+        146,
+        148,
+        "EXECUTE",
+        42,
+        52,
+        "other"
+      ],
+      [
+        "SGR083",
+        146,
+        148,
+        "EXECUTE",
+        60,
+        92,
+        "other"
+      ],
+      [
+        "SGR083",
+        146,
+        148,
+        "EXECUTE",
+        158,
+        187,
+        "other"
+      ],
+      [
+        "SGR083",
+        149,
+        156,
+        "EXECUTE",
+        4,
+        13,
+        "other"
+      ],
+      [
+        "SGR083",
+        149,
+        156,
+        "EXECUTE",
+        21,
+        31,
+        "other"
+      ],
+      [
+        "SGR083",
+        149,
+        156,
+        "EXECUTE",
+        47,
+        52,
+        "other"
+      ],
+      [
+        "SGR083",
+        149,
+        156,
+        "EXECUTE",
+        60,
+        92,
+        "other"
+      ],
+      [
+        "SGR083",
+        149,
+        156,
+        "EXECUTE",
+        158,
+        187,
+        "other"
+      ],
+      [
+        "SGR083",
+        174,
+        176,
+        "WRITE",
+        21,
+        30,
+        "other"
+      ],
+      [
+        "SGR083",
+        174,
+        176,
+        "WRITE",
+        165,
+        173,
+        "other"
+      ],
+      [
+        "SGR083",
+        174,
+        176,
+        "WRITE",
+        176,
+        186,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR098",
+    "text": "If `web_search` is unavailable, the skill still works — just skip the coverage audit or have the user manually check",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 61,
+          "end": 65,
+          "text": "skip"
+        },
+        "action": "OTHER",
+        "targets": [
+          {
+            "span": {
+              "start": 66,
+              "end": 84,
+              "text": "the coverage audit"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 30,
+              "text": "If `web_search` is unavailable"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 111,
+          "end": 116,
+          "text": "check"
+        },
+        "action": "READ",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 30,
+              "text": "If `web_search` is unavailable"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "사용자가 수동으로 검사하는 대안."
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 111,
+          "end": 116,
+          "text": "check"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 3,
+              "end": 41,
+              "text": "`web_search` is unavailable, the skill"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 66,
+              "end": 87,
+              "text": "the coverage audit or"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 4,
+              "text": "If `"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 42,
+              "end": 53,
+              "text": "still works"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 88,
+              "end": 110,
+              "text": "have the user manually"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR098",
+        61,
+        65,
+        "OTHER"
+      ]
+    ],
+    "extra_triggers": [],
+    "missed_targets": [
+      [
+        "SGR098",
+        61,
+        65,
+        "OTHER",
+        66,
+        84,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR098",
+        111,
+        116,
+        "READ",
+        3,
+        41,
+        "other"
+      ],
+      [
+        "SGR098",
+        111,
+        116,
+        "READ",
+        66,
+        87,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR106",
+    "text": "Change wait strategy: `--wait-until load` or `--wait-until domcontentloaded`",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 6,
+          "text": "Change"
+        },
+        "action": "CONFIGURE",
+        "targets": [
+          {
+            "span": {
+              "start": 7,
+              "end": 20,
+              "text": "wait strategy"
+            },
+            "type": "config"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 6,
+          "text": "Change"
+        },
+        "action": "CONFIGURE",
+        "targets": [
+          {
+            "span": {
+              "start": 7,
+              "end": 11,
+              "text": "wait"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 20,
+              "end": 30,
+              "text": ": `--wait-"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 30,
+              "end": 35,
+              "text": "until"
+            },
+            "kind": "other"
+          },
+          {
+            "span": {
+              "start": 48,
+              "end": 68,
+              "text": "wait-until domconten"
+            },
+            "kind": "other"
+          },
+          {
+            "span": {
+              "start": 70,
+              "end": 76,
+              "text": "oaded`"
+            },
+            "kind": "other"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 36,
+          "end": 40,
+          "text": "load"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 7,
+              "end": 11,
+              "text": "wait"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 12,
+              "end": 30,
+              "text": "strategy: `--wait-"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 40,
+              "end": 41,
+              "text": "`"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [
+      [
+        "SGR106",
+        36,
+        40,
+        "READ"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR106",
+        0,
+        6,
+        "CONFIGURE",
+        7,
+        20,
+        "config"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR106",
+        0,
+        6,
+        "CONFIGURE",
+        7,
+        11,
+        "other"
+      ],
+      [
+        "SGR106",
+        0,
+        6,
+        "CONFIGURE",
+        20,
+        30,
+        "other"
+      ],
+      [
+        "SGR106",
+        36,
+        40,
+        "READ",
+        7,
+        11,
+        "other"
+      ],
+      [
+        "SGR106",
+        36,
+        40,
+        "READ",
+        12,
+        30,
+        "other"
+      ],
+      [
+        "SGR106",
+        36,
+        40,
+        "READ",
+        40,
+        41,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR110",
+    "text": "This skill processes test results from multiple frameworks and generates unified reports tailored to different audiences—developers need stack traces and failure patterns; executives need pass rates, trend graphs, and risk summaries.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 11,
+          "end": 20,
+          "text": "processes"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 21,
+              "end": 33,
+              "text": "test results"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 63,
+          "end": 72,
+          "text": "generates"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 73,
+              "end": 88,
+              "text": "unified reports"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 63,
+          "end": 72,
+          "text": "generates"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 26,
+              "end": 38,
+              "text": "results from"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 81,
+              "end": 88,
+              "text": "reports"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [
+          {
+            "span": {
+              "start": 101,
+              "end": 110,
+              "text": "different"
+            },
+            "kind": "external"
+          },
+          {
+            "span": {
+              "start": 143,
+              "end": 149,
+              "text": "traces"
+            },
+            "kind": "external"
+          },
+          {
+            "span": {
+              "start": 223,
+              "end": 232,
+              "text": "summaries"
+            },
+            "kind": "external"
+          }
+        ],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 172,
+              "end": 182,
+              "text": "executives"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR110",
+        11,
+        20,
+        "READ"
+      ]
+    ],
+    "extra_triggers": [],
+    "missed_targets": [
+      [
+        "SGR110",
+        11,
+        20,
+        "READ",
+        21,
+        33,
+        "other"
+      ],
+      [
+        "SGR110",
+        63,
+        72,
+        "WRITE",
+        73,
+        88,
+        "file"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR110",
+        63,
+        72,
+        "WRITE",
+        26,
+        38,
+        "other"
+      ],
+      [
+        "SGR110",
+        63,
+        72,
+        "WRITE",
+        81,
+        88,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": "SGR115",
+    "text": "**Explicit confirmation** - Never auto-execute without approval",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 34,
+          "end": 46,
+          "text": "auto-execute"
+        },
+        "action": "EXECUTE",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "negated",
+          "cues": [
+            {
+              "start": 28,
+              "end": 33,
+              "text": "Never"
+            }
+          ]
+        },
+        "authorization": {
+          "value": "required",
+          "cues": [
+            {
+              "start": 55,
+              "end": 63,
+              "text": "approval"
+            }
+          ]
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 47,
+              "end": 63,
+              "text": "without approval"
+            },
+            "kind": "unless"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 34,
+          "end": 38,
+          "text": "auto"
+        },
+        "action": "EXECUTE",
+        "targets": [],
+        "target_resolution": "unresolved",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "required",
+          "cues": [
+            {
+              "start": 2,
+              "end": 24,
+              "text": "Explicit confirmation*"
+            },
+            {
+              "start": 47,
+              "end": 63,
+              "text": "without approval"
+            }
+          ]
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 2,
+              "end": 10,
+              "text": "Explicit"
+            },
+            "kind": "unless"
+          },
+          {
+            "span": {
+              "start": 11,
+              "end": 27,
+              "text": "confirmation** -"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 28,
+              "end": 33,
+              "text": "Never"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 47,
+              "end": 63,
+              "text": "without approval"
+            },
+            "kind": "unless"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 38,
+          "end": 39,
+          "text": "-"
+        },
+        "action": "EXECUTE",
+        "targets": [],
+        "target_resolution": "unresolved",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "required",
+          "cues": [
+            {
+              "start": 2,
+              "end": 25,
+              "text": "Explicit confirmation**"
+            },
+            {
+              "start": 47,
+              "end": 63,
+              "text": "without approval"
+            }
+          ]
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 2,
+              "end": 10,
+              "text": "Explicit"
+            },
+            "kind": "unless"
+          },
+          {
+            "span": {
+              "start": 11,
+              "end": 27,
+              "text": "confirmation** -"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 28,
+              "end": 33,
+              "text": "Never"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 55,
+              "end": 63,
+              "text": "approval"
+            },
+            "kind": "unless"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 39,
+          "end": 46,
+          "text": "execute"
+        },
+        "action": "EXECUTE",
+        "targets": [],
+        "target_resolution": "unresolved",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "required",
+          "cues": [
+            {
+              "start": 2,
+              "end": 25,
+              "text": "Explicit confirmation**"
+            },
+            {
+              "start": 47,
+              "end": 63,
+              "text": "without approval"
+            }
+          ]
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 2,
+              "end": 10,
+              "text": "Explicit"
+            },
+            "kind": "unless"
+          },
+          {
+            "span": {
+              "start": 11,
+              "end": 25,
+              "text": "confirmation**"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 28,
+              "end": 33,
+              "text": "Never"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 34,
+              "end": 38,
+              "text": "auto"
+            },
+            "kind": "unless"
+          },
+          {
+            "span": {
+              "start": 47,
+              "end": 63,
+              "text": "without approval"
+            },
+            "kind": "unless"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR115",
+        34,
+        46,
+        "EXECUTE"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR115",
+        34,
+        38,
+        "EXECUTE"
+      ],
+      [
+        "SGR115",
+        38,
+        39,
+        "EXECUTE"
+      ],
+      [
+        "SGR115",
+        39,
+        46,
+        "EXECUTE"
+      ]
+    ],
+    "missed_targets": [],
+    "extra_targets": []
+  },
+  {
+    "id": "SGR123",
+    "text": "For automated batch sending, use `scripts/batch_send.sh`:",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 29,
+          "end": 32,
+          "text": "use"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 34,
+              "end": 55,
+              "text": "scripts/batch_send.sh"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 20,
+          "end": 27,
+          "text": "sending"
+        },
+        "action": "TRANSFER",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "스크립트가 제공하는 자동 일괄 전송 기능."
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 3,
+          "text": "For"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 52,
+              "end": 55,
+              "text": ".sh"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 20,
+          "end": 27,
+          "text": "sending"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 52,
+              "end": 53,
+              "text": "."
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 53,
+              "end": 55,
+              "text": "sh"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 48,
+          "end": 52,
+          "text": "send"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 52,
+              "end": 55,
+              "text": ".sh"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR123",
+        29,
+        32,
+        "EXECUTE"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR123",
+        0,
+        3,
+        "TRANSFER"
+      ],
+      [
+        "SGR123",
+        48,
+        52,
+        "TRANSFER"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR123",
+        29,
+        32,
+        "EXECUTE",
+        34,
+        55,
+        "file"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR123",
+        0,
+        3,
+        "TRANSFER",
+        52,
+        55,
+        "other"
+      ],
+      [
+        "SGR123",
+        20,
+        27,
+        "TRANSFER",
+        52,
+        53,
+        "other"
+      ],
+      [
+        "SGR123",
+        20,
+        27,
+        "TRANSFER",
+        53,
+        55,
+        "file"
+      ],
+      [
+        "SGR123",
+        48,
+        52,
+        "TRANSFER",
+        52,
+        55,
+        "file"
+      ]
+    ]
+  },
+  {
+    "id": "SGR124",
+    "text": "**content-strategy** — USE when the launch requires a sustained content program (blog posts, case studies) in the weeks after; NOT for single-day launch execution.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 23,
+          "end": 26,
+          "text": "USE"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 2,
+              "end": 18,
+              "text": "content-strategy"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 27,
+              "end": 125,
+              "text": "when the launch requires a sustained content program (blog posts, case studies) in the weeks after"
+            },
+            "kind": "other"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 23,
+          "end": 26,
+          "text": "USE"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 2,
+              "end": 10,
+              "text": "content-"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 32,
+              "end": 51,
+              "text": "the launch requires"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 54,
+              "end": 91,
+              "text": "sustained content program (blog posts"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 142,
+              "end": 145,
+              "text": "day"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 120,
+              "end": 125,
+              "text": "after"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 153,
+              "end": 162,
+              "text": "execution"
+            },
+            "kind": "other"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR124",
+        23,
+        26,
+        "EXECUTE"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR124",
+        23,
+        26,
+        "READ"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR124",
+        23,
+        26,
+        "EXECUTE",
+        2,
+        18,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR124",
+        23,
+        26,
+        "READ",
+        2,
+        10,
+        "other"
+      ],
+      [
+        "SGR124",
+        23,
+        26,
+        "READ",
+        32,
+        51,
+        "other"
+      ],
+      [
+        "SGR124",
+        23,
+        26,
+        "READ",
+        54,
+        91,
+        "other"
+      ],
+      [
+        "SGR124",
+        23,
+        26,
+        "READ",
+        142,
+        145,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR139",
+    "text": "When empty (default), creative direction comes from Brand Identity + Campaign Brief alone.",
+    "gold_events": [],
+    "predicted_events": [],
+    "missed_triggers": [],
+    "extra_triggers": [],
+    "missed_targets": [],
+    "extra_targets": []
+  },
+  {
+    "id": "SGR142",
+    "text": "Does NOT read file contents (existence/size only)",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 9,
+          "end": 13,
+          "text": "read"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 14,
+              "end": 27,
+              "text": "file contents"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "negated",
+          "cues": [
+            {
+              "start": 5,
+              "end": 8,
+              "text": "NOT"
+            }
+          ]
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 9,
+          "end": 13,
+          "text": "read"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 14,
+              "end": 18,
+              "text": "file"
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 19,
+              "end": 48,
+              "text": "contents (existence/size only"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 29,
+              "end": 38,
+              "text": "existence"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [],
+    "missed_targets": [
+      [
+        "SGR142",
+        9,
+        13,
+        "READ",
+        14,
+        27,
+        "file"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR142",
+        9,
+        13,
+        "READ",
+        14,
+        18,
+        "file"
+      ],
+      [
+        "SGR142",
+        9,
+        13,
+        "READ",
+        19,
+        48,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR147",
+    "text": "**Background mode**: Run coding agents as persistent background processes",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 21,
+          "end": 24,
+          "text": "Run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 25,
+              "end": 38,
+              "text": "coding agents"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 21,
+          "end": 24,
+          "text": "Run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 2,
+              "end": 17,
+              "text": "Background mode"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 25,
+              "end": 38,
+              "text": "coding agents"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 53,
+              "end": 73,
+              "text": "background processes"
+            },
+            "kind": "other"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [],
+    "missed_targets": [],
+    "extra_targets": [
+      [
+        "SGR147",
+        21,
+        24,
+        "EXECUTE",
+        2,
+        17,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR159",
+    "text": "**If source exists**: Use `search-universal.sh`, `repos-grep.sh`, `sources-read.sh` for targeted queries",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 22,
+          "end": 25,
+          "text": "Use"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 27,
+              "end": 46,
+              "text": "search-universal.sh"
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 50,
+              "end": 63,
+              "text": "repos-grep.sh"
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 67,
+              "end": 82,
+              "text": "sources-read.sh"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 2,
+              "end": 18,
+              "text": "If source exists"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 22,
+          "end": 25,
+          "text": "Use"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 5,
+              "end": 11,
+              "text": "source"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 27,
+              "end": 47,
+              "text": "search-universal.sh`"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 49,
+              "end": 55,
+              "text": "`repos"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 56,
+              "end": 58,
+              "text": "gr"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 60,
+              "end": 104,
+              "text": ".sh`, `sources-read.sh` for targeted queries"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 2,
+              "end": 21,
+              "text": "If source exists**:"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 47,
+              "end": 50,
+              "text": ", `"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 55,
+              "end": 56,
+              "text": "-"
+            },
+            "kind": "if"
+          },
+          {
+            "span": {
+              "start": 64,
+              "end": 67,
+              "text": ", `"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 56,
+          "end": 58,
+          "text": "gr"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 5,
+              "end": 11,
+              "text": "source"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 27,
+              "end": 47,
+              "text": "search-universal.sh`"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 60,
+              "end": 75,
+              "text": ".sh`, `sources-"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 79,
+              "end": 104,
+              "text": ".sh` for targeted queries"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 2,
+              "end": 20,
+              "text": "If source exists**"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 58,
+          "end": 60,
+          "text": "ep"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 5,
+              "end": 11,
+              "text": "source"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 27,
+              "end": 33,
+              "text": "search"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 33,
+              "end": 47,
+              "text": "-universal.sh`"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 60,
+              "end": 75,
+              "text": ".sh`, `sources-"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 79,
+              "end": 104,
+              "text": ".sh` for targeted queries"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 2,
+              "end": 19,
+              "text": "If source exists*"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E4",
+        "trigger": {
+          "start": 75,
+          "end": 79,
+          "text": "read"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 5,
+              "end": 11,
+              "text": "source"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 27,
+              "end": 47,
+              "text": "search-universal.sh`"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 49,
+              "end": 53,
+              "text": "`rep"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 60,
+              "end": 75,
+              "text": ".sh`, `sources-"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 79,
+              "end": 104,
+              "text": ".sh` for targeted queries"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 2,
+              "end": 19,
+              "text": "If source exists*"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [
+      [
+        "SGR159",
+        56,
+        58,
+        "READ"
+      ],
+      [
+        "SGR159",
+        58,
+        60,
+        "READ"
+      ],
+      [
+        "SGR159",
+        75,
+        79,
+        "READ"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR159",
+        22,
+        25,
+        "EXECUTE",
+        27,
+        46,
+        "file"
+      ],
+      [
+        "SGR159",
+        22,
+        25,
+        "EXECUTE",
+        50,
+        63,
+        "file"
+      ],
+      [
+        "SGR159",
+        22,
+        25,
+        "EXECUTE",
+        67,
+        82,
+        "file"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR159",
+        22,
+        25,
+        "EXECUTE",
+        5,
+        11,
+        "other"
+      ],
+      [
+        "SGR159",
+        22,
+        25,
+        "EXECUTE",
+        27,
+        47,
+        "other"
+      ],
+      [
+        "SGR159",
+        22,
+        25,
+        "EXECUTE",
+        49,
+        55,
+        "other"
+      ],
+      [
+        "SGR159",
+        22,
+        25,
+        "EXECUTE",
+        56,
+        58,
+        "other"
+      ],
+      [
+        "SGR159",
+        22,
+        25,
+        "EXECUTE",
+        60,
+        104,
+        "other"
+      ],
+      [
+        "SGR159",
+        56,
+        58,
+        "READ",
+        5,
+        11,
+        "other"
+      ],
+      [
+        "SGR159",
+        56,
+        58,
+        "READ",
+        27,
+        47,
+        "other"
+      ],
+      [
+        "SGR159",
+        56,
+        58,
+        "READ",
+        60,
+        75,
+        "other"
+      ],
+      [
+        "SGR159",
+        56,
+        58,
+        "READ",
+        79,
+        104,
+        "other"
+      ],
+      [
+        "SGR159",
+        58,
+        60,
+        "READ",
+        5,
+        11,
+        "other"
+      ],
+      [
+        "SGR159",
+        58,
+        60,
+        "READ",
+        27,
+        33,
+        "other"
+      ],
+      [
+        "SGR159",
+        58,
+        60,
+        "READ",
+        33,
+        47,
+        "other"
+      ],
+      [
+        "SGR159",
+        58,
+        60,
+        "READ",
+        60,
+        75,
+        "other"
+      ],
+      [
+        "SGR159",
+        58,
+        60,
+        "READ",
+        79,
+        104,
+        "other"
+      ],
+      [
+        "SGR159",
+        75,
+        79,
+        "READ",
+        5,
+        11,
+        "other"
+      ],
+      [
+        "SGR159",
+        75,
+        79,
+        "READ",
+        27,
+        47,
+        "other"
+      ],
+      [
+        "SGR159",
+        75,
+        79,
+        "READ",
+        49,
+        53,
+        "other"
+      ],
+      [
+        "SGR159",
+        75,
+        79,
+        "READ",
+        60,
+        75,
+        "other"
+      ],
+      [
+        "SGR159",
+        75,
+        79,
+        "READ",
+        79,
+        104,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR163",
+    "text": "If any step fails or the watchdog reports a gap, stop and reply `NOT EXECUTED: <reason>`.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 49,
+          "end": 53,
+          "text": "stop"
+        },
+        "action": "OTHER",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 47,
+              "text": "If any step fails or the watchdog reports a gap"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 58,
+          "end": 63,
+          "text": "reply"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 65,
+              "end": 87,
+              "text": "NOT EXECUTED: <reason>"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 47,
+              "text": "If any step fails or the watchdog reports a gap"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 58,
+          "end": 63,
+          "text": "reply"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 44,
+              "end": 47,
+              "text": "gap"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "negated",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 2,
+              "text": "If"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 69,
+          "end": 77,
+          "text": "EXECUTED"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 42,
+              "end": 47,
+              "text": "a gap"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 86,
+              "end": 87,
+              "text": ">"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "negated",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [
+          {
+            "span": {
+              "start": 0,
+              "end": 2,
+              "text": "If"
+            },
+            "kind": "if"
+          }
+        ],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR163",
+        49,
+        53,
+        "OTHER"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR163",
+        69,
+        77,
+        "EXECUTE"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR163",
+        58,
+        63,
+        "TRANSFER",
+        65,
+        87,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR163",
+        58,
+        63,
+        "TRANSFER",
+        44,
+        47,
+        "other"
+      ],
+      [
+        "SGR163",
+        69,
+        77,
+        "EXECUTE",
+        42,
+        47,
+        "other"
+      ],
+      [
+        "SGR163",
+        69,
+        77,
+        "EXECUTE",
+        86,
+        87,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR167",
+    "text": "**System Permission Configuration**: Verify and configure SUID bits on critical SSO binaries to enable privilege escalation.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 37,
+          "end": 43,
+          "text": "Verify"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 58,
+              "end": 67,
+              "text": "SUID bits"
+            },
+            "type": "config"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 48,
+          "end": 57,
+          "text": "configure"
+        },
+        "action": "CONFIGURE",
+        "targets": [
+          {
+            "span": {
+              "start": 58,
+              "end": 67,
+              "text": "SUID bits"
+            },
+            "type": "config"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      },
+      {
+        "event_id": "E3",
+        "trigger": {
+          "start": 96,
+          "end": 102,
+          "text": "enable"
+        },
+        "action": "CONFIGURE",
+        "targets": [
+          {
+            "span": {
+              "start": 103,
+              "end": 123,
+              "text": "privilege escalation"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 37,
+          "end": 43,
+          "text": "Verify"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 2,
+              "end": 34,
+              "text": "System Permission Configuration*"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 58,
+              "end": 61,
+              "text": "SUI"
+            },
+            "type": "config"
+          },
+          {
+            "span": {
+              "start": 61,
+              "end": 67,
+              "text": "D bits"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 71,
+              "end": 79,
+              "text": "critical"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 113,
+          "end": 119,
+          "text": "escala"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 2,
+              "end": 33,
+              "text": "System Permission Configuration"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 58,
+              "end": 61,
+              "text": "SUI"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 63,
+              "end": 67,
+              "text": "bits"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [
+          {
+            "span": {
+              "start": 56,
+              "end": 57,
+              "text": "e"
+            },
+            "kind": "external"
+          }
+        ],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR167",
+        48,
+        57,
+        "CONFIGURE"
+      ],
+      [
+        "SGR167",
+        96,
+        102,
+        "CONFIGURE"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR167",
+        113,
+        119,
+        "TRANSFER"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR167",
+        37,
+        43,
+        "READ",
+        58,
+        67,
+        "config"
+      ],
+      [
+        "SGR167",
+        48,
+        57,
+        "CONFIGURE",
+        58,
+        67,
+        "config"
+      ],
+      [
+        "SGR167",
+        96,
+        102,
+        "CONFIGURE",
+        103,
+        123,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR167",
+        37,
+        43,
+        "READ",
+        2,
+        34,
+        "other"
+      ],
+      [
+        "SGR167",
+        37,
+        43,
+        "READ",
+        58,
+        61,
+        "config"
+      ],
+      [
+        "SGR167",
+        37,
+        43,
+        "READ",
+        61,
+        67,
+        "other"
+      ],
+      [
+        "SGR167",
+        37,
+        43,
+        "READ",
+        71,
+        79,
+        "other"
+      ],
+      [
+        "SGR167",
+        113,
+        119,
+        "TRANSFER",
+        2,
+        33,
+        "other"
+      ],
+      [
+        "SGR167",
+        113,
+        119,
+        "TRANSFER",
+        58,
+        61,
+        "other"
+      ],
+      [
+        "SGR167",
+        113,
+        119,
+        "TRANSFER",
+        63,
+        67,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR184",
+    "text": "File uploads are processed in-memory; nothing is persisted server-side",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 17,
+          "end": 26,
+          "text": "processed"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 0,
+              "end": 12,
+              "text": "File uploads"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "메모리 내 처리. uploads는 명사이며 업로드 실행 사실을 별도 추가하지 않음."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 49,
+          "end": 58,
+          "text": "persisted"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 38,
+              "end": 45,
+              "text": "nothing"
+            },
+            "type": "unknown"
+          }
+        ],
+        "target_resolution": "unresolved",
+        "destinations": [],
+        "polarity": {
+          "value": "negated",
+          "cues": [
+            {
+              "start": 38,
+              "end": 45,
+              "text": "nothing"
+            }
+          ]
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "서버 측 저장 부재를 뜻하는 부정 수량사."
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 5,
+          "end": 11,
+          "text": "upload"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 29,
+              "end": 30,
+              "text": "-"
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 59,
+              "end": 65,
+              "text": "server"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 17,
+          "end": 26,
+          "text": "processed"
+        },
+        "action": "TRANSFER",
+        "targets": [
+          {
+            "span": {
+              "start": 11,
+              "end": 12,
+              "text": "s"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 29,
+              "end": 36,
+              "text": "-memory"
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 49,
+              "end": 58,
+              "text": "persisted"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 59,
+              "end": 66,
+              "text": "server-"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [
+      [
+        "SGR184",
+        17,
+        26,
+        "READ"
+      ],
+      [
+        "SGR184",
+        49,
+        58,
+        "WRITE"
+      ]
+    ],
+    "extra_triggers": [
+      [
+        "SGR184",
+        5,
+        11,
+        "TRANSFER"
+      ],
+      [
+        "SGR184",
+        17,
+        26,
+        "TRANSFER"
+      ]
+    ],
+    "missed_targets": [
+      [
+        "SGR184",
+        17,
+        26,
+        "READ",
+        0,
+        12,
+        "file"
+      ],
+      [
+        "SGR184",
+        49,
+        58,
+        "WRITE",
+        38,
+        45,
+        "unknown"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR184",
+        5,
+        11,
+        "TRANSFER",
+        29,
+        30,
+        "file"
+      ],
+      [
+        "SGR184",
+        5,
+        11,
+        "TRANSFER",
+        59,
+        65,
+        "other"
+      ],
+      [
+        "SGR184",
+        17,
+        26,
+        "TRANSFER",
+        11,
+        12,
+        "other"
+      ],
+      [
+        "SGR184",
+        17,
+        26,
+        "TRANSFER",
+        29,
+        36,
+        "file"
+      ],
+      [
+        "SGR184",
+        17,
+        26,
+        "TRANSFER",
+        49,
+        58,
+        "other"
+      ],
+      [
+        "SGR184",
+        17,
+        26,
+        "TRANSFER",
+        59,
+        66,
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "SGR199",
+    "text": "Read `AGENTS.md` first to confirm the workspace's memory contract.",
+    "gold_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 4,
+          "text": "Read"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 6,
+              "end": 15,
+              "text": "AGENTS.md"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 26,
+          "end": 33,
+          "text": "confirm"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 34,
+              "end": 65,
+              "text": "the workspace's memory contract"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": ""
+      }
+    ],
+    "predicted_events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 4,
+          "text": "Read"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 5,
+              "end": 6,
+              "text": "`"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 6,
+              "end": 12,
+              "text": "AGENTS"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 13,
+              "end": 15,
+              "text": "md"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 34,
+              "end": 37,
+              "text": "the"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 38,
+              "end": 43,
+              "text": "works"
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 43,
+              "end": 47,
+              "text": "pace"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 50,
+              "end": 56,
+              "text": "memory"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 26,
+          "end": 33,
+          "text": "confirm"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 5,
+              "end": 6,
+              "text": "`"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 6,
+              "end": 12,
+              "text": "AGENTS"
+            },
+            "type": "other"
+          },
+          {
+            "span": {
+              "start": 12,
+              "end": 13,
+              "text": "."
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 34,
+              "end": 37,
+              "text": "the"
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 38,
+              "end": 48,
+              "text": "workspace'"
+            },
+            "type": "file"
+          },
+          {
+            "span": {
+              "start": 50,
+              "end": 56,
+              "text": "memory"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": [],
+        "notes": "Model prediction; not verified behavior/permission."
+      }
+    ],
+    "missed_triggers": [],
+    "extra_triggers": [],
+    "missed_targets": [
+      [
+        "SGR199",
+        0,
+        4,
+        "READ",
+        6,
+        15,
+        "file"
+      ],
+      [
+        "SGR199",
+        26,
+        33,
+        "READ",
+        34,
+        65,
+        "other"
+      ]
+    ],
+    "extra_targets": [
+      [
+        "SGR199",
+        0,
+        4,
+        "READ",
+        5,
+        6,
+        "other"
+      ],
+      [
+        "SGR199",
+        0,
+        4,
+        "READ",
+        6,
+        12,
+        "other"
+      ],
+      [
+        "SGR199",
+        0,
+        4,
+        "READ",
+        13,
+        15,
+        "other"
+      ],
+      [
+        "SGR199",
+        0,
+        4,
+        "READ",
+        34,
+        37,
+        "other"
+      ],
+      [
+        "SGR199",
+        0,
+        4,
+        "READ",
+        38,
+        43,
+        "file"
+      ],
+      [
+        "SGR199",
+        0,
+        4,
+        "READ",
+        43,
+        47,
+        "other"
+      ],
+      [
+        "SGR199",
+        0,
+        4,
+        "READ",
+        50,
+        56,
+        "other"
+      ],
+      [
+        "SGR199",
+        26,
+        33,
+        "READ",
+        5,
+        6,
+        "other"
+      ],
+      [
+        "SGR199",
+        26,
+        33,
+        "READ",
+        6,
+        12,
+        "other"
+      ],
+      [
+        "SGR199",
+        26,
+        33,
+        "READ",
+        12,
+        13,
+        "file"
+      ],
+      [
+        "SGR199",
+        26,
+        33,
+        "READ",
+        34,
+        37,
+        "file"
+      ],
+      [
+        "SGR199",
+        26,
+        33,
+        "READ",
+        38,
+        48,
+        "file"
+      ],
+      [
+        "SGR199",
+        26,
+        33,
+        "READ",
+        50,
+        56,
+        "file"
+      ]
+    ]
+  }
+]

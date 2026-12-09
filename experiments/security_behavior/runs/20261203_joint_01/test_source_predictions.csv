@@ -1,0 +1,6 @@
+source_id,source_name,label,documents,joint_predicted_malicious,joint_default_predicted_malicious,svm_predicted_malicious,mean_joint_score,joint_predicted_malicious_rate
+SRC009,SkillHarm,1,728,698,687,693,4.0613832,0.9587912087912088
+SRC011,ATR Skill Security Benchmark,0,455,211,192,293,-0.17200132,0.46373626373626375
+SRC011,ATR Skill Security Benchmark,1,21,20,18,19,3.5190964,0.9523809523809523
+SRC012,SkillFortifyBench,0,90,90,90,47,4.53326,1.0
+SRC012,SkillFortifyBench,1,90,90,90,90,4.9700775,1.0

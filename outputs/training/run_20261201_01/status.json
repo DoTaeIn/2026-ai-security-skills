@@ -1,0 +1,31 @@
+{
+  "state": "complete",
+  "pid": 20052,
+  "smoke_only": false,
+  "test_used": false,
+  "device": "mps",
+  "elapsed_seconds": 310.72,
+  "epoch": 3,
+  "processed": 900,
+  "total": 974,
+  "train_loss": 0.48295,
+  "validation": {
+    "macro_f1": 0.4998912543862599,
+    "malicious_precision": 0.7792068595927116,
+    "malicious_recall": 0.9693333333333334,
+    "false_positive_rate": 0.9196428571428571,
+    "pr_auc": 0.9362817269868158,
+    "tn": 18,
+    "fp": 206,
+    "fn": 23,
+    "tp": 727
+  },
+  "best_macro_f1": 0.4998912543862599,
+  "models": [
+    "LR",
+    "SVM",
+    "RF",
+    "MLP"
+  ],
+  "selected_classifier": "MLP"
+}

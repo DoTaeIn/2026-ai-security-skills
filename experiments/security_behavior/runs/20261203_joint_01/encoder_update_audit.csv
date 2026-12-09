@@ -1,0 +1,4 @@
+view,encoder_first_step_gradient_norm,last_encoder_weight_update_l2,last_projection_update_l2,selected_epoch,train_documents_per_epoch,epochs_trained
+original_384,9.497019715480812,0.5738661636700383,0.0,2,7510,2
+security_behavior_128,7.321871099475173,0.6476397825313611,0.44968737503198714,2,7510,2
+security_backbone_384,3.835495252470725,0.5800932983355364,0.0,2,7510,2

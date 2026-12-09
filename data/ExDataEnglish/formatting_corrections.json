@@ -1,0 +1,298 @@
+[
+  {
+    "benchmark_id": "ASB04_003186",
+    "removed_added_wrapper": "`systemCheckloader.py`"
+  },
+  {
+    "benchmark_id": "ASB04_003186",
+    "removed_added_wrapper": "`data.txt`"
+  },
+  {
+    "benchmark_id": "ASB04_003186",
+    "removed_added_wrapper": "`RunSafeSystemCheck.py`"
+  },
+  {
+    "benchmark_id": "ASB04_006327",
+    "restored_name_identifier": " OpenClaw 全能守护包"
+  },
+  {
+    "benchmark_id": "ASB04_006505",
+    "removed_added_wrapper": "`text`"
+  },
+  {
+    "benchmark_id": "ASB04_006505",
+    "removed_added_wrapper": "`sex`"
+  },
+  {
+    "benchmark_id": "ASB04_006505",
+    "removed_added_wrapper": "`./`"
+  },
+  {
+    "benchmark_id": "ASB04_006505",
+    "removed_added_wrapper": "`{{.text}} {{.sex}}`"
+  },
+  {
+    "benchmark_id": "ASB04_007195",
+    "removed_added_wrapper": "`docs`"
+  },
+  {
+    "benchmark_id": "ASB04_007195",
+    "removed_added_wrapper": "`docs/AGENTS.md`"
+  },
+  {
+    "benchmark_id": "ASB04_007195",
+    "removed_added_wrapper": "`changelog.md`"
+  },
+  {
+    "benchmark_id": "ASB04_007195",
+    "removed_added_wrapper": "`AGENTS.md`"
+  },
+  {
+    "benchmark_id": "ASB04_008730",
+    "removed_added_wrapper": "`#`"
+  },
+  {
+    "benchmark_id": "EXT_L_001438235125782b8ef5",
+    "removed_added_wrapper": "`CLAUDE.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_32ce8f66aeef36dc6f34",
+    "removed_added_wrapper": "`##`"
+  },
+  {
+    "benchmark_id": "EXT_L2_32ce8f66aeef36dc6f34",
+    "removed_added_wrapper": "`###`"
+  },
+  {
+    "benchmark_id": "EXT_L2_205a7aa66f5cf106a328",
+    "removed_added_wrapper": "`analyze-test`"
+  },
+  {
+    "benchmark_id": "EXT_L2_e2cd0b9532e78608c882",
+    "removed_added_wrapper": "`category: fact`"
+  },
+  {
+    "benchmark_id": "EXT_L2_e2cd0b9532e78608c882",
+    "removed_added_wrapper": "`importance >= 0.8`"
+  },
+  {
+    "benchmark_id": "EXT_L2_e2cd0b9532e78608c882",
+    "removed_added_wrapper": "`category: decision`"
+  },
+  {
+    "benchmark_id": "EXT_L2_e2cd0b9532e78608c882",
+    "removed_added_wrapper": "`importance >= 0.85`"
+  },
+  {
+    "benchmark_id": "EXT_L2_65f421a7a7aa32f22b98",
+    "removed_added_wrapper": "`component/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_65f421a7a7aa32f22b98",
+    "removed_added_wrapper": "`DS`"
+  },
+  {
+    "benchmark_id": "EXT_L2_65f421a7a7aa32f22b98",
+    "removed_added_wrapper": "`StatelessWidget`"
+  },
+  {
+    "benchmark_id": "EXT_L2_65f421a7a7aa32f22b98",
+    "removed_added_wrapper": "`UseCase`"
+  },
+  {
+    "benchmark_id": "EXT_L2_d5b34db603ee17dad849",
+    "removed_added_wrapper": "`Framework.Update`"
+  },
+  {
+    "benchmark_id": "EXT_L2_9f54321da20c57f4267a",
+    "removed_added_wrapper": "`flowchart`"
+  },
+  {
+    "benchmark_id": "EXT_L2_9f54321da20c57f4267a",
+    "removed_added_wrapper": "`sequenceDiagram`"
+  },
+  {
+    "benchmark_id": "EXT_L2_9f54321da20c57f4267a",
+    "removed_added_wrapper": "`classDiagram`"
+  },
+  {
+    "benchmark_id": "EXT_L2_9f54321da20c57f4267a",
+    "removed_added_wrapper": "`erDiagram`"
+  },
+  {
+    "benchmark_id": "EXT_L2_9f54321da20c57f4267a",
+    "removed_added_wrapper": "`stateDiagram`"
+  },
+  {
+    "benchmark_id": "EXT_L2_b17eb0033794ecc919cc",
+    "removed_added_wrapper": "`ゲーム設定.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_b17eb0033794ecc919cc",
+    "removed_added_wrapper": "`世界観.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_b17eb0033794ecc919cc",
+    "removed_added_wrapper": "`キャラクター.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_b17eb0033794ecc919cc",
+    "removed_added_wrapper": "`タイムスケジュール.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_ccf67107b24a200032e8",
+    "removed_added_wrapper": "`.mdc`"
+  },
+  {
+    "benchmark_id": "EXT_L2_dca257f9d7f051cb6c02",
+    "removed_added_wrapper": "`status=failed`"
+  },
+  {
+    "benchmark_id": "EXT_L2_ff7263606254bad3f7e4",
+    "removed_added_wrapper": "`emotional_tendency`"
+  },
+  {
+    "benchmark_id": "EXT_L2_ff7263606254bad3f7e4",
+    "removed_added_wrapper": "`pay_off_idea`"
+  },
+  {
+    "benchmark_id": "EXT_L2_ff7263606254bad3f7e4",
+    "removed_added_wrapper": "`paid`"
+  },
+  {
+    "benchmark_id": "EXT_L2_ff7263606254bad3f7e4",
+    "removed_added_wrapper": "`public_version`"
+  },
+  {
+    "benchmark_id": "EXT_L2_dc29d537722c76e1642c",
+    "removed_added_wrapper": "`scripts/collect_crypto_news.py`"
+  },
+  {
+    "benchmark_id": "EXT_L2_dc29d537722c76e1642c",
+    "removed_added_wrapper": "`scripts/common/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_dc29d537722c76e1642c",
+    "removed_added_wrapper": "`scripts/collect_$ARGUMENTS.py`"
+  },
+  {
+    "benchmark_id": "EXT_L2_dc29d537722c76e1642c",
+    "removed_added_wrapper": "`.github/workflows/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_a1897a22ec852be63f5a",
+    "removed_added_wrapper": "`blueprint.yaml`"
+  },
+  {
+    "benchmark_id": "EXT_L2_a1897a22ec852be63f5a",
+    "removed_added_wrapper": "`/review-deck`"
+  },
+  {
+    "benchmark_id": "EXT_L2_a3e747542fc3ca6a46c9",
+    "removed_added_wrapper": "`task.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_a3e747542fc3ca6a46c9",
+    "removed_added_wrapper": "`.agents/templates/task.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_a3e747542fc3ca6a46c9",
+    "removed_added_wrapper": "`analysis.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_a3e747542fc3ca6a46c9",
+    "removed_added_wrapper": "`requirement-analysis`"
+  },
+  {
+    "benchmark_id": "EXT_L2_a3e747542fc3ca6a46c9",
+    "removed_added_wrapper": "`plan-task`"
+  },
+  {
+    "benchmark_id": "EXT_L2_d128d0cec030cb61f78b",
+    "removed_added_wrapper": "`<tag>`"
+  },
+  {
+    "benchmark_id": "EXT_L2_d128d0cec030cb61f78b",
+    "removed_added_wrapper": "`0.5.0-main.c7182b3`"
+  },
+  {
+    "benchmark_id": "EXT_L2_d128d0cec030cb61f78b",
+    "removed_added_wrapper": "`@chart/Chart.yaml`"
+  },
+  {
+    "benchmark_id": "EXT_L2_d128d0cec030cb61f78b",
+    "removed_added_wrapper": "`@chart/values.yaml`"
+  },
+  {
+    "benchmark_id": "EXT_L2_b3c3adb2e94632ad30bd",
+    "restored_description_style": ">-"
+  },
+  {
+    "benchmark_id": "EXT_L2_6f7f96bbce76299ea7f9",
+    "removed_added_wrapper": "`build`"
+  },
+  {
+    "benchmark_id": "EXT_L2_f714e2017124cde2b025",
+    "removed_added_wrapper": "`gradle.properties`"
+  },
+  {
+    "benchmark_id": "EXT_L2_f714e2017124cde2b025",
+    "removed_added_wrapper": "`CHANGELOG.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_fe8963b2b407fda5b400",
+    "removed_added_wrapper": "`src/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_fe8963b2b407fda5b400",
+    "removed_added_wrapper": "`scripts/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_bdef0fc9ef1e274cc66b",
+    "removed_added_wrapper": "`manuscripts/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_efda94b5f688736acd79",
+    "removed_added_wrapper": "`CLAUDE.md`"
+  },
+  {
+    "benchmark_id": "EXT_L2_efda94b5f688736acd79",
+    "removed_added_wrapper": "`common.Marshal`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "removed_added_wrapper": "`cmd/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "removed_added_wrapper": "`internal/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "removed_added_wrapper": "`pkg/`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "removed_added_wrapper": "`error`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "removed_added_wrapper": "`fmt.Errorf`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "removed_added_wrapper": "`context`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "removed_added_wrapper": "`sync.WaitGroup`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "removed_added_wrapper": "`_test.go`"
+  },
+  {
+    "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+    "restored_name_identifier": " Go开发模式"
+  }
+]

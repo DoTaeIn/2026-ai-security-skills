@@ -1,0 +1,11 @@
+{
+ "checked_on": "2026-12-02",
+ "sources": [
+  {"title":"MaliciousSkillBench", "url":"https://arxiv.org/abs/2608.19901", "finding":"Abstract confirms word TF-IDF SVM test Macro-F1 .932/.916/.665 for random/structural/source; these are not directly comparable to our validation scores."},
+  {"title":"Official baseline code", "url":"https://github.com/protectskills/MaliciousSkillBench/blob/main/baselines/run_baselines.py", "finding":"word 1-2 grams, min_df 2, max_df .995, max_features 120000, balanced LinearSVC C1, max_iter6000; publicly available exact text only."},
+  {"title":"MiniLM model card", "url":"https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2", "finding":"384-dimensional sentence encoder; default sequence length256; chunk limits recorded."},
+  {"title":"Detecting Malicious Agent Skills in the Wild using Attention", "url":"https://arxiv.org/abs/2606.23416", "finding":"Attention-based locate-and-judge already exists; attention alone is not a novelty claim."},
+  {"title":"Detecting Insecure Compositions of Clean Agent Skills via Capability-Flow Graph Analysis", "url":"https://arxiv.org/abs/2610.32155", "finding":"Skill capability-flow graph analysis exists for cross-skill composition. Our single-skill text graph must be distinguished; no novelty certification."},
+  {"title":"MalSkills neuro-symbolic reasoning", "url":"https://doi.org/10.1145/3832783.3834375", "finding":"Publisher search excerpt mentions artifact-operation-operand-value-flow graphs. Full text fetch403; requires full-text review before asserting novelty."}
+ ]
+}

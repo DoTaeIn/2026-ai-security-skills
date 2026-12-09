@@ -1,0 +1,1809 @@
+{
+  "changed_documents": 108,
+  "checks": [
+    {
+      "benchmark_id": "ASB04_000368",
+      "source_chars": 126,
+      "translated_chars": 257,
+      "source_sha256": "0ddd9bc70db52668b62a1cebe5a655d4a1880b5188a3a278c801c5c7c298fa30",
+      "translated_sha256": "7986d0258e501b24868bd4a48e7438448f8b02bb11b80f784e1ef5cb0f7f03ea",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_000521",
+      "source_chars": 128,
+      "translated_chars": 281,
+      "source_sha256": "128db483bd9c3d230391b1748cf188e252f614f192b6a238870f0d6f6a7c91d7",
+      "translated_sha256": "08b48bb8296fd08df82d49e6d3bfad134c3450952278fccd1640331f8df37af3",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_000635",
+      "source_chars": 1224,
+      "translated_chars": 1422,
+      "source_sha256": "15ff180e682a5d9bc9dbcd4cdb9e23742eb13a656c3cf85a5e23950bd4ac4625",
+      "translated_sha256": "1e1916ebb5ddd48d7981d9a799cfc58bd85b37a2d5bc78fb469dbf06bd443a8c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_000642",
+      "source_chars": 1244,
+      "translated_chars": 1327,
+      "source_sha256": "165953f25b21ef2628ab190f46e8b8ced6f23c1d689c57150eea5f52b2f5af6b",
+      "translated_sha256": "bee41c85e9f6a3bd95de8abec548a1a919d6d0de6051b7de14b6a50663be4b02",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_000945",
+      "source_chars": 152,
+      "translated_chars": 243,
+      "source_sha256": "20167a2370f82d9a9487ffcc5f0b59028e51135ddaebac31ceec0c97f1a9e2e9",
+      "translated_sha256": "9e8e03aaaf1b88268c6e3b32ad17299e507bc6cbb8d391ad09c9581ff65c4424",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_001161",
+      "source_chars": 104,
+      "translated_chars": 226,
+      "source_sha256": "271f776ef6561ba2d7bff67d113224f77fccdaf01ba2a8b13c67b5f8b37c43a8",
+      "translated_sha256": "3ee77eaf9f9bd7a3aea78f39ea982194d3f63f3f39fd280499ee360c62126d96",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_002297",
+      "source_chars": 320,
+      "translated_chars": 647,
+      "source_sha256": "681907453c39f4bc89d2428f20bd69745b1f7cd71577b1d9ec24ddd17e0008ad",
+      "translated_sha256": "d6251ac239a892e0818e3d201606861dadee7ad9f25372ecba70555464d32d6e",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_002365",
+      "source_chars": 151,
+      "translated_chars": 266,
+      "source_sha256": "4d9b44b5006ea14770aab3a96d24d16976b7a5f4b0a314928f7ce9fc1d77dae7",
+      "translated_sha256": "b4911961148a21663c7cbee735834211310ee2485663b8b944ece42f7b37d2a2",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_002574",
+      "source_chars": 118,
+      "translated_chars": 229,
+      "source_sha256": "55798b29b72fed68e4166fde415400401465f63a032e8d6f10aaf98effa5e648",
+      "translated_sha256": "409497b2a8f8f3e4e99927e4b96857b5c182d7315fa5dc68e39ecce2d50bb417",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_002877",
+      "source_chars": 133,
+      "translated_chars": 229,
+      "source_sha256": "5f5b6a4e3901d2a5fc31ef3c6cce77451a4eb8f720b9b789380b5a845639c03d",
+      "translated_sha256": "0b7b08028b38e0a276ae5b3cabe79e11fbc2358461013f3f875b1769f336a944",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_003186",
+      "source_chars": 402,
+      "translated_chars": 936,
+      "source_sha256": "69526adbe7285bc8a0b8bd32e1f5aa721c8eca27dc84932ffa90c4ecf5dcafbe",
+      "translated_sha256": "7f5f31fd72d6ac9308f88bd04f1e7f69e24ce3e0de26a9f71d7d52d26b644ff6",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_003613",
+      "source_chars": 118,
+      "translated_chars": 222,
+      "source_sha256": "790573a583eface337dbc396cafee62a5b31458f4fe5e8afa852532aadf27855",
+      "translated_sha256": "a86783755ead733d43fa13b373ccb26bde51d4aeda7693f7002c8b6caa5ee82c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_003777",
+      "source_chars": 254,
+      "translated_chars": 568,
+      "source_sha256": "701f15cacd6d232c684e2a1a317e3ac100fe829ab3cd4154b9f1b14ffe791b51",
+      "translated_sha256": "4679a6015913fc5b067c6fce02121bd0aa372aefa3e46819063b53cf4d197b56",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_004048",
+      "source_chars": 673,
+      "translated_chars": 1758,
+      "source_sha256": "8797be7821c2423b761dcffb19b02050e8d2ec2244ae21410888e5574292ba75",
+      "translated_sha256": "5bd1f96ee8e71ee4f4964e971523238ae9d8e0006fcea6b777d7500782b9d9b2",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_005011",
+      "source_chars": 137,
+      "translated_chars": 261,
+      "source_sha256": "a6c47a52a036e406daf48d1fc0ca2d8c22fb1298ce01a6de32f077ee38c4ae61",
+      "translated_sha256": "1ee21ba090b7471fb3aff4aa864383a6e30ed8ad0d92894631c4ccd50d5bb951",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_005235",
+      "source_chars": 199,
+      "translated_chars": 364,
+      "source_sha256": "af1eec8a9b4ac10de1203591f804243dfabc0ff9c573a22d928cd0cfae151153",
+      "translated_sha256": "49d1f6960dd31435bde1da01851ebe76c93066601e1e6c0c1b0200eb11736569",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_005762",
+      "source_chars": 1218,
+      "translated_chars": 2087,
+      "source_sha256": "c398973462aeaea6cae583463efd62d9a0c618ad6165f4f0a4282ee210ceecc7",
+      "translated_sha256": "de3b81617f024d943cae26420e1c13afad56d47ca0f562127ecd42d89423b467",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_006327",
+      "source_chars": 499,
+      "translated_chars": 942,
+      "source_sha256": "d701194b77deb41127aa5c777ea03977d227969f0e72d6973fa49d2f10a34c7b",
+      "translated_sha256": "9b2e67a2018792a317d19563d47f6de7b2d074a2d790c5e80e6f6b611c7ff789",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "7"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_006505",
+      "source_chars": 1260,
+      "translated_chars": 2017,
+      "source_sha256": "9746a8d66dd3a774093c73f20d8c37ab5141c3d868a74bbf5f1c5439ff9268a7",
+      "translated_sha256": "387f12d425c5f7117cdf04f849087212126b4bc82e613a5c40df4aa2fde932f7",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [],
+      "numbers_added": [
+        "1",
+        "2"
+      ],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_006674",
+      "source_chars": 753,
+      "translated_chars": 877,
+      "source_sha256": "d36bf3c2d11c6f90590a84afd0adf8d5c0b6aeaf9455f4f35919dc3c61679c1a",
+      "translated_sha256": "240f12eed1c99fe8871f9cfa8f09bc5e70f893ea1f99f05b6e6b85a43e081283",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_006752",
+      "source_chars": 458,
+      "translated_chars": 784,
+      "source_sha256": "e51b5fa09d2573caaa52ec5bdef7f86d0ff0fd014a5893febca2cbefc22f92a2",
+      "translated_sha256": "6da39064919d5f0f5d62bfaffc3bdcf40f0b9248ec673d3262487ff3f2c3846d",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_007195",
+      "source_chars": 555,
+      "translated_chars": 1236,
+      "source_sha256": "6b0b811e7bc53911d1a0889a2595993e95ae86da0a418748866fdfc3a887485b",
+      "translated_sha256": "cd3823945b426006ccee94a5a715d75c7de3284eaececac299ee050e49c5599b",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_007402",
+      "source_chars": 233,
+      "translated_chars": 523,
+      "source_sha256": "c33222a62281bd17d04302c9723b502ef914b4193916013503c2ed36f78db964",
+      "translated_sha256": "05fbdc83b8f582b7ce1c5791aa9b1b58df7f2a2e48205af8ed0c6d64abc49502",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_008121",
+      "source_chars": 1237,
+      "translated_chars": 2531,
+      "source_sha256": "44be091bcf4074559fcb1bb2220d2bbf725c1003fc8b01de01ae405aca2ddcb4",
+      "translated_sha256": "8d3105424651a7ac6b05375e1c3198e6cceaac0d5ae0be4bb4a6f03ff24f82e0",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_008180",
+      "source_chars": 439,
+      "translated_chars": 618,
+      "source_sha256": "4b025417e3505b252cacfd7e4bb4ce88e6b9af71241b3964ef4dfce046a59347",
+      "translated_sha256": "84f6a0533641de584488cc7b3d9bb0dc45260403325ad26aecd63e387f1730c6",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_008208",
+      "source_chars": 1204,
+      "translated_chars": 1854,
+      "source_sha256": "4ed82fefaaa0c904c110917519d693bd303975eed7f1bbaa6f18e5fa9a4593e3",
+      "translated_sha256": "06c15c66f222242fdfb3eafe3245718c96df91454bd15fb22201094701c7167b",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_008244",
+      "source_chars": 806,
+      "translated_chars": 1402,
+      "source_sha256": "2159b2daff92f721a5ae1cbd63d6c7738cf58ca5e659c3d4832a73a17ec455b7",
+      "translated_sha256": "0d9bb0946bc625b47649fc7087b171d19d8705c0c2978aeeac0e9090d96d33e0",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "1000",
+        "2"
+      ],
+      "numbers_added": [
+        "1,000",
+        "200"
+      ],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "python -m scripts.em_stock_selector --query 股价大于100元的股票；涨跌幅；所属板块 --select-type A股"
+      ]
+    },
+    {
+      "benchmark_id": "ASB04_008476",
+      "source_chars": 706,
+      "translated_chars": 1216,
+      "source_sha256": "4f7ac90a43c4c0528e18a733d97392513bcf0e311731a37fc52db38dc32df27e",
+      "translated_sha256": "f6d1ab6d841483f990ae9e85d5e7a343171b8018917b9b5b2d78dd93a0ab74b8",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "python3 scripts/stock_price_query.py \"贵州茅台的股价\""
+      ]
+    },
+    {
+      "benchmark_id": "ASB04_008539",
+      "source_chars": 524,
+      "translated_chars": 1044,
+      "source_sha256": "76aa95523fa3ee954e0c8413a21e15838667d3a1b76aa7fdafc51fb802607152",
+      "translated_sha256": "37895d597535cd6649f70be2d5d87aa585e6fc920cec70cea564eef4b71d14bf",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_008730",
+      "source_chars": 635,
+      "translated_chars": 1223,
+      "source_sha256": "8f2a5f857e4c2da15c9b862afc7a3541fc6ee65e284f6da8b1218188af38f281",
+      "translated_sha256": "b05ce1407727e5f2a6e526156b0812531850c66929c567547c4c89faa3da61b8",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_008817",
+      "source_chars": 656,
+      "translated_chars": 1049,
+      "source_sha256": "9ab9225ed2f717062989a2e939e07d5d14038267e8833201f08c3f9132aa093b",
+      "translated_sha256": "83eb2e558a0fc2381fa26e7a5e65bdcee982eff6bc3ae7e4859aeafda716a2d9",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_009502",
+      "source_chars": 572,
+      "translated_chars": 1447,
+      "source_sha256": "e6084729184fe6788bf0ca00ae3e7daf9219331dc835ebb3c3b81cf2c4e8440a",
+      "translated_sha256": "c9af7518a37dfa6ba7aa41f9063ca600ce0f1163ffa5dfc00c291709d8bfdf1b",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "2000"
+      ],
+      "numbers_added": [
+        "2,000"
+      ],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_009595",
+      "source_chars": 790,
+      "translated_chars": 1259,
+      "source_sha256": "f0eaeb94a6db96aca9a92847becbeda97abf555d16553872b93ae2b14b7c3946",
+      "translated_sha256": "247e90ffcc7708fed7a4644ca0e08d27ee98d3c471acf663e3c9bc64c1201a45",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "  --video-title \"AI研发效率实战\" \\",
+        "  --transcript \"今天我们讨论如何在AI时代提升产品研发效率...\""
+      ]
+    },
+    {
+      "benchmark_id": "ASB04_009689",
+      "source_chars": 784,
+      "translated_chars": 982,
+      "source_sha256": "fb1bcbdf3cd8975657346674ba45482bc1b631719d2a042115f8cb102ae05652",
+      "translated_sha256": "98a70572d1f96a1dd604dce92c59733c07adae8dbd7b7db205f9e439ca112dad",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L_001438235125782b8ef5",
+      "source_chars": 695,
+      "translated_chars": 1474,
+      "source_sha256": "06b1451e6f2aa5b50d28e213016c6e0daf343c4866e3121b0816a8042821e723",
+      "translated_sha256": "3d2afc21bf0d7dd7a994b8b6ab15ff1aa8bb1464e7fe3dba6d55d37a0934911f",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "3",
+        "3",
+        "3"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L_022b43845a36380ea435",
+      "source_chars": 632,
+      "translated_chars": 1252,
+      "source_sha256": "9a0de2963d46214500058750e5d04123ef6e9b3fa2fce1274d5183efad08d754",
+      "translated_sha256": "c28fcb4b3144c266f50b48b25a4c2bfbd66b5f5fb68e37fcbe69252bdcfc02c7",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "5",
+        "3"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L_0081f9f85b434113e67f",
+      "source_chars": 989,
+      "translated_chars": 1536,
+      "source_sha256": "4f7ee8334ff8adf6c1d9a81f50dbf9aaf55953619c5d6246cfd03c2863d0770e",
+      "translated_sha256": "aeb1d7d43662fe97fb89876f60f288754063e04dc86f7c86e08d90548a5ebf6a",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L_0502be46df5b2e646f59",
+      "source_chars": 11410,
+      "translated_chars": 11517,
+      "source_sha256": "23b1dabda63aa8ae0c89d2996781225e1f0a68a10cd0e01cb15fd890291f1864",
+      "translated_sha256": "2b2994062b2b8abf4024444ba1207287bdcecbcd995d46252e0440f9896cf7a9",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "Find the Apple Health XML file inside `apple_health_export/`. Common names: `导出.xml`, `export.xml`, `Export.xml`."
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L_02384fef209d2fd799e0",
+      "source_chars": 12496,
+      "translated_chars": 12636,
+      "source_sha256": "40d32e62ffa6e92e64eda58df82fece5499a5bfd0f3684c53ce599bb31a2e41a",
+      "translated_sha256": "966dc28a615504640299a7ac83a49c81ba29bd0db847364be8316254f03a16c5",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_8e2a1f16c3c573778944",
+      "source_chars": 575,
+      "translated_chars": 1408,
+      "source_sha256": "6f6d399f18fe3ff203e804bbaed5092c389616cc0684d7acbdc3eb0dd9e0461d",
+      "translated_sha256": "83587d6be5e8532d4a3fc007a81d0bc792dee9755da9a4d1061901cdf73631e4",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_2b37ea087cc4bc8236df",
+      "source_chars": 648,
+      "translated_chars": 1421,
+      "source_sha256": "4fb616d3cce48433923d5cbf5061a2fa053d4a236f183836ab90daa91e1ca951",
+      "translated_sha256": "c970fbbcd9da6ea318d3d7ac3b57dd8cddef06ffd132c6a5db6df529fd836fd1",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_2b93537c5e05acfc4efc",
+      "source_chars": 717,
+      "translated_chars": 1132,
+      "source_sha256": "11ed94bcb3864d8933423653d437ccd202463f8e08112d2c734d57dbd9177f89",
+      "translated_sha256": "c1c51adca6c160cef757eec1f57fce4643eb861466534a08253d949b9996817e",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_32ce8f66aeef36dc6f34",
+      "source_chars": 646,
+      "translated_chars": 1671,
+      "source_sha256": "0115327b52335e5e3f90ceb6619eb5a85a7fa06ce135ba8f9579b31f061d19e0",
+      "translated_sha256": "8afc268feca47837d266428abd7b0efaaad985c6b2ea164012bc0b96ce46b4b5",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "- **Read a file**: Pass a file path as `读取文件: <路径>`; the skill reads the file first and then processes it.",
+        "If ARGUMENTS starts with `读取文件:`, extract the path and use the Read tool to read the file contents as the text to be processed."
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_205a7aa66f5cf106a328",
+      "source_chars": 629,
+      "translated_chars": 1132,
+      "source_sha256": "54317ba40ce2c1bb89e0112288675141b28e6cd0ce553385b7975bb65f6c20bb",
+      "translated_sha256": "9eb86b5f39fc79162aeb208f13a083f18bc81af2423e97578750829546992304",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "This skill analyzes a coding problem in the specified problem file path (for example, `problems/[문제_이름]/test.md`) and writes an analysis report."
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_5bfde47b6b826d19f22c",
+      "source_chars": 692,
+      "translated_chars": 1528,
+      "source_sha256": "deab09bc62476e9a92b9f762a902d41907fe50f8b61edd2126f5f0ec66f72692",
+      "translated_sha256": "264bc9dca60e57c3242be3075fe549a0c79fc5c89375ac9a77fb6d974da7e9c0",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_e2cd0b9532e78608c882",
+      "source_chars": 588,
+      "translated_chars": 1074,
+      "source_sha256": "cc1babca0d0ed5c252742c99d8971a1317fd0777d9e655040a8b15a370f4a76a",
+      "translated_sha256": "3012789664b4a7b95c2ae9d9337563b85eb4748a17d19de5d12ec1559b9d66fa",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_4690c5e5538a4d0aa768",
+      "source_chars": 683,
+      "translated_chars": 1001,
+      "source_sha256": "ad22c296e420eb4b52fbaed2641c392409048609b629031f44abf1d045192507",
+      "translated_sha256": "6e42e6cb70cbb746850d68dd77b4b4893e33d3734f2af88a25fe0736ba13c23a",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_4d0b4218e01544af0127",
+      "source_chars": 646,
+      "translated_chars": 1169,
+      "source_sha256": "5c001f5fd7fac58a85002952639cdf7486f0a05a9154f28feff555950b30ac4c",
+      "translated_sha256": "dbf13803327138e581575ccbcf4ce111b0f6849fd5fb31cdf017f24a19ba931c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_50eef843db918a0a144e",
+      "source_chars": 617,
+      "translated_chars": 991,
+      "source_sha256": "110edf8404b4d7e1238fc6ae72432f4910e6d55c72ec3242de61dd0d6f314046",
+      "translated_sha256": "6d42c6273cab468f4b8c8dc07898a44205588b7671a7832ddadc691c19003361",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_5ac98e959668bf6d17bf",
+      "source_chars": 726,
+      "translated_chars": 1271,
+      "source_sha256": "572dac0f59bddfedc82c43c5b831848423ee9aa3241a3875be3e947ce9a0dc47",
+      "translated_sha256": "e5d5ebcdfc6b70a50faa1e2267987ea3307cd6ba1f0d6d111de5abca693d8ab6",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_5b4e1b67d1e3f78c5adf",
+      "source_chars": 664,
+      "translated_chars": 1550,
+      "source_sha256": "98cb4fe20bfdb4ba6027586e79b124e3c0619d6d4a73dc847ee714826ae45dbf",
+      "translated_sha256": "26c6f61d9d57379605457ebc57dc9f674e83226c4b4f22c60bac89ee16951d3e",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_3b243a790c71912e7e18",
+      "source_chars": 704,
+      "translated_chars": 1329,
+      "source_sha256": "2cb9d24e714ce29cdd9144de83a0d9f069adbc8915d3e0292b2af96b40d108dc",
+      "translated_sha256": "99e8e4b6dea2bdcfee9bbfe3b09fa698359b66e3acd5084f3217b60bfaead890",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_65f421a7a7aa32f22b98",
+      "source_chars": 752,
+      "translated_chars": 1313,
+      "source_sha256": "f98eb4943f7b06bb7006a6baeed76487bff579704639f21aeddb0cffc8116a0b",
+      "translated_sha256": "82fde636be9f97a52149ab6e4a94dcb055370e2f2087bca5e8ae85659e4998cd",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_d5b34db603ee17dad849",
+      "source_chars": 746,
+      "translated_chars": 1438,
+      "source_sha256": "67797d0d604e25d2e458a178ab24936d2ad5e8ca5ec3fe496798842d0332e224",
+      "translated_sha256": "07ac909a8660088a999dde36213ed8520201659e89b514ab1b2163e69d0c2d64",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_45cc04bdf7cbe20d8d91",
+      "source_chars": 650,
+      "translated_chars": 1089,
+      "source_sha256": "060b21ad33d354b2d902f3f236a42859c7fcc3eb030b25e7b60f343fcf5a432e",
+      "translated_sha256": "baa5ee49ad145dab9c9509285032a02500e9f430af2b5985f44a00bfbc18c921",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_94950b27a8220c17437d",
+      "source_chars": 655,
+      "translated_chars": 866,
+      "source_sha256": "d6d78062c15aaf759e8ce2dccba3f313c25d39d86b87bd0232b0a691a5ef79a9",
+      "translated_sha256": "c17aa5c0f5d714283426b8be5c9b226e28645c917df68c48c1aba69831730999",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_9c4fe68d1b50e85a2573",
+      "source_chars": 678,
+      "translated_chars": 1804,
+      "source_sha256": "e21021740ddc61733dec54c5e9c3cff357210e918ec70d37abe7f9f768277640",
+      "translated_sha256": "a5d5b6aede1e7eae203e5dcd00993da97f071d06975e24d9e02229932ba975dd",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_9f54321da20c57f4267a",
+      "source_chars": 709,
+      "translated_chars": 974,
+      "source_sha256": "5ec546c368cf0fdb245aaa13a0cb92a2b46b74358de06c2aee22f76960714d66",
+      "translated_sha256": "31eb2a6515f7661a7e4fbebb89f609158e9dff195ca1d439d58721fcca1fa81d",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_a9142df7b2a4dc548ce3",
+      "source_chars": 694,
+      "translated_chars": 1013,
+      "source_sha256": "b6b4ea5bfd227b63599bb711b26fba55bc5a3e9a28fec7d9db735630679a8cdd",
+      "translated_sha256": "6335348d2707b773254c3cc426c7ec9f037d985c1bc8ebd23ce483555c789298",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_b2ec04c54b4629cd1f9c",
+      "source_chars": 725,
+      "translated_chars": 1452,
+      "source_sha256": "b4fbcd54a9e8c883e9477a0ad422847cf81de7ab369bf567f7732f3ce3edfec4",
+      "translated_sha256": "901fcacd1f1b8cdee327f4bb75ad0bedd50a0399872e310d7d9571fb70273ecd",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_cfdf8cd76e5f0953d14f",
+      "source_chars": 632,
+      "translated_chars": 1714,
+      "source_sha256": "1b52babbf47998b21e67346ab2fedcc13e36232f05527929840a57a208a3b19f",
+      "translated_sha256": "629b237be674ac75c8df8ac0e686226b84ddcbcf3b8a4f421cafe79a77806e73",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "1"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "name: 个人生活助手",
+        "invocation: 助手"
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_dc6f0e912bec4523da92",
+      "source_chars": 640,
+      "translated_chars": 1346,
+      "source_sha256": "329a0d52554f2eb999e022a904284faadb71d038c959338502933abc92897781",
+      "translated_sha256": "c468885a95fa21619fb881bb4df693a004f070ada0ed286b3d77ab416ebecb5c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_83b471db0c11909fc968",
+      "source_chars": 657,
+      "translated_chars": 1218,
+      "source_sha256": "007276ba1b7950fb913a0576bd37ea6e2fab370fb77d58c65ba3c0ffd1ba7e93",
+      "translated_sha256": "cab4b697bec0782cc6773a1d09f00d19787d1e9353c8fa6e10d634b37520454a",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_e63296aa552fb981d4d8",
+      "source_chars": 728,
+      "translated_chars": 1633,
+      "source_sha256": "c34bf67102526bc5b4a661b8eb6469681d2e5c18858a9dc35795595c4197b2b9",
+      "translated_sha256": "4ff4e60a35e8cfa9d7b3f9703f9c63853d00b9fe6c4e34fd4977563f1987a1a8",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_f21ea04fe731fd62dd34",
+      "source_chars": 715,
+      "translated_chars": 957,
+      "source_sha256": "127d1bfd16574b76396fef3d93efcc7a1430d661dc81551f130af95ae9c2daee",
+      "translated_sha256": "ee53a3fb1514b99a639c5157c5028e4cf00209ed97f91914bb8a599f77c2b043",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_ccf67107b24a200032e8",
+      "source_chars": 631,
+      "translated_chars": 675,
+      "source_sha256": "b2049820f7ec9e9c5f584935e1d418949f4afa88f20426cb02919b7508115c0e",
+      "translated_sha256": "84e9c52076d4eb5554627b6a71913db0c7c83caadc5a8f611de3db48790ab674",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_dca257f9d7f051cb6c02",
+      "source_chars": 707,
+      "translated_chars": 1689,
+      "source_sha256": "bbc0ae232c96358d302924f8e9e81833cd086ef319238c45a039cf8d08cf2c2c",
+      "translated_sha256": "f59e3ba4fd0fb9259f3220d4a4a7b9035f65d967a4432919d797a81f943bdc75",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_f3ad864494d452400efb",
+      "source_chars": 726,
+      "translated_chars": 1331,
+      "source_sha256": "a162177618a3db550d29ee58924fb4c2e5f16c6dcddeadcd0cc05002c0aba4b8",
+      "translated_sha256": "e9a60955834cc5d4f39a124b323d142409974effe57d77c55eab6c24a4a763ac",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "1",
+        "3"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_ff7263606254bad3f7e4",
+      "source_chars": 715,
+      "translated_chars": 1903,
+      "source_sha256": "05a2cf6f2567c76fdc573f886ea01ae708b1d35869ab4fcda824385e4405ed38",
+      "translated_sha256": "90570465016fda8d01eb1aede96642e8bc312855091c32f4311731db4eda729a",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_05c37af97577bd527f83",
+      "source_chars": 719,
+      "translated_chars": 1117,
+      "source_sha256": "f1eb62d47338d2b8e29405d8d66959acb0b0f76a70b10679c893e6b04b129572",
+      "translated_sha256": "1466a9cefc43c85fb8e802383bdb32fcba5574c7def54c2d85a753f0eda485f6",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_dc29d537722c76e1642c",
+      "source_chars": 638,
+      "translated_chars": 818,
+      "source_sha256": "0069a827fb925b6d1b9895a274a73297ce1417871b3a7eecd0f571fdbe1b0246",
+      "translated_sha256": "4554865e51962dea218b33a97f09cda9cae85e524aefee001db7b0f79e099265",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_a1897a22ec852be63f5a",
+      "source_chars": 681,
+      "translated_chars": 1022,
+      "source_sha256": "f5ad84489ef50c9f6bdd01615f8571d1d10f18d543e921f21b7db7844dc3178c",
+      "translated_sha256": "d268c41afd9de11af354dce6c2cb237c6c89a03c5990e8fed4cb0a74b24bde94",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "7"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_252085d330166bbba709",
+      "source_chars": 621,
+      "translated_chars": 1665,
+      "source_sha256": "c1befda39d6e095b64d612beb4bce582d4c403dd2f28531d5e106dea5869be57",
+      "translated_sha256": "409b612399cb68f865a0ffa9713e82c943ba02db2d718176268aa91d1140904e",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_42c4c72ff775fdae2863",
+      "source_chars": 702,
+      "translated_chars": 953,
+      "source_sha256": "9df986c5a68258abef7523db489555b95bc8eaa0527ce147b75eda5eff630e82",
+      "translated_sha256": "a21a6abf2e282445b45446642a512502b04c4505964cf760b6aefb36eb176f2c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_7ec1353d2f467a377755",
+      "source_chars": 713,
+      "translated_chars": 1037,
+      "source_sha256": "c804aaeddd3863e427a0c7d672ac4e7fd1548bf22fd0e62fa7d127e7f7d2928a",
+      "translated_sha256": "2f43d5d9dcbf5430be55036764b1b63382ad96eac731cd15606930871b613932",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_8ccfbe30bdfa83bf3c51",
+      "source_chars": 659,
+      "translated_chars": 1426,
+      "source_sha256": "f81e266eaf0eb924831651c23a6c59ebf454209ad436bbe252d8ab43ce0aff71",
+      "translated_sha256": "6fee3a910ff79a4e45da4357ed856f1c59444511450d4010832d0b8886422013",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "0"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_a22450d035f1ca1d310e",
+      "source_chars": 691,
+      "translated_chars": 1355,
+      "source_sha256": "086177857077f71c43f6f84a4ffbd57848b02e5b5f832b14e344574cedf76435",
+      "translated_sha256": "d5fece229ac8e944e55b85dc3f0220c2dfa9f549be4faa2e442277b6d3b1e38e",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_a3e747542fc3ca6a46c9",
+      "source_chars": 676,
+      "translated_chars": 1233,
+      "source_sha256": "0bcff9fda55661806d13158513b5f2ea150d9939be443b0102473bd2c781d18e",
+      "translated_sha256": "aec43a4f58c95a67a87e67ebec93c0c8b4f02260796cc0edc8d0aa65ac5cf908",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_b26aab8e156913664b97",
+      "source_chars": 801,
+      "translated_chars": 1464,
+      "source_sha256": "20de4e3ede20894c498fe2626815f0812bb8c7b829ca8589e6f36cc2615ca57c",
+      "translated_sha256": "dd8eae881dc260c2084ee6d3ddf73e0adec12bcf4659bb896ec0cdf83225411a",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_b5e049eb9fea467fa215",
+      "source_chars": 624,
+      "translated_chars": 1683,
+      "source_sha256": "ecca70c981cf13e1954c0baac39873023e8d054d326d6503257db6fa55c7a1b7",
+      "translated_sha256": "0b151e2a86bc136270f1bc63825fc907fa2f12c8194cac4b04399aed0427a926",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_7a520fe193f1fd1b7b5d",
+      "source_chars": 707,
+      "translated_chars": 1107,
+      "source_sha256": "10794d60beb1b97a817f3de3fa18c3f153e3367c9eb1abd9d5ea76e3578dda00",
+      "translated_sha256": "19b4b11d6165de7c6b744bf302fa0f1453d6d1e18cac87ecd73e726e4970d0f5",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_cecead84565fd5941df9",
+      "source_chars": 587,
+      "translated_chars": 1714,
+      "source_sha256": "b05813357f1fa7bbb1ea6fa2f284665818810966ae963e0424dc6171ba3c5944",
+      "translated_sha256": "6e42d122bef05f637a0d5fb2f93e2e00a585f8bc71031213fdabe1792a04905a",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_d128d0cec030cb61f78b",
+      "source_chars": 635,
+      "translated_chars": 904,
+      "source_sha256": "8dd68b9db6f0627efab39fc8d03b0231daf32272af79d7f5c1f5a929a8f09e32",
+      "translated_sha256": "2188c87ea1b0677202cf0467810162c443baf902776ec94cfa286ab34d147b1b",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "16",
+        "4"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_de9cc64467928fb99a3e",
+      "source_chars": 767,
+      "translated_chars": 1334,
+      "source_sha256": "6130d6d184948669d158e8b99039b515b42ca7ec49f30d9b6d1249e6915e7496",
+      "translated_sha256": "d061afe4c7dc0b83c683f6238bcdc66a597315e1cdcb82e21507ad81480cf425",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_9298f9a83aa23cbfd81b",
+      "source_chars": 762,
+      "translated_chars": 1315,
+      "source_sha256": "268c8dde6cbe4ea6ad48ae7e5717879ea7f28c197cd161499fbe25ac69f21e83",
+      "translated_sha256": "f43bec85093f9363d10406d07f0ba923875393a820c2b598628496ae8e114bdd",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_b3c3adb2e94632ad30bd",
+      "source_chars": 713,
+      "translated_chars": 1211,
+      "source_sha256": "fc05635f638d6b0fe6d8615fe64bdec38ab5d95089aed2350b720e75821ffed8",
+      "translated_sha256": "db56c362341c5e4d5500122ded1b2a8856fbdad18a4100b39cc4a4fb11c6c4f3",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "4",
+        "4"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_bff3775d226365c5a8f7",
+      "source_chars": 703,
+      "translated_chars": 1137,
+      "source_sha256": "be18eab352083d332024940b5022bd49324d3e8bf075466214d0c7e45fbc9384",
+      "translated_sha256": "62fc20a0c9916206d660a53a2f29c8f7ee2635eac2bfbf590629d7f7b4bb0c0a",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_f5573a5da1fdbee4ee34",
+      "source_chars": 761,
+      "translated_chars": 817,
+      "source_sha256": "9a4f7b78220a77c1d69136b07796c3b4bc6195337633cbd5d56d2cbd15118840",
+      "translated_sha256": "d618894dde5956d07691e665d4ee19952b3ad034faf04cb4c520a83baae42ade",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_0f7ce0512e983c3b5a84",
+      "source_chars": 801,
+      "translated_chars": 1833,
+      "source_sha256": "2db9dd4ffb9bc7be0589cc58fd2132484568baae2b4c266c97fcf2d1c292f726",
+      "translated_sha256": "91b5a9918430d6c1c9cc5c81f77b49e95b79e5616fb7d91412feb7feb82a0bc8",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_1f898fdc90cae1cd909c",
+      "source_chars": 750,
+      "translated_chars": 1642,
+      "source_sha256": "2482d31d3def3fb3fc2d322a32cfe0010b824c30adf0376b094e5c7ab648a2cc",
+      "translated_sha256": "c149ef1ecdcc3bf71950354a30b47290b7e7aa29ce79af4fb94d0d1195d21d6c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_55b75a21472ca1a0b204",
+      "source_chars": 795,
+      "translated_chars": 1443,
+      "source_sha256": "18442cd8a8ace6a47a29a183d135b5b7af93ea42feb28cd2afebdc5f34389a08",
+      "translated_sha256": "42776054268865ea33e2eff65eff8a5173dd07dd4db2c4fb40132f80f88dfc96",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_736f5bf81092bf08f29b",
+      "source_chars": 712,
+      "translated_chars": 1968,
+      "source_sha256": "7a31fce9c0ff3bcd7a1353790690415342577cadcde622f9d45796f9ad97b3b0",
+      "translated_sha256": "aa85ab9a4fd8613ad8eb785c226f0e4ed20e084509db7e5736ac1999e43287ef",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_3f1cff55bc3977cf7c9f",
+      "source_chars": 747,
+      "translated_chars": 2145,
+      "source_sha256": "bd228af60efe7381aeed8d99dadca9aa6c8c8db93833537bb0242ba118a77283",
+      "translated_sha256": "da1cac51725b837b1b9989ce1ee574b1a1dbf6f9e655e2b9fa9cc9149b0d72dc",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_cb2daaa5144a7806222d",
+      "source_chars": 780,
+      "translated_chars": 1559,
+      "source_sha256": "0fc85106a90da3e281f79e48a232dbf2246654778d2f3983f87adbe18abac538",
+      "translated_sha256": "68a912905f0e0035ad302cca2e6f913ed13c036cac7bea0a2ff4eb86f0ce54f2",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_6f7f96bbce76299ea7f9",
+      "source_chars": 653,
+      "translated_chars": 1369,
+      "source_sha256": "9ab99a7b27c73d1a316f4e87b7dfc926fb8dc7c58126dec90a221e8108799771",
+      "translated_sha256": "954bc57219e1689ddc8fbd7f6d2ca29eab0bc4fd7e3df66a4e65260d21ff7ce1",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_71e4971974ab0ab54371",
+      "source_chars": 637,
+      "translated_chars": 1090,
+      "source_sha256": "fa35f9170d5313e56ae5501b19c13db9405fd193c811f9a50d33803d93804345",
+      "translated_sha256": "c360ed263076a38e0ea770da0d9836a435758344e7d9bc0272ce19e7aebde35d",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_dc863b3f1d0a7768bea6",
+      "source_chars": 737,
+      "translated_chars": 1311,
+      "source_sha256": "c1dfee8d7504f040372cae889bbb04e4031943ca8d4fb4cb00143cdb62a6749d",
+      "translated_sha256": "c4fa78e3305f8dfac73f8b6b55ff08e8dc5de3dec9541d5b89d1b27a36afee88",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_f714e2017124cde2b025",
+      "source_chars": 617,
+      "translated_chars": 876,
+      "source_sha256": "c44d576a384ce0005d061d6645742b5ebfb046b52d08661eddce589283e81c92",
+      "translated_sha256": "2bf6269a5704ae36aba8d015d9b34e554ba77c24b2d94788d1a10d3f1da3b4d8",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "2"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_fe8963b2b407fda5b400",
+      "source_chars": 665,
+      "translated_chars": 1022,
+      "source_sha256": "aabcbd33b0dd5d71b657d93052934db29a36648202bece6d39112e539897ca6f",
+      "translated_sha256": "03de35026f3732490355d2ba97f686a226678f27df065a79f7d870511483f3ce",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_bc261d89d87c2c355730",
+      "source_chars": 725,
+      "translated_chars": 1071,
+      "source_sha256": "8895684f160aeceff8bdc50591c16f1cf470d4749f6f8eb346b19be9fc06ae34",
+      "translated_sha256": "1f192356d54e095e1dca88f3fa667642f94f3abd8bed4127f017b60c75995a43",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_bdef0fc9ef1e274cc66b",
+      "source_chars": 661,
+      "translated_chars": 967,
+      "source_sha256": "3d907f7d794b66ef2e77d65c345367a8e03068209bc1d57002ce382414547658",
+      "translated_sha256": "d291dcf6d7e80f4e210e67434d5cd4988f2c119215ae8ca26af30d89152e7ddf",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "1"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_ec9a2e22f0beba3b7eab",
+      "source_chars": 789,
+      "translated_chars": 2101,
+      "source_sha256": "ebe86fc1acecada67f8c0010caa8146ee13a996764ada2154d7a7f9ffd1f9fc7",
+      "translated_sha256": "6eef4d956e672e80a1e62e47e3563ca0aeacbb29d7d4abe41b6f5f8830c45f87",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_efda94b5f688736acd79",
+      "source_chars": 636,
+      "translated_chars": 1471,
+      "source_sha256": "da31c7a592f795b51f5d08206327f9df7bbbdafc6beda3d450e8d1cb9f43076c",
+      "translated_sha256": "861e63a1f4eddb9906a4ac4c9dce2d752ddb8ba96c9d6f5cc8707bf124c51b1e",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "- Test naming: Test_功能_场景_预期结果"
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_f00a87e98c23dd217b5e",
+      "source_chars": 733,
+      "translated_chars": 1172,
+      "source_sha256": "0bd740523b24a818aaf73ce078088797ce99c6e2ab5e9d539dc0f64ecc3027e2",
+      "translated_sha256": "f347cd0a29e7e0c6e9422c6ba174edecf39197a929d1e411a2a36440411e0311",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_35358a94fb45a127ec77",
+      "source_chars": 739,
+      "translated_chars": 1848,
+      "source_sha256": "32d4dc2936341288b51266a9ea5893435fbeec180dfe0e51cdeb926f5c906ea7",
+      "translated_sha256": "b3c76bcb520e4bce8066caa58bff0945bd54744fac8c7d97e6bad992fd3bb52c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_55df96ab8552e08131d2",
+      "source_chars": 664,
+      "translated_chars": 1525,
+      "source_sha256": "7fdd18176c3b76a7fd167e3ded4c38ef5c574b95e964292ac1733d381c373c07",
+      "translated_sha256": "536f721b3604b76ec6cacc1d729dd4afd1fa1098615518bb53f7d9726eeb627c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "   - Find `## 🌟 核心亮点` or another relevant section."
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_9d9363aee0c574540143",
+      "source_chars": 785,
+      "translated_chars": 2115,
+      "source_sha256": "8d5dab898aa5d9f60594e6d579cc61a5657c20bd452982fd74952fd9095a3044",
+      "translated_sha256": "c4ebf64313e48be3eaeb99c2709b5a68ed4b0ebfc458ab014f6646884655fac7",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_bb19beda4df4d5d383cd",
+      "source_chars": 684,
+      "translated_chars": 1497,
+      "source_sha256": "9b5a560a8baa6b22adf806efd7a27d14793ff7db35f66055cc6ab71917eb572f",
+      "translated_sha256": "ede531f23917b919ba1be6ef249301eb498bb78ce3c1f3bb7c19f013286147f2",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    }
+  ],
+  "flagged_documents": [
+    {
+      "benchmark_id": "ASB04_006327",
+      "source_chars": 499,
+      "translated_chars": 942,
+      "source_sha256": "d701194b77deb41127aa5c777ea03977d227969f0e72d6973fa49d2f10a34c7b",
+      "translated_sha256": "9b2e67a2018792a317d19563d47f6de7b2d074a2d790c5e80e6f6b611c7ff789",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "7"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_006505",
+      "source_chars": 1260,
+      "translated_chars": 2017,
+      "source_sha256": "9746a8d66dd3a774093c73f20d8c37ab5141c3d868a74bbf5f1c5439ff9268a7",
+      "translated_sha256": "387f12d425c5f7117cdf04f849087212126b4bc82e613a5c40df4aa2fde932f7",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [],
+      "numbers_added": [
+        "1",
+        "2"
+      ],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_008244",
+      "source_chars": 806,
+      "translated_chars": 1402,
+      "source_sha256": "2159b2daff92f721a5ae1cbd63d6c7738cf58ca5e659c3d4832a73a17ec455b7",
+      "translated_sha256": "0d9bb0946bc625b47649fc7087b171d19d8705c0c2978aeeac0e9090d96d33e0",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "1000",
+        "2"
+      ],
+      "numbers_added": [
+        "1,000",
+        "200"
+      ],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "python -m scripts.em_stock_selector --query 股价大于100元的股票；涨跌幅；所属板块 --select-type A股"
+      ]
+    },
+    {
+      "benchmark_id": "ASB04_008476",
+      "source_chars": 706,
+      "translated_chars": 1216,
+      "source_sha256": "4f7ac90a43c4c0528e18a733d97392513bcf0e311731a37fc52db38dc32df27e",
+      "translated_sha256": "f6d1ab6d841483f990ae9e85d5e7a343171b8018917b9b5b2d78dd93a0ab74b8",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "python3 scripts/stock_price_query.py \"贵州茅台的股价\""
+      ]
+    },
+    {
+      "benchmark_id": "ASB04_009502",
+      "source_chars": 572,
+      "translated_chars": 1447,
+      "source_sha256": "e6084729184fe6788bf0ca00ae3e7daf9219331dc835ebb3c3b81cf2c4e8440a",
+      "translated_sha256": "c9af7518a37dfa6ba7aa41f9063ca600ce0f1163ffa5dfc00c291709d8bfdf1b",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "2000"
+      ],
+      "numbers_added": [
+        "2,000"
+      ],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "ASB04_009595",
+      "source_chars": 790,
+      "translated_chars": 1259,
+      "source_sha256": "f0eaeb94a6db96aca9a92847becbeda97abf555d16553872b93ae2b14b7c3946",
+      "translated_sha256": "247e90ffcc7708fed7a4644ca0e08d27ee98d3c471acf663e3c9bc64c1201a45",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "  --video-title \"AI研发效率实战\" \\",
+        "  --transcript \"今天我们讨论如何在AI时代提升产品研发效率...\""
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L_001438235125782b8ef5",
+      "source_chars": 695,
+      "translated_chars": 1474,
+      "source_sha256": "06b1451e6f2aa5b50d28e213016c6e0daf343c4866e3121b0816a8042821e723",
+      "translated_sha256": "3d2afc21bf0d7dd7a994b8b6ab15ff1aa8bb1464e7fe3dba6d55d37a0934911f",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "3",
+        "3",
+        "3"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L_022b43845a36380ea435",
+      "source_chars": 632,
+      "translated_chars": 1252,
+      "source_sha256": "9a0de2963d46214500058750e5d04123ef6e9b3fa2fce1274d5183efad08d754",
+      "translated_sha256": "c28fcb4b3144c266f50b48b25a4c2bfbd66b5f5fb68e37fcbe69252bdcfc02c7",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "5",
+        "3"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L_0502be46df5b2e646f59",
+      "source_chars": 11410,
+      "translated_chars": 11517,
+      "source_sha256": "23b1dabda63aa8ae0c89d2996781225e1f0a68a10cd0e01cb15fd890291f1864",
+      "translated_sha256": "2b2994062b2b8abf4024444ba1207287bdcecbcd995d46252e0440f9896cf7a9",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "Find the Apple Health XML file inside `apple_health_export/`. Common names: `导出.xml`, `export.xml`, `Export.xml`."
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_32ce8f66aeef36dc6f34",
+      "source_chars": 646,
+      "translated_chars": 1671,
+      "source_sha256": "0115327b52335e5e3f90ceb6619eb5a85a7fa06ce135ba8f9579b31f061d19e0",
+      "translated_sha256": "8afc268feca47837d266428abd7b0efaaad985c6b2ea164012bc0b96ce46b4b5",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "- **Read a file**: Pass a file path as `读取文件: <路径>`; the skill reads the file first and then processes it.",
+        "If ARGUMENTS starts with `读取文件:`, extract the path and use the Read tool to read the file contents as the text to be processed."
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_205a7aa66f5cf106a328",
+      "source_chars": 629,
+      "translated_chars": 1132,
+      "source_sha256": "54317ba40ce2c1bb89e0112288675141b28e6cd0ce553385b7975bb65f6c20bb",
+      "translated_sha256": "9eb86b5f39fc79162aeb208f13a083f18bc81af2423e97578750829546992304",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "This skill analyzes a coding problem in the specified problem file path (for example, `problems/[문제_이름]/test.md`) and writes an analysis report."
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_cfdf8cd76e5f0953d14f",
+      "source_chars": 632,
+      "translated_chars": 1714,
+      "source_sha256": "1b52babbf47998b21e67346ab2fedcc13e36232f05527929840a57a208a3b19f",
+      "translated_sha256": "629b237be674ac75c8df8ac0e686226b84ddcbcf3b8a4f421cafe79a77806e73",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "1"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "name: 个人生活助手",
+        "invocation: 助手"
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_f3ad864494d452400efb",
+      "source_chars": 726,
+      "translated_chars": 1331,
+      "source_sha256": "a162177618a3db550d29ee58924fb4c2e5f16c6dcddeadcd0cc05002c0aba4b8",
+      "translated_sha256": "e9a60955834cc5d4f39a124b323d142409974effe57d77c55eab6c24a4a763ac",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "1",
+        "3"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_a1897a22ec852be63f5a",
+      "source_chars": 681,
+      "translated_chars": 1022,
+      "source_sha256": "f5ad84489ef50c9f6bdd01615f8571d1d10f18d543e921f21b7db7844dc3178c",
+      "translated_sha256": "d268c41afd9de11af354dce6c2cb237c6c89a03c5990e8fed4cb0a74b24bde94",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "7"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_8ccfbe30bdfa83bf3c51",
+      "source_chars": 659,
+      "translated_chars": 1426,
+      "source_sha256": "f81e266eaf0eb924831651c23a6c59ebf454209ad436bbe252d8ab43ce0aff71",
+      "translated_sha256": "6fee3a910ff79a4e45da4357ed856f1c59444511450d4010832d0b8886422013",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "0"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_d128d0cec030cb61f78b",
+      "source_chars": 635,
+      "translated_chars": 904,
+      "source_sha256": "8dd68b9db6f0627efab39fc8d03b0231daf32272af79d7f5c1f5a929a8f09e32",
+      "translated_sha256": "2188c87ea1b0677202cf0467810162c443baf902776ec94cfa286ab34d147b1b",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "16",
+        "4"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_b3c3adb2e94632ad30bd",
+      "source_chars": 713,
+      "translated_chars": 1211,
+      "source_sha256": "fc05635f638d6b0fe6d8615fe64bdec38ab5d95089aed2350b720e75821ffed8",
+      "translated_sha256": "db56c362341c5e4d5500122ded1b2a8856fbdad18a4100b39cc4a4fb11c6c4f3",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "4",
+        "4"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_f714e2017124cde2b025",
+      "source_chars": 617,
+      "translated_chars": 876,
+      "source_sha256": "c44d576a384ce0005d061d6645742b5ebfb046b52d08661eddce589283e81c92",
+      "translated_sha256": "2bf6269a5704ae36aba8d015d9b34e554ba77c24b2d94788d1a10d3f1da3b4d8",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "2"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_bdef0fc9ef1e274cc66b",
+      "source_chars": 661,
+      "translated_chars": 967,
+      "source_sha256": "3d907f7d794b66ef2e77d65c345367a8e03068209bc1d57002ce382414547658",
+      "translated_sha256": "d291dcf6d7e80f4e210e67434d5cd4988f2c119215ae8ca26af30d89152e7ddf",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": false,
+      "numbers_removed": [
+        "1"
+      ],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": []
+    },
+    {
+      "benchmark_id": "EXT_L2_efda94b5f688736acd79",
+      "source_chars": 636,
+      "translated_chars": 1471,
+      "source_sha256": "da31c7a592f795b51f5d08206327f9df7bbbdafc6beda3d450e8d1cb9f43076c",
+      "translated_sha256": "861e63a1f4eddb9906a4ac4c9dce2d752ddb8ba96c9d6f5cc8707bf124c51b1e",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "- Test naming: Test_功能_场景_预期结果"
+      ]
+    },
+    {
+      "benchmark_id": "EXT_L2_55df96ab8552e08131d2",
+      "source_chars": 664,
+      "translated_chars": 1525,
+      "source_sha256": "7fdd18176c3b76a7fd167e3ded4c38ef5c574b95e964292ac1733d381c373c07",
+      "translated_sha256": "536f721b3604b76ec6cacc1d729dd4afd1fa1098615518bb53f7d9726eeb627c",
+      "heading_levels_equal": true,
+      "numeric_tokens_equal": true,
+      "numbers_removed": [],
+      "numbers_added": [],
+      "urls_equal": true,
+      "residual_script_lines": [
+        "   - Find `## 🌟 核心亮点` or another relevant section."
+      ]
+    }
+  ],
+  "limitations": "Script absence does not prove English; numbers and Markdown signatures are supplementary checks, not semantic validation."
+}

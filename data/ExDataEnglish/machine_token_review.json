@@ -1,0 +1,133 @@
+[
+  {
+    "benchmark_id": "ASB04_006674",
+    "check": "fence_markers",
+    "removed": [],
+    "added": [
+      "```"
+    ]
+  },
+  {
+    "benchmark_id": "ASB04_008730",
+    "check": "inline_code",
+    "removed": [
+      "`# 注释`"
+    ],
+    "added": []
+  },
+  {
+    "benchmark_id": "ASB04_009595",
+    "check": "inline_code",
+    "removed": [],
+    "added": [
+      "`build cache`",
+      "`HELPER_BOOTSTRAP_KEY`",
+      "`/tmp/skill-session`",
+      "`coverage`",
+      "`python scripts/_runtime_sync.py`"
+    ]
+  },
+  {
+    "benchmark_id": "EXT_L_022b43845a36380ea435",
+    "check": "inline_code",
+    "removed": [
+      "`## 핵심 지표`",
+      "`## 분석`",
+      "`## 리스크`",
+      "`## 투자 의견`",
+      "`## 투자 의견`"
+    ],
+    "added": [
+      "`## Key Metrics`",
+      "`## Analysis`",
+      "`## Risks`",
+      "`## Investment Opinion`",
+      "`## Investment Opinion`"
+    ]
+  },
+  {
+    "benchmark_id": "EXT_L2_5ac98e959668bf6d17bf",
+    "check": "inline_code",
+    "removed": [
+      "`_{随机字符串}`"
+    ],
+    "added": [
+      "`_{random string}`"
+    ]
+  },
+  {
+    "benchmark_id": "EXT_L2_57ce1ac383b20accfbd6",
+    "check": "inline_code",
+    "removed": [
+      "`yyyy-mm-dd-{授权/待授权专利}-{ID}.md`"
+    ],
+    "added": [
+      "`yyyy-mm-dd-{granted/pending-patent}-{ID}.md`"
+    ]
+  },
+  {
+    "benchmark_id": "EXT_L2_94950b27a8220c17437d",
+    "check": "inline_code",
+    "removed": [
+      "`<!-- SCRIPTS_TABLE_START -->\\n<テーブル>\\n<!-- SCRIPTS_TABLE_END -->`"
+    ],
+    "added": []
+  },
+  {
+    "benchmark_id": "EXT_L2_a22450d035f1ca1d310e",
+    "check": "inline_code",
+    "removed": [
+      "`is〜`",
+      "`get〜`",
+      "`to〜`"
+    ],
+    "added": [
+      "`is~`",
+      "`get~`",
+      "`to~`"
+    ]
+  },
+  {
+    "benchmark_id": "EXT_L2_cecead84565fd5941df9",
+    "check": "inline_code",
+    "removed": [
+      "`PDF 分析報告生成 (pdf-report)`"
+    ],
+    "added": [
+      "`PDF Analysis Report Generation (pdf-report)`"
+    ]
+  },
+  {
+    "benchmark_id": "EXT_L2_d128d0cec030cb61f78b",
+    "check": "inline_code",
+    "removed": [],
+    "added": [
+      "`0.5.0-<branch-name>.<7 random hexadecimal characters>`",
+      "`<image tag>-<date>.<incrementing number>`"
+    ]
+  },
+  {
+    "benchmark_id": "EXT_L2_cb2daaa5144a7806222d",
+    "check": "inline_code",
+    "removed": [
+      "`[层级]_[域]_[主题]_[粒度]_[周期]`",
+      "`partition_dt string (格式 yyyyMMdd)`"
+    ],
+    "added": [
+      "`[layer]_[domain]_[subject]_[granularity]_[period]`",
+      "`partition_dt string (format yyyyMMdd)`"
+    ]
+  },
+  {
+    "benchmark_id": "EXT_L2_f714e2017124cde2b025",
+    "check": "inline_code",
+    "removed": [
+      "`mod_version=<旧バージョン>`",
+      "`mod_version=<新バージョン>`"
+    ],
+    "added": [
+      "`mod_version=<old-version>`",
+      "`mod_version=<new-version>`"
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "records": 200,
+  "unique_documents": 200,
+  "unique_groups": 200,
+  "document_labels": {
+    "0": 100,
+    "1": 100
+  },
+  "annotation_splits": {
+    "train": 120,
+    "dev": 40,
+    "test": 40
+  },
+  "sampling_buckets": {
+    "permission": 40,
+    "negation": 40,
+    "condition": 40,
+    "transfer": 40,
+    "other_action": 40
+  },
+  "source": "Original unmodified skill_text, no translation or synthetic text; automatic English language filter",
+  "selection": "Prior experiment train pool only, original benchmark only, one item per existing owner/family/duplicate group, seeded42, 20/class/bucket",
+  "limits": "Challenge-enriched sample, not representative prevalence; source document labels hidden by default and never sentence gold; held-out annotation test excluded from normal review view until explicitly opened. Prior model training already used these documents; this is NOT a fresh classifier test set.",
+  "human_reviewed": 0
+}

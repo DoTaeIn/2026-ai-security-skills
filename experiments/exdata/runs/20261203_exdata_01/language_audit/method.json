@@ -1,0 +1,9 @@
+{
+  "language_method": "langid1.1.6 dominant-language automatic estimate on prose sampled up to4000 chars after stripping code/frontmatter/URLs/comments from first100k chars",
+  "not_gold": "single label does not capture mixed-language spans; normalized probabilities not calibrated; code-only docs may be undetermined or misidentified",
+  "prior_reuse": "Official rows <=100k chars reuse prior same-method language audit; augmented/fallback/oversize rows freshly detected",
+  "evaluation": "Saved high-recall-policy predictions; no new training or threshold changes",
+  "causal_limit": "Source/topic/length/label distribution confound marginal language rates. Within-source comparison descriptive; language-preserving paired translation evaluation not performed.",
+  "weak_normal": "External records are weak-label benign candidates; fpr is predicted-malicious rate vs those labels, not confirmed security error.",
+  "model_language": "MiniLM card en and compressed fastText en; synthetic behavior pretraining sentences English."
+}

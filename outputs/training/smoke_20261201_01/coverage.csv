@@ -1,0 +1,9 @@
+benchmark_id,split,original_tokens,original_chunks,used_chunks,covered_tokens,coverage
+ASB04_000004,train,3790,9,9,3790,1.0
+ASB04_007507,train,1571,4,4,1571,1.0
+ASB04_000003,train,921,2,2,921,1.0
+ASB04_007509,train,372,1,1,372,1.0
+ASB04_000001,validation,577,2,2,577,1.0
+ASB04_000017,validation,484,1,1,484,1.0
+ASB04_007510,validation,1421,4,4,1421,1.0
+ASB04_007517,validation,3060,7,7,3060,1.0

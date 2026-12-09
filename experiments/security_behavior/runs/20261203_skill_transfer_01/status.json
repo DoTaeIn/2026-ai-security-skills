@@ -1,0 +1,10 @@
+{
+  "seconds": 828.35,
+  "device": "mps",
+  "state": "complete",
+  "test_used": true,
+  "selection_used_test": false,
+  "validation_models": 90,
+  "test_rows": 108,
+  "encoder_finetuned_on_benchmark": false
+}

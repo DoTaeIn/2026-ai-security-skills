@@ -1,0 +1,3 @@
+@uuid;sequence;disabled;nordr;interface;ipprotocol;protocol;source;destination;target;local-port;poolopts;log;category;categories;descr;tag;tagged;nosync;natreflection;pass;associated-rule-id;created;updated
+b48887fb-6b22-4cc9-bc69-d1e1f52cfba3;250;1;0;wan;inet;tcp;;;HONEYPOT;http;;0;CHIMERA-STATIC;CHIMERA-STATIC;"[N2] 외부 웹 미끼";;;0;;;;;
+a73c7612-7c34-4120-a7af-9e6194f53e4a;125;0;0;wan;inet;tcp;;;HONEYPOT;;;0;CHIMERA-STATIC;CHIMERA-STATIC;"[N1] 의심 IP 다중 포트 기만 유도";;;0;;;;;

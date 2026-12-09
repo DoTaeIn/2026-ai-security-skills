@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "device": "mps",
+  "max_tokens": 128,
+  "behavior_dim": 128,
+  "epochs_max": 6,
+  "batch_size": 24,
+  "early_stopping": 2,
+  "encoder_lr": 2e-05,
+  "heads_lr": 0.001,
+  "loss": "mean of 4 attribute CE + 0.5 triplet hinge(margin .2) + .05 positive consistency; external model adds .2 injection CE + .1 MITRE in-batch title-description contrastive(temp .1)",
+  "variants": [
+    "frozen_encoder_external",
+    "finetune_attributes_only",
+    "finetune_external"
+  ],
+  "selection": "validation: mean of 3 attribute macro F1 and mean single-axis triplet accuracy, equal weight; no test selection",
+  "test_policy": "test read for all variants only after final checkpoints fixed",
+  "limits": [
+    "synthetic held-out templates and objects, not real-world skill detection",
+    "authority is text claim, not verified permission",
+    "target is a coarse resource type, not span extraction",
+    "one seed exploratory; no claim of robust improvement",
+    "no MaliciousSkillBench labels used"
+  ],
+  "source_hashes": {
+    "collect.py": "1c17e54f8a5aa45b70a97b9441748e201b7fd368420dab9264f1a991c93d1f3d",
+    "model.py": "923e2057e31e49603238c17eaef92655bd7e7f6f017d22ad8f1e89defda52ed2",
+    "train.py": "5054a17a7760ddb370124b54efb6e945ae4406cf933d7d7c22875b92af06f918",
+    "prepare.py": "7b9784be85e167afd4ad899b8dbc28ed4396cacc7e34230100ee227ab4443bdd"
+  }
+}

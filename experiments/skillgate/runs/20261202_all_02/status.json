@@ -1,0 +1,17 @@
+{
+  "state": "interrupted",
+  "pid": 22201,
+  "test_used": false,
+  "smoke_only": false,
+  "runs": 27,
+  "previous": "/Users/dotaein/Downloads/School/AISec/experiments/skillgate/runs/20261202_all_01",
+  "seconds": 21813.13,
+  "processed": 9500,
+  "total": 9735,
+  "experiment": "G_edge_aware",
+  "protocol": "random",
+  "seed": 44,
+  "macro_f1": 0.7402876535229477,
+  "fpr": 0.28125,
+  "reason": "D_role_svm long-running primal optimizer; completed results preserved"
+}

@@ -1,0 +1,104 @@
+{
+  "created_date_kst": "2026-12-04",
+  "project_root_on_source": "/Users/dotaein/Downloads/School/AISec",
+  "exdata_original_test": [
+    [
+      "fasttext_original",
+      "0.4945",
+      "76.76%",
+      "75.23%",
+      644,
+      410,
+      "30.09%"
+    ],
+    [
+      "minilm384",
+      "0.6853",
+      "78.90%",
+      "42.39%",
+      662,
+      231,
+      "4.55%"
+    ],
+    [
+      "tfidf_svm",
+      "0.6653",
+      "60.67%",
+      "24.04%",
+      509,
+      131,
+      "1.01%"
+    ]
+  ],
+  "graph_extraction_test": [
+    [
+      "weak_rules",
+      "39.47%",
+      "9.76%",
+      "0.00%",
+      "0.00%",
+      "2.63%"
+    ],
+    [
+      "real_only",
+      "2.86%",
+      "0.00%",
+      "0.00%",
+      "0.00%",
+      "0.00%"
+    ],
+    [
+      "synthetic_then_real",
+      "41.07%",
+      "3.10%",
+      "0.00%",
+      "0.00%",
+      "0.00%"
+    ]
+  ],
+  "attention_field_test": [
+    [
+      "linear",
+      "0.6072",
+      "84.03%",
+      "62.20%",
+      705,
+      339
+    ],
+    [
+      "gravity",
+      "0.5882",
+      "87.60%",
+      "68.26%",
+      735,
+      372
+    ],
+    [
+      "tfidf_svm_reference",
+      "0.6653",
+      "60.67%",
+      "24.04%",
+      509,
+      131
+    ]
+  ],
+  "checkpoint_sha256": {
+    "experiments/security_behavior/runs/20261203_fasttext_two_stage_01/security_pretrained.pt": "a37911ce926c3d0a398c513b7b8a924b91a651e21a81d56a0625abc3aff58779",
+    "experiments/security_behavior/runs/20261203_behavior_01/finetune_external.pt": "0ca7c91a4975ca94644db08e406581824a43ae5c0409d5938f32220881a1eb59",
+    "experiments/attention_field/runs/20261203_field_01/gravity_selected.pt": "a2ec39cea2764eb7dc13bcb8539d1f8b0f7cb8ba765e4b39105bcf70a419535b",
+    "experiments/attention_field/runs/20261203_field_01/linear_selected.pt": "bf2fff4a250d2ae49f0f168280b7c62adb9004325f03a3fbe6402a0909895d37",
+    "experiments/agf/extractor/runs/20261203_span_01/synthetic_then_real.pt": "71d741b19ec0a6479e3e486227c822406fd72b646b6b3511fa25508a32f970b0"
+  },
+  "environment": {
+    "torch": "2.15.0",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pyarrow": "18.1.0",
+    "scikit-learn": "1.5.2",
+    "transformers": "4.48.3",
+    "spacy": "3.8.7",
+    "matplotlib": "3.9.4"
+  },
+  "human_verified_graph_gold": false,
+  "english_translated_dataset_trained": false
+}

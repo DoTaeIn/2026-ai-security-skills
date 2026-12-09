@@ -1,0 +1,43 @@
+{
+  "state": "automated_prototype_suite_complete",
+  "validation_configurations": 306,
+  "validation_learning_curve_rows_replaced": 45,
+  "selected_family_test_evaluations": 99,
+  "hybrid_test_evaluations": 72,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "pending": [
+    "50 training graphs expert review; zero reviewed",
+    "reviewed meaning-preserving paraphrases and semantic hard-negative contrastive experiment",
+    "full SRL/OpenIE/coreference pipeline",
+    "whole-package static dataflow analysis",
+    "broader hyperparameter and encoder study; current neural heads capped at six epochs"
+  ],
+  "notebook": "/Users/dotaein/Downloads/School/AISec/notebooks/09_skillgate_experiments.ipynb",
+  "files_sha256": {
+    "experiments/skillgate/neural.py": "0fe33acfd491845c65fd0edbd891fe35ecfa13d1135788d606f42c384499024b",
+    "experiments/skillgate/data_audit.py": "2cafe7ef9b7ce9866a1f55ed064c93852bbb4136ea1a988e8dd50cb33bc8e422",
+    "experiments/skillgate/finish_run.py": "232ad166ef0cf6318f7cfba59b9ce8dd4126e2fccc760c83ee1fe0377e71a044",
+    "experiments/skillgate/test_winners.py": "2edd8f8b53fce71918367769ed0c7c0b410a9c20a2d01e449ae4224cdbde19ea",
+    "experiments/skillgate/analyze_test_results.py": "0ab99f3455f7567535075fada41ceed5ad00fea07d7f40b46d2dc7339b69229b",
+    "experiments/skillgate/features.py": "da5bcc10734cc6cdf10f2177e63938673afeabceaadf899c016efa2d0ea43ba7",
+    "experiments/skillgate/learning_curves.py": "b0632059df083770331acc541f675a8e07f1534589f462d3d12ca0f3ba6f5957",
+    "experiments/skillgate/summarize.py": "8d734fd015a7bbfd4c4af9f53b46b01e04703e34e72ed4ee12d46316ceca08eb",
+    "experiments/skillgate/hybrid_paths.py": "0aba7374d9e474ec26fd0ee54b8e89b02264cdcc2d81f164d04ff7a179d25bb4",
+    "experiments/skillgate/dashboard.py": "756ac297b85a16dbc2ab82525eebd10dfe9a3d1b289ef83e4c4cd527e0261cc8",
+    "experiments/skillgate/verify_official_baseline.py": "abd4c50a4aa8f2f383045de955aeebc886e462a0400a24f8d02a301f790c2de5",
+    "experiments/skillgate/check_components.py": "1cfcabf9d0cb863def1f74c28df5eba5513c95c520e0e9601ca7dc61babdf6ea",
+    "experiments/skillgate/run_suite.py": "b98c4f2a97171addbf808aff11042705acf8152d01dde29982ff346a325d982f",
+    "experiments/skillgate/strict_mlp.py": "53c289a11773bf28da41ca70ae4fd5d8f138b15d8ab7b55289d2f073c29ac7c8"
+  },
+  "checks": {
+    "notebook_code_cells_executed": 9,
+    "no_notebook_errors": true,
+    "test_configuration_selected_on_validation": true,
+    "max_validation_score_delta": 9.5367431640625e-07
+  },
+  "test_interpretation": "MIL small nominal mean F1 gain with reduced recall; pointwise paired CIs cross zero. No reliable superiority claim."
+}

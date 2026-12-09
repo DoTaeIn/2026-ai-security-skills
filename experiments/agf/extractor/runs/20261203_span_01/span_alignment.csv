@@ -1,0 +1,13 @@
+split,role,spans,token_boundary_representable,fraction
+train,trigger,112,111,0.9910714285714286
+train,target,114,114,1.0
+train,condition,41,41,1.0
+train,destination,14,14,1.0
+dev,trigger,35,35,1.0
+dev,target,32,32,1.0
+dev,condition,17,17,1.0
+dev,destination,2,2,1.0
+test,trigger,53,52,0.9811320754716981
+test,target,64,64,1.0
+test,destination,5,5,1.0
+test,condition,20,20,1.0

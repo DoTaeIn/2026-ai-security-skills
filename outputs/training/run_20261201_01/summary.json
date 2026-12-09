@@ -1,0 +1,75 @@
+{
+  "selection_basis": "validation macro-F1, ties by lower false-positive rate",
+  "best_classifier": "MLP",
+  "best_encoder_epoch": 3,
+  "validation_results": [
+    {
+      "model": "MLP",
+      "macro_f1": 0.5577913670274481,
+      "malicious_precision": 0.7923875432525952,
+      "malicious_recall": 0.916,
+      "false_positive_rate": 0.8035714285714286,
+      "pr_auc": 0.9267159372318281,
+      "tn": 44,
+      "fp": 180,
+      "fn": 63,
+      "tp": 687,
+      "seconds": 17.33666729927063
+    },
+    {
+      "model": "RF",
+      "macro_f1": 0.5354919678714859,
+      "malicious_precision": 0.7868131868131868,
+      "malicious_recall": 0.9546666666666667,
+      "false_positive_rate": 0.8660714285714286,
+      "pr_auc": 0.9224432727070137,
+      "tn": 30,
+      "fp": 194,
+      "fn": 34,
+      "tp": 716,
+      "seconds": 11.070580959320068
+    },
+    {
+      "model": "LR",
+      "macro_f1": 0.5321328044340596,
+      "malicious_precision": 0.7865655471289275,
+      "malicious_recall": 0.968,
+      "false_positive_rate": 0.8794642857142857,
+      "pr_auc": 0.9342036475813089,
+      "tn": 27,
+      "fp": 197,
+      "fn": 24,
+      "tp": 726,
+      "seconds": 0.9837310314178467
+    },
+    {
+      "model": "SVM",
+      "macro_f1": 0.5270383613649406,
+      "malicious_precision": 0.7855603448275862,
+      "malicious_recall": 0.972,
+      "false_positive_rate": 0.8883928571428571,
+      "pr_auc": 0.9337748775797663,
+      "tn": 25,
+      "fp": 199,
+      "fn": 21,
+      "tp": 729,
+      "seconds": 0.3246116638183594
+    },
+    {
+      "model": "NeuralLinear",
+      "macro_f1": 0.4998912543862599,
+      "malicious_precision": 0.7792068595927116,
+      "malicious_recall": 0.9693333333333334,
+      "false_positive_rate": 0.9196428571428571,
+      "pr_auc": 0.9362817269868158,
+      "tn": 18,
+      "fp": 206,
+      "fn": 23,
+      "tp": 727,
+      "seconds": NaN
+    }
+  ],
+  "test_evaluated": false,
+  "limited_documents": 6,
+  "runtime_seconds": 310.7216639518738
+}

@@ -1,0 +1,18 @@
+{
+  "state": "complete",
+  "pid": 25793,
+  "test_used": false,
+  "smoke_only": false,
+  "runs": 37,
+  "previous": "/Users/dotaein/Downloads/School/AISec/experiments/skillgate/runs/20261202_all_03",
+  "seconds": 765.11,
+  "processed": 9500,
+  "total": 9735,
+  "experiment": "DANN_text_graph",
+  "protocol": "source_disjoint",
+  "seed": 44,
+  "macro_f1": 0.74272030651341,
+  "fpr": 0.26627218934911245,
+  "completed": 297,
+  "failures": 0
+}

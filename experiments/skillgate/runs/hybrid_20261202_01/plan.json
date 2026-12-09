@@ -1,0 +1,22 @@
+{
+  "baseline_C_grid": [
+    0.25,
+    0.5,
+    1,
+    2
+  ],
+  "hybrid_alpha_grid": [
+    0.25,
+    0.5,
+    1,
+    2
+  ],
+  "hybrid_C": 1,
+  "selection": "validation Macro-F1 only",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "test_policy": "one evaluation per selected family and seed; do not select by test"
+}

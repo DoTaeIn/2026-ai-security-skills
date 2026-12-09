@@ -1,0 +1,19 @@
+{
+  "two_stage_training_completed": true,
+  "pretrained_transformer_used": false,
+  "fasttext_frozen": true,
+  "same_initial_malware_classifier_head": true,
+  "custom_body_trainable_parameters": 517251,
+  "original_architecture_equivalence": {
+    "original_512_padding_equivalence": true,
+    "maximum_vector_difference": 3.129243850708008e-07,
+    "fasttext_buffer_frozen": true,
+    "pretrained_transformer_used": false
+  },
+  "skill_epochs_each": 3,
+  "train_documents": 7510,
+  "validation_only_selection_checked": true,
+  "max_validation_score_delta": 0.0,
+  "executed_notebook_cells": 7,
+  "outcome": "Security pretraining did not improve this single-seed source-disjoint experiment; source generalization and semantic diagnostics weak."
+}

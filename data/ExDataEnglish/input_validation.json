@@ -1,0 +1,23 @@
+{
+  "rows": 50000,
+  "source_rows": [
+    9740,
+    40260
+  ],
+  "id_order_matches": true,
+  "labels_match": true,
+  "missing_skill_text_ids": [
+    "ASB04_000033",
+    "ASB04_000121",
+    "ASB04_000287",
+    "ASB04_000448",
+    "ASB04_003114"
+  ],
+  "source_sha256": {
+    "data/raw/MaliciousSkillBench/primary.parquet": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+    "data/ExData/expanded.parquet": "73c9d29579a1ce6fcff703e89f30ec965508b7b75bcfb1c3b672acc261e9145a",
+    "data/ExData/index.parquet": "6c23847f546a13c25e671398872ea2e7cd55405677da5bd44c8fee396868b445"
+  },
+  "existing_source_resolution": "Read actual raw primary.parquet; original broken symlink left unchanged",
+  "scope": "Only skill_text may change. index remains identical, including source pointers to original data."
+}

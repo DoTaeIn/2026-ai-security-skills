@@ -1,0 +1,16 @@
+{
+  "dataset_split_and_single_axis_counterfactual_checks": "passed",
+  "unit_norm_128D_export": "passed",
+  "executed_notebook_code_cells": 7,
+  "saved_models": 3,
+  "training_status": {
+    "seconds": 74.78,
+    "state": "complete",
+    "device": "mps",
+    "models": 3,
+    "test_used": true,
+    "benchmark_labels_used": false
+  },
+  "post_training_order_control": "Fixed checkpoints, no reselection or retraining",
+  "next_stage": "MaliciousSkillBench adaptation not yet run"
+}

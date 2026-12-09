@@ -1,0 +1,12 @@
+{
+  "fit_split": "train only",
+  "documents": 2000,
+  "dimension": 128,
+  "pca_explained_variance_ratio": [
+    0.7794599533081055,
+    0.07226746529340744
+  ],
+  "arrow": "Gradient of 128D logS_mal-logS_benign projected onto train-fitted PCA components, then normalized for visualization",
+  "not_decision_boundary": true,
+  "not_calibrated_probability": true
+}

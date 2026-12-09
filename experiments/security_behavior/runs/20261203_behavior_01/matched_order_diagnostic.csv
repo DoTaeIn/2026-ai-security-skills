@@ -1,0 +1,13 @@
+variant,axis,n,pair_accuracy,mean_cosine_gap,diagnostic
+pretrained_raw_384,polarity,432,0.5185185185185185,-0.001182264881208539,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+pretrained_raw_384,authority,432,0.7476851851851852,0.016954295337200165,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+pretrained_raw_384,target,432,1.0,0.4032685458660126,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+frozen_encoder_external,polarity,432,0.8101851851851852,0.144699364900589,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+frozen_encoder_external,authority,432,0.7708333333333334,0.06521444022655487,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+frozen_encoder_external,target,432,0.9722222222222222,0.40550798177719116,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+finetune_attributes_only,polarity,432,0.9166666666666666,0.173353374004364,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+finetune_attributes_only,authority,432,0.7430555555555556,0.11564323306083679,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+finetune_attributes_only,target,432,0.9976851851851852,0.24769124388694763,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+finetune_external,polarity,432,0.8981481481481481,0.17466160655021667,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+finetune_external,authority,432,0.7916666666666666,0.10522998124361038,both positive and negative have same paraphrase/order transformation; no checkpoint selection
+finetune_external,target,432,1.0,0.29590651392936707,both positive and negative have same paraphrase/order transformation; no checkpoint selection

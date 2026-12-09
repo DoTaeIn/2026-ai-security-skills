@@ -1,0 +1,7 @@
+{
+  "state": "complete",
+  "rows": 9,
+  "device": "mps",
+  "train_sample": 512,
+  "selection_used": false
+}

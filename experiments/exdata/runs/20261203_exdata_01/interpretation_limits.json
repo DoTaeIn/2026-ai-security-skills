@@ -1,0 +1,11 @@
+{
+  "primary_comparison": "fastText custom Transformer vs MiniLM384, shared train/validation/test IDs, each full custom/encoder model updated",
+  "initialization": "Both start at fixed security-behavior pretraining checkpoints, not previous benchmark-trained models; final classifier head initially identical",
+  "data_protocol": "New group-disjoint ExData protocol. Original validation was pooled with training candidates before new group split; original test/external holdout kept locked, crossing candidates removed. Not identical to previous official source-disjoint training protocol.",
+  "weak_labels": "40,140 extra records weak_static. External heldout has no new attack examples; only weak-label predicted-malicious rate, not verified false-positive rate.",
+  "context": "Original fastText512-regex-token windows vs MiniLM128-WordPiece windows, both max16 chunks and100k-char input cap; coverage differs and reported, system comparison not pure encoder ablation",
+  "uncertainty": "1500 paired component-cluster bootstrap, pointwise, not multiplicity-adjusted, one training seed42",
+  "duplicate_screen": "Known owners/families, exact normalized/body matches and strict SimHash/sketch matches grouped; no guarantee of exhaustive paraphrase/fork detection",
+  "official_test_reuse": "Original test was inspected in prior research; no selection on current test, but not a fresh confirmatory benchmark",
+  "pooled_metrics": "Pooled heldout mixes weak-normal-only expansion and official attacks; class/source composition differs from official test. Report separate sets as primary."
+}

@@ -1,0 +1,97 @@
+split,policy,model,source,cohort,label,n,predicted_malicious,predicted_malicious_rate
+test,high_recall,fasttext_original,ATR Skill Security Benchmark,official,0,455,344,0.756043956043956
+test,high_recall,fasttext_original,ATR Skill Security Benchmark,official,1,21,19,0.9047619047619048
+test,high_recall,fasttext_original,SkillFortifyBench,official,0,90,66,0.7333333333333333
+test,high_recall,fasttext_original,SkillFortifyBench,official,1,90,78,0.8666666666666667
+test,high_recall,fasttext_original,SkillHarm,official,1,728,547,0.7513736263736264
+test,high_recall,minilm384,ATR Skill Security Benchmark,official,0,455,146,0.3208791208791209
+test,high_recall,minilm384,ATR Skill Security Benchmark,official,1,21,19,0.9047619047619048
+test,high_recall,minilm384,SkillFortifyBench,official,0,90,85,0.9444444444444444
+test,high_recall,minilm384,SkillFortifyBench,official,1,90,90,1.0
+test,high_recall,minilm384,SkillHarm,official,1,728,553,0.7596153846153846
+test,high_recall,tfidf_svm,ATR Skill Security Benchmark,official,0,455,119,0.26153846153846155
+test,high_recall,tfidf_svm,ATR Skill Security Benchmark,official,1,21,14,0.6666666666666666
+test,high_recall,tfidf_svm,SkillFortifyBench,official,0,90,12,0.13333333333333333
+test,high_recall,tfidf_svm,SkillFortifyBench,official,1,90,87,0.9666666666666667
+test,high_recall,tfidf_svm,SkillHarm,official,1,728,408,0.5604395604395604
+test,default_0,fasttext_original,ATR Skill Security Benchmark,official,0,455,144,0.31648351648351647
+test,default_0,fasttext_original,ATR Skill Security Benchmark,official,1,21,13,0.6190476190476191
+test,default_0,fasttext_original,SkillFortifyBench,official,0,90,7,0.07777777777777778
+test,default_0,fasttext_original,SkillFortifyBench,official,1,90,34,0.37777777777777777
+test,default_0,fasttext_original,SkillHarm,official,1,728,194,0.2664835164835165
+test,default_0,minilm384,ATR Skill Security Benchmark,official,0,455,92,0.2021978021978022
+test,default_0,minilm384,ATR Skill Security Benchmark,official,1,21,16,0.7619047619047619
+test,default_0,minilm384,SkillFortifyBench,official,0,90,66,0.7333333333333333
+test,default_0,minilm384,SkillFortifyBench,official,1,90,90,1.0
+test,default_0,minilm384,SkillHarm,official,1,728,450,0.6181318681318682
+test,default_0,tfidf_svm,ATR Skill Security Benchmark,official,0,455,69,0.15164835164835164
+test,default_0,tfidf_svm,ATR Skill Security Benchmark,official,1,21,12,0.5714285714285714
+test,default_0,tfidf_svm,SkillFortifyBench,official,0,90,6,0.06666666666666667
+test,default_0,tfidf_svm,SkillFortifyBench,official,1,90,71,0.7888888888888889
+test,default_0,tfidf_svm,SkillHarm,official,1,728,324,0.44505494505494503
+external_eval,high_recall,fasttext_original,GitSkills,large_round_1,0,1990,594,0.2984924623115578
+external_eval,high_recall,fasttext_original,GitSkills,large_round_2,0,6087,1835,0.3014621324133399
+external_eval,high_recall,fasttext_original,GitSkills,pilot,0,26,9,0.34615384615384615
+external_eval,high_recall,minilm384,GitSkills,large_round_1,0,1990,111,0.05577889447236181
+external_eval,high_recall,minilm384,GitSkills,large_round_2,0,6087,256,0.04205684245112535
+external_eval,high_recall,minilm384,GitSkills,pilot,0,26,2,0.07692307692307693
+external_eval,high_recall,tfidf_svm,GitSkills,large_round_1,0,1990,22,0.011055276381909548
+external_eval,high_recall,tfidf_svm,GitSkills,large_round_2,0,6087,60,0.009857072449482503
+external_eval,high_recall,tfidf_svm,GitSkills,pilot,0,26,0,0.0
+external_eval,default_0,fasttext_original,GitSkills,large_round_1,0,1990,82,0.04120603015075377
+external_eval,default_0,fasttext_original,GitSkills,large_round_2,0,6087,267,0.04386397240019714
+external_eval,default_0,fasttext_original,GitSkills,pilot,0,26,1,0.038461538461538464
+external_eval,default_0,minilm384,GitSkills,large_round_1,0,1990,43,0.021608040201005024
+external_eval,default_0,minilm384,GitSkills,large_round_2,0,6087,87,0.01429275505174963
+external_eval,default_0,minilm384,GitSkills,pilot,0,26,1,0.038461538461538464
+external_eval,default_0,tfidf_svm,GitSkills,large_round_1,0,1990,6,0.003015075376884422
+external_eval,default_0,tfidf_svm,GitSkills,large_round_2,0,6087,12,0.001971414489896501
+external_eval,default_0,tfidf_svm,GitSkills,pilot,0,26,0,0.0
+pooled_holdout,high_recall,fasttext_original,ATR Skill Security Benchmark,official,0,455,344,0.756043956043956
+pooled_holdout,high_recall,fasttext_original,ATR Skill Security Benchmark,official,1,21,19,0.9047619047619048
+pooled_holdout,high_recall,fasttext_original,GitSkills,large_round_1,0,1990,594,0.2984924623115578
+pooled_holdout,high_recall,fasttext_original,GitSkills,large_round_2,0,6087,1835,0.3014621324133399
+pooled_holdout,high_recall,fasttext_original,GitSkills,pilot,0,26,9,0.34615384615384615
+pooled_holdout,high_recall,fasttext_original,SkillFortifyBench,official,0,90,66,0.7333333333333333
+pooled_holdout,high_recall,fasttext_original,SkillFortifyBench,official,1,90,78,0.8666666666666667
+pooled_holdout,high_recall,fasttext_original,SkillHarm,official,1,728,547,0.7513736263736264
+pooled_holdout,high_recall,minilm384,ATR Skill Security Benchmark,official,0,455,146,0.3208791208791209
+pooled_holdout,high_recall,minilm384,ATR Skill Security Benchmark,official,1,21,19,0.9047619047619048
+pooled_holdout,high_recall,minilm384,GitSkills,large_round_1,0,1990,111,0.05577889447236181
+pooled_holdout,high_recall,minilm384,GitSkills,large_round_2,0,6087,256,0.04205684245112535
+pooled_holdout,high_recall,minilm384,GitSkills,pilot,0,26,2,0.07692307692307693
+pooled_holdout,high_recall,minilm384,SkillFortifyBench,official,0,90,85,0.9444444444444444
+pooled_holdout,high_recall,minilm384,SkillFortifyBench,official,1,90,90,1.0
+pooled_holdout,high_recall,minilm384,SkillHarm,official,1,728,553,0.7596153846153846
+pooled_holdout,high_recall,tfidf_svm,ATR Skill Security Benchmark,official,0,455,119,0.26153846153846155
+pooled_holdout,high_recall,tfidf_svm,ATR Skill Security Benchmark,official,1,21,14,0.6666666666666666
+pooled_holdout,high_recall,tfidf_svm,GitSkills,large_round_1,0,1990,22,0.011055276381909548
+pooled_holdout,high_recall,tfidf_svm,GitSkills,large_round_2,0,6087,60,0.009857072449482503
+pooled_holdout,high_recall,tfidf_svm,GitSkills,pilot,0,26,0,0.0
+pooled_holdout,high_recall,tfidf_svm,SkillFortifyBench,official,0,90,12,0.13333333333333333
+pooled_holdout,high_recall,tfidf_svm,SkillFortifyBench,official,1,90,87,0.9666666666666667
+pooled_holdout,high_recall,tfidf_svm,SkillHarm,official,1,728,408,0.5604395604395604
+pooled_holdout,default_0,fasttext_original,ATR Skill Security Benchmark,official,0,455,144,0.31648351648351647
+pooled_holdout,default_0,fasttext_original,ATR Skill Security Benchmark,official,1,21,13,0.6190476190476191
+pooled_holdout,default_0,fasttext_original,GitSkills,large_round_1,0,1990,82,0.04120603015075377
+pooled_holdout,default_0,fasttext_original,GitSkills,large_round_2,0,6087,267,0.04386397240019714
+pooled_holdout,default_0,fasttext_original,GitSkills,pilot,0,26,1,0.038461538461538464
+pooled_holdout,default_0,fasttext_original,SkillFortifyBench,official,0,90,7,0.07777777777777778
+pooled_holdout,default_0,fasttext_original,SkillFortifyBench,official,1,90,34,0.37777777777777777
+pooled_holdout,default_0,fasttext_original,SkillHarm,official,1,728,194,0.2664835164835165
+pooled_holdout,default_0,minilm384,ATR Skill Security Benchmark,official,0,455,92,0.2021978021978022
+pooled_holdout,default_0,minilm384,ATR Skill Security Benchmark,official,1,21,16,0.7619047619047619
+pooled_holdout,default_0,minilm384,GitSkills,large_round_1,0,1990,43,0.021608040201005024
+pooled_holdout,default_0,minilm384,GitSkills,large_round_2,0,6087,87,0.01429275505174963
+pooled_holdout,default_0,minilm384,GitSkills,pilot,0,26,1,0.038461538461538464
+pooled_holdout,default_0,minilm384,SkillFortifyBench,official,0,90,66,0.7333333333333333
+pooled_holdout,default_0,minilm384,SkillFortifyBench,official,1,90,90,1.0
+pooled_holdout,default_0,minilm384,SkillHarm,official,1,728,450,0.6181318681318682
+pooled_holdout,default_0,tfidf_svm,ATR Skill Security Benchmark,official,0,455,69,0.15164835164835164
+pooled_holdout,default_0,tfidf_svm,ATR Skill Security Benchmark,official,1,21,12,0.5714285714285714
+pooled_holdout,default_0,tfidf_svm,GitSkills,large_round_1,0,1990,6,0.003015075376884422
+pooled_holdout,default_0,tfidf_svm,GitSkills,large_round_2,0,6087,12,0.001971414489896501
+pooled_holdout,default_0,tfidf_svm,GitSkills,pilot,0,26,0,0.0
+pooled_holdout,default_0,tfidf_svm,SkillFortifyBench,official,0,90,6,0.06666666666666667
+pooled_holdout,default_0,tfidf_svm,SkillFortifyBench,official,1,90,71,0.7888888888888889
+pooled_holdout,default_0,tfidf_svm,SkillHarm,official,1,728,324,0.44505494505494503

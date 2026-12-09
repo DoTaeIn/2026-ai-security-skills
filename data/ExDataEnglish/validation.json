@@ -1,0 +1,15 @@
+{
+  "rows": 50000,
+  "translated_rows": 115,
+  "status_counts": {
+    "review_required": 49880,
+    "translated": 115,
+    "missing_skill_text": 5
+  },
+  "non_target_columns_exact": true,
+  "id_order_exact": true,
+  "nulls_preserved": true,
+  "machine_token_review_count": 12,
+  "originals_unchanged": true,
+  "limitations": "Automated token checks are supplementary, not proof of semantic equivalence. Review worker reports and review_required records."
+}

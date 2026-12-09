@@ -1,0 +1,12 @@
+{
+  "seconds": 47.42,
+  "state": "complete",
+  "rows": 50000,
+  "split_counts": {
+    "train": 33176,
+    "external_eval": 8103,
+    "validation": 3698,
+    "excluded": 3639,
+    "test": 1384
+  }
+}

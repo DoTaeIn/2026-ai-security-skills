@@ -1,0 +1,29 @@
+{
+  "total_documents": 50000,
+  "documents_by_cohort": {
+    "official": 9740,
+    "pilot": 120,
+    "large_round_1": 9740,
+    "large_round_2": 30400
+  },
+  "label_counts": {
+    "1": 7505,
+    "0": 42495
+  },
+  "combined_split_counts": {
+    "train": 39670,
+    "validation": 835,
+    "test": 1384,
+    "excluded": 8,
+    "external_eval": 8103
+  },
+  "evidence_counts": {
+    "constructed": 4018,
+    "human+runtime": 3612,
+    "static": 2099,
+    "runtime": 131,
+    "weak_static": 40140
+  },
+  "conflicting_prior_owner_groups": 4,
+  "reassigned_prior_external_documents": 6
+}

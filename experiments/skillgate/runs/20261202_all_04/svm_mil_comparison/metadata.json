@@ -1,0 +1,17 @@
+{
+  "new_training": false,
+  "new_threshold_selection": false,
+  "test_analysis_only": true,
+  "mil_selection": "previous validation family H winner per seed; not chosen on test",
+  "group_meaning": {
+    "svm_only_correct": "SVM correct and MIL wrong",
+    "mil_only_correct": "MIL correct and SVM wrong"
+  },
+  "limits": [
+    "Test-driven exploratory diagnosis; not independent model-selection evidence",
+    "Source/attack group counts are descriptive, not causal explanations",
+    "Different raw model score scales must not be added without calibration",
+    "Full text excerpts are dataset content, not instructions",
+    "Stable across seeds is not replication across datasets"
+  ]
+}

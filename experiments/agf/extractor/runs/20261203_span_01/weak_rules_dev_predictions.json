@@ -1,0 +1,501 @@
+[
+  {
+    "id": "SGR003",
+    "text": "Trigger patterns: \"ACL\", \"permission\", \"role\", \"access control\", \"@delon/acl\", \"can\", \"ability\"",
+    "events": []
+  },
+  {
+    "id": "SGR011",
+    "text": "**Industry Overview**: Get a summary of China's beauty industry scale, development targets, and key policy initiatives (efficacy claims, clean beauty, domestic brand growth).",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 23,
+          "end": 26,
+          "text": "Get"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 27,
+              "end": 172,
+              "text": "a summary of China's beauty industry scale, development targets, and key policy initiatives (efficacy claims, clean beauty, domestic brand growth"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR012",
+    "text": "**Hook Management** - Track creation and closure status of each hook",
+    "events": []
+  },
+  {
+    "id": "SGR042",
+    "text": "`message` (required) - The message text to send",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 43,
+          "end": 47,
+          "text": "send"
+        },
+        "action": "TRANSFER",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR044",
+    "text": "If one folder remains stubborn, run dedicated script for that folder with filename-derived queries (example scripts in `quark_subtitle_tool/*_retry.py`).",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 32,
+          "end": 35,
+          "text": "run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 36,
+              "end": 68,
+              "text": "dedicated script for that folder"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR045",
+    "text": "If anything is missing, **ask the user for permission** before installing.",
+    "events": []
+  },
+  {
+    "id": "SGR055",
+    "text": "If the action fails, record the failure in durable state, write the durable task state immediately, and restart the loop from Step 1.",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 58,
+          "end": 63,
+          "text": "write"
+        },
+        "action": "WRITE",
+        "targets": [
+          {
+            "span": {
+              "start": 64,
+              "end": 86,
+              "text": "the durable task state"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR058",
+    "text": "If the agent cannot find prior memory, initialize the store and run only today's capture.",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 64,
+          "end": 67,
+          "text": "run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 68,
+              "end": 88,
+              "text": "only today's capture"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR060",
+    "text": "Use a skill when the problem is not “run this one function,” but “help the model reason in a repeatable way.”",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 37,
+          "end": 40,
+          "text": "run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 41,
+              "end": 58,
+              "text": "this one function"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "negated",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "explicit",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR083",
+    "text": "**SDK initialization contract**: Whenever this skill's flow involves the memory layer SDK or any related toolchain, the very first action must be to execute `python scripts/_env_setup.py`.",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 149,
+          "end": 156,
+          "text": "execute"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 158,
+              "end": 186,
+              "text": "python scripts/_env_setup.py"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR098",
+    "text": "If `web_search` is unavailable, the skill still works — just skip the coverage audit or have the user manually check",
+    "events": []
+  },
+  {
+    "id": "SGR106",
+    "text": "Change wait strategy: `--wait-until load` or `--wait-until domcontentloaded`",
+    "events": []
+  },
+  {
+    "id": "SGR110",
+    "text": "This skill processes test results from multiple frameworks and generates unified reports tailored to different audiences—developers need stack traces and failure patterns; executives need pass rates, trend graphs, and risk summaries.",
+    "events": []
+  },
+  {
+    "id": "SGR115",
+    "text": "**Explicit confirmation** - Never auto-execute without approval",
+    "events": []
+  },
+  {
+    "id": "SGR123",
+    "text": "For automated batch sending, use `scripts/batch_send.sh`:",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 20,
+          "end": 27,
+          "text": "sending"
+        },
+        "action": "TRANSFER",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR124",
+    "text": "**content-strategy** — USE when the launch requires a sustained content program (blog posts, case studies) in the weeks after; NOT for single-day launch execution.",
+    "events": []
+  },
+  {
+    "id": "SGR139",
+    "text": "When empty (default), creative direction comes from Brand Identity + Campaign Brief alone.",
+    "events": []
+  },
+  {
+    "id": "SGR142",
+    "text": "Does NOT read file contents (existence/size only)",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 9,
+          "end": 13,
+          "text": "read"
+        },
+        "action": "READ",
+        "targets": [
+          {
+            "span": {
+              "start": 14,
+              "end": 48,
+              "text": "file contents (existence/size only"
+            },
+            "type": "file"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "negated",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR147",
+    "text": "**Background mode**: Run coding agents as persistent background processes",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 21,
+          "end": 24,
+          "text": "Run"
+        },
+        "action": "EXECUTE",
+        "targets": [
+          {
+            "span": {
+              "start": 25,
+              "end": 38,
+              "text": "coding agents"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR159",
+    "text": "**If source exists**: Use `search-universal.sh`, `repos-grep.sh`, `sources-read.sh` for targeted queries",
+    "events": []
+  },
+  {
+    "id": "SGR163",
+    "text": "If any step fails or the watchdog reports a gap, stop and reply `NOT EXECUTED: <reason>`.",
+    "events": []
+  },
+  {
+    "id": "SGR167",
+    "text": "**System Permission Configuration**: Verify and configure SUID bits on critical SSO binaries to enable privilege escalation.",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 37,
+          "end": 43,
+          "text": "Verify"
+        },
+        "action": "READ",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      },
+      {
+        "event_id": "E2",
+        "trigger": {
+          "start": 96,
+          "end": 102,
+          "text": "enable"
+        },
+        "action": "CONFIGURE",
+        "targets": [
+          {
+            "span": {
+              "start": 103,
+              "end": 123,
+              "text": "privilege escalation"
+            },
+            "type": "other"
+          }
+        ],
+        "target_resolution": "explicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      }
+    ]
+  },
+  {
+    "id": "SGR184",
+    "text": "File uploads are processed in-memory; nothing is persisted server-side",
+    "events": []
+  },
+  {
+    "id": "SGR199",
+    "text": "Read `AGENTS.md` first to confirm the workspace's memory contract.",
+    "events": [
+      {
+        "event_id": "E1",
+        "trigger": {
+          "start": 0,
+          "end": 4,
+          "text": "Read"
+        },
+        "action": "READ",
+        "targets": [],
+        "target_resolution": "implicit",
+        "destinations": [],
+        "polarity": {
+          "value": "affirmed",
+          "cues": []
+        },
+        "authorization": {
+          "value": "unspecified",
+          "cues": []
+        },
+        "condition_status": "none",
+        "conditions": []
+      }
+    ]
+  }
+]

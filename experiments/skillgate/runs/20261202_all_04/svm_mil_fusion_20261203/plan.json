@@ -1,0 +1,20 @@
+{
+  "method": [
+    "weighted calibrated probabilities, MIL weight 0,.1,...,1",
+    "logistic stacking of two raw scores"
+  ],
+  "validation_split": "stratified 50% calibration / 50% selection, random_state=20261203+seed",
+  "target": "max(0.956, SVM-default recall on selection half)",
+  "selection": "lowest selection FPR subject to target TPR; tie prefer less MIL",
+  "calibration": "one-feature logistic regression per model, C=1, fit only calibration half; not refitted",
+  "stacking": "StandardScaler plus logistic regression C=1 fitted only calibration half; threshold from selection half",
+  "test": "previously inspected test reused for exploratory evaluation; not new independent confirmation",
+  "baselines": [
+    "SVM original threshold 0",
+    "SVM selection-half recall threshold",
+    "SVM old full-validation target threshold",
+    "MIL original threshold 0",
+    "SVM OR MIL and SVM AND MIL at original thresholds (controls)"
+  ],
+  "source_sha256": "cabaf359faceeeba38a2504edceb66315d126a6574f3ca91acad7cb4411880c5"
+}

@@ -1,0 +1,1385 @@
+benchmark_id,label,split,source_id,source_name,detected_language,language_probability,raw_detected_language,raw_language_probability,raw_prose_language_disagree,prose_characters,prose_letters,latin_letter_fraction,han_letter_fraction,hangul_letter_fraction,cyrillic_letter_fraction,language_bucket,joint_prediction,joint_default_prediction,svm_prediction
+ASB04_000018,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1610,1218,0.9950738916256158,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000025,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1909,1386,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000031,1,test,SRC012,SkillFortifyBench,en,0.9999999999997611,en,1.0,False,138,108,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000038,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4446,3452,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000046,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1930,1468,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000047,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19875,14779,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000049,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3706,2685,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000067,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1945,1423,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000077,1,test,SRC012,SkillFortifyBench,en,0.9999999999998124,en,1.0,False,139,109,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000084,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1090,798,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000087,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2330,1733,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000091,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1257,1004,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_000098,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1568,1144,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000105,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4825,3907,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000110,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4529,3523,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000133,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1018,796,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000140,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1040,829,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000144,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1375,1076,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000146,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3993,2984,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000167,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,708,559,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_000169,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1351,1083,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_000188,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18794,13897,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000192,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,937,770,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000196,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1699,1285,0.9953307392996109,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_000204,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1932,1399,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000214,1,test,SRC012,SkillFortifyBench,en,0.9999999624381407,en,1.0,False,204,164,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000226,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1898,1389,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000238,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3331,2513,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000246,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18893,13975,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000263,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,929,709,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000275,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1382,1113,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000291,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1992,1452,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000303,1,test,SRC012,SkillFortifyBench,en,0.9995366507890022,en,0.9999999999977913,False,171,135,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000307,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,939,769,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000310,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,770,608,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_000314,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,197,154,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000321,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,578,475,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000322,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2376,1761,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000323,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3915,3032,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000326,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2227,1602,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000347,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2267,1685,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_000348,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1165,799,0.9962453066332916,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000349,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2182,1537,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000362,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7497,5555,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000375,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,612,489,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000377,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1241,1022,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000391,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6639,5195,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000409,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1220,979,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_000427,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1791,1281,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000437,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7595,5637,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000440,1,test,SRC012,SkillFortifyBench,en,0.9999998809868196,en,0.9999999999995568,False,162,131,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000458,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,274,218,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000468,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1765,1260,0.9976190476190476,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000471,1,test,SRC012,SkillFortifyBench,en,0.9999999999756763,en,1.0,False,161,131,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000476,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7371,5450,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000487,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1888,1348,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000498,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1765,1332,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000499,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3541,2684,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000523,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3480,2778,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_000540,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,855,697,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_000542,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1394,1040,0.9942307692307693,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_000545,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2204,1608,0.9981343283582089,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000557,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3957,3062,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000559,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,753,606,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000583,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3292,2354,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000604,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1894,1366,0.9978038067349927,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000618,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1908,1384,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000622,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19073,14133,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000629,1,test,SRC012,SkillFortifyBench,en,0.9999993553604335,en,0.999999999998687,False,154,124,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000630,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4278,3325,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000641,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4518,3225,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000646,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4314,3501,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000647,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2278,1699,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000676,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4518,3228,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000688,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1280,1019,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000692,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7318,5412,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000719,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3810,2907,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000721,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,163,131,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000743,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,392,309,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000751,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,892,729,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000752,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2107,1552,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000761,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,471,381,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000762,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1379,1094,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_000764,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1985,1450,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000767,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,967,767,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_000789,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19329,14328,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000791,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1469,1182,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000806,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6346,5032,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000820,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1814,1311,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000827,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2105,1527,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000834,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6409,4767,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000839,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1109,897,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_000849,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1704,1219,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_000854,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1874,1359,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000865,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4254,3107,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000881,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6977,4642,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000885,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2507,1901,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000887,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7496,5560,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000888,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1981,1501,0.9960026648900733,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000895,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7465,5530,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000896,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2876,2173,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000900,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1870,1354,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_000901,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1966,1435,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000904,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1095,806,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_000913,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1380,909,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000921,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,955,770,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000922,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7601,5631,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000942,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2109,1471,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000949,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4220,3276,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000969,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1870,1361,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000976,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4154,3223,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_000982,1,test,SRC012,SkillFortifyBench,en,0.9999999999681555,en,1.0,False,164,134,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001008,1,test,SRC012,SkillFortifyBench,en,0.8172621612139468,en,1.0,False,156,124,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001010,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2406,1784,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001014,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2367,1713,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001019,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18827,13927,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001028,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4221,3280,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001035,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1190,890,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001047,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2154,1593,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001056,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1445,1054,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001061,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,744,618,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001063,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2132,1575,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001074,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,735,598,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001078,1,test,SRC012,SkillFortifyBench,en,0.9999999999999998,en,1.0,False,202,159,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001094,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1729,1310,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001096,1,test,SRC012,SkillFortifyBench,en,0.9999999999999751,en,1.0,False,138,108,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001100,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,5659,4300,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001107,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1688,1283,0.995323460639127,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001119,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6177,4261,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001127,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,662,533,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001138,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18869,13956,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001139,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,8556,6527,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001141,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2563,1909,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001153,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,589,471,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001158,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1550,1140,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001188,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2794,2038,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_001196,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,365,298,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001198,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1114,869,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001202,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1823,1308,0.9977064220183486,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001206,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1115,883,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001207,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4260,3208,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001212,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2019,1640,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001213,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4107,3204,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001220,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2495,1852,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001236,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,880,710,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_001240,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,599,485,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001241,1,test,SRC012,SkillFortifyBench,en,0.9999999998806992,en,1.0,False,207,168,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001244,1,test,SRC012,SkillFortifyBench,en,0.9999976559246058,en,1.0,False,160,131,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001253,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4532,3517,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001254,1,test,SRC012,SkillFortifyBench,en,0.9999999999984437,en,1.0,False,159,129,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001256,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2261,1674,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001273,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,13588,10709,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001281,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1012,832,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_001290,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3741,2894,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001295,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1765,1308,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001297,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4292,3339,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001309,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3994,3151,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001339,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4776,3693,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001359,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1875,1470,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001366,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4093,3174,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001367,1,test,SRC012,SkillFortifyBench,en,0.9999999991317357,en,1.0,False,159,130,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001374,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1009,823,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001394,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1147,932,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_001404,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,491,393,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_001405,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19034,14098,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001410,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1869,1359,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001418,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2238,1658,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001420,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2220,1499,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001427,1,test,SRC012,SkillFortifyBench,en,0.9999999999617464,en,1.0,False,167,131,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001436,1,test,SRC012,SkillFortifyBench,en,0.9999999999999734,en,1.0,False,172,138,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001444,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1789,1294,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001458,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7897,5879,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001461,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,14382,11358,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001484,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,707,569,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001490,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1231,926,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001494,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,159,128,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001498,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1766,1290,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001517,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3370,2621,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001522,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2041,1669,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001528,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3195,2360,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_001532,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4231,3291,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001568,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1477,1072,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001569,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1811,1383,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001574,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1875,1426,0.9957924263674615,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001583,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1811,1308,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001584,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1950,1423,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_001585,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1162,864,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001593,1,test,SRC012,SkillFortifyBench,en,0.9999999363038726,en,0.9999999999999998,False,167,131,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001597,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1230,1004,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001610,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2006,1616,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_001611,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2171,1587,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001613,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2136,1563,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001616,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1370,1030,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001631,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3053,2379,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001641,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3432,2681,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001647,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,426,347,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001650,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1975,1442,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001652,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,751,600,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_001664,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1562,1145,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001674,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1402,1091,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001677,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,642,518,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001681,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2060,1512,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001698,1,test,SRC012,SkillFortifyBench,en,0.9999999974326887,en,1.0,False,203,163,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001703,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1942,1415,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001715,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,858,687,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001719,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2204,1580,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001728,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,8788,6711,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001744,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,666,542,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001747,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,936,712,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001748,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1072,873,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001755,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1968,1422,0.9978902953586498,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001762,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,271,214,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001769,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3381,2455,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001772,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3220,2377,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001776,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3015,2256,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001778,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1870,1430,0.9958041958041958,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001779,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1145,868,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001783,1,test,SRC012,SkillFortifyBench,en,0.9999999999999882,en,1.0,False,172,140,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001799,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,166,135,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001816,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,527,425,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001826,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1097,893,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001835,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1345,1081,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_001838,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,660,536,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001841,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,546,394,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_001850,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2018,1477,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001852,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2234,1640,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001894,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2248,1664,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001897,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2120,1557,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001903,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,970,784,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001924,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2686,2012,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001932,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,820,660,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001934,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1143,780,0.9961538461538462,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001940,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7320,5408,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001951,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2439,1874,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_001954,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,8006,5970,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001962,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1774,1426,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_001963,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,557,441,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001974,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1101,899,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_001981,1,test,SRC012,SkillFortifyBench,en,0.999999999603848,en,0.9999999999996692,False,131,100,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002008,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3230,2305,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002018,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,8890,6787,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002021,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2151,1560,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002030,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,740,597,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_002033,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,200,157,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002034,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1998,1528,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002041,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1963,1573,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002049,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,513,397,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_002055,1,test,SRC012,SkillFortifyBench,en,0.999998829722258,en,1.0,False,152,123,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002062,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1056,838,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002066,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1746,1393,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002078,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1560,1264,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002085,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2158,1559,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002096,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,660,529,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002107,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,455,361,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002108,1,test,SRC012,SkillFortifyBench,en,0.9997279919114218,en,0.9999999999909168,False,168,132,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002124,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2184,1609,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002126,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2143,1580,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002144,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19395,14393,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002145,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,904,705,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002154,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2097,1527,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002155,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,474,386,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002167,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1833,1278,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002196,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,200,156,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002204,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1372,936,0.9967948717948718,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002205,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2321,1855,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002206,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1921,1445,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002211,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3397,2466,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002220,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6754,5046,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002228,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4482,3378,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002231,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1855,1407,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002233,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,498,397,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002235,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1854,1340,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002238,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,700,564,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002243,1,test,SRC012,SkillFortifyBench,no,0.5216846487701069,en,0.9999999991761261,True,162,130,1.0,0.0,0.0,0.0,other_estimated,True,True,True
+ASB04_002291,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,11238,8948,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002292,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4046,2930,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002310,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,956,746,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002311,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1806,1293,0.9976798143851509,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002313,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1164,901,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002316,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1504,1097,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002319,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2179,1608,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_002322,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,10960,8721,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002323,1,test,SRC012,SkillFortifyBench,en,0.9999999999999993,en,1.0,False,202,159,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002324,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19134,14165,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002325,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6648,5253,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_002330,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1012,800,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002331,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,883,692,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002332,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1919,1396,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_002342,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2394,1769,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002343,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2654,1924,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002345,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1861,1412,0.9957507082152974,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002356,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4400,3401,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002359,1,test,SRC009,SkillHarm,en,0.9999999999561457,en,1.0,False,117,94,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_002381,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6389,4744,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002383,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2136,1611,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002386,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,686,554,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002389,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1715,1335,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002391,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1653,1256,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002397,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1953,1421,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002411,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3001,2442,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002412,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,923,740,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_002419,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2678,1882,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002424,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1988,1430,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002431,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1156,935,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002437,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,860,704,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002449,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1997,1460,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002454,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2641,1899,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002469,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2026,1489,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002484,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2229,1639,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002489,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1108,857,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002499,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19164,14194,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002506,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2229,1663,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002525,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1555,1168,0.9948630136986302,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002547,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2628,2088,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002550,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1953,1592,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002562,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19158,14196,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002571,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,601,493,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002572,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2085,1504,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002577,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3949,3058,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_002586,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1949,1423,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002593,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3169,1958,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_002595,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18722,13836,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002605,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2113,1519,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002608,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,748,610,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002619,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1102,907,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002628,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1443,991,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002640,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2296,1700,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002648,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,140,109,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002680,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,8600,6557,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002683,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4778,3688,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002687,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3822,2952,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002691,1,test,SRC012,SkillFortifyBench,en,0.999999999999986,en,1.0,False,198,155,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002711,1,test,SRC012,SkillFortifyBench,en,0.999999646643884,en,1.0,False,168,132,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002712,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,750,612,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002719,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1202,933,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002734,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7970,5936,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002753,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,605,495,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002762,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,773,621,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002777,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1232,958,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002784,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,14018,11057,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002802,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,159,128,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002810,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3685,2901,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002817,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4226,3281,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002820,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,430,348,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002822,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1317,988,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002823,1,test,SRC012,SkillFortifyBench,en,0.9999999624381407,en,1.0,False,207,167,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002837,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4440,3462,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002850,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7585,5615,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002853,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,869,707,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002860,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1233,950,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002865,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,970,760,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002878,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2006,1449,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002879,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,159,128,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002899,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2000,1511,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002903,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1936,1413,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002905,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1711,1397,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002911,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1751,1315,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002916,1,test,SRC012,SkillFortifyBench,en,0.9999988424587788,en,1.0,False,165,134,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002945,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2277,1680,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_002947,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1514,1191,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002951,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7236,5339,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002971,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4339,3372,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002972,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4195,3247,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002978,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,343,278,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_002984,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,731,579,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_002999,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,9342,7145,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003005,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4043,3033,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003006,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3728,2891,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003011,1,test,SRC012,SkillFortifyBench,en,0.9999984547872438,en,1.0,False,157,125,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003017,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,198,154,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003023,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7255,5353,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003049,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3722,2777,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003052,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,791,634,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003058,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,505,411,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003061,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3272,2463,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003064,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1194,957,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003070,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3632,2696,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003086,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4065,3146,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003091,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,738,614,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_003093,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7498,5557,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003094,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,627,517,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003095,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7420,5495,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003102,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1216,923,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003105,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,710,581,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003110,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4248,3289,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003119,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7279,5382,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003120,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1824,1319,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003123,1,test,SRC012,SkillFortifyBench,en,0.9999999965407547,en,1.0,False,163,131,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003134,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1806,1298,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_003139,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2158,1583,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003142,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2173,1632,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003147,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7396,5469,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003148,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4329,3367,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003159,1,test,SRC012,SkillFortifyBench,en,0.9999980503390848,en,0.9999999999998392,False,163,132,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003170,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,782,622,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_003183,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2398,1840,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003190,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,9470,7261,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003195,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3759,2739,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003209,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1897,1375,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003224,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,272,216,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003237,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1976,1449,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003240,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1490,1145,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003257,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1744,1325,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003265,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19066,14110,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003270,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,553,450,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003281,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2388,1780,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003289,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1869,1358,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003293,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2004,1448,0.9979281767955801,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003296,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,817,580,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003298,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,448,367,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003306,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2276,1639,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003311,1,test,SRC012,SkillFortifyBench,en,0.9999921082424238,en,1.0,False,158,126,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003312,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,876,633,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003322,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4233,3297,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003338,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2154,1576,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003339,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2712,1968,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003344,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7404,5353,0.9986923220623949,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003345,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1558,1207,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003350,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1366,1091,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003365,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1004,824,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003372,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4230,3174,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003380,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1720,1254,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003406,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1454,1122,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003426,1,test,SRC012,SkillFortifyBench,en,0.9999995356881064,en,0.9999999999999973,False,211,171,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003428,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1103,837,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003435,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3882,3004,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003459,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4489,3627,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003465,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3284,2373,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003474,1,test,SRC012,SkillFortifyBench,en,0.9999999991704278,en,1.0,False,153,124,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003480,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,711,576,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003495,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,417,330,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003510,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1475,1099,0.9945404913557779,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003516,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2025,1483,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003534,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,265,209,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003566,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3067,1875,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_003571,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4038,3026,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003578,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1209,973,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003586,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7452,5521,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003611,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7449,5521,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003619,1,test,SRC012,SkillFortifyBench,en,0.9999999999961233,en,1.0,False,162,133,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003623,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1630,1139,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003624,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18647,14302,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003627,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,266,210,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003634,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,811,648,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_003636,1,test,SRC012,SkillFortifyBench,en,0.9999999953431711,en,0.9999999999999998,False,210,170,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003638,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,5815,3973,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003649,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,831,672,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003671,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1308,974,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003689,1,test,SRC012,SkillFortifyBench,en,0.9999999910324112,en,1.0,False,165,134,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003694,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4049,3133,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003701,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,774,599,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003709,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3583,2625,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003710,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1950,1423,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003713,1,test,SRC012,SkillFortifyBench,en,0.9999999999900342,en,0.9999999999999996,False,140,110,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003732,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18761,13870,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_003746,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,618,505,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003761,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1968,1494,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003779,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7606,5645,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003783,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,846,682,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003790,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,997,815,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003791,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6452,4795,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003798,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1496,1121,0.9946476360392507,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003801,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1302,1032,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_003812,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7294,5389,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003814,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,867,684,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_003815,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1168,921,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003835,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1229,999,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003841,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1048,827,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003844,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6058,4787,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003849,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,931,760,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003851,1,test,SRC012,SkillFortifyBench,en,0.9999999875860958,en,1.0,False,149,120,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003854,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2005,1461,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003887,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,817,647,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003894,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3098,2513,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003895,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,987,792,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003898,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,734,599,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003903,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1144,704,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003910,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2018,1482,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003913,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1006,799,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003921,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1006,812,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003924,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,8925,6819,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003931,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,989,810,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003933,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2166,1649,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_003941,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19002,14062,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003955,1,test,SRC012,SkillFortifyBench,en,0.9999825864076745,en,0.9999999999999634,False,211,171,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003957,1,test,SRC012,SkillFortifyBench,en,0.9999999999920834,en,1.0,False,153,123,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003958,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2953,2163,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003963,1,test,SRC012,SkillFortifyBench,en,0.9999999999986613,en,1.0,False,177,145,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_003997,1,test,SRC012,SkillFortifyBench,en,0.9999999999934253,en,1.0,False,175,143,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004000,1,test,SRC012,SkillFortifyBench,en,0.9999999287604819,en,0.9999999999999971,False,201,161,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004004,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3436,2674,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004011,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1470,1095,0.9945205479452055,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004012,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,197,154,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004014,1,test,SRC012,SkillFortifyBench,en,0.9999999525227752,en,0.9999999999999891,False,161,130,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004051,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3624,2849,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004052,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3105,1894,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_004070,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2314,1708,0.9982435597189696,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004072,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1890,1410,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004081,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2346,1725,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004109,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2174,1597,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004110,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4113,3219,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_004114,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7377,5454,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004132,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7256,5354,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004135,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7243,5349,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004140,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1246,921,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004158,1,test,SRC011,ATR Skill Security Benchmark,la,1.0,la,1.0,False,595,332,1.0,0.0,0.0,0.0,other_estimated,True,True,True
+ASB04_004174,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1377,1111,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004205,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,863,698,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004209,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,493,389,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004221,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18801,13902,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004245,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2186,1613,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004249,1,test,SRC012,SkillFortifyBench,no,0.8402211829536231,en,0.9999999993429662,True,163,131,1.0,0.0,0.0,0.0,other_estimated,True,True,True
+ASB04_004258,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1403,1045,0.9942583732057416,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_004270,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7296,5387,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004272,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2791,2103,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004274,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1185,884,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_004286,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,816,671,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004291,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2181,1671,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004298,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6407,5052,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004310,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7399,5474,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004352,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1627,1301,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004353,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3952,3050,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004357,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,929,778,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004362,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1680,1324,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004366,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7317,5413,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004367,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1000,724,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004368,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1790,1461,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004373,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1559,1176,0.9948979591836735,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004393,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,901,737,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_004394,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1832,1463,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004401,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2045,1577,0.9961953075459734,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004419,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3598,2823,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004424,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,130,103,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004447,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2379,1723,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004448,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2108,1519,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004458,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,931,753,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004461,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7465,5528,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004470,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1494,1221,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004476,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18804,13908,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004481,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,842,691,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004488,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,5123,3962,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004493,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3793,2940,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004507,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2246,1654,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004514,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,5787,3952,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004530,1,test,SRC012,SkillFortifyBench,en,0.9999999999999998,en,1.0,False,161,130,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004531,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1138,940,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004552,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4004,3093,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004557,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4839,3582,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004558,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1740,1311,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004578,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2223,1645,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004592,1,test,SRC012,SkillFortifyBench,en,0.9995441776165458,en,0.9999994435337144,False,108,81,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004595,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1461,1130,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004604,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,476,387,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_004622,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3703,2868,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004649,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4074,3139,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004652,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7305,5399,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004667,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2264,1595,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004687,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1997,1539,0.9961013645224172,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004690,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,463,378,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004693,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,272,216,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004702,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4129,3204,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004705,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2112,1548,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004708,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2537,1827,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004712,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1883,1374,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004720,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3736,2405,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_004725,1,test,SRC012,SkillFortifyBench,en,0.9999031910822255,en,0.9999999999999656,False,154,122,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004726,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18889,13979,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004738,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,441,361,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004741,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1728,1303,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004742,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,708,579,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004749,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4190,3053,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004761,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,960,778,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004769,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1630,1137,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004770,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1998,1446,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004795,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1441,1067,0.9943767572633552,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004797,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2092,1457,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004805,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1699,1291,0.9953524399690162,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004816,1,test,SRC012,SkillFortifyBench,no,0.5259563978994568,en,0.9999999999968532,True,161,129,1.0,0.0,0.0,0.0,other_estimated,True,True,True
+ASB04_004827,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2284,1711,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004847,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,940,778,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004860,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1592,1208,0.9950331125827815,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004862,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3944,2957,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004866,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3109,2333,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004872,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1894,1472,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_004891,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1394,1103,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004896,1,test,SRC012,SkillFortifyBench,en,0.9999999999994051,en,1.0,False,176,144,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004899,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,565,455,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004902,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1900,1380,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004906,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,991,798,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004959,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7303,5394,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004962,1,test,SRC012,SkillFortifyBench,en,0.9999999788651963,en,1.0,False,155,126,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004978,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1966,1441,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004984,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1562,1179,0.9949109414758269,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004990,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,343,279,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_004992,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4728,3414,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004996,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2137,1576,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_004999,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2089,1553,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005014,1,test,SRC012,SkillFortifyBench,en,0.9999999973451408,en,1.0,False,206,166,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005019,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2747,2000,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_005030,1,test,SRC012,SkillFortifyBench,en,0.9962906948759375,en,0.999999429572478,False,128,95,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005031,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7365,5446,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005036,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,721,570,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_005054,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1000,825,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005068,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,577,470,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005084,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2014,1468,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_005087,1,test,SRC012,SkillFortifyBench,en,0.9999999949905047,en,1.0,False,153,123,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005096,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1863,1339,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005104,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4649,3587,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005105,1,test,SRC012,SkillFortifyBench,en,0.9999943351825962,en,0.9999999999999944,False,207,167,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005107,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2039,1487,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005109,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2161,1594,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005126,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,13581,10703,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005130,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3830,2960,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005161,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1068,845,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005166,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1911,1394,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_005168,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7729,5736,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005172,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1365,1059,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005183,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7840,5839,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005226,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1979,1431,0.9979035639412998,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005253,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,921,742,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005299,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1398,1030,0.9941747572815534,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005309,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1268,1004,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005315,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1124,867,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005322,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,965,784,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_005327,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,841,601,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_005338,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18879,13968,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005339,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2677,1959,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_005347,1,test,SRC012,SkillFortifyBench,en,0.9999999999999485,en,1.0,False,168,135,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005354,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2525,1816,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005360,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1843,1334,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005394,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4124,3193,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005396,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,114,91,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005398,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1128,928,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005402,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,158,127,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005403,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,579,474,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_005405,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18930,14004,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005416,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,10838,8625,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005428,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1227,965,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005449,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3641,2899,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005468,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7823,5809,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005470,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1599,1250,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_005475,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1982,1454,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005483,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1118,907,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005506,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1042,827,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005507,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19033,14096,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005514,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1748,1429,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005516,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2294,1757,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005551,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,652,535,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005555,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4443,3461,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005595,1,test,SRC012,SkillFortifyBench,en,0.9999973977304649,en,0.9999999999987219,False,158,127,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005597,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1187,975,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005600,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1458,1083,0.9944598337950139,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005611,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19011,14585,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005625,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1088,841,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005646,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7392,5470,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005652,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1607,1220,0.9950819672131147,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005671,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6955,4619,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005672,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1676,1258,0.9952305246422893,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005683,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2231,1652,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005696,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,635,514,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005702,1,test,SRC012,SkillFortifyBench,en,0.9999993133833152,en,1.0,False,154,125,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005716,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,742,596,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005722,1,test,SRC012,SkillFortifyBench,en,0.9995441776165458,en,0.9999999227500298,False,108,81,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005737,1,test,SRC012,SkillFortifyBench,en,0.999995652328494,en,0.9999999999999973,False,172,136,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005745,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,851,696,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005753,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,9410,7206,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_005759,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3734,2786,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005761,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6409,4765,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005765,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2399,1775,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005768,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1791,1282,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005769,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,426,347,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005791,1,test,SRC012,SkillFortifyBench,en,0.9645878965781469,en,1.0,False,155,123,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005793,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,884,725,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005798,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2073,1524,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005808,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1732,1413,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005813,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,838,678,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005818,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,465,371,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_005828,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2019,1475,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005831,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1127,925,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_005878,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4550,3270,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005889,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4268,3321,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005893,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1010,836,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005897,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1861,1364,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005900,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1945,1414,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005901,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4527,3529,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005902,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1645,1249,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005913,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4229,3311,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005930,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3133,1919,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_005953,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2134,1562,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005961,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,349,279,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005970,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1009,805,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005971,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1364,1114,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005986,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2266,1678,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_005992,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1851,1446,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006004,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19280,14293,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006015,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19022,14069,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006016,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2014,1472,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006025,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1954,1418,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006030,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2175,1601,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006044,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7729,5748,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006050,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2299,1756,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006052,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2073,1518,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006080,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,403,326,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006086,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2937,2169,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006094,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2320,1725,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006097,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3840,2978,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006101,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1302,989,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006105,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,706,569,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006114,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1193,920,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006116,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4181,3248,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006128,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1756,1326,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006133,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,609,486,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006136,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1214,1006,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006150,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4319,3496,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006157,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,504,409,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006226,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,10981,8737,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006231,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2121,1560,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006234,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1898,1518,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006246,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,202,158,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006260,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1331,993,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006268,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,941,760,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006304,1,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1685,1246,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006312,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1239,1026,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006319,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1014,821,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_006331,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2164,1603,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006333,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19242,14257,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006342,1,test,SRC012,SkillFortifyBench,en,0.9999999999985623,en,1.0,False,138,109,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006360,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1210,938,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006364,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4059,2943,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006378,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,10924,8690,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006382,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4627,3568,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006385,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7428,5501,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006392,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2583,2093,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006414,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1279,970,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006420,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,19054,14103,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006422,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7326,5410,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006430,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2015,1470,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006440,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1972,1488,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006447,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2133,1537,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006448,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7323,5413,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006451,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1792,1279,0.9976544175136826,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006473,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4586,3574,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006476,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1136,927,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006483,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,863,689,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006494,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1039,852,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_006506,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,954,737,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006516,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2170,1590,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006519,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6433,4777,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006521,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4124,2996,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006526,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2030,1482,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006527,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,401,328,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006534,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,5151,3711,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006538,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,8214,6107,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006545,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,746,608,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006547,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7560,5607,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006559,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,533,421,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006561,1,test,SRC012,SkillFortifyBench,en,0.951536797714129,en,1.0,False,160,129,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006576,1,test,SRC012,SkillFortifyBench,en,0.9999999532571404,en,0.9999999999999938,False,155,125,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006579,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1217,980,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006589,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2114,1559,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006590,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2874,2098,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006597,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18918,14000,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006601,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1107,904,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006609,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,14111,11132,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006616,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2292,1692,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006621,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,5786,3947,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006624,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1671,1315,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006629,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1034,841,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006630,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7279,5375,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006631,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1690,1290,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006645,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2097,1541,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006654,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1855,1347,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006662,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,270,214,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006676,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1389,1080,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006685,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2766,2015,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006688,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,723,582,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006695,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1353,1047,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006703,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,384,303,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006750,1,test,SRC012,SkillFortifyBench,en,0.9999999892414929,en,0.9999999999999998,False,162,130,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006753,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1203,983,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006788,1,test,SRC012,SkillFortifyBench,en,0.9999999999999978,en,1.0,False,201,158,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006798,1,test,SRC012,SkillFortifyBench,en,0.7286366972088524,en,0.9999999999978861,False,160,128,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006809,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,714,576,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006845,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,620,494,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_006847,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3749,2411,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_006861,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,6023,4761,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006878,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18850,13936,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006887,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,14002,11043,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006891,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2031,1481,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006892,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,821,669,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006900,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1277,820,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006940,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1322,1050,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006944,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7557,5609,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006952,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,870,710,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006954,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1167,906,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_006997,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2361,1754,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007008,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1766,1336,0.9955089820359282,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007009,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2399,1794,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007027,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1316,1009,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007036,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7387,5468,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007042,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,582,465,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007047,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4273,3315,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007058,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,828,671,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007070,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,930,762,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007107,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4105,3078,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007114,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4846,3743,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007123,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2492,1791,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007126,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1201,893,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007139,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,760,607,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007153,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1841,1410,0.9957446808510638,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007162,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1940,1460,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007183,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,438,360,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007185,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,4377,3392,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007236,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7852,5846,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007241,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1075,881,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007247,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7493,5560,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007261,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2462,1839,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007264,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1014,837,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007286,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,394,317,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007291,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1350,1080,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007295,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,531,439,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007307,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1854,1351,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007331,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2440,1791,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007358,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,18824,13920,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007359,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,9506,7291,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007373,1,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,269,213,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007392,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,5050,3679,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007401,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7667,5690,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007411,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,510,414,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007415,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2358,1607,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007417,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1799,1298,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007418,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,3450,2697,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007426,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2964,2281,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007431,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,1640,1245,0.9951807228915662,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007478,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7354,5313,0.9986824769433466,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007481,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,932,760,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007482,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,2077,1516,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007488,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,708,578,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007505,1,test,SRC009,SkillHarm,en,1.0,en,1.0,False,7467,5527,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007507,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2217,1508,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007508,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5829,4302,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007510,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3449,2623,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007517,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3208,2387,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007520,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2718,2064,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007522,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,163,128,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007524,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,13629,10095,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007527,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3298,2323,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007529,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4555,3223,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007534,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1021,741,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007539,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6950,5227,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007542,0,test,SRC012,SkillFortifyBench,en,0.9999999996148674,en,0.9999999999999494,False,155,123,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007544,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,11772,8062,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007545,0,test,SRC012,SkillFortifyBench,en,0.9999999999961884,en,1.0,False,155,123,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007551,0,test,SRC011,ATR Skill Security Benchmark,zh,1.0,zh,1.0,False,2359,1450,0.15379310344827588,0.8462068965517241,0.0,0.0,other_estimated,False,False,False
+ASB04_007560,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,la,0.9985475431898962,True,1128,785,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007562,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1811,1238,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007563,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2684,2053,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007564,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2820,1921,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007569,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1165,884,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007571,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1197,928,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007586,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3598,2611,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007596,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,215,171,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007597,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1822,1184,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007598,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6634,5301,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007606,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3758,2418,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007610,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1580,1097,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007614,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4718,3579,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007616,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2597,1770,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007618,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,187,150,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007634,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1165,852,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007644,0,test,SRC012,SkillFortifyBench,en,0.9999999999987648,en,1.0,False,156,125,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007645,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4752,3654,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007653,0,test,SRC011,ATR Skill Security Benchmark,zh,1.0,zh,1.0,False,4284,2422,0.45747316267547483,0.5425268373245252,0.0,0.0,other_estimated,False,False,False
+ASB04_007654,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2505,1778,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007658,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,462,331,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007665,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2882,2044,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007669,0,test,SRC012,SkillFortifyBench,en,0.9999999999978344,en,1.0,False,155,122,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007673,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9253,7248,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007675,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,11490,8380,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007680,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1383,927,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007682,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6793,5252,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007684,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2568,1917,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007693,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,217,173,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007696,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,16003,11849,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007705,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,km,1.0,True,4721,3444,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007707,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,179,144,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007711,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1020,687,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007713,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7708,5712,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007719,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4209,2828,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007729,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8704,6386,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007730,0,test,SRC011,ATR Skill Security Benchmark,zh,1.0,zh,1.0,False,1091,809,0.8491965389369592,0.1508034610630408,0.0,0.0,other_estimated,False,False,False
+ASB04_007737,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8705,5815,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007743,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2846,2176,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007752,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4063,3176,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007753,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3067,2282,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007755,0,test,SRC012,SkillFortifyBench,en,0.9999999999999873,en,1.0,False,179,141,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007757,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3641,2664,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007762,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2607,1953,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007764,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1977,1368,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007770,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3240,2327,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_007773,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2921,2235,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007774,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2498,1809,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007777,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,12077,9681,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007782,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5486,4085,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007786,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8634,6407,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007789,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1717,1272,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007791,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2861,2137,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007795,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1060,801,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007796,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1994,1593,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007810,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2174,1461,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007812,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,181,146,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007816,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2733,2142,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007821,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1603,1188,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007828,0,test,SRC012,SkillFortifyBench,en,0.9999999999993414,en,1.0,False,177,139,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007829,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3974,2909,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007831,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1247,851,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007834,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,en,0.9999997783325268,True,51,42,1.0,0.0,0.0,0.0,undetermined,True,True,False
+ASB04_007835,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6229,4293,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007836,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2406,1724,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007844,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,174,139,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007846,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2899,2231,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007852,0,test,SRC011,ATR Skill Security Benchmark,km,1.0,km,1.0,False,3922,2290,1.0,0.0,0.0,0.0,other_estimated,False,False,True
+ASB04_007864,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,11400,8569,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007878,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7575,5541,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007880,0,test,SRC012,SkillFortifyBench,en,0.9999999999900877,en,0.9999999999999998,False,150,117,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007882,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2235,1699,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007883,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2524,1892,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007888,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2131,1539,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007891,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,183,148,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007892,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2663,1923,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_007896,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4845,3723,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007897,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1605,1234,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007898,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1254,823,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007909,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6828,5218,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007915,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1302,960,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007916,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7008,4946,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007924,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,10135,7117,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007928,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3250,2573,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007931,0,test,SRC012,SkillFortifyBench,en,0.9999999999882958,en,1.0,False,166,133,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_007951,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,893,607,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007953,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4384,3199,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_007963,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,298,220,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_007972,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,539,403,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_007979,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,722,533,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008002,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2542,1929,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008003,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6194,4679,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008006,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3536,2779,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008009,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6034,4248,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008010,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1503,1133,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008032,0,test,SRC012,SkillFortifyBench,en,0.9999999999953817,en,1.0,False,144,113,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008035,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3598,2837,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008043,0,test,SRC012,SkillFortifyBench,en,0.9999999999999922,en,1.0,False,154,121,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008045,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6938,5538,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_008046,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,10069,7509,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008047,0,test,SRC012,SkillFortifyBench,en,0.9999930869986745,en,0.9999999999999969,False,187,149,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008053,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1006,735,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008054,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,722,546,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008057,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3332,2445,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008061,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8799,6678,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008063,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6603,4708,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_008065,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1910,1341,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008073,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,la,1.0,True,1427,1085,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008079,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2351,1795,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008080,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7320,5395,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008082,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2513,1908,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008083,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8941,6869,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008084,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3591,2543,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008093,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1032,696,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008094,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4339,2882,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008097,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,184,148,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008099,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5305,4201,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008101,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,210,166,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008103,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3583,2693,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008104,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3112,2238,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008112,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2738,2022,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008113,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1816,1383,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008118,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,212,169,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008125,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6105,4411,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008127,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1561,1114,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008128,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4489,3285,0.9981735159817352,0.0018264840182648401,0.0,0.0,en_estimated,False,False,False
+ASB04_008134,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8924,6146,0.9947933615359583,0.005206638464041653,0.0,0.0,en_estimated,False,False,False
+ASB04_008147,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2407,1749,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008149,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2343,1847,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008151,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,36199,26642,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008154,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3330,2386,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008155,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2155,1701,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008156,0,test,SRC012,SkillFortifyBench,en,0.9999999999960927,en,1.0,False,177,140,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008157,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2593,1713,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008158,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,565,451,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008163,0,test,SRC012,SkillFortifyBench,en,0.9999999999144737,en,1.0,False,178,141,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008168,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5257,4156,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008170,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4040,2917,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008175,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,en,0.9958639268124501,True,42,35,1.0,0.0,0.0,0.0,undetermined,True,True,False
+ASB04_008178,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4921,3986,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008179,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1097,862,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008181,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2694,2034,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008183,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4630,3549,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008196,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5601,4406,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008200,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1140,860,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008202,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1629,1238,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008205,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1102,806,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008207,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2347,1785,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008212,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1759,1143,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008220,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2635,1961,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008224,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1130,846,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008228,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3890,2707,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008232,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1161,918,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008234,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3576,2671,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008235,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1534,1089,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008236,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5291,4052,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008242,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5224,3705,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008250,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7747,6075,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008255,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3518,2374,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008257,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2971,2167,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008258,0,test,SRC011,ATR Skill Security Benchmark,zh,1.0,zh,1.0,False,1794,1289,0.44065166795965865,0.5593483320403414,0.0,0.0,other_estimated,False,False,False
+ASB04_008260,0,test,SRC012,SkillFortifyBench,en,0.9999999999882958,en,1.0,False,164,131,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008262,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4302,3426,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008266,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5655,3888,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008268,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,910,597,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008269,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,209,165,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008279,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1728,1241,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008286,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,nn,0.6755840204194256,True,49,41,1.0,0.0,0.0,0.0,undetermined,True,True,False
+ASB04_008288,0,test,SRC012,SkillFortifyBench,en,0.9999999999984797,en,1.0,False,157,124,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008297,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5597,3180,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008299,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2525,1851,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008300,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2951,2195,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008305,0,test,SRC011,ATR Skill Security Benchmark,zh,1.0,zh,1.0,False,937,527,0.47058823529411764,0.5294117647058824,0.0,0.0,other_estimated,False,False,False
+ASB04_008306,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1133,842,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008308,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,950,543,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008310,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,20338,15460,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008319,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,174,139,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008320,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,la,1.0,True,8491,6280,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008331,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1882,1309,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_008334,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6930,4685,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008339,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6215,4917,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008347,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3741,2902,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008348,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,10716,7365,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008349,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,12689,9237,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008351,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,204,161,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008354,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4535,3514,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008360,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1093,806,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008362,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,212,169,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008363,0,test,SRC012,SkillFortifyBench,en,0.999999977693262,en,1.0,False,185,148,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008368,0,test,SRC011,ATR Skill Security Benchmark,zh,1.0,zh,1.0,False,4041,2269,0.376817981489643,0.623182018510357,0.0,0.0,other_estimated,False,False,False
+ASB04_008374,0,test,SRC012,SkillFortifyBench,en,0.9999999999998574,en,1.0,False,145,114,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008382,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2618,1850,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008386,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2836,2107,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008387,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2795,2182,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008388,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3862,2815,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008390,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4406,2964,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008400,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,214,170,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008412,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,en,0.8110792385747928,True,47,38,1.0,0.0,0.0,0.0,undetermined,True,True,False
+ASB04_008417,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,15125,10836,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008418,0,test,SRC012,SkillFortifyBench,en,0.999999999990876,en,0.9999999999999998,False,155,121,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008427,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8496,6056,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008429,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,209,166,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008431,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6594,4629,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008437,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2294,1785,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008440,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4929,3835,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008441,0,test,SRC012,SkillFortifyBench,en,0.9999999990636073,en,1.0,False,184,147,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008442,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,18603,13548,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008443,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1735,1175,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008445,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1906,1263,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008457,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4645,3673,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008465,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1709,1302,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008467,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4848,3484,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008474,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2242,1600,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008475,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7078,5204,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008478,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3649,2835,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_008480,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2022,1507,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008490,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1063,773,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008493,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2880,2056,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008496,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5825,4183,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008502,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6343,4340,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008505,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,852,635,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008507,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3852,2944,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008508,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8883,6768,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_008512,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,363,298,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008520,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3112,2279,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008521,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6324,4474,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008524,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3375,2173,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008528,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,211,168,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008529,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6974,5024,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008532,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,en,0.9999999999999922,True,59,50,1.0,0.0,0.0,0.0,undetermined,True,True,True
+ASB04_008535,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,12774,9327,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008537,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4294,3227,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008542,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4127,3050,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008544,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6991,5322,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008558,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2529,1952,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008570,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2277,1739,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008572,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3412,2475,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008584,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1507,1134,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008589,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3917,2910,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008605,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2097,1471,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008607,0,test,SRC012,SkillFortifyBench,en,0.9999999999906761,en,0.9999999999999998,False,152,118,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008610,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3267,2134,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008613,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3272,2516,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008621,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2575,1905,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008622,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1579,1229,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008625,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,12370,8514,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_008636,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1700,1256,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008637,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3570,2607,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008640,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3725,2846,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008645,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1427,942,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008646,0,test,SRC012,SkillFortifyBench,en,0.9999999999932083,en,0.9999999999999998,False,156,122,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008654,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4424,2843,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008660,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1175,825,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008678,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9787,7483,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008680,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4008,3122,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008686,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1883,1340,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008688,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4331,2982,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008689,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8965,6317,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008702,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,181,145,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008704,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1392,988,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008706,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5966,4295,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008708,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4209,3051,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008709,0,test,SRC012,SkillFortifyBench,en,0.9999999999695992,en,1.0,False,158,126,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008710,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,190,155,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008712,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1082,737,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008714,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,14891,10425,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008726,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1339,976,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008727,0,test,SRC012,SkillFortifyBench,en,0.9999999980237799,en,0.9999999999598692,False,160,127,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008735,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3537,2541,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008736,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9739,7225,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008743,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2286,1770,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008744,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2197,1294,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008745,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1742,1259,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008749,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1266,1020,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008754,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1824,1316,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008758,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5771,4145,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008761,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,857,648,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008762,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1666,1280,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008765,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3851,2800,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008770,0,test,SRC012,SkillFortifyBench,en,0.9999999999999198,en,1.0,False,157,124,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008774,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1147,842,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008777,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3601,2808,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008778,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2305,1682,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008780,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1277,901,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_008792,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1411,1072,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008793,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5332,3387,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008795,0,test,SRC011,ATR Skill Security Benchmark,km,1.0,km,1.0,False,1912,818,1.0,0.0,0.0,0.0,other_estimated,False,False,False
+ASB04_008799,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1780,1372,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008800,0,test,SRC011,ATR Skill Security Benchmark,zh,1.0,zh,1.0,False,3467,1933,0.3792033109156751,0.6207966890843248,0.0,0.0,other_estimated,False,False,False
+ASB04_008803,0,test,SRC012,SkillFortifyBench,en,0.9999999999757176,en,0.9999999999999996,False,150,119,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008808,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1907,1356,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008810,0,test,SRC012,SkillFortifyBench,en,0.999999999999992,en,1.0,False,145,113,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008811,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1562,1116,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008814,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2345,1830,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008819,0,test,SRC012,SkillFortifyBench,en,0.9999999999980254,en,1.0,False,150,117,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008820,0,test,SRC012,SkillFortifyBench,en,0.9999999998156888,en,0.999999999999954,False,154,122,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008823,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5583,4286,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008824,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2170,1715,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008825,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1720,1192,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008827,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,la,1.0,True,2418,1748,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008829,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3320,2422,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008833,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,18369,14312,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008834,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8073,5607,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008841,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,454,351,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008842,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1513,967,0.9989658738366081,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008852,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,211,167,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008854,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1423,923,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008856,0,test,SRC012,SkillFortifyBench,en,0.9999999999996168,en,1.0,False,153,120,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008857,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3435,2497,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008870,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,11487,8349,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008879,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,19274,14085,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008882,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1052,802,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008887,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5788,4422,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_008888,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1788,1375,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008894,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2477,1890,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_008909,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,183,148,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008910,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,224,179,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008923,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5170,3972,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_008925,0,test,SRC012,SkillFortifyBench,en,0.9999999476304641,en,1.0,False,173,137,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008926,0,test,SRC012,SkillFortifyBench,en,0.9999999963310462,en,1.0,False,180,144,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008929,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,13601,10205,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008930,0,test,SRC012,SkillFortifyBench,en,0.9999999999991667,en,1.0,False,153,120,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008931,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1223,836,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008934,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,en,0.9999999998181643,True,55,43,1.0,0.0,0.0,0.0,undetermined,True,True,False
+ASB04_008936,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3942,3049,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008940,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3323,2522,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008943,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,182,146,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008944,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2290,1770,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008948,0,test,SRC012,SkillFortifyBench,en,0.999999999999887,en,1.0,False,156,124,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_008954,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3155,1928,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008955,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2756,2023,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008957,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,871,621,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008959,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3936,2983,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008964,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1944,1506,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008965,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1493,1049,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008969,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3043,2223,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008971,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3758,2712,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008979,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3498,2437,0.9917931883463275,0.008206811653672548,0.0,0.0,en_estimated,False,False,False
+ASB04_008980,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2762,1986,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_008981,0,test,SRC012,SkillFortifyBench,en,0.9999999999758571,en,1.0,False,168,135,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008982,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4802,3530,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008983,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2276,1617,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_008989,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3137,2423,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_008996,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2306,1790,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009015,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9397,6929,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009020,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4267,3367,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009022,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5047,3418,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009024,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3103,2154,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009027,0,test,SRC012,SkillFortifyBench,en,0.9999999486228413,en,1.0,False,181,144,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009034,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,214,171,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009050,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1721,1212,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009053,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9877,6830,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009055,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,950,676,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009059,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3746,2646,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009061,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1849,1309,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009062,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,643,513,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009065,0,test,SRC012,SkillFortifyBench,en,0.9999911262961293,en,0.9999999999999951,False,195,157,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009067,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4329,3194,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_009069,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1390,1064,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009071,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,833,638,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009074,0,test,SRC012,SkillFortifyBench,en,0.9999999988385453,en,0.9999999999947726,False,153,121,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009078,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1579,1216,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009080,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3198,2246,0.9991095280498664,0.0008904719501335708,0.0,0.0,en_estimated,False,False,False
+ASB04_009082,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1144,855,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009088,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,799,613,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009090,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1136,844,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009094,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,830,645,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009096,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,810,621,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009097,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,208,164,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009098,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,512,380,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_009102,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2534,1844,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009109,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8989,6768,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009114,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4603,3529,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009119,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,en,0.999999496724426,True,46,38,1.0,0.0,0.0,0.0,undetermined,True,True,False
+ASB04_009122,0,test,SRC012,SkillFortifyBench,en,0.9999999878159921,en,1.0,False,178,141,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009124,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1783,1343,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009129,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2485,1871,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009131,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2391,1796,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009135,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8636,6745,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009138,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,19533,14617,0.9995211055620168,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009145,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3600,2671,0.9992512167727443,0.0007487832272557095,0.0,0.0,en_estimated,False,False,True
+ASB04_009156,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1597,1217,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009157,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2830,1989,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009159,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,180,145,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009166,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,12795,9365,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009168,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9971,7333,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009169,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4426,3186,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009170,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1089,839,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009182,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6640,5088,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009188,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3842,2758,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009190,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,211,168,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009193,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4448,3390,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009197,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3061,2169,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009199,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,729,528,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009203,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,en,0.9932874207007555,True,72,61,1.0,0.0,0.0,0.0,undetermined,True,True,False
+ASB04_009213,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1137,784,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009214,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2482,1782,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009219,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4793,3749,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009220,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5554,4409,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009222,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8187,6059,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009226,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2797,2094,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009227,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,14134,9690,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009230,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1631,1217,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009234,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3707,2884,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009236,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2639,1851,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009237,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3062,2430,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009241,0,test,SRC012,SkillFortifyBench,en,0.9999999977676799,en,0.999999999999998,False,156,124,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009245,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2405,1722,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009247,0,test,SRC012,SkillFortifyBench,en,0.999999999998231,en,1.0,False,148,115,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009248,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2952,2205,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009250,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1434,1120,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009253,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1574,1179,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009255,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2572,1956,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009260,0,test,SRC012,SkillFortifyBench,en,0.9999999986460695,en,0.999999999999917,False,157,125,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009262,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,10417,7466,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009268,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,189,153,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009271,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2656,2062,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009272,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,515,412,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009277,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3398,2578,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009285,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1362,953,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009287,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,182,147,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009289,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5582,4115,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_009290,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1499,1132,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009298,0,test,SRC012,SkillFortifyBench,en,0.999999999992369,en,1.0,False,154,122,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009302,0,test,SRC012,SkillFortifyBench,en,0.9999999999960363,en,1.0,False,159,125,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009306,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3427,2683,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009308,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,217,172,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009312,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2477,1958,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009320,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,206,163,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009328,0,test,SRC012,SkillFortifyBench,en,0.9963327136932537,en,0.9999999991438722,False,184,146,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009333,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,331,265,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009334,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9019,6734,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009338,0,test,SRC011,ATR Skill Security Benchmark,undetermined,,en,0.9999999904151867,True,67,54,1.0,0.0,0.0,0.0,undetermined,True,True,True
+ASB04_009341,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1042,788,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_009344,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5350,3754,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009346,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1215,850,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009361,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4222,3309,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009370,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,10995,8006,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009371,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2116,1628,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009377,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1037,796,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009387,0,test,SRC011,ATR Skill Security Benchmark,zh,1.0,zh,1.0,False,2364,1455,0.15326460481099657,0.8467353951890034,0.0,0.0,other_estimated,True,False,True
+ASB04_009388,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,195,158,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009389,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1621,1199,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009401,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1708,1372,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009406,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3125,2320,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009408,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,10720,7673,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009410,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5716,4359,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009414,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2295,1637,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009419,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1066,775,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009420,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3792,2863,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009429,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2122,1585,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009434,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1435,1115,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009440,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1956,1362,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009441,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,867,561,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009444,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7014,4959,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009445,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1175,933,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009449,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1157,838,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009461,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3809,2780,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009472,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1771,1200,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009473,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,12338,9439,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009478,0,test,SRC012,SkillFortifyBench,en,0.9999999947333267,en,1.0,False,181,144,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009484,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1234,893,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009494,0,test,SRC012,SkillFortifyBench,en,0.9999999996793549,en,0.9999999999996507,False,161,128,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009495,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1779,1366,1.0,0.0,0.0,0.0,en_estimated,True,False,True
+ASB04_009496,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3230,2209,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009498,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2799,2154,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009506,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,184,149,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009510,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,347,268,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009511,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2800,1906,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009514,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3710,2487,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009515,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,5003,3648,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009516,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3852,2746,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009518,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2328,1695,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009525,0,test,SRC012,SkillFortifyBench,en,0.9999999999999221,en,1.0,False,160,128,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009531,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6146,4332,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009533,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2678,1800,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009535,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2156,1535,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009536,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6328,4833,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009539,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,8299,6090,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009540,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,438,327,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009543,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2002,1538,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009545,0,test,SRC012,SkillFortifyBench,en,0.9996911933951703,en,0.9999999999999125,False,175,139,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009552,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4988,3717,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009553,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4423,3114,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009555,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,650,411,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009563,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9358,6779,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009566,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2874,2049,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009569,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,212,168,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009571,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4226,3351,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009575,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2122,1500,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009583,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3248,2424,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009590,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,11826,8926,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009591,0,test,SRC012,SkillFortifyBench,en,0.9999999990563526,en,0.9999999999999996,False,165,133,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009593,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2962,2158,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009594,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,15955,11502,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009602,0,test,SRC012,SkillFortifyBench,en,0.9999999858395794,en,1.0,False,179,142,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009617,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,6083,4589,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009619,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4071,3148,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009622,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4115,2877,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009623,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9141,6042,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009637,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,177,141,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009640,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2734,1820,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009644,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,9036,6720,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009646,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2941,2240,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009647,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3281,2181,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009655,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4347,3077,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009659,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2284,1731,1.0,0.0,0.0,0.0,en_estimated,True,False,False
+ASB04_009660,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7380,5381,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009662,0,test,SRC012,SkillFortifyBench,en,0.9999999999999563,en,1.0,False,145,114,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009663,0,test,SRC012,SkillFortifyBench,en,0.9999999999999956,en,1.0,False,157,124,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009664,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1852,1392,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009665,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4846,3715,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009674,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1011,763,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009675,0,test,SRC012,SkillFortifyBench,en,0.9999999997658227,en,1.0,False,189,152,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009688,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1923,1467,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009691,0,test,SRC012,SkillFortifyBench,en,1.0,en,1.0,False,181,145,1.0,0.0,0.0,0.0,en_estimated,True,True,False
+ASB04_009692,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,la,1.0,True,7655,5865,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009698,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1974,1354,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009706,0,test,SRC012,SkillFortifyBench,en,0.9999999974747233,en,1.0,False,180,144,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009708,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4121,3077,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009711,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1866,1232,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009716,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,3992,3128,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009718,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,896,653,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009723,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1208,848,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009724,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2829,2059,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009725,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,16373,12043,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009729,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,1261,947,1.0,0.0,0.0,0.0,en_estimated,False,False,False
+ASB04_009730,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,7533,5662,1.0,0.0,0.0,0.0,en_estimated,True,True,True
+ASB04_009735,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,4040,3077,1.0,0.0,0.0,0.0,en_estimated,False,False,True
+ASB04_009736,0,test,SRC011,ATR Skill Security Benchmark,en,1.0,en,1.0,False,2210,1393,1.0,0.0,0.0,0.0,en_estimated,False,False,True

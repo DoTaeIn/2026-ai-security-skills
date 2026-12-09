@@ -1,0 +1,13 @@
+{
+  "seconds": 2276.21,
+  "device": "mps",
+  "state": "complete",
+  "test_used": true,
+  "selection_used_test": false,
+  "encoder_jointly_trained": true,
+  "views": 3,
+  "epochs_each": 2,
+  "test_rows": 20,
+  "seed": 42,
+  "protocol": "source_disjoint"
+}

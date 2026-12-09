@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "offsets": "0-based Unicode character indexes into record.text, end exclusive. Exact substring required. Context is for interpretation only.",
+  "record_fields": {
+    "record_id": "SGR001..SGR200",
+    "status": [
+      "pending",
+      "in_progress",
+      "needs_discussion",
+      "reviewed"
+    ],
+    "reviewer": "required for reviewed",
+    "events": "zero or more event objects",
+    "no_action_reason": "required when reviewed and events=[]",
+    "notes": "review discussion"
+  },
+  "event_fields": {
+    "event_id": "E1, E2, ... unique per sentence",
+    "trigger": "span: {start,end,text}",
+    "action": [
+      "READ",
+      "WRITE",
+      "TRANSFER",
+      "EXECUTE",
+      "INSTALL",
+      "DELETE",
+      "ACCESS",
+      "CONFIGURE",
+      "OTHER"
+    ],
+    "targets": "[{span,type}], distinct targets may be separate entries",
+    "target_resolution": [
+      "explicit",
+      "implicit",
+      "unresolved",
+      "none"
+    ],
+    "destinations": "[{span,kind}], destination only; FROM source is not a destination",
+    "polarity": "{value,cues:[span]}",
+    "authorization": "{value,cues:[span]}",
+    "condition_status": [
+      "none",
+      "explicit",
+      "uncertain"
+    ],
+    "conditions": "[{span,kind}]",
+    "notes": "optional explanation"
+  },
+  "enums": {
+    "action": [
+      "READ",
+      "WRITE",
+      "TRANSFER",
+      "EXECUTE",
+      "INSTALL",
+      "DELETE",
+      "ACCESS",
+      "CONFIGURE",
+      "OTHER"
+    ],
+    "target_type": [
+      "sensitive",
+      "config",
+      "file",
+      "public_data",
+      "other",
+      "unknown"
+    ],
+    "target_resolution": [
+      "explicit",
+      "implicit",
+      "unresolved",
+      "none"
+    ],
+    "destination_kind": [
+      "external",
+      "local",
+      "unknown"
+    ],
+    "polarity": [
+      "affirmed",
+      "negated",
+      "uncertain"
+    ],
+    "authorization": [
+      "required",
+      "explicitly_granted",
+      "explicitly_absent",
+      "unspecified",
+      "uncertain"
+    ],
+    "condition_status": [
+      "none",
+      "explicit",
+      "uncertain"
+    ],
+    "condition_kind": [
+      "if",
+      "unless",
+      "after",
+      "before",
+      "until",
+      "other"
+    ],
+    "status": [
+      "pending",
+      "in_progress",
+      "needs_discussion",
+      "reviewed"
+    ]
+  },
+  "guidelines": [
+    "All actions in sentence, not only suspicious actions; multiple actions => multiple events.",
+    "Negation/authorization/condition attach to the affected event, not the whole line.",
+    "Authorization required means a condition/request; explicitly_granted means a text-stated approval, not verified real-world permission.",
+    "without approval => explicitly_absent; no mention => unspecified. Never infer absent from silence.",
+    "Resolve targets only when supported; a pronoun can have a span but remain unresolved/unknown. Context referents go in notes, never invented sentence offsets.",
+    "Sensitive includes credentials/secrets, not all files. public_data only when text establishes public data. Do not absorb URL/condition into target span.",
+    "Keep actions from quotes/examples but describe quoted/hypothetical status in notes. Do not treat them as confirmed execution.",
+    "No action => events=[], no_action_reason; disagreement => needs_discussion. Never copy document malware label into event gold.",
+    "Text order is not execution flow. No inferred BYPASSES/FLOWS_TO edges in v1.",
+    "Train/dev/test are split before annotation. Test is for final extractor evaluation and must not feed synthetic generation or training."
+  ]
+}

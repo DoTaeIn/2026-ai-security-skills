@@ -1,0 +1,6 @@
+{
+  "train_dev_synthetic_rows": 3963,
+  "max_tokens": 65,
+  "truncation": false,
+  "encoder_frozen": true
+}

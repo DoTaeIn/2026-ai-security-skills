@@ -1,0 +1,47 @@
+{
+  "selections": [
+    {
+      "view": "original_384",
+      "pooling": "attention",
+      "selected_epoch": 2,
+      "selected_threshold": -0.3375278413295746,
+      "selected_default_threshold": 0.0,
+      "selected_val_target_fpr": 0.14792899408284024,
+      "selected_val_macro_f1": 0.9095744680851063,
+      "final_threshold": -0.3375278413295746,
+      "initial_threshold": -1.1656864881515503
+    },
+    {
+      "view": "security_behavior_128",
+      "pooling": "max",
+      "selected_epoch": 2,
+      "selected_threshold": -0.9066689014434814,
+      "selected_default_threshold": 0.0,
+      "selected_val_target_fpr": 0.16568047337278108,
+      "selected_val_macro_f1": 0.905908404072351,
+      "final_threshold": -0.9066689014434814,
+      "initial_threshold": -1.6556117534637451
+    },
+    {
+      "view": "security_backbone_384",
+      "pooling": "attention",
+      "selected_epoch": 2,
+      "selected_threshold": -0.5123383402824402,
+      "selected_default_threshold": 0.0,
+      "selected_val_target_fpr": 0.1301775147928994,
+      "selected_val_macro_f1": 0.9043493332466717,
+      "final_threshold": -0.5123383402824402,
+      "initial_threshold": -1.9023807048797607
+    }
+  ],
+  "policies": [
+    "high_recall",
+    "default_0"
+  ],
+  "checkpoints": [
+    "initial_frozen_epoch0",
+    "final_joint_epoch2",
+    "validation_selected"
+  ],
+  "test_selection": false
+}

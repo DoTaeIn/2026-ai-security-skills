@@ -1,0 +1,21 @@
+{
+  "chunk_size": 512,
+  "overlap": 64,
+  "stride": 448,
+  "tokenizer": "unicode_regex_words_and_single_symbols_v1",
+  "token_pattern": "\\w+|[^\\w\\s]",
+  "offset_unit": "Python Unicode character index",
+  "end_offsets": "exclusive",
+  "special_tokens_added": false,
+  "split_protocol": "m_structural_disjoint",
+  "max_chunks_per_document": null,
+  "label_scope": "document_only",
+  "raw_revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+  "primary_sha256": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+  "split_sha256": "f6456f678910170bc2203998d1823842112bba5d5036859f58ea409c292a34d8",
+  "documents": 9740,
+  "chunks": 62530,
+  "unique_tokens": 26413629,
+  "tokens_with_overlap": 29792189,
+  "empty_token_documents": 0
+}

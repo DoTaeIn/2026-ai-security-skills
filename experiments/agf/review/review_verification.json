@@ -1,0 +1,17 @@
+{
+  "total": 200,
+  "individually_authored": 200,
+  "all_spans_valid": true,
+  "all_original_source_offsets_match": true,
+  "all_schema_values_valid": true,
+  "status_complete": true,
+  "reviewed": 138,
+  "needs_discussion": 62,
+  "discussion_reasons_present": true,
+  "candidate_discussion_disjoint": true,
+  "human_verified": 0,
+  "unchanged_sample_and_splits": true,
+  "source_group_disjoint": true,
+  "trained_models": 0,
+  "weak_parser_predictions_used": false
+}

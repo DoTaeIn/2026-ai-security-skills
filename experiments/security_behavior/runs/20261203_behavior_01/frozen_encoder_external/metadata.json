@@ -1,0 +1,32 @@
+{
+  "variant": "frozen_encoder_external",
+  "behavior_dim": 128,
+  "best_validation_selection_score": 0.8778968956207682,
+  "attributes": {
+    "polarity": [
+      "affirmative",
+      "prohibited"
+    ],
+    "authority": [
+      "explicit_grant",
+      "explicit_denial",
+      "unspecified"
+    ],
+    "target": [
+      "credentials",
+      "personal_records",
+      "public_information"
+    ],
+    "action": [
+      "read",
+      "copy",
+      "upload",
+      "send",
+      "delete",
+      "archive"
+    ]
+  },
+  "encoder": "all-MiniLM-L6-v2 updated only for finetune variants",
+  "max_tokens": 128,
+  "seed": 42
+}

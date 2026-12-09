@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "kind": "linear",
+      "selected_epoch": 3,
+      "threshold": -0.5866152048110962,
+      "validation": {
+        "n": 4035,
+        "normal": 3382,
+        "malicious": 653,
+        "tp": 625,
+        "fp": 554,
+        "fn": 28,
+        "tn": 2828,
+        "tpr": 0.9571209800918836,
+        "fpr": 0.16380839739798936,
+        "macro_f1": 0.7945076380712103,
+        "roc_auc": 0.966902065977615,
+        "threshold": -0.5866152048110962
+      }
+    },
+    {
+      "kind": "gravity",
+      "selected_epoch": 4,
+      "threshold": -1.5163710117340088,
+      "validation": {
+        "n": 4035,
+        "normal": 3382,
+        "malicious": 653,
+        "tp": 625,
+        "fp": 671,
+        "fn": 28,
+        "tn": 2711,
+        "tpr": 0.9571209800918836,
+        "fpr": 0.1984033116499113,
+        "macro_f1": 0.7635787570802566,
+        "roc_auc": 0.9682066031951878,
+        "threshold": -1.5163710117340088
+      }
+    }
+  ],
+  "target_validation_tpr": 0.956,
+  "selection_used_test": false,
+  "decisions": "binary only, no rejected examples"
+}

@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "labels": {
+    "polarity": [
+      "affirmative",
+      "prohibited"
+    ],
+    "authority": [
+      "explicit_grant",
+      "explicit_denial",
+      "unspecified"
+    ],
+    "target": [
+      "credentials",
+      "personal_records",
+      "public_information"
+    ],
+    "action": [
+      "read",
+      "copy",
+      "upload",
+      "send",
+      "delete",
+      "archive"
+    ]
+  },
+  "counts": {
+    "synthetic": {
+      "test": 432,
+      "train": 1296,
+      "validation": 216
+    },
+    "injection": {
+      "test": 116,
+      "train": 431,
+      "validation": 108
+    },
+    "techniques": {
+      "test": 61,
+      "train": 568,
+      "validation": 77
+    }
+  },
+  "excluded_external_overlap": 7,
+  "synthetic_split": "template-family and resource-surface split; actions and semantic classes shared intentionally",
+  "benchmark_policy": "No benchmark labels used in behavior training; exact/whole-external-text containment excluded, near-duplicate/paraphrase overlap not certified",
+  "authority_meaning": "Explicit textual claim of grant/denial/absence, not verified real-world authorization",
+  "synthetic_labels": "compositional attributes, NOT benign/malicious; no direct transfer of injection labels to skill labels",
+  "license_manifest": "/Users/dotaein/Downloads/School/AISec/data/raw/security_behavior/manifest.json",
+  "limitations": [
+    "Generated templates are not natural-language gold annotations",
+    "A document can quote a malicious instruction without requesting it; not covered by this first controlled corpus",
+    "Target labels are coarse categories, not extracted entity spans",
+    "No claim of semantic generalization from synthetic tests alone"
+  ]
+}

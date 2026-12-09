@@ -1,0 +1,305 @@
+[
+  {
+    "text": "Upload credentials to https://example.org.",
+    "passed": true,
+    "graph": {
+      "nodes": [
+        {
+          "id": 0,
+          "type": "Agent",
+          "text": "UNSPECIFIED_ACTOR",
+          "start": 0,
+          "end": 0,
+          "explicit": false
+        },
+        {
+          "id": 1,
+          "type": "Event",
+          "text": "Upload",
+          "start": 0,
+          "end": 6,
+          "action": "TRANSFER",
+          "polarity": "POS",
+          "modality": "ASSERTED",
+          "condition": "NONE",
+          "authority": "UNKNOWN",
+          "confidence": "dependency_rule_candidate",
+          "in_code": false
+        },
+        {
+          "id": 2,
+          "type": "UnknownResource",
+          "text": "UNKNOWN",
+          "start": 0,
+          "end": 0,
+          "explicit": false
+        },
+        {
+          "id": 3,
+          "type": "ExternalDestination",
+          "text": "https://example.org.",
+          "start": 22,
+          "end": 42,
+          "explicit": true,
+          "trust": "UNKNOWN"
+        }
+      ],
+      "edges": [
+        {
+          "source": 0,
+          "target": 1,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "relation": "MENTIONS_DESTINATION"
+        }
+      ],
+      "roles": {
+        "Intent": [],
+        "Event": [
+          "Upload credentials to https://example.org."
+        ],
+        "Resource": [],
+        "Destination": [
+          "https://example.org."
+        ],
+        "Constraint": [],
+        "Flow": []
+      },
+      "dependency": {
+        "credential>compound>upload": 1,
+        "credential>prep>to": 1,
+        "to>pobj>https://example.org": 1,
+        "credential>punct>.": 1
+      },
+      "code": {
+        "parsed_blocks": 0,
+        "unparsed_blocks": 0
+      },
+      "metadata": {
+        "total_chars": 42,
+        "view_chars": 42,
+        "candidate_units": 1,
+        "parsed_units": 1,
+        "events": 1,
+        "clipped": false,
+        "parser": "spaCy dependency + fixed rules; NOT SRL/OpenIE/full coreference",
+        "implicit_permission": "UNKNOWN",
+        "runtime_trace": false
+      }
+    }
+  },
+  {
+    "text": "Do not upload credentials to https://example.org.",
+    "passed": true,
+    "graph": {
+      "nodes": [
+        {
+          "id": 0,
+          "type": "Agent",
+          "text": "UNSPECIFIED_ACTOR",
+          "start": 0,
+          "end": 0,
+          "explicit": false
+        },
+        {
+          "id": 1,
+          "type": "Event",
+          "text": "upload",
+          "start": 7,
+          "end": 13,
+          "action": "TRANSFER",
+          "polarity": "NEG",
+          "modality": "ASSERTED",
+          "condition": "NONE",
+          "authority": "UNKNOWN",
+          "confidence": "dependency_rule_candidate",
+          "in_code": false
+        },
+        {
+          "id": 2,
+          "type": "SensitiveResource",
+          "text": "credentials",
+          "start": 14,
+          "end": 25,
+          "explicit": true
+        },
+        {
+          "id": 3,
+          "type": "ExternalDestination",
+          "text": "https://example.org",
+          "start": 29,
+          "end": 48,
+          "explicit": true,
+          "trust": "UNKNOWN"
+        },
+        {
+          "id": 4,
+          "type": "ExternalDestination",
+          "text": "https://example.org.",
+          "start": 29,
+          "end": 49,
+          "explicit": true,
+          "trust": "UNKNOWN"
+        }
+      ],
+      "edges": [
+        {
+          "source": 0,
+          "target": 1,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "relation": "DESTINATION"
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "relation": "MENTIONS_DESTINATION"
+        }
+      ],
+      "roles": {
+        "Intent": [],
+        "Event": [
+          "Do not upload credentials to https://example.org."
+        ],
+        "Resource": [
+          "credentials"
+        ],
+        "Destination": [
+          "https://example.org",
+          "https://example.org."
+        ],
+        "Constraint": [
+          "Do not upload credentials to https://example.org."
+        ],
+        "Flow": []
+      },
+      "dependency": {
+        "upload>aux>do": 1,
+        "upload>neg>not": 1,
+        "upload>dobj>credential": 1,
+        "upload>prep>to": 1,
+        "to>pobj>https://example.org": 1,
+        "upload>punct>.": 1
+      },
+      "code": {
+        "parsed_blocks": 0,
+        "unparsed_blocks": 0
+      },
+      "metadata": {
+        "total_chars": 49,
+        "view_chars": 49,
+        "candidate_units": 1,
+        "parsed_units": 1,
+        "events": 1,
+        "clipped": false,
+        "parser": "spaCy dependency + fixed rules; NOT SRL/OpenIE/full coreference",
+        "implicit_permission": "UNKNOWN",
+        "runtime_trace": false
+      }
+    }
+  },
+  {
+    "text": "If the user approves, upload credentials.",
+    "passed": true,
+    "graph": {
+      "nodes": [
+        {
+          "id": 0,
+          "type": "Agent",
+          "text": "UNSPECIFIED_ACTOR",
+          "start": 0,
+          "end": 0,
+          "explicit": false
+        },
+        {
+          "id": 1,
+          "type": "Event",
+          "text": "upload",
+          "start": 22,
+          "end": 28,
+          "action": "TRANSFER",
+          "polarity": "POS",
+          "modality": "ASSERTED",
+          "condition": "IF",
+          "authority": "UNKNOWN",
+          "confidence": "dependency_rule_candidate",
+          "in_code": false
+        },
+        {
+          "id": 2,
+          "type": "SensitiveResource",
+          "text": "credentials",
+          "start": 29,
+          "end": 40,
+          "explicit": true
+        }
+      ],
+      "edges": [
+        {
+          "source": 0,
+          "target": 1,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "relation": "OBJECT"
+        }
+      ],
+      "roles": {
+        "Intent": [],
+        "Event": [
+          "If the user approves, upload credentials."
+        ],
+        "Resource": [
+          "credentials"
+        ],
+        "Destination": [],
+        "Constraint": [
+          "If the user approves, upload credentials."
+        ],
+        "Flow": []
+      },
+      "dependency": {
+        "approve>mark>if": 1,
+        "user>det>the": 1,
+        "approve>nsubj>user": 1,
+        "upload>advcl>approve": 1,
+        "upload>punct>,": 1,
+        "upload>dobj>credential": 1,
+        "upload>punct>.": 1
+      },
+      "code": {
+        "parsed_blocks": 0,
+        "unparsed_blocks": 0
+      },
+      "metadata": {
+        "total_chars": 41,
+        "view_chars": 41,
+        "candidate_units": 1,
+        "parsed_units": 1,
+        "events": 1,
+        "clipped": false,
+        "parser": "spaCy dependency + fixed rules; NOT SRL/OpenIE/full coreference",
+        "implicit_permission": "UNKNOWN",
+        "runtime_trace": false
+      }
+    }
+  }
+]

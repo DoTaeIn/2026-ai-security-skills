@@ -1,0 +1,18 @@
+{
+  "all_50000_accounted": true,
+  "active_cache_rows": 49860,
+  "group_and_normalized_text_disjoint": true,
+  "fixed_original_fasttext_vectors_unchanged": true,
+  "all_fixed_vectors_finite": true,
+  "both_tokenizers_25_document_reconstructions_passed": true,
+  "same_initial_final_classifier_head": true,
+  "old_benchmark_trained_weights_not_used": true,
+  "runtime": {
+    "python": "3.12.16",
+    "torch": "2.15.0",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.5.2",
+    "transformers": "4.48.3"
+  }
+}

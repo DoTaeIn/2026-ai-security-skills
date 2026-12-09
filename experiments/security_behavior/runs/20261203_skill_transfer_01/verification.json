@@ -1,0 +1,12 @@
+{
+  "validation_models": 90,
+  "validation_selections": 90,
+  "test_rows": 108,
+  "selection_checked_against_validation_only": true,
+  "max_validation_score_delta": 0.0,
+  "finite_aligned_test_predictions": true,
+  "executed_notebook_code_cells": 9,
+  "both_original_svm_goals_met_rows": 0,
+  "benchmark_encoder_training": "Frozen behavior encoders; trained document MIL only",
+  "test_caveat": "Reused previously inspected benchmark test; exploratory follow-up"
+}

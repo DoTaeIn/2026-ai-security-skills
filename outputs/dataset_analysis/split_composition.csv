@@ -1,0 +1,14 @@
+﻿protocol,split,n,malicious,benign
+m_structural_disjoint,test,1948,1501,447
+m_structural_disjoint,train,6818,5254,1564
+m_structural_disjoint,validation,974,750,224
+random,test,1948,1501,447
+random,train,6818,5254,1564
+random,validation,974,750,224
+source_balanced_random,test,1950,1501,449
+source_balanced_random,train,6817,5254,1563
+source_balanced_random,validation,973,750,223
+source_disjoint,excluded,8,8,0
+source_disjoint,test,1384,839,545
+source_disjoint,train,7513,5992,1521
+source_disjoint,validation,835,666,169

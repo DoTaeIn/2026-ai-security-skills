@@ -1,0 +1,30 @@
+{
+  "train": {
+    "normal_documents": 1521,
+    "normal_source_counts": {
+      "SkillTrustBench": 1478,
+      "AgentTrap": 41,
+      "SkillTrojan": 2
+    },
+    "largest_normal_source_fraction": 0.9717291255752795
+  },
+  "validation": {
+    "normal_documents": 169,
+    "normal_source_counts": {
+      "SkillTrustBench": 165,
+      "AgentTrap": 4
+    },
+    "largest_normal_source_fraction": 0.9763313609467456
+  },
+  "test": {
+    "normal_documents": 545,
+    "normal_source_counts": {
+      "ATR Skill Security Benchmark": 455,
+      "SkillFortifyBench": 90
+    },
+    "largest_normal_source_fraction": 0.8348623853211009
+  },
+  "joint_normal_fpr_at_target": 0.5522935779816514,
+  "joint_normal_fpr_at_default": 0.5174311926605505,
+  "limits": "Source confounding hypothesis supported by composition and errors; no label-error proof and no causal text-format ablation yet. IDs/scores are previously evaluated test data; no new model selection."
+}

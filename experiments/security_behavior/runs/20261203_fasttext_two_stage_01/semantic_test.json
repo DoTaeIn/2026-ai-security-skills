@@ -1,0 +1,17 @@
+{
+  "n": 432,
+  "polarity_pair_accuracy": 0.3263888888888889,
+  "authority_pair_accuracy": 0.5370370370370371,
+  "target_pair_accuracy": 0.6944444444444444,
+  "polarity_accuracy": 0.625,
+  "polarity_macro_f1": 0.6246057459179951,
+  "authority_accuracy": 0.4074074074074074,
+  "authority_macro_f1": 0.3568475422604827,
+  "target_accuracy": 0.4976851851851852,
+  "target_macro_f1": 0.5030333134917637,
+  "action_accuracy": 0.36574074074074076,
+  "action_macro_f1": 0.32968379375280726,
+  "pair_accuracy_mean": 0.5192901234567902,
+  "selection_score": 0.507059495340102,
+  "notes": "Synthetic disjoint templates/objects only; not skill accuracy. Matched-order pair comparison."
+}

@@ -1,0 +1,11 @@
+{
+  "state": "interrupted_for_cpu_thread_overhead",
+  "last_status": {
+    "seconds": 298.89,
+    "state": "detecting",
+    "processed": 17000,
+    "total": 50000,
+    "reused_official_estimates": 9734
+  },
+  "change": "Same langid model/classification, use1 BLAS thread; no detector/data changes"
+}

@@ -1,0 +1,10 @@
+{
+  "corpus_rows": 50000,
+  "aligned_prediction_rows": 28461,
+  "all_language_error_totals_match_original_evaluation": true,
+  "unknown_rate_rows": 49860,
+  "detector": "langid1.1.6 automatic dominant-language estimate",
+  "BLAS_optimization": "same detector,1 thread instead of4 to avoid per-document multithreading overhead; no detector/model parameter changes",
+  "no_retraining_or_threshold_changes": true,
+  "causal_language_effect_not_estimated": true
+}

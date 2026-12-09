@@ -1,0 +1,12 @@
+﻿source_id,source_name,total,malicious,benign,malicious_pct,attack_mapped,malicious_median_chars
+SRC001,MalSkillBench,3426,3426,0,100.0,1564,6904.0
+SRC002,MaliciousAgentSkillsBench,153,153,0,100.0,153,3589
+SRC004,SkillLeakBench,33,33,0,100.0,33,3198
+SRC005,Agent Skill Malware,30,30,0,100.0,0,3089.5
+SRC006,AgentTrap,131,86,45,65.64885496183206,72,2980.0
+SRC008,SkillTrojan,3,1,2,33.333333333333336,0,6497
+SRC009,SkillHarm,728,728,0,100.0,127,5324.0
+SRC010,SkillTrustBench,4426,2783,1643,62.87844554902847,2783,4223
+SRC011,ATR Skill Security Benchmark,476,21,455,4.411764705882353,20,1316
+SRC012,SkillFortifyBench,180,90,90,50.0,90,681.5
+SRC013,SkillSafetyBench,154,154,0,100.0,141,6604.5

@@ -1,0 +1,75 @@
+{
+  "selection_basis": "validation macro-F1, ties by lower false-positive rate",
+  "best_classifier": "NeuralLinear",
+  "best_encoder_epoch": 3,
+  "validation_results": [
+    {
+      "model": "NeuralLinear",
+      "macro_f1": 0.7014576473386267,
+      "malicious_precision": 0.9059011164274322,
+      "malicious_recall": 0.7573333333333333,
+      "false_positive_rate": 0.26339285714285715,
+      "pr_auc": 0.9325780454114645,
+      "tn": 165,
+      "fp": 59,
+      "fn": 182,
+      "tp": 568,
+      "seconds": NaN
+    },
+    {
+      "model": "SVM",
+      "macro_f1": 0.6974522647704167,
+      "malicious_precision": 0.9165275459098498,
+      "malicious_recall": 0.732,
+      "false_positive_rate": 0.22321428571428573,
+      "pr_auc": 0.9329785694173139,
+      "tn": 174,
+      "fp": 50,
+      "fn": 201,
+      "tp": 549,
+      "seconds": 1.023853063583374
+    },
+    {
+      "model": "LR",
+      "macro_f1": 0.6953953377546563,
+      "malicious_precision": 0.9136212624584718,
+      "malicious_recall": 0.7333333333333333,
+      "false_positive_rate": 0.23214285714285715,
+      "pr_auc": 0.9353223033545024,
+      "tn": 172,
+      "fp": 52,
+      "fn": 200,
+      "tp": 550,
+      "seconds": 1.7751233577728271
+    },
+    {
+      "model": "MLP",
+      "macro_f1": 0.641905717073272,
+      "malicious_precision": 0.8608964451313755,
+      "malicious_recall": 0.7426666666666667,
+      "false_positive_rate": 0.4017857142857143,
+      "pr_auc": 0.914576165345779,
+      "tn": 134,
+      "fp": 90,
+      "fn": 193,
+      "tp": 557,
+      "seconds": 22.5264630317688
+    },
+    {
+      "model": "RF",
+      "macro_f1": 0.6151288321603244,
+      "malicious_precision": 0.8106235565819861,
+      "malicious_recall": 0.936,
+      "false_positive_rate": 0.7321428571428571,
+      "pr_auc": 0.9251872729900839,
+      "tn": 60,
+      "fp": 164,
+      "fn": 48,
+      "tp": 702,
+      "seconds": 15.531538009643555
+    }
+  ],
+  "test_evaluated": false,
+  "limited_documents": 6,
+  "runtime_seconds": 315.06799578666687
+}

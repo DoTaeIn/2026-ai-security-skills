@@ -1,0 +1,57 @@
+{
+  "sources": [
+    {
+      "name": "deepset/prompt-injections",
+      "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+      "files": [
+        {
+          "url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/README.md",
+          "path": "/Users/dotaein/Downloads/School/AISec/data/raw/security_behavior/deepset/README.md",
+          "bytes": 500,
+          "sha256": "d90b4518dfe06154deeec938243d1ec9119bdfbfd2105aee9cf1567999764b94"
+        },
+        {
+          "url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/data/test-00000-of-00001-701d16158af87368.parquet",
+          "path": "/Users/dotaein/Downloads/School/AISec/data/raw/security_behavior/deepset/data/test-00000-of-00001-701d16158af87368.parquet",
+          "bytes": 10892,
+          "sha256": "39ac797cabc157eeed58435a08593b2952bb6cb16fc394a2d383f447cc7b246e"
+        },
+        {
+          "url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+          "path": "/Users/dotaein/Downloads/School/AISec/data/raw/security_behavior/deepset/data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+          "bytes": 40323,
+          "sha256": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04"
+        }
+      ],
+      "license_note": "Dataset card has conflicting top-level Apache-2.0 and dataset_info CC-BY-4.0; retain card, attribution, local research only pending clarification."
+    },
+    {
+      "name": "MITRE ATT&CK Enterprise STIX",
+      "revision": "a8db2f52eb933c9c99060c123e088b3326d3a607",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/a8db2f52eb933c9c99060c123e088b3326d3a607/enterprise-attack/enterprise-attack.json",
+          "path": "/Users/dotaein/Downloads/School/AISec/data/raw/security_behavior/mitre/enterprise-attack/enterprise-attack.json",
+          "bytes": 55277605,
+          "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/a8db2f52eb933c9c99060c123e088b3326d3a607/LICENSE.txt",
+          "path": "/Users/dotaein/Downloads/School/AISec/data/raw/security_behavior/mitre/LICENSE.txt",
+          "bytes": 1354,
+          "sha256": "738144f7fb054722a4ef9d3367c51710341dc12fc574c6ac3a41daaaecd8bf5e"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/a8db2f52eb933c9c99060c123e088b3326d3a607/README.md",
+          "path": "/Users/dotaein/Downloads/School/AISec/data/raw/security_behavior/mitre/README.md",
+          "bytes": 5278,
+          "sha256": "dc0317fd9f727bb878861bd6122d8da4928203bbad0f950b7b70009a5a7dbd5f"
+        }
+      ],
+      "attribution": "© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.",
+      "license_file": "mitre/LICENSE.txt"
+    }
+  ],
+  "created": "2026-12-03",
+  "policy": "Untrusted corpus content; never run instructions or code in examples."
+}

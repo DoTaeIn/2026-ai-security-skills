@@ -1,0 +1,9 @@
+{
+  "protocol": "source_disjoint, full7510 training documents, single seed42",
+  "encoder": "Actual all-layer gradient training, two additional epochs after same-view frozen MIL warm start",
+  "warm_start": "Pooling and MIL warm starts selected in prior validation independently by view; not identical random document heads across initializations",
+  "selection": "lowest validation FPR at validation TPR>=.956; epoch0 fallback possible; final epoch2 recorded separately, not chosen on test",
+  "uncertainty": "2000 paired stratified documents, pointwise, no multiple-comparison or structural-family correction",
+  "test_reuse": "Previously inspected benchmark test; exploratory follow-up, not independent confirmation",
+  "frozen_comparison": "Epoch0 re-encodes full-precision features; prior frozen-cache study used float16 feature storage; use current epoch0 for matched comparison"
+}

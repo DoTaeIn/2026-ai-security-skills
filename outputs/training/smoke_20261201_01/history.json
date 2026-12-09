@@ -1,0 +1,17 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.6901216357946396,
+    "validation": {
+      "macro_f1": 0.3333333333333333,
+      "malicious_precision": 0.0,
+      "malicious_recall": 0.0,
+      "false_positive_rate": 0.0,
+      "pr_auc": 0.41666666666666663,
+      "tn": 2,
+      "fp": 0,
+      "fn": 2,
+      "tp": 0
+    }
+  }
+]

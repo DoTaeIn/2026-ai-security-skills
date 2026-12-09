@@ -1,0 +1,14 @@
+{
+  "input_files": {
+    "data/ExData/index.parquet": "6c23847f546a13c25e671398872ea2e7cd55405677da5bd44c8fee396868b445",
+    "data/ExData/expanded.parquet": "73c9d29579a1ce6fcff703e89f30ec965508b7b75bcfb1c3b672acc261e9145a",
+    "data/raw/MaliciousSkillBench/primary.parquet": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06"
+  },
+  "original_link_broken": true,
+  "resolved_original": "/Users/dotaein/Downloads/School/AISec/data/raw/MaliciousSkillBench/primary.parquet",
+  "rows": 50000,
+  "public_fallback_rows": 5,
+  "max_model_chars": 100000,
+  "additional_label_quality": "40,140 weak_static normal candidates +120 static-review pilot; metadata does not certify all as synthetic or ground-truth benign",
+  "policy": "Keep provided official test and external_eval locked; repartition prior train+validation pool into new group-disjoint train/validation; quarantine candidate groups shared with heldout."
+}

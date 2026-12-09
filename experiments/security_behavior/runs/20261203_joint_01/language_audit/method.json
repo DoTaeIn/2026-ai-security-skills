@@ -1,0 +1,11 @@
+{
+  "detector": "langid1.1.6, automatic estimates, not gold language labels",
+  "text_policy": "strip fenced/inline code, frontmatter, URLs and HTML comments; infer from <=4000 chars sampled from prose; retain raw-text estimate for disagreement check",
+  "minimum_letters": 80,
+  "mixed_language": "Single dominant label misses minority-language spans; script fractions do not equal language labels. Latin letters do not imply English.",
+  "confidence": "normalized langid model probabilities are not calibrated correctness probabilities",
+  "evaluation": "Saved joint and SVM predictions; no retraining or threshold adjustment",
+  "causal_limit": "Differences may be confounded by source/content/length; compare within source and paired meaning-preserving language variants for causal evidence",
+  "model": "all-MiniLM-L6-v2 card declares language en; security synthetic training also English",
+  "model_card": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+}

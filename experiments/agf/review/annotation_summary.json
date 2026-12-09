@@ -1,0 +1,30 @@
+{
+  "total": 200,
+  "reviewed": 138,
+  "needs_discussion": 62,
+  "pending": 0,
+  "total_events": 335,
+  "no_action_records": 15,
+  "review_origin": "LLM individual semantic annotation v1, NOT independent human ground truth",
+  "human_verified": false,
+  "weak_parser_used_for_labels": false,
+  "training_performed": false,
+  "source_texts_and_splits_changed": false,
+  "discussion_excluded_from_candidate": true,
+  "annotation_test_exposed_to_reviewer": true,
+  "evaluation_limit": "All 200 including extractor test reviewed per user request. This annotator also designed the schema and saw all cases; future independent generalization claims require a fresh blind human-reviewed holdout.",
+  "by_split": {
+    "train": {
+      "reviewed": 84,
+      "needs_discussion": 36
+    },
+    "dev": {
+      "reviewed": 24,
+      "needs_discussion": 16
+    },
+    "test": {
+      "reviewed": 30,
+      "needs_discussion": 10
+    }
+  }
+}

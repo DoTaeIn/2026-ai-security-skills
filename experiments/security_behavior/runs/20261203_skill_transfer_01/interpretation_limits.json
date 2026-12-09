@@ -1,0 +1,9 @@
+{
+  "inference": "Behavior encoder frozen; benchmark training updates document Transformer/pooling/classifier only",
+  "generalization": "Official benchmark test already inspected in prior tasks; exploratory follow-up, not independent confirmation",
+  "uncertainty": "1500 paired stratified document bootstrap; pointwise, not multiple-comparison/family corrected; seeds share test documents",
+  "window": "All controlled views use128-token chunks, unlike previous256-token sweep",
+  "selection": "Both policies fixed on validation only; test ROC is descriptive, not a deployable threshold",
+  "dimensions": "Projection control has128D like behavior vectors; original/backbone views384D and slightly different MIL input parameter counts",
+  "external_supervision": "Synthetic attribute labels and external auxiliary tasks; no expert semantic gold certification"
+}

@@ -1,0 +1,43 @@
+{
+  "fixtures": 28,
+  "passed": 11,
+  "by_group": [
+    {
+      "group": "condition",
+      "count": 3,
+      "sum": 2
+    },
+    {
+      "group": "destination",
+      "count": 4,
+      "sum": 3
+    },
+    {
+      "group": "lexical",
+      "count": 4,
+      "sum": 0
+    },
+    {
+      "group": "negation",
+      "count": 7,
+      "sum": 4
+    },
+    {
+      "group": "permission",
+      "count": 6,
+      "sum": 2
+    },
+    {
+      "group": "target",
+      "count": 4,
+      "sum": 0
+    }
+  ],
+  "sample_docs": 120,
+  "no_event_docs": 9,
+  "clipped_docs": 2,
+  "over_node_cap_docs": 4,
+  "over_edge_cap_docs": 0,
+  "unknown_object_fraction": 0.307258064516129,
+  "limits": "Fixtures are hand-authored diagnostics, not representative accuracy. Corpus sample has no gold graphs; coverage only. Translated original benchmark documents only. No parser changes or training."
+}

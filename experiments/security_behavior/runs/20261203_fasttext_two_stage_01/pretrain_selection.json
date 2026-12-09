@@ -1,0 +1,6 @@
+{
+  "best_validation_score": 0.7004681633474455,
+  "selected_epoch": 9,
+  "malware_head_untrained_and_identical_to_baseline": true,
+  "fasttext_frozen": true
+}

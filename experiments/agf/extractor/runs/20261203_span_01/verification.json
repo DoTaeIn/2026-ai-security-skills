@@ -1,0 +1,21 @@
+{
+  "excluded_discussion": 62,
+  "real_train": 84,
+  "real_dev": 24,
+  "real_test": 30,
+  "synthetic_train": 3855,
+  "no_encoder_updates": true,
+  "finite_losses": true,
+  "nonzero_gradients": true,
+  "trained_heads_changed": true,
+  "test_opened_after_checkpoints_fixed": true,
+  "no_test_selection": true,
+  "no_truncation": true,
+  "weak_baseline_schema_mapped": true,
+  "limits": "One seed, tiny LLM-silver split; same annotator designed schema/templates. No human gold or independent test claim. Closed ontology only; no coreference/code-flow/factuality model.",
+  "saved_metrics_reconstructed": true,
+  "standalone_inference_exact_replay": 3,
+  "real_groups_disjoint": true,
+  "all_62_discussion_excluded": true,
+  "dataset_hashes_unchanged": true
+}

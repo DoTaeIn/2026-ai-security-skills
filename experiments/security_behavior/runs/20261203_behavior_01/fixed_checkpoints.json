@@ -1,0 +1,14 @@
+[
+  {
+    "variant": "frozen_encoder_external",
+    "best_validation_score": 0.8778968956207682
+  },
+  {
+    "variant": "finetune_attributes_only",
+    "best_validation_score": 0.9907298782298783
+  },
+  {
+    "variant": "finetune_external",
+    "best_validation_score": 0.9821356167480009
+  }
+]

@@ -1,0 +1,4 @@
+split,n,known_structural_family_rows,structural_families,known_family_seen_train_fraction
+test,1384,839,304,0.3837902264600715
+train,7510,5989,3992,1.0
+validation,833,664,621,0.5271084337349398

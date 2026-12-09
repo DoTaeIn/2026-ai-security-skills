@@ -1,0 +1,27 @@
+{
+  "state": "prototype_checks_passed",
+  "corpus_training_performed": false,
+  "pretrained_encoder_selected_or_downloaded": false,
+  "hidden_states_in_this_demo": "random768D tensors for computational checks; not RoBERTa outputs",
+  "supported_text_hidden_dims_checked": [
+    768,
+    384
+  ],
+  "document_vector_dim": 128,
+  "prototypes_per_class": 16,
+  "rgcn_layers": 2,
+  "checks": {
+    "token_gradient_nonzero": true,
+    "relation_weight_gradient_nonzero": true,
+    "prototype_gradient_nonzero": true,
+    "class_masses_sum_to_one": true,
+    "finite_at_prototype_center": true,
+    "far_or_ambiguous_fixture_rejected": true,
+    "no_path_document_no_nan": true,
+    "all_reject_does_not_fake_tpr": true
+  },
+  "graph_limits": "Existing dependency+fixed-rules adapter only; no complete SRL/OpenIE/coreference/AST dataflow. Text order is not execution order.",
+  "unknown_limits": "Validation thresholds not fitted; fixture uses illustrative constants only. Abstention is not verified OOD detection.",
+  "path_limits": "Candidate directed paths, no per-path gold labels. Document MIL, no indiscriminate malicious labels on all paths.",
+  "gravity_limits": "Stable inverse-distance prototype mixture; no particle motion and no superiority/novelty claim."
+}

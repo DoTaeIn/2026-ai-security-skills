@@ -1,0 +1,7 @@
+policy,metric,security_minus_original,ci_low,ci_high,limits
+high_recall,macro_f1,0.032966454206412754,0.012690034023409232,0.0524516336197546,"single seed, same-view warm MIL heads differ; 2000 pointwise paired documents, no family/multiple correction"
+high_recall,fpr,-0.047706422018348627,-0.07706422018348624,-0.01834862385321101,"single seed, same-view warm MIL heads differ; 2000 pointwise paired documents, no family/multiple correction"
+high_recall,tpr,0.008343265792610244,-0.004767580452920139,0.021454112038140627,"single seed, same-view warm MIL heads differ; 2000 pointwise paired documents, no family/multiple correction"
+default_0,macro_f1,0.033794177085812005,0.014632827933384617,0.052090007463583894,"single seed, same-view warm MIL heads differ; 2000 pointwise paired documents, no family/multiple correction"
+default_0,fpr,-0.05871559633027523,-0.08807339449541285,-0.029357798165137616,"single seed, same-view warm MIL heads differ; 2000 pointwise paired documents, no family/multiple correction"
+default_0,tpr,0.0,-0.014302741358760529,0.014332538736591115,"single seed, same-view warm MIL heads differ; 2000 pointwise paired documents, no family/multiple correction"

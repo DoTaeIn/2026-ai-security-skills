@@ -1,0 +1,13 @@
+{
+  "worker": "worker_5",
+  "row_start_inclusive": 40000,
+  "row_end_exclusive": 50000,
+  "input_rows": 10000,
+  "status_rows": 10000,
+  "translation_rows": 36,
+  "translated_complete": 36,
+  "review_required": 9964,
+  "null_skill_text_rows": 0,
+  "validation": "IDs/status coverage checked; this worker file contains no other columns or source mutation. Non-English residuals have not been certified absent; review_required cases need further coverage.",
+  "additional_batch_translations": 25
+}

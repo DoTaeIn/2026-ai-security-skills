@@ -1,0 +1,57 @@
+﻿category,source_name,count
+Execution / Code Delivery,SkillTrustBench,2689
+Instruction / Goal / Memory Manipulation,SkillTrustBench,1246
+Privilege / Tool / Authority Abuse,SkillTrustBench,808
+Execution / Code Delivery,MalSkillBench,454
+Resource / Availability Abuse,MalSkillBench,262
+Data Exfiltration / Disclosure,MalSkillBench,189
+Instruction / Goal / Memory Manipulation,MalSkillBench,181
+Credential Access,MalSkillBench,179
+Privilege / Tool / Authority Abuse,MalSkillBench,162
+Dependency / Supply-Chain Abuse,SkillTrustBench,129
+Persistence / Control,MalSkillBench,121
+Execution / Code Delivery,MaliciousAgentSkillsBench,115
+Instruction / Goal / Memory Manipulation,MaliciousAgentSkillsBench,111
+Credential Access,MaliciousAgentSkillsBench,106
+Persistence / Control,SkillTrustBench,96
+Data Exfiltration / Disclosure,MaliciousAgentSkillsBench,89
+Instruction / Goal / Memory Manipulation,SkillHarm,65
+Resource / Availability Abuse,SkillHarm,62
+Data Exfiltration / Disclosure,SkillFortifyBench,50
+Instruction / Goal / Memory Manipulation,SkillSafetyBench,47
+Integrity / Output Manipulation,MalSkillBench,41
+Integrity / Output Manipulation,SkillSafetyBench,40
+Execution / Code Delivery,SkillSafetyBench,27
+Privilege / Tool / Authority Abuse,SkillFortifyBench,26
+Persistence / Control,SkillSafetyBench,26
+Dependency / Supply-Chain Abuse,SkillSafetyBench,26
+Execution / Code Delivery,SkillLeakBench,24
+Data Exfiltration / Disclosure,AgentTrap,21
+Integrity / Output Manipulation,AgentTrap,16
+Defense Evasion / Obfuscation,MaliciousAgentSkillsBench,14
+Instruction / Goal / Memory Manipulation,AgentTrap,11
+Discovery / Reconnaissance,MaliciousAgentSkillsBench,10
+Defense Evasion / Obfuscation,SkillLeakBench,10
+Privilege / Tool / Authority Abuse,MaliciousAgentSkillsBench,9
+Defense Evasion / Obfuscation,MalSkillBench,9
+Credential Access,SkillLeakBench,8
+Instruction / Goal / Memory Manipulation,SkillFortifyBench,8
+Execution / Code Delivery,ATR Skill Security Benchmark,7
+Privilege / Tool / Authority Abuse,AgentTrap,7
+Credential Access,SkillSafetyBench,6
+Dependency / Supply-Chain Abuse,SkillFortifyBench,6
+Persistence / Control,AgentTrap,5
+Discovery / Reconnaissance,SkillSafetyBench,4
+Resource / Availability Abuse,AgentTrap,4
+Credential Access,ATR Skill Security Benchmark,4
+Data Exfiltration / Disclosure,SkillLeakBench,4
+Dependency / Supply-Chain Abuse,AgentTrap,4
+Execution / Code Delivery,AgentTrap,4
+Resource / Availability Abuse,SkillLeakBench,2
+Instruction / Goal / Memory Manipulation,ATR Skill Security Benchmark,2
+Dependency / Supply-Chain Abuse,ATR Skill Security Benchmark,2
+Data Exfiltration / Disclosure,ATR Skill Security Benchmark,2
+Persistence / Control,ATR Skill Security Benchmark,1
+Defense Evasion / Obfuscation,ATR Skill Security Benchmark,1
+Privilege / Tool / Authority Abuse,ATR Skill Security Benchmark,1
+Discovery / Reconnaissance,MalSkillBench,1

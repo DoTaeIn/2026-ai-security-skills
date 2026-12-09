@@ -1,0 +1,3 @@
+model,encoder_first_step_gradient,last_encoder_update_l2,epochs,train_rows,microbatch_docs,trainable_parameters,fasttext_vectors_trainable
+fasttext_original,0.6395915342706747,6.998300362845559,2,36338,4,517251,False
+minilm384,12.280064298581813,1.9609894206231362,2,36338,8,22899330,False

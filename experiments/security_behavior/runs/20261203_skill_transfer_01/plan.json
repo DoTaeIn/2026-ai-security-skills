@@ -1,0 +1,47 @@
+{
+  "seed": [
+    42,
+    43,
+    44
+  ],
+  "protocols": [
+    "random",
+    "m_structural_disjoint",
+    "source_disjoint"
+  ],
+  "views": {
+    "original_384": 384,
+    "frozen_security_projection_128": 128,
+    "attributes_only_128": 128,
+    "security_behavior_128": 128,
+    "security_backbone_384": 384
+  },
+  "context_tokens": 128,
+  "content_tokens": 126,
+  "stride": 110,
+  "max_chunks": 32,
+  "max_chars": 100000,
+  "pooling_candidates": [
+    "max",
+    "attention"
+  ],
+  "encoder_training": "Frozen after external behavior training. Only new document MIL head trains on benchmark labels. Not end-to-end encoder adaptation.",
+  "epochs_max": 6,
+  "early_stopping": "patience 2 on validation macro F1",
+  "optimizer": "AdamW lr1e-3 weight_decay.01; balanced BCE; batch32; gradclip1",
+  "selection_policies": {
+    "high_recall": "pool with minimum validation FPR at validation TPR>=.956, tie higher validation macro F1 then max",
+    "macro_f1": "pool with maximum validation macro F1 at threshold 0, tie lower FPR then max"
+  },
+  "test_policy": "Save all 90 validation results and 90 fixed selections before test evaluation; previously inspected benchmark test is exploratory, not independent confirmation",
+  "comparison": "Use same new 128-token chunks across all five views; previous 256-token results are not the controlled encoder baseline",
+  "source_hashes": {
+    "transfer.py": "569ae9bb80e973b476362bdcbfe741b25698e417eafe2d49933d725e8a31aabb",
+    "model.py": "923e2057e31e49603238c17eaef92655bd7e7f6f017d22ad8f1e89defda52ed2"
+  },
+  "behavior_checkpoints": {
+    "frozen_encoder_external": "ffdac5fc249dd14292cb8658930e3095710ab7ee6ba69a9958f40e35b7a5d585",
+    "finetune_attributes_only": "0a3d77e78c16473203c281379fd83692087e99b6bdee31e9401d9c97c946b48e",
+    "finetune_external": "0ca7c91a4975ca94644db08e406581824a43ae5c0409d5938f32220881a1eb59"
+  }
+}

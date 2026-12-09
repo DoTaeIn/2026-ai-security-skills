@@ -1,0 +1,4 @@
+metric,gravity_minus_linear,ci_low,ci_high,bootstrap_samples,unit
+tpr,0.035756853396901045,0.016946215808021546,0.06093555222458387,1000,owner/family/duplicate group; stratified by class composition
+fpr,0.06055045871559639,0.03302752293577982,0.09174311926605505,1000,owner/family/duplicate group; stratified by class composition
+macro_f1,-0.01901078187441807,-0.03936886810782963,-0.001073889125290509,1000,owner/family/duplicate group; stratified by class composition

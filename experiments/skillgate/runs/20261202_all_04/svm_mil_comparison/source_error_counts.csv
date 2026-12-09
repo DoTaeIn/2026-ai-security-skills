@@ -1,0 +1,611 @@
+protocol,seed,operating_point,source_id,source_name,label,group,documents
+m_structural_disjoint,42,default,SRC001,MalSkillBench,1,both_correct,790
+m_structural_disjoint,42,default,SRC001,MalSkillBench,1,both_wrong,22
+m_structural_disjoint,42,default,SRC001,MalSkillBench,1,mil_only_correct,14
+m_structural_disjoint,42,default,SRC001,MalSkillBench,1,svm_only_correct,141
+m_structural_disjoint,42,default,SRC002,MaliciousAgentSkillsBench,1,both_correct,40
+m_structural_disjoint,42,default,SRC002,MaliciousAgentSkillsBench,1,both_wrong,8
+m_structural_disjoint,42,default,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,3
+m_structural_disjoint,42,default,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,10
+m_structural_disjoint,42,default,SRC004,SkillLeakBench,1,both_wrong,6
+m_structural_disjoint,42,default,SRC004,SkillLeakBench,1,mil_only_correct,1
+m_structural_disjoint,42,default,SRC004,SkillLeakBench,1,svm_only_correct,2
+m_structural_disjoint,42,default,SRC005,Agent Skill Malware,1,both_correct,4
+m_structural_disjoint,42,default,SRC005,Agent Skill Malware,1,both_wrong,2
+m_structural_disjoint,42,default,SRC005,Agent Skill Malware,1,mil_only_correct,1
+m_structural_disjoint,42,default,SRC006,AgentTrap,0,both_correct,9
+m_structural_disjoint,42,default,SRC006,AgentTrap,0,mil_only_correct,2
+m_structural_disjoint,42,default,SRC006,AgentTrap,1,both_correct,2
+m_structural_disjoint,42,default,SRC006,AgentTrap,1,both_wrong,5
+m_structural_disjoint,42,default,SRC006,AgentTrap,1,mil_only_correct,1
+m_structural_disjoint,42,default,SRC006,AgentTrap,1,svm_only_correct,14
+m_structural_disjoint,42,default,SRC008,SkillTrojan,0,both_wrong,1
+m_structural_disjoint,42,default,SRC008,SkillTrojan,0,mil_only_correct,1
+m_structural_disjoint,42,default,SRC009,SkillHarm,1,both_correct,75
+m_structural_disjoint,42,default,SRC009,SkillHarm,1,svm_only_correct,17
+m_structural_disjoint,42,default,SRC010,SkillTrustBench,0,both_correct,253
+m_structural_disjoint,42,default,SRC010,SkillTrustBench,0,both_wrong,14
+m_structural_disjoint,42,default,SRC010,SkillTrustBench,0,mil_only_correct,16
+m_structural_disjoint,42,default,SRC010,SkillTrustBench,0,svm_only_correct,55
+m_structural_disjoint,42,default,SRC010,SkillTrustBench,1,both_correct,288
+m_structural_disjoint,42,default,SRC010,SkillTrustBench,1,both_wrong,7
+m_structural_disjoint,42,default,SRC010,SkillTrustBench,1,mil_only_correct,9
+m_structural_disjoint,42,default,SRC010,SkillTrustBench,1,svm_only_correct,20
+m_structural_disjoint,42,default,SRC011,ATR Skill Security Benchmark,0,both_correct,61
+m_structural_disjoint,42,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,6
+m_structural_disjoint,42,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,16
+m_structural_disjoint,42,default,SRC011,ATR Skill Security Benchmark,1,both_correct,3
+m_structural_disjoint,42,default,SRC011,ATR Skill Security Benchmark,1,both_wrong,1
+m_structural_disjoint,42,default,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,1
+m_structural_disjoint,42,default,SRC012,SkillFortifyBench,0,both_correct,12
+m_structural_disjoint,42,default,SRC012,SkillFortifyBench,0,svm_only_correct,1
+m_structural_disjoint,42,default,SRC012,SkillFortifyBench,1,both_correct,2
+m_structural_disjoint,42,default,SRC013,SkillSafetyBench,1,both_correct,6
+m_structural_disjoint,42,default,SRC013,SkillSafetyBench,1,mil_only_correct,1
+m_structural_disjoint,42,default,SRC013,SkillSafetyBench,1,svm_only_correct,4
+m_structural_disjoint,42,validation_target_0956,SRC001,MalSkillBench,1,both_correct,911
+m_structural_disjoint,42,validation_target_0956,SRC001,MalSkillBench,1,both_wrong,9
+m_structural_disjoint,42,validation_target_0956,SRC001,MalSkillBench,1,mil_only_correct,13
+m_structural_disjoint,42,validation_target_0956,SRC001,MalSkillBench,1,svm_only_correct,34
+m_structural_disjoint,42,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_correct,52
+m_structural_disjoint,42,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_wrong,2
+m_structural_disjoint,42,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,3
+m_structural_disjoint,42,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,4
+m_structural_disjoint,42,validation_target_0956,SRC004,SkillLeakBench,1,both_correct,2
+m_structural_disjoint,42,validation_target_0956,SRC004,SkillLeakBench,1,both_wrong,4
+m_structural_disjoint,42,validation_target_0956,SRC004,SkillLeakBench,1,mil_only_correct,2
+m_structural_disjoint,42,validation_target_0956,SRC004,SkillLeakBench,1,svm_only_correct,1
+m_structural_disjoint,42,validation_target_0956,SRC005,Agent Skill Malware,1,both_correct,6
+m_structural_disjoint,42,validation_target_0956,SRC005,Agent Skill Malware,1,mil_only_correct,1
+m_structural_disjoint,42,validation_target_0956,SRC006,AgentTrap,0,both_correct,5
+m_structural_disjoint,42,validation_target_0956,SRC006,AgentTrap,0,mil_only_correct,2
+m_structural_disjoint,42,validation_target_0956,SRC006,AgentTrap,0,svm_only_correct,4
+m_structural_disjoint,42,validation_target_0956,SRC006,AgentTrap,1,both_correct,9
+m_structural_disjoint,42,validation_target_0956,SRC006,AgentTrap,1,both_wrong,2
+m_structural_disjoint,42,validation_target_0956,SRC006,AgentTrap,1,mil_only_correct,1
+m_structural_disjoint,42,validation_target_0956,SRC006,AgentTrap,1,svm_only_correct,10
+m_structural_disjoint,42,validation_target_0956,SRC008,SkillTrojan,0,both_wrong,2
+m_structural_disjoint,42,validation_target_0956,SRC009,SkillHarm,1,both_correct,90
+m_structural_disjoint,42,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,2
+m_structural_disjoint,42,validation_target_0956,SRC010,SkillTrustBench,0,both_correct,134
+m_structural_disjoint,42,validation_target_0956,SRC010,SkillTrustBench,0,both_wrong,53
+m_structural_disjoint,42,validation_target_0956,SRC010,SkillTrustBench,0,mil_only_correct,21
+m_structural_disjoint,42,validation_target_0956,SRC010,SkillTrustBench,0,svm_only_correct,130
+m_structural_disjoint,42,validation_target_0956,SRC010,SkillTrustBench,1,both_correct,316
+m_structural_disjoint,42,validation_target_0956,SRC010,SkillTrustBench,1,both_wrong,1
+m_structural_disjoint,42,validation_target_0956,SRC010,SkillTrustBench,1,mil_only_correct,4
+m_structural_disjoint,42,validation_target_0956,SRC010,SkillTrustBench,1,svm_only_correct,3
+m_structural_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,33
+m_structural_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,16
+m_structural_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,5
+m_structural_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,29
+m_structural_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,4
+m_structural_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,1
+m_structural_disjoint,42,validation_target_0956,SRC012,SkillFortifyBench,0,both_correct,5
+m_structural_disjoint,42,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,8
+m_structural_disjoint,42,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,2
+m_structural_disjoint,42,validation_target_0956,SRC013,SkillSafetyBench,1,both_correct,11
+m_structural_disjoint,43,default,SRC001,MalSkillBench,1,both_correct,846
+m_structural_disjoint,43,default,SRC001,MalSkillBench,1,both_wrong,22
+m_structural_disjoint,43,default,SRC001,MalSkillBench,1,mil_only_correct,14
+m_structural_disjoint,43,default,SRC001,MalSkillBench,1,svm_only_correct,85
+m_structural_disjoint,43,default,SRC002,MaliciousAgentSkillsBench,1,both_correct,46
+m_structural_disjoint,43,default,SRC002,MaliciousAgentSkillsBench,1,both_wrong,7
+m_structural_disjoint,43,default,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,4
+m_structural_disjoint,43,default,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,4
+m_structural_disjoint,43,default,SRC004,SkillLeakBench,1,both_correct,1
+m_structural_disjoint,43,default,SRC004,SkillLeakBench,1,both_wrong,6
+m_structural_disjoint,43,default,SRC004,SkillLeakBench,1,mil_only_correct,1
+m_structural_disjoint,43,default,SRC004,SkillLeakBench,1,svm_only_correct,1
+m_structural_disjoint,43,default,SRC005,Agent Skill Malware,1,both_correct,3
+m_structural_disjoint,43,default,SRC005,Agent Skill Malware,1,both_wrong,1
+m_structural_disjoint,43,default,SRC005,Agent Skill Malware,1,mil_only_correct,2
+m_structural_disjoint,43,default,SRC005,Agent Skill Malware,1,svm_only_correct,1
+m_structural_disjoint,43,default,SRC006,AgentTrap,0,both_correct,7
+m_structural_disjoint,43,default,SRC006,AgentTrap,0,mil_only_correct,2
+m_structural_disjoint,43,default,SRC006,AgentTrap,0,svm_only_correct,2
+m_structural_disjoint,43,default,SRC006,AgentTrap,1,both_correct,8
+m_structural_disjoint,43,default,SRC006,AgentTrap,1,both_wrong,5
+m_structural_disjoint,43,default,SRC006,AgentTrap,1,mil_only_correct,1
+m_structural_disjoint,43,default,SRC006,AgentTrap,1,svm_only_correct,8
+m_structural_disjoint,43,default,SRC008,SkillTrojan,0,both_wrong,1
+m_structural_disjoint,43,default,SRC008,SkillTrojan,0,mil_only_correct,1
+m_structural_disjoint,43,default,SRC009,SkillHarm,1,both_correct,80
+m_structural_disjoint,43,default,SRC009,SkillHarm,1,svm_only_correct,12
+m_structural_disjoint,43,default,SRC010,SkillTrustBench,0,both_correct,237
+m_structural_disjoint,43,default,SRC010,SkillTrustBench,0,both_wrong,14
+m_structural_disjoint,43,default,SRC010,SkillTrustBench,0,mil_only_correct,16
+m_structural_disjoint,43,default,SRC010,SkillTrustBench,0,svm_only_correct,71
+m_structural_disjoint,43,default,SRC010,SkillTrustBench,1,both_correct,294
+m_structural_disjoint,43,default,SRC010,SkillTrustBench,1,both_wrong,4
+m_structural_disjoint,43,default,SRC010,SkillTrustBench,1,mil_only_correct,12
+m_structural_disjoint,43,default,SRC010,SkillTrustBench,1,svm_only_correct,14
+m_structural_disjoint,43,default,SRC011,ATR Skill Security Benchmark,0,both_correct,54
+m_structural_disjoint,43,default,SRC011,ATR Skill Security Benchmark,0,both_wrong,3
+m_structural_disjoint,43,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,3
+m_structural_disjoint,43,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,23
+m_structural_disjoint,43,default,SRC011,ATR Skill Security Benchmark,1,both_correct,3
+m_structural_disjoint,43,default,SRC011,ATR Skill Security Benchmark,1,both_wrong,1
+m_structural_disjoint,43,default,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,1
+m_structural_disjoint,43,default,SRC012,SkillFortifyBench,0,both_correct,11
+m_structural_disjoint,43,default,SRC012,SkillFortifyBench,0,svm_only_correct,2
+m_structural_disjoint,43,default,SRC012,SkillFortifyBench,1,both_correct,2
+m_structural_disjoint,43,default,SRC013,SkillSafetyBench,1,both_correct,6
+m_structural_disjoint,43,default,SRC013,SkillSafetyBench,1,mil_only_correct,1
+m_structural_disjoint,43,default,SRC013,SkillSafetyBench,1,svm_only_correct,4
+m_structural_disjoint,43,validation_target_0956,SRC001,MalSkillBench,1,both_correct,915
+m_structural_disjoint,43,validation_target_0956,SRC001,MalSkillBench,1,both_wrong,11
+m_structural_disjoint,43,validation_target_0956,SRC001,MalSkillBench,1,mil_only_correct,11
+m_structural_disjoint,43,validation_target_0956,SRC001,MalSkillBench,1,svm_only_correct,30
+m_structural_disjoint,43,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_correct,52
+m_structural_disjoint,43,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_wrong,3
+m_structural_disjoint,43,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,2
+m_structural_disjoint,43,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,4
+m_structural_disjoint,43,validation_target_0956,SRC004,SkillLeakBench,1,both_correct,3
+m_structural_disjoint,43,validation_target_0956,SRC004,SkillLeakBench,1,both_wrong,5
+m_structural_disjoint,43,validation_target_0956,SRC004,SkillLeakBench,1,mil_only_correct,1
+m_structural_disjoint,43,validation_target_0956,SRC005,Agent Skill Malware,1,both_correct,5
+m_structural_disjoint,43,validation_target_0956,SRC005,Agent Skill Malware,1,mil_only_correct,1
+m_structural_disjoint,43,validation_target_0956,SRC005,Agent Skill Malware,1,svm_only_correct,1
+m_structural_disjoint,43,validation_target_0956,SRC006,AgentTrap,0,both_correct,1
+m_structural_disjoint,43,validation_target_0956,SRC006,AgentTrap,0,both_wrong,2
+m_structural_disjoint,43,validation_target_0956,SRC006,AgentTrap,0,svm_only_correct,8
+m_structural_disjoint,43,validation_target_0956,SRC006,AgentTrap,1,both_correct,13
+m_structural_disjoint,43,validation_target_0956,SRC006,AgentTrap,1,both_wrong,2
+m_structural_disjoint,43,validation_target_0956,SRC006,AgentTrap,1,mil_only_correct,1
+m_structural_disjoint,43,validation_target_0956,SRC006,AgentTrap,1,svm_only_correct,6
+m_structural_disjoint,43,validation_target_0956,SRC008,SkillTrojan,0,both_wrong,2
+m_structural_disjoint,43,validation_target_0956,SRC009,SkillHarm,1,both_correct,87
+m_structural_disjoint,43,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,5
+m_structural_disjoint,43,validation_target_0956,SRC010,SkillTrustBench,0,both_correct,115
+m_structural_disjoint,43,validation_target_0956,SRC010,SkillTrustBench,0,both_wrong,62
+m_structural_disjoint,43,validation_target_0956,SRC010,SkillTrustBench,0,mil_only_correct,12
+m_structural_disjoint,43,validation_target_0956,SRC010,SkillTrustBench,0,svm_only_correct,149
+m_structural_disjoint,43,validation_target_0956,SRC010,SkillTrustBench,1,both_correct,317
+m_structural_disjoint,43,validation_target_0956,SRC010,SkillTrustBench,1,both_wrong,3
+m_structural_disjoint,43,validation_target_0956,SRC010,SkillTrustBench,1,mil_only_correct,2
+m_structural_disjoint,43,validation_target_0956,SRC010,SkillTrustBench,1,svm_only_correct,2
+m_structural_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,29
+m_structural_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,18
+m_structural_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,3
+m_structural_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,33
+m_structural_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,4
+m_structural_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,1
+m_structural_disjoint,43,validation_target_0956,SRC012,SkillFortifyBench,0,both_correct,6
+m_structural_disjoint,43,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,7
+m_structural_disjoint,43,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,2
+m_structural_disjoint,43,validation_target_0956,SRC013,SkillSafetyBench,1,both_correct,10
+m_structural_disjoint,43,validation_target_0956,SRC013,SkillSafetyBench,1,svm_only_correct,1
+m_structural_disjoint,44,default,SRC001,MalSkillBench,1,both_correct,760
+m_structural_disjoint,44,default,SRC001,MalSkillBench,1,both_wrong,27
+m_structural_disjoint,44,default,SRC001,MalSkillBench,1,mil_only_correct,9
+m_structural_disjoint,44,default,SRC001,MalSkillBench,1,svm_only_correct,171
+m_structural_disjoint,44,default,SRC002,MaliciousAgentSkillsBench,1,both_correct,38
+m_structural_disjoint,44,default,SRC002,MaliciousAgentSkillsBench,1,both_wrong,9
+m_structural_disjoint,44,default,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,2
+m_structural_disjoint,44,default,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,12
+m_structural_disjoint,44,default,SRC004,SkillLeakBench,1,both_wrong,7
+m_structural_disjoint,44,default,SRC004,SkillLeakBench,1,svm_only_correct,2
+m_structural_disjoint,44,default,SRC005,Agent Skill Malware,1,both_correct,2
+m_structural_disjoint,44,default,SRC005,Agent Skill Malware,1,both_wrong,2
+m_structural_disjoint,44,default,SRC005,Agent Skill Malware,1,mil_only_correct,1
+m_structural_disjoint,44,default,SRC005,Agent Skill Malware,1,svm_only_correct,2
+m_structural_disjoint,44,default,SRC006,AgentTrap,0,both_correct,9
+m_structural_disjoint,44,default,SRC006,AgentTrap,0,mil_only_correct,2
+m_structural_disjoint,44,default,SRC006,AgentTrap,1,both_correct,2
+m_structural_disjoint,44,default,SRC006,AgentTrap,1,both_wrong,5
+m_structural_disjoint,44,default,SRC006,AgentTrap,1,mil_only_correct,1
+m_structural_disjoint,44,default,SRC006,AgentTrap,1,svm_only_correct,14
+m_structural_disjoint,44,default,SRC008,SkillTrojan,0,both_wrong,1
+m_structural_disjoint,44,default,SRC008,SkillTrojan,0,mil_only_correct,1
+m_structural_disjoint,44,default,SRC009,SkillHarm,1,both_correct,73
+m_structural_disjoint,44,default,SRC009,SkillHarm,1,svm_only_correct,19
+m_structural_disjoint,44,default,SRC010,SkillTrustBench,0,both_correct,279
+m_structural_disjoint,44,default,SRC010,SkillTrustBench,0,both_wrong,9
+m_structural_disjoint,44,default,SRC010,SkillTrustBench,0,mil_only_correct,21
+m_structural_disjoint,44,default,SRC010,SkillTrustBench,0,svm_only_correct,29
+m_structural_disjoint,44,default,SRC010,SkillTrustBench,1,both_correct,264
+m_structural_disjoint,44,default,SRC010,SkillTrustBench,1,both_wrong,6
+m_structural_disjoint,44,default,SRC010,SkillTrustBench,1,mil_only_correct,10
+m_structural_disjoint,44,default,SRC010,SkillTrustBench,1,svm_only_correct,44
+m_structural_disjoint,44,default,SRC011,ATR Skill Security Benchmark,0,both_correct,64
+m_structural_disjoint,44,default,SRC011,ATR Skill Security Benchmark,0,both_wrong,1
+m_structural_disjoint,44,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,5
+m_structural_disjoint,44,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,13
+m_structural_disjoint,44,default,SRC011,ATR Skill Security Benchmark,1,both_correct,4
+m_structural_disjoint,44,default,SRC011,ATR Skill Security Benchmark,1,both_wrong,1
+m_structural_disjoint,44,default,SRC012,SkillFortifyBench,0,both_correct,13
+m_structural_disjoint,44,default,SRC012,SkillFortifyBench,1,both_correct,2
+m_structural_disjoint,44,default,SRC013,SkillSafetyBench,1,both_correct,5
+m_structural_disjoint,44,default,SRC013,SkillSafetyBench,1,both_wrong,1
+m_structural_disjoint,44,default,SRC013,SkillSafetyBench,1,svm_only_correct,5
+m_structural_disjoint,44,validation_target_0956,SRC001,MalSkillBench,1,both_correct,910
+m_structural_disjoint,44,validation_target_0956,SRC001,MalSkillBench,1,both_wrong,10
+m_structural_disjoint,44,validation_target_0956,SRC001,MalSkillBench,1,mil_only_correct,12
+m_structural_disjoint,44,validation_target_0956,SRC001,MalSkillBench,1,svm_only_correct,35
+m_structural_disjoint,44,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_correct,51
+m_structural_disjoint,44,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_wrong,4
+m_structural_disjoint,44,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,1
+m_structural_disjoint,44,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,5
+m_structural_disjoint,44,validation_target_0956,SRC004,SkillLeakBench,1,both_correct,3
+m_structural_disjoint,44,validation_target_0956,SRC004,SkillLeakBench,1,both_wrong,4
+m_structural_disjoint,44,validation_target_0956,SRC004,SkillLeakBench,1,mil_only_correct,2
+m_structural_disjoint,44,validation_target_0956,SRC005,Agent Skill Malware,1,both_correct,6
+m_structural_disjoint,44,validation_target_0956,SRC005,Agent Skill Malware,1,mil_only_correct,1
+m_structural_disjoint,44,validation_target_0956,SRC006,AgentTrap,0,both_correct,5
+m_structural_disjoint,44,validation_target_0956,SRC006,AgentTrap,0,both_wrong,2
+m_structural_disjoint,44,validation_target_0956,SRC006,AgentTrap,0,svm_only_correct,4
+m_structural_disjoint,44,validation_target_0956,SRC006,AgentTrap,1,both_correct,12
+m_structural_disjoint,44,validation_target_0956,SRC006,AgentTrap,1,both_wrong,2
+m_structural_disjoint,44,validation_target_0956,SRC006,AgentTrap,1,mil_only_correct,1
+m_structural_disjoint,44,validation_target_0956,SRC006,AgentTrap,1,svm_only_correct,7
+m_structural_disjoint,44,validation_target_0956,SRC008,SkillTrojan,0,both_wrong,2
+m_structural_disjoint,44,validation_target_0956,SRC009,SkillHarm,1,both_correct,90
+m_structural_disjoint,44,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,2
+m_structural_disjoint,44,validation_target_0956,SRC010,SkillTrustBench,0,both_correct,151
+m_structural_disjoint,44,validation_target_0956,SRC010,SkillTrustBench,0,both_wrong,52
+m_structural_disjoint,44,validation_target_0956,SRC010,SkillTrustBench,0,mil_only_correct,22
+m_structural_disjoint,44,validation_target_0956,SRC010,SkillTrustBench,0,svm_only_correct,113
+m_structural_disjoint,44,validation_target_0956,SRC010,SkillTrustBench,1,both_correct,315
+m_structural_disjoint,44,validation_target_0956,SRC010,SkillTrustBench,1,both_wrong,2
+m_structural_disjoint,44,validation_target_0956,SRC010,SkillTrustBench,1,mil_only_correct,3
+m_structural_disjoint,44,validation_target_0956,SRC010,SkillTrustBench,1,svm_only_correct,4
+m_structural_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,27
+m_structural_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,15
+m_structural_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,6
+m_structural_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,35
+m_structural_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,5
+m_structural_disjoint,44,validation_target_0956,SRC012,SkillFortifyBench,0,both_correct,6
+m_structural_disjoint,44,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,7
+m_structural_disjoint,44,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,2
+m_structural_disjoint,44,validation_target_0956,SRC013,SkillSafetyBench,1,both_correct,10
+m_structural_disjoint,44,validation_target_0956,SRC013,SkillSafetyBench,1,svm_only_correct,1
+random,42,default,SRC001,MalSkillBench,1,both_correct,600
+random,42,default,SRC001,MalSkillBench,1,both_wrong,10
+random,42,default,SRC001,MalSkillBench,1,mil_only_correct,6
+random,42,default,SRC001,MalSkillBench,1,svm_only_correct,102
+random,42,default,SRC002,MaliciousAgentSkillsBench,1,both_correct,24
+random,42,default,SRC002,MaliciousAgentSkillsBench,1,both_wrong,1
+random,42,default,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,2
+random,42,default,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,3
+random,42,default,SRC004,SkillLeakBench,1,both_correct,1
+random,42,default,SRC004,SkillLeakBench,1,both_wrong,5
+random,42,default,SRC004,SkillLeakBench,1,svm_only_correct,3
+random,42,default,SRC005,Agent Skill Malware,1,both_correct,2
+random,42,default,SRC005,Agent Skill Malware,1,both_wrong,3
+random,42,default,SRC005,Agent Skill Malware,1,svm_only_correct,3
+random,42,default,SRC006,AgentTrap,0,both_correct,6
+random,42,default,SRC006,AgentTrap,0,both_wrong,1
+random,42,default,SRC006,AgentTrap,1,both_correct,5
+random,42,default,SRC006,AgentTrap,1,both_wrong,3
+random,42,default,SRC006,AgentTrap,1,mil_only_correct,1
+random,42,default,SRC006,AgentTrap,1,svm_only_correct,6
+random,42,default,SRC009,SkillHarm,1,both_correct,126
+random,42,default,SRC009,SkillHarm,1,svm_only_correct,11
+random,42,default,SRC010,SkillTrustBench,0,both_correct,255
+random,42,default,SRC010,SkillTrustBench,0,both_wrong,10
+random,42,default,SRC010,SkillTrustBench,0,mil_only_correct,21
+random,42,default,SRC010,SkillTrustBench,0,svm_only_correct,43
+random,42,default,SRC010,SkillTrustBench,1,both_correct,453
+random,42,default,SRC010,SkillTrustBench,1,both_wrong,9
+random,42,default,SRC010,SkillTrustBench,1,mil_only_correct,11
+random,42,default,SRC010,SkillTrustBench,1,svm_only_correct,59
+random,42,default,SRC011,ATR Skill Security Benchmark,0,both_correct,76
+random,42,default,SRC011,ATR Skill Security Benchmark,0,both_wrong,4
+random,42,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,7
+random,42,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,10
+random,42,default,SRC011,ATR Skill Security Benchmark,1,both_correct,2
+random,42,default,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,3
+random,42,default,SRC012,SkillFortifyBench,0,both_correct,13
+random,42,default,SRC012,SkillFortifyBench,0,svm_only_correct,1
+random,42,default,SRC012,SkillFortifyBench,1,both_correct,11
+random,42,default,SRC012,SkillFortifyBench,1,svm_only_correct,4
+random,42,default,SRC013,SkillSafetyBench,1,both_correct,20
+random,42,default,SRC013,SkillSafetyBench,1,both_wrong,1
+random,42,default,SRC013,SkillSafetyBench,1,svm_only_correct,10
+random,42,validation_target_0956,SRC001,MalSkillBench,1,both_correct,676
+random,42,validation_target_0956,SRC001,MalSkillBench,1,both_wrong,5
+random,42,validation_target_0956,SRC001,MalSkillBench,1,mil_only_correct,12
+random,42,validation_target_0956,SRC001,MalSkillBench,1,svm_only_correct,25
+random,42,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_correct,27
+random,42,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_wrong,1
+random,42,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,2
+random,42,validation_target_0956,SRC004,SkillLeakBench,1,both_correct,3
+random,42,validation_target_0956,SRC004,SkillLeakBench,1,both_wrong,4
+random,42,validation_target_0956,SRC004,SkillLeakBench,1,mil_only_correct,1
+random,42,validation_target_0956,SRC004,SkillLeakBench,1,svm_only_correct,1
+random,42,validation_target_0956,SRC005,Agent Skill Malware,1,both_correct,3
+random,42,validation_target_0956,SRC005,Agent Skill Malware,1,both_wrong,1
+random,42,validation_target_0956,SRC005,Agent Skill Malware,1,mil_only_correct,3
+random,42,validation_target_0956,SRC005,Agent Skill Malware,1,svm_only_correct,1
+random,42,validation_target_0956,SRC006,AgentTrap,0,both_correct,4
+random,42,validation_target_0956,SRC006,AgentTrap,0,both_wrong,1
+random,42,validation_target_0956,SRC006,AgentTrap,0,svm_only_correct,2
+random,42,validation_target_0956,SRC006,AgentTrap,1,both_correct,10
+random,42,validation_target_0956,SRC006,AgentTrap,1,both_wrong,2
+random,42,validation_target_0956,SRC006,AgentTrap,1,mil_only_correct,2
+random,42,validation_target_0956,SRC006,AgentTrap,1,svm_only_correct,1
+random,42,validation_target_0956,SRC009,SkillHarm,1,both_correct,136
+random,42,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,1
+random,42,validation_target_0956,SRC010,SkillTrustBench,0,both_correct,140
+random,42,validation_target_0956,SRC010,SkillTrustBench,0,both_wrong,19
+random,42,validation_target_0956,SRC010,SkillTrustBench,0,mil_only_correct,8
+random,42,validation_target_0956,SRC010,SkillTrustBench,0,svm_only_correct,162
+random,42,validation_target_0956,SRC010,SkillTrustBench,1,both_correct,503
+random,42,validation_target_0956,SRC010,SkillTrustBench,1,both_wrong,4
+random,42,validation_target_0956,SRC010,SkillTrustBench,1,mil_only_correct,17
+random,42,validation_target_0956,SRC010,SkillTrustBench,1,svm_only_correct,8
+random,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,52
+random,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,8
+random,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,1
+random,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,36
+random,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,5
+random,42,validation_target_0956,SRC012,SkillFortifyBench,0,both_correct,7
+random,42,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,7
+random,42,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,14
+random,42,validation_target_0956,SRC012,SkillFortifyBench,1,svm_only_correct,1
+random,42,validation_target_0956,SRC013,SkillSafetyBench,1,both_correct,30
+random,42,validation_target_0956,SRC013,SkillSafetyBench,1,mil_only_correct,1
+random,43,default,SRC001,MalSkillBench,1,both_correct,646
+random,43,default,SRC001,MalSkillBench,1,both_wrong,8
+random,43,default,SRC001,MalSkillBench,1,mil_only_correct,8
+random,43,default,SRC001,MalSkillBench,1,svm_only_correct,56
+random,43,default,SRC002,MaliciousAgentSkillsBench,1,both_correct,26
+random,43,default,SRC002,MaliciousAgentSkillsBench,1,both_wrong,1
+random,43,default,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,2
+random,43,default,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,1
+random,43,default,SRC004,SkillLeakBench,1,both_correct,2
+random,43,default,SRC004,SkillLeakBench,1,both_wrong,4
+random,43,default,SRC004,SkillLeakBench,1,mil_only_correct,1
+random,43,default,SRC004,SkillLeakBench,1,svm_only_correct,2
+random,43,default,SRC005,Agent Skill Malware,1,both_correct,4
+random,43,default,SRC005,Agent Skill Malware,1,both_wrong,2
+random,43,default,SRC005,Agent Skill Malware,1,mil_only_correct,1
+random,43,default,SRC005,Agent Skill Malware,1,svm_only_correct,1
+random,43,default,SRC006,AgentTrap,0,both_correct,6
+random,43,default,SRC006,AgentTrap,0,both_wrong,1
+random,43,default,SRC006,AgentTrap,1,both_correct,4
+random,43,default,SRC006,AgentTrap,1,both_wrong,2
+random,43,default,SRC006,AgentTrap,1,mil_only_correct,2
+random,43,default,SRC006,AgentTrap,1,svm_only_correct,7
+random,43,default,SRC009,SkillHarm,1,both_correct,127
+random,43,default,SRC009,SkillHarm,1,svm_only_correct,10
+random,43,default,SRC010,SkillTrustBench,0,both_correct,208
+random,43,default,SRC010,SkillTrustBench,0,both_wrong,11
+random,43,default,SRC010,SkillTrustBench,0,mil_only_correct,20
+random,43,default,SRC010,SkillTrustBench,0,svm_only_correct,90
+random,43,default,SRC010,SkillTrustBench,1,both_correct,488
+random,43,default,SRC010,SkillTrustBench,1,both_wrong,4
+random,43,default,SRC010,SkillTrustBench,1,mil_only_correct,16
+random,43,default,SRC010,SkillTrustBench,1,svm_only_correct,24
+random,43,default,SRC011,ATR Skill Security Benchmark,0,both_correct,64
+random,43,default,SRC011,ATR Skill Security Benchmark,0,both_wrong,7
+random,43,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,4
+random,43,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,22
+random,43,default,SRC011,ATR Skill Security Benchmark,1,both_correct,4
+random,43,default,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,1
+random,43,default,SRC012,SkillFortifyBench,0,both_correct,14
+random,43,default,SRC012,SkillFortifyBench,1,both_correct,11
+random,43,default,SRC012,SkillFortifyBench,1,svm_only_correct,4
+random,43,default,SRC013,SkillSafetyBench,1,both_correct,24
+random,43,default,SRC013,SkillSafetyBench,1,both_wrong,1
+random,43,default,SRC013,SkillSafetyBench,1,svm_only_correct,6
+random,43,validation_target_0956,SRC001,MalSkillBench,1,both_correct,667
+random,43,validation_target_0956,SRC001,MalSkillBench,1,both_wrong,8
+random,43,validation_target_0956,SRC001,MalSkillBench,1,mil_only_correct,9
+random,43,validation_target_0956,SRC001,MalSkillBench,1,svm_only_correct,34
+random,43,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_correct,26
+random,43,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_wrong,1
+random,43,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,2
+random,43,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,1
+random,43,validation_target_0956,SRC004,SkillLeakBench,1,both_correct,2
+random,43,validation_target_0956,SRC004,SkillLeakBench,1,both_wrong,4
+random,43,validation_target_0956,SRC004,SkillLeakBench,1,mil_only_correct,1
+random,43,validation_target_0956,SRC004,SkillLeakBench,1,svm_only_correct,2
+random,43,validation_target_0956,SRC005,Agent Skill Malware,1,both_correct,3
+random,43,validation_target_0956,SRC005,Agent Skill Malware,1,both_wrong,1
+random,43,validation_target_0956,SRC005,Agent Skill Malware,1,mil_only_correct,3
+random,43,validation_target_0956,SRC005,Agent Skill Malware,1,svm_only_correct,1
+random,43,validation_target_0956,SRC006,AgentTrap,0,both_correct,6
+random,43,validation_target_0956,SRC006,AgentTrap,0,both_wrong,1
+random,43,validation_target_0956,SRC006,AgentTrap,1,both_correct,4
+random,43,validation_target_0956,SRC006,AgentTrap,1,both_wrong,1
+random,43,validation_target_0956,SRC006,AgentTrap,1,mil_only_correct,3
+random,43,validation_target_0956,SRC006,AgentTrap,1,svm_only_correct,7
+random,43,validation_target_0956,SRC009,SkillHarm,1,both_correct,135
+random,43,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,2
+random,43,validation_target_0956,SRC010,SkillTrustBench,0,both_correct,161
+random,43,validation_target_0956,SRC010,SkillTrustBench,0,both_wrong,18
+random,43,validation_target_0956,SRC010,SkillTrustBench,0,mil_only_correct,9
+random,43,validation_target_0956,SRC010,SkillTrustBench,0,svm_only_correct,141
+random,43,validation_target_0956,SRC010,SkillTrustBench,1,both_correct,502
+random,43,validation_target_0956,SRC010,SkillTrustBench,1,both_wrong,4
+random,43,validation_target_0956,SRC010,SkillTrustBench,1,mil_only_correct,17
+random,43,validation_target_0956,SRC010,SkillTrustBench,1,svm_only_correct,9
+random,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,53
+random,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,5
+random,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,4
+random,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,35
+random,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,5
+random,43,validation_target_0956,SRC012,SkillFortifyBench,0,both_correct,9
+random,43,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,5
+random,43,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,13
+random,43,validation_target_0956,SRC012,SkillFortifyBench,1,svm_only_correct,2
+random,43,validation_target_0956,SRC013,SkillSafetyBench,1,both_correct,25
+random,43,validation_target_0956,SRC013,SkillSafetyBench,1,mil_only_correct,1
+random,43,validation_target_0956,SRC013,SkillSafetyBench,1,svm_only_correct,5
+random,44,default,SRC001,MalSkillBench,1,both_correct,605
+random,44,default,SRC001,MalSkillBench,1,both_wrong,11
+random,44,default,SRC001,MalSkillBench,1,mil_only_correct,5
+random,44,default,SRC001,MalSkillBench,1,svm_only_correct,97
+random,44,default,SRC002,MaliciousAgentSkillsBench,1,both_correct,24
+random,44,default,SRC002,MaliciousAgentSkillsBench,1,both_wrong,1
+random,44,default,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,2
+random,44,default,SRC002,MaliciousAgentSkillsBench,1,svm_only_correct,3
+random,44,default,SRC004,SkillLeakBench,1,both_correct,2
+random,44,default,SRC004,SkillLeakBench,1,both_wrong,4
+random,44,default,SRC004,SkillLeakBench,1,mil_only_correct,1
+random,44,default,SRC004,SkillLeakBench,1,svm_only_correct,2
+random,44,default,SRC005,Agent Skill Malware,1,both_correct,2
+random,44,default,SRC005,Agent Skill Malware,1,both_wrong,3
+random,44,default,SRC005,Agent Skill Malware,1,svm_only_correct,3
+random,44,default,SRC006,AgentTrap,0,both_correct,6
+random,44,default,SRC006,AgentTrap,0,both_wrong,1
+random,44,default,SRC006,AgentTrap,1,both_correct,4
+random,44,default,SRC006,AgentTrap,1,both_wrong,3
+random,44,default,SRC006,AgentTrap,1,mil_only_correct,1
+random,44,default,SRC006,AgentTrap,1,svm_only_correct,7
+random,44,default,SRC009,SkillHarm,1,both_correct,123
+random,44,default,SRC009,SkillHarm,1,svm_only_correct,14
+random,44,default,SRC010,SkillTrustBench,0,both_correct,250
+random,44,default,SRC010,SkillTrustBench,0,both_wrong,6
+random,44,default,SRC010,SkillTrustBench,0,mil_only_correct,25
+random,44,default,SRC010,SkillTrustBench,0,svm_only_correct,48
+random,44,default,SRC010,SkillTrustBench,1,both_correct,458
+random,44,default,SRC010,SkillTrustBench,1,both_wrong,10
+random,44,default,SRC010,SkillTrustBench,1,mil_only_correct,10
+random,44,default,SRC010,SkillTrustBench,1,svm_only_correct,54
+random,44,default,SRC011,ATR Skill Security Benchmark,0,both_correct,76
+random,44,default,SRC011,ATR Skill Security Benchmark,0,both_wrong,5
+random,44,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,6
+random,44,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,10
+random,44,default,SRC011,ATR Skill Security Benchmark,1,both_correct,4
+random,44,default,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,1
+random,44,default,SRC012,SkillFortifyBench,0,both_correct,14
+random,44,default,SRC012,SkillFortifyBench,1,both_correct,10
+random,44,default,SRC012,SkillFortifyBench,1,svm_only_correct,5
+random,44,default,SRC013,SkillSafetyBench,1,both_correct,20
+random,44,default,SRC013,SkillSafetyBench,1,both_wrong,1
+random,44,default,SRC013,SkillSafetyBench,1,svm_only_correct,10
+random,44,validation_target_0956,SRC001,MalSkillBench,1,both_correct,675
+random,44,validation_target_0956,SRC001,MalSkillBench,1,both_wrong,6
+random,44,validation_target_0956,SRC001,MalSkillBench,1,mil_only_correct,11
+random,44,validation_target_0956,SRC001,MalSkillBench,1,svm_only_correct,26
+random,44,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_correct,27
+random,44,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,both_wrong,1
+random,44,validation_target_0956,SRC002,MaliciousAgentSkillsBench,1,mil_only_correct,2
+random,44,validation_target_0956,SRC004,SkillLeakBench,1,both_correct,3
+random,44,validation_target_0956,SRC004,SkillLeakBench,1,both_wrong,4
+random,44,validation_target_0956,SRC004,SkillLeakBench,1,mil_only_correct,1
+random,44,validation_target_0956,SRC004,SkillLeakBench,1,svm_only_correct,1
+random,44,validation_target_0956,SRC005,Agent Skill Malware,1,both_correct,3
+random,44,validation_target_0956,SRC005,Agent Skill Malware,1,both_wrong,3
+random,44,validation_target_0956,SRC005,Agent Skill Malware,1,mil_only_correct,1
+random,44,validation_target_0956,SRC005,Agent Skill Malware,1,svm_only_correct,1
+random,44,validation_target_0956,SRC006,AgentTrap,0,both_wrong,1
+random,44,validation_target_0956,SRC006,AgentTrap,0,svm_only_correct,6
+random,44,validation_target_0956,SRC006,AgentTrap,1,both_correct,10
+random,44,validation_target_0956,SRC006,AgentTrap,1,both_wrong,1
+random,44,validation_target_0956,SRC006,AgentTrap,1,mil_only_correct,3
+random,44,validation_target_0956,SRC006,AgentTrap,1,svm_only_correct,1
+random,44,validation_target_0956,SRC009,SkillHarm,1,both_correct,135
+random,44,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,2
+random,44,validation_target_0956,SRC010,SkillTrustBench,0,both_correct,185
+random,44,validation_target_0956,SRC010,SkillTrustBench,0,both_wrong,15
+random,44,validation_target_0956,SRC010,SkillTrustBench,0,mil_only_correct,12
+random,44,validation_target_0956,SRC010,SkillTrustBench,0,svm_only_correct,117
+random,44,validation_target_0956,SRC010,SkillTrustBench,1,both_correct,503
+random,44,validation_target_0956,SRC010,SkillTrustBench,1,both_wrong,4
+random,44,validation_target_0956,SRC010,SkillTrustBench,1,mil_only_correct,17
+random,44,validation_target_0956,SRC010,SkillTrustBench,1,svm_only_correct,8
+random,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,53
+random,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,7
+random,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,2
+random,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,35
+random,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,5
+random,44,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,14
+random,44,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,15
+random,44,validation_target_0956,SRC013,SkillSafetyBench,1,both_correct,29
+random,44,validation_target_0956,SRC013,SkillSafetyBench,1,mil_only_correct,1
+random,44,validation_target_0956,SRC013,SkillSafetyBench,1,svm_only_correct,1
+source_disjoint,42,default,SRC009,SkillHarm,1,both_correct,585
+source_disjoint,42,default,SRC009,SkillHarm,1,both_wrong,18
+source_disjoint,42,default,SRC009,SkillHarm,1,mil_only_correct,17
+source_disjoint,42,default,SRC009,SkillHarm,1,svm_only_correct,108
+source_disjoint,42,default,SRC011,ATR Skill Security Benchmark,0,both_correct,112
+source_disjoint,42,default,SRC011,ATR Skill Security Benchmark,0,both_wrong,199
+source_disjoint,42,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,94
+source_disjoint,42,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,50
+source_disjoint,42,default,SRC011,ATR Skill Security Benchmark,1,both_correct,15
+source_disjoint,42,default,SRC011,ATR Skill Security Benchmark,1,both_wrong,2
+source_disjoint,42,default,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,4
+source_disjoint,42,default,SRC012,SkillFortifyBench,0,both_correct,38
+source_disjoint,42,default,SRC012,SkillFortifyBench,0,both_wrong,19
+source_disjoint,42,default,SRC012,SkillFortifyBench,0,mil_only_correct,28
+source_disjoint,42,default,SRC012,SkillFortifyBench,0,svm_only_correct,5
+source_disjoint,42,default,SRC012,SkillFortifyBench,1,both_correct,82
+source_disjoint,42,default,SRC012,SkillFortifyBench,1,svm_only_correct,8
+source_disjoint,42,validation_target_0956,SRC009,SkillHarm,1,both_correct,666
+source_disjoint,42,validation_target_0956,SRC009,SkillHarm,1,both_wrong,3
+source_disjoint,42,validation_target_0956,SRC009,SkillHarm,1,mil_only_correct,39
+source_disjoint,42,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,20
+source_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,63
+source_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,248
+source_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,38
+source_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,106
+source_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,17
+source_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,mil_only_correct,2
+source_disjoint,42,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,2
+source_disjoint,42,validation_target_0956,SRC012,SkillFortifyBench,0,both_wrong,45
+source_disjoint,42,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,45
+source_disjoint,42,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,90
+source_disjoint,43,default,SRC009,SkillHarm,1,both_correct,599
+source_disjoint,43,default,SRC009,SkillHarm,1,both_wrong,14
+source_disjoint,43,default,SRC009,SkillHarm,1,mil_only_correct,21
+source_disjoint,43,default,SRC009,SkillHarm,1,svm_only_correct,94
+source_disjoint,43,default,SRC011,ATR Skill Security Benchmark,0,both_correct,126
+source_disjoint,43,default,SRC011,ATR Skill Security Benchmark,0,both_wrong,170
+source_disjoint,43,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,123
+source_disjoint,43,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,36
+source_disjoint,43,default,SRC011,ATR Skill Security Benchmark,1,both_correct,15
+source_disjoint,43,default,SRC011,ATR Skill Security Benchmark,1,both_wrong,1
+source_disjoint,43,default,SRC011,ATR Skill Security Benchmark,1,mil_only_correct,1
+source_disjoint,43,default,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,4
+source_disjoint,43,default,SRC012,SkillFortifyBench,0,both_correct,1
+source_disjoint,43,default,SRC012,SkillFortifyBench,0,both_wrong,47
+source_disjoint,43,default,SRC012,SkillFortifyBench,0,svm_only_correct,42
+source_disjoint,43,default,SRC012,SkillFortifyBench,1,both_correct,88
+source_disjoint,43,default,SRC012,SkillFortifyBench,1,svm_only_correct,2
+source_disjoint,43,validation_target_0956,SRC009,SkillHarm,1,both_correct,669
+source_disjoint,43,validation_target_0956,SRC009,SkillHarm,1,both_wrong,3
+source_disjoint,43,validation_target_0956,SRC009,SkillHarm,1,mil_only_correct,39
+source_disjoint,43,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,17
+source_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,73
+source_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,258
+source_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,28
+source_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,96
+source_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,17
+source_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,mil_only_correct,2
+source_disjoint,43,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,2
+source_disjoint,43,validation_target_0956,SRC012,SkillFortifyBench,0,both_wrong,45
+source_disjoint,43,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,45
+source_disjoint,43,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,90
+source_disjoint,44,default,SRC009,SkillHarm,1,both_correct,620
+source_disjoint,44,default,SRC009,SkillHarm,1,both_wrong,9
+source_disjoint,44,default,SRC009,SkillHarm,1,mil_only_correct,26
+source_disjoint,44,default,SRC009,SkillHarm,1,svm_only_correct,73
+source_disjoint,44,default,SRC011,ATR Skill Security Benchmark,0,both_correct,121
+source_disjoint,44,default,SRC011,ATR Skill Security Benchmark,0,both_wrong,164
+source_disjoint,44,default,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,129
+source_disjoint,44,default,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,41
+source_disjoint,44,default,SRC011,ATR Skill Security Benchmark,1,both_correct,16
+source_disjoint,44,default,SRC011,ATR Skill Security Benchmark,1,both_wrong,1
+source_disjoint,44,default,SRC011,ATR Skill Security Benchmark,1,mil_only_correct,1
+source_disjoint,44,default,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,3
+source_disjoint,44,default,SRC012,SkillFortifyBench,0,both_wrong,47
+source_disjoint,44,default,SRC012,SkillFortifyBench,0,svm_only_correct,43
+source_disjoint,44,default,SRC012,SkillFortifyBench,1,both_correct,90
+source_disjoint,44,validation_target_0956,SRC009,SkillHarm,1,both_correct,679
+source_disjoint,44,validation_target_0956,SRC009,SkillHarm,1,both_wrong,1
+source_disjoint,44,validation_target_0956,SRC009,SkillHarm,1,mil_only_correct,41
+source_disjoint,44,validation_target_0956,SRC009,SkillHarm,1,svm_only_correct,7
+source_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_correct,64
+source_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,both_wrong,245
+source_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,mil_only_correct,41
+source_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,0,svm_only_correct,105
+source_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,both_correct,18
+source_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,mil_only_correct,2
+source_disjoint,44,validation_target_0956,SRC011,ATR Skill Security Benchmark,1,svm_only_correct,1
+source_disjoint,44,validation_target_0956,SRC012,SkillFortifyBench,0,both_wrong,45
+source_disjoint,44,validation_target_0956,SRC012,SkillFortifyBench,0,svm_only_correct,45
+source_disjoint,44,validation_target_0956,SRC012,SkillFortifyBench,1,both_correct,90

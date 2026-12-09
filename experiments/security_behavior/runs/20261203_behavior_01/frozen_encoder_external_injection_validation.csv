@@ -1,0 +1,2 @@
+variant,split,n,accuracy,macro_f1
+frozen_encoder_external,validation,108,0.8611111111111112,0.8575824175824176

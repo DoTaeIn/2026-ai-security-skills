@@ -1,0 +1,6 @@
+{
+  "original_512_padding_equivalence": true,
+  "maximum_vector_difference": 3.129243850708008e-07,
+  "fasttext_buffer_frozen": true,
+  "pretrained_transformer_used": false
+}

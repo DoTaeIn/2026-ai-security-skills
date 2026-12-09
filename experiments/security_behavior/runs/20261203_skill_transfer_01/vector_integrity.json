@@ -1,0 +1,52 @@
+{
+  "original_384": {
+    "shape": [
+      9735,
+      32,
+      384
+    ],
+    "all_finite": true,
+    "padding_zero": true,
+    "max_unit_norm_deviation": 9.012222290039062e-05
+  },
+  "frozen_security_projection_128": {
+    "shape": [
+      9735,
+      32,
+      128
+    ],
+    "all_finite": true,
+    "padding_zero": true,
+    "max_unit_norm_deviation": 0.00012922286987304688
+  },
+  "attributes_only_128": {
+    "shape": [
+      9735,
+      32,
+      128
+    ],
+    "all_finite": true,
+    "padding_zero": true,
+    "max_unit_norm_deviation": 0.00012880563735961914
+  },
+  "security_behavior_128": {
+    "shape": [
+      9735,
+      32,
+      128
+    ],
+    "all_finite": true,
+    "padding_zero": true,
+    "max_unit_norm_deviation": 0.00013303756713867188
+  },
+  "security_backbone_384": {
+    "shape": [
+      9735,
+      32,
+      384
+    ],
+    "all_finite": true,
+    "padding_zero": true,
+    "max_unit_norm_deviation": 7.855892181396484e-05
+  }
+}

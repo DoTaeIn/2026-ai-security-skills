@@ -1,0 +1,5 @@
+source_name,language_bucket,n,joint_fp,joint_default_fp,svm_fp,joint_fpr,svm_fpr
+ATR Skill Security Benchmark,en_estimated,436,201,183,289,0.4610091743119266,0.6628440366972477
+ATR Skill Security Benchmark,other_estimated,10,1,0,2,0.1,0.2
+ATR Skill Security Benchmark,undetermined,9,9,9,2,1.0,0.2222222222222222
+SkillFortifyBench,en_estimated,90,90,90,47,1.0,0.5222222222222223

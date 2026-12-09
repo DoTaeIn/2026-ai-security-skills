@@ -1,0 +1,39 @@
+{
+  "epochs": 3,
+  "seed": 42,
+  "device": "mps",
+  "learning_rate": 0.0003,
+  "balanced": true,
+  "weight_decay": 0.01,
+  "document_gradient_accumulation": 8,
+  "chunk_size": 512,
+  "overlap": 64,
+  "max_chunks": 32,
+  "chunk_selection": "evenly spaced including first and last",
+  "split": "m_structural_disjoint",
+  "threshold": 0.5,
+  "fasttext_frozen": true,
+  "test_used": false,
+  "smoke_only": false,
+  "torch": "2.15.0",
+  "numpy": "1.26.4",
+  "python": "3.12.14",
+  "source_sha256": {
+    "train_skill_classifier.py": "a9c3b69fd244eb7d30edadaf8fa8a9a946caffa5323183f1b976dac6ab37e571",
+    "skill_model.py": "f633053642e6ec8e1af4a4dbfac171e8f816f1fef8063331f01fc8bf0be4bb24"
+  },
+  "data_revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+  "train_class_counts": {
+    "1": 5254,
+    "0": 1564
+  },
+  "document_loss_weights": {
+    "1": 0.6488389798248954,
+    "0": 2.1796675191815855
+  },
+  "downstream_balance": "train-only oversampling to equal class counts",
+  "downstream_fit_counts": {
+    "0": 5254,
+    "1": 5254
+  }
+}

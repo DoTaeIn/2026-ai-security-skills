@@ -1,0 +1,14 @@
+[
+  {
+    "variant": "real_only",
+    "selected_epoch": 4,
+    "dev_selection_score": 0.022727272727272728,
+    "changed_parameter_tensors": 32
+  },
+  {
+    "variant": "synthetic_then_real",
+    "selected_epoch": 18,
+    "dev_selection_score": 0.3215737514518002,
+    "changed_parameter_tensors": 32
+  }
+]

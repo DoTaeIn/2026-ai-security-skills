@@ -1,0 +1,16 @@
+{
+  "records": 200,
+  "all_original_spans_match": true,
+  "document_hashes_match": true,
+  "unique_documents": 200,
+  "unique_groups": 200,
+  "annotation_split_group_disjoint": true,
+  "original_classifier_holdouts_used": false,
+  "blank_human_annotations": 200,
+  "auto_gold_generated": false,
+  "bad_spans_rejected": true,
+  "reviewer_required": true,
+  "isolated_save_backup_export_check": "passed",
+  "real_annotations_modified_by_check": false,
+  "scope": "Historical preparation-time snapshot before LLM review; current review checks are in review_verification.json"
+}

@@ -1,0 +1,15 @@
+{
+  "state": "failed",
+  "pid": 21169,
+  "test_used": false,
+  "smoke_only": false,
+  "protocol": "source_disjoint",
+  "seconds": 384.39,
+  "experiment": "B_tfidf_svd_mlp",
+  "seed": 44,
+  "macro_f1": 0.8488701962724723,
+  "fpr": 0.14792899408284024,
+  "processed": 9700,
+  "total": 9735,
+  "error": "ValueError(\"Input contains infinity or a value too large for dtype('float64').\")"
+}

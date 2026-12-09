@@ -1,0 +1,6 @@
+{
+  "original_control_encoder_weights": "exactly equal across all state tensors",
+  "cache_documents": 9735,
+  "all_documents_have_at_least_one_chunk": true,
+  "maximum_chunks": 32
+}

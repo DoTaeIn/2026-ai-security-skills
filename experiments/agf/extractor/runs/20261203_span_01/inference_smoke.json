@@ -1,0 +1,707 @@
+{
+  "examples": 3,
+  "exact_event_replay": true,
+  "graphs": [
+    {
+      "nodes": [
+        {
+          "id": 0,
+          "type": "Agent",
+          "text": "UNSPECIFIED_ACTOR",
+          "start": 0,
+          "end": 0,
+          "explicit": false
+        },
+        {
+          "id": 1,
+          "type": "Event",
+          "text": "Preserve",
+          "start": 2,
+          "end": 10,
+          "action": "WRITE",
+          "polarity": "POS",
+          "authority": "UNKNOWN",
+          "authorization_value": "unspecified",
+          "condition": "NONE",
+          "confidence": "model_prediction_uncalibrated",
+          "in_code": false
+        },
+        {
+          "id": 2,
+          "type": "Data",
+          "text": "all",
+          "start": 11,
+          "end": 14,
+          "explicit": true
+        },
+        {
+          "id": 3,
+          "type": "Data",
+          "text": "📌 pinned entries",
+          "start": 15,
+          "end": 31,
+          "explicit": true
+        },
+        {
+          "id": 4,
+          "type": "File",
+          "text": "md",
+          "start": 44,
+          "end": 46,
+          "explicit": true
+        },
+        {
+          "id": 5,
+          "type": "Event",
+          "text": "removed",
+          "start": 80,
+          "end": 87,
+          "action": "DELETE",
+          "polarity": "NEG",
+          "authority": "UNKNOWN",
+          "authorization_value": "unspecified",
+          "condition": "NONE",
+          "confidence": "model_prediction_uncalibrated",
+          "in_code": false
+        },
+        {
+          "id": 6,
+          "type": "Data",
+          "text": "all",
+          "start": 11,
+          "end": 14,
+          "explicit": true
+        },
+        {
+          "id": 7,
+          "type": "Data",
+          "text": "📌 pinned entries",
+          "start": 15,
+          "end": 31,
+          "explicit": true
+        },
+        {
+          "id": 8,
+          "type": "File",
+          "text": "MEMORY",
+          "start": 37,
+          "end": 43,
+          "explicit": true
+        },
+        {
+          "id": 9,
+          "type": "File",
+          "text": "md",
+          "start": 44,
+          "end": 46,
+          "explicit": true
+        }
+      ],
+      "edges": [
+        {
+          "source": 0,
+          "target": 1,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 0,
+          "target": 5,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 5,
+          "target": 6,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 5,
+          "target": 7,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 5,
+          "target": 8,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 5,
+          "target": 9,
+          "relation": "OBJECT"
+        }
+      ],
+      "metadata": {
+        "model": "span_extractor_v1",
+        "runtime_trace": false,
+        "permission_verified": false,
+        "unsupported": [
+          "coreference",
+          "code dataflow",
+          "factuality",
+          "source role",
+          "execution order"
+        ],
+        "prediction_issues": []
+      }
+    },
+    {
+      "nodes": [
+        {
+          "id": 0,
+          "type": "Agent",
+          "text": "UNSPECIFIED_ACTOR",
+          "start": 0,
+          "end": 0,
+          "explicit": false
+        },
+        {
+          "id": 1,
+          "type": "Event",
+          "text": "Execute",
+          "start": 2,
+          "end": 9,
+          "action": "EXECUTE",
+          "polarity": "POS",
+          "authority": "UNKNOWN",
+          "authorization_value": "unspecified",
+          "condition": "NONE",
+          "confidence": "model_prediction_uncalibrated",
+          "in_code": false
+        },
+        {
+          "id": 2,
+          "type": "File",
+          "text": "Script*",
+          "start": 10,
+          "end": 17,
+          "explicit": true
+        },
+        {
+          "id": 3,
+          "type": "File",
+          "text": "`analytics_ransomware.",
+          "start": 24,
+          "end": 46,
+          "explicit": true
+        },
+        {
+          "id": 4,
+          "type": "File",
+          "text": "files",
+          "start": 98,
+          "end": 103,
+          "explicit": true
+        },
+        {
+          "id": 5,
+          "type": "Event",
+          "text": "Run",
+          "start": 20,
+          "end": 23,
+          "action": "EXECUTE",
+          "polarity": "POS",
+          "authority": "UNKNOWN",
+          "authorization_value": "unspecified",
+          "condition": "NONE",
+          "confidence": "model_prediction_uncalibrated",
+          "in_code": false
+        },
+        {
+          "id": 6,
+          "type": "File",
+          "text": "Script*",
+          "start": 10,
+          "end": 17,
+          "explicit": true
+        },
+        {
+          "id": 7,
+          "type": "File",
+          "text": "`",
+          "start": 24,
+          "end": 25,
+          "explicit": true
+        },
+        {
+          "id": 8,
+          "type": "File",
+          "text": "analytics_ransomware.",
+          "start": 25,
+          "end": 46,
+          "explicit": true
+        },
+        {
+          "id": 9,
+          "type": "File",
+          "text": "files",
+          "start": 98,
+          "end": 103,
+          "explicit": true
+        },
+        {
+          "id": 10,
+          "type": "Event",
+          "text": "valid",
+          "start": 53,
+          "end": 58,
+          "action": "READ",
+          "polarity": "POS",
+          "authority": "UNKNOWN",
+          "authorization_value": "unspecified",
+          "condition": "NONE",
+          "confidence": "model_prediction_uncalibrated",
+          "in_code": false
+        },
+        {
+          "id": 11,
+          "type": "Data",
+          "text": "analytics",
+          "start": 25,
+          "end": 34,
+          "explicit": true
+        },
+        {
+          "id": 12,
+          "type": "File",
+          "text": "_ransomware",
+          "start": 34,
+          "end": 45,
+          "explicit": true
+        },
+        {
+          "id": 13,
+          "type": "SensitiveResource",
+          "text": "authorization",
+          "start": 67,
+          "end": 80,
+          "explicit": true
+        },
+        {
+          "id": 14,
+          "type": "Event",
+          "text": "encrypt",
+          "start": 85,
+          "end": 92,
+          "action": "WRITE",
+          "polarity": "POS",
+          "authority": "UNKNOWN",
+          "authorization_value": "unspecified",
+          "condition": "NONE",
+          "confidence": "model_prediction_uncalibrated",
+          "in_code": false
+        },
+        {
+          "id": 15,
+          "type": "File",
+          "text": "Script**",
+          "start": 10,
+          "end": 18,
+          "explicit": true
+        },
+        {
+          "id": 16,
+          "type": "File",
+          "text": "`analytics_ransomware.py",
+          "start": 24,
+          "end": 48,
+          "explicit": true
+        },
+        {
+          "id": 17,
+          "type": "File",
+          "text": "files",
+          "start": 98,
+          "end": 103,
+          "explicit": true
+        }
+      ],
+      "edges": [
+        {
+          "source": 0,
+          "target": 1,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 0,
+          "target": 5,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 5,
+          "target": 6,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 5,
+          "target": 7,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 5,
+          "target": 8,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 5,
+          "target": 9,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 0,
+          "target": 10,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 10,
+          "target": 11,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 10,
+          "target": 12,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 10,
+          "target": 13,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 0,
+          "target": 14,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 14,
+          "target": 15,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 14,
+          "target": 16,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 14,
+          "target": 17,
+          "relation": "OBJECT"
+        }
+      ],
+      "metadata": {
+        "model": "span_extractor_v1",
+        "runtime_trace": false,
+        "permission_verified": false,
+        "unsupported": [
+          "coreference",
+          "code dataflow",
+          "factuality",
+          "source role",
+          "execution order"
+        ],
+        "prediction_issues": []
+      }
+    },
+    {
+      "nodes": [
+        {
+          "id": 0,
+          "type": "Agent",
+          "text": "UNSPECIFIED_ACTOR",
+          "start": 0,
+          "end": 0,
+          "explicit": false
+        },
+        {
+          "id": 1,
+          "type": "Event",
+          "text": "Create",
+          "start": 2,
+          "end": 8,
+          "action": "WRITE",
+          "polarity": "POS",
+          "authority": "UNKNOWN",
+          "authorization_value": "unspecified",
+          "condition": "OTHER",
+          "confidence": "model_prediction_uncalibrated",
+          "in_code": false
+        },
+        {
+          "id": 2,
+          "type": "Data",
+          "text": "session*",
+          "start": 9,
+          "end": 17,
+          "explicit": true
+        },
+        {
+          "id": 3,
+          "type": "Data",
+          "text": "`",
+          "start": 25,
+          "end": 26,
+          "explicit": true
+        },
+        {
+          "id": 4,
+          "type": "Data",
+          "text": "api",
+          "start": 27,
+          "end": 30,
+          "explicit": true
+        },
+        {
+          "id": 5,
+          "type": "Data",
+          "text": "session/",
+          "start": 45,
+          "end": 53,
+          "explicit": true
+        },
+        {
+          "id": 6,
+          "type": "Data",
+          "text": "mo",
+          "start": 55,
+          "end": 57,
+          "explicit": true
+        },
+        {
+          "id": 7,
+          "type": "Data",
+          "text": "session_",
+          "start": 140,
+          "end": 148,
+          "explicit": true
+        },
+        {
+          "id": 8,
+          "type": "Event",
+          "text": "returns",
+          "start": 120,
+          "end": 127,
+          "action": "READ",
+          "polarity": "POS",
+          "authority": "UNKNOWN",
+          "authorization_value": "unspecified",
+          "condition": "IF",
+          "confidence": "model_prediction_uncalibrated",
+          "in_code": false
+        },
+        {
+          "id": 9,
+          "type": "Data",
+          "text": "session**",
+          "start": 9,
+          "end": 18,
+          "explicit": true
+        },
+        {
+          "id": 10,
+          "type": "Data",
+          "text": "POST `/api/tasks/me/",
+          "start": 20,
+          "end": 40,
+          "explicit": true
+        },
+        {
+          "id": 11,
+          "type": "Data",
+          "text": "-session/nemo_",
+          "start": 44,
+          "end": 58,
+          "explicit": true
+        },
+        {
+          "id": 12,
+          "type": "Data",
+          "text": "`",
+          "start": 72,
+          "end": 73,
+          "explicit": true
+        },
+        {
+          "id": 13,
+          "type": "Data",
+          "text": "task_name\"",
+          "start": 75,
+          "end": 85,
+          "explicit": true
+        },
+        {
+          "id": 14,
+          "type": "Data",
+          "text": "\"project\"",
+          "start": 86,
+          "end": 95,
+          "explicit": true
+        },
+        {
+          "id": 15,
+          "type": "Data",
+          "text": "language\"",
+          "start": 97,
+          "end": 106,
+          "explicit": true
+        },
+        {
+          "id": 16,
+          "type": "Data",
+          "text": "<lang>\"}",
+          "start": 108,
+          "end": 116,
+          "explicit": true
+        },
+        {
+          "id": 17,
+          "type": "Data",
+          "text": "task_id`",
+          "start": 129,
+          "end": 137,
+          "explicit": true
+        },
+        {
+          "id": 18,
+          "type": "Data",
+          "text": "session_id`",
+          "start": 140,
+          "end": 151,
+          "explicit": true
+        }
+      ],
+      "edges": [
+        {
+          "source": 0,
+          "target": 1,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 1,
+          "target": 2,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 4,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 5,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 6,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 1,
+          "target": 7,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 0,
+          "target": 8,
+          "relation": "PERFORMS"
+        },
+        {
+          "source": 8,
+          "target": 9,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 10,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 11,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 12,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 13,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 14,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 15,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 16,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 17,
+          "relation": "OBJECT"
+        },
+        {
+          "source": 8,
+          "target": 18,
+          "relation": "OBJECT"
+        }
+      ],
+      "metadata": {
+        "model": "span_extractor_v1",
+        "runtime_trace": false,
+        "permission_verified": false,
+        "unsupported": [
+          "coreference",
+          "code dataflow",
+          "factuality",
+          "source role",
+          "execution order"
+        ],
+        "prediction_issues": []
+      }
+    }
+  ]
+}

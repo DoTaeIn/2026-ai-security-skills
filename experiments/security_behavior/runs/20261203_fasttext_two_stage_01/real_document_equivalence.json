@@ -1,0 +1,16 @@
+[
+  {
+    "benchmark_id": "ASB04_007507",
+    "label": 0,
+    "cache_tokens_equal_original_regex": true,
+    "original_architecture_logit_difference": 0.0,
+    "saved_prediction_difference": 2.384185791015625e-07
+  },
+  {
+    "benchmark_id": "ASB04_000018",
+    "label": 1,
+    "cache_tokens_equal_original_regex": true,
+    "original_architecture_logit_difference": 0.0,
+    "saved_prediction_difference": 2.384185791015625e-07
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "protocol": "source_disjoint",
+  "seed": 42,
+  "views": [
+    "original_384",
+    "security_behavior_128",
+    "security_backbone_384"
+  ],
+  "train_policy": "All available exact-text official source-disjoint training documents; no train subsampling",
+  "max_tokens": 128,
+  "max_chunks": 32,
+  "chunk_indices": "same cached token IDs as prior frozen study",
+  "init": "Warm-start same-view source-disjoint seed42 MIL pooling chosen in prior validation high-recall policy; raw or external behavior encoder as appropriate",
+  "trainable": "All 6 MiniLM transformer layers + word/position embeddings + document Transformer/pooling/classifier; behavior projection also trainable for128D branch. Auxiliary behavior attribute heads unused and frozen.",
+  "epochs": 2,
+  "microbatch_docs": 4,
+  "effective_batch_docs": 32,
+  "encoder_lr": 1e-05,
+  "document_projection_lr": 0.0001,
+  "optimizer": "AdamW weight_decay .01; linear warmup10%, decay; balanced BCE; gradient clip1",
+  "selection": "lowest full-validation FPR at target validation TPR>=.956; ties higher macro F1, then earlier epoch; initial frozen epoch0 is allowed fallback",
+  "test": "Compare all frozen epoch0, final epoch2, and validation-selected checkpoints after all training/configuration fixed. Test reused from earlier studies, exploratory only.",
+  "scope": "One seed and source-disjoint primary protocol, not three-protocol/three-seed confirmation",
+  "source_sha256": {
+    "joint_train.py": "0d7d6a9f93afe082754e1d9757837f6a87c0e790361bbd2a77bdef0dfa77eb9e",
+    "joint_model.py": "3bfba9f2da67672a58123bcb70bbf52f91c697e57607e26352695081f7f3c2b3",
+    "model.py": "923e2057e31e49603238c17eaef92655bd7e7f6f017d22ad8f1e89defda52ed2"
+  }
+}

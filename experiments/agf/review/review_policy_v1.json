@@ -1,0 +1,10 @@
+{
+  "origin": "LLM individual annotation. reviewed means a coherent first-pass interpretation, not independently verified human gold.",
+  "polarity": "Marks the linguistic negation of the selected behavior. It does not distinguish prohibitions, non-occurrence, inability, or merely quoted claims. Such ambiguity is flagged where material.",
+  "authorization": "required is a procedural condition; explicitly_granted requires an unconditioned text assertion of approval. without approval inside a prohibition is required, not evidence that unauthorized execution occurred.",
+  "if_questions": "Check if / verify whether introduces what is inspected, not an execution prerequisite.",
+  "scope": "Concrete operations, operational descriptions and explicit task directives are annotated. Pure headings, parameter paths, keyword lists and topic references are no-action. Unclear nominalization/example boundaries are marked needs_discussion.",
+  "uncertain": "Provisional events are retained in needs_discussion but excluded from reviewed_silver.jsonl.",
+  "context": "Spans are sentence-local. External referents are described in notes; no invented offsets.",
+  "evaluation": "All 200 were viewed, including test, at user request. No training performed. Do not call this a blind independently human-labeled classifier test set."
+}

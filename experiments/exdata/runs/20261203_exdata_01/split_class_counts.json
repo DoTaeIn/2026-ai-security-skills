@@ -1,0 +1,26 @@
+{
+  "train": {
+    "n": 36338,
+    "normal": 30464,
+    "malicious": 5874,
+    "groups": 22775
+  },
+  "validation": {
+    "n": 4035,
+    "normal": 3382,
+    "malicious": 653,
+    "groups": 2531
+  },
+  "test": {
+    "n": 1384,
+    "normal": 545,
+    "malicious": 839,
+    "groups": 849
+  },
+  "external_eval": {
+    "n": 8103,
+    "normal": 8103,
+    "malicious": 0,
+    "groups": 4922
+  }
+}

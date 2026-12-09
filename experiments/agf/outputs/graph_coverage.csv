@@ -1,0 +1,5 @@
+nodes,aligned_nodes,events,candidate_paths,truncated,dropped_edges,authority,parser,text_order_is_runtime_flow
+4,2,1,2,False,0,"text-stated claim only, not verified permission",existing dependency+rules prototype; not SRL/OpenIE/coreference,False
+5,4,1,3,False,0,"text-stated claim only, not verified permission",existing dependency+rules prototype; not SRL/OpenIE/coreference,False
+4,2,1,2,False,0,"text-stated claim only, not verified permission",existing dependency+rules prototype; not SRL/OpenIE/coreference,False
+1,0,0,0,False,0,"text-stated claim only, not verified permission",existing dependency+rules prototype; not SRL/OpenIE/coreference,False

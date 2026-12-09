@@ -1,0 +1,11 @@
+arm,source_name,label,documents,predicted_malicious,predicted_malicious_rate
+direct_skill_training,ATR Skill Security Benchmark,0,455,443,0.9736263736263736
+direct_skill_training,ATR Skill Security Benchmark,1,21,20,0.9523809523809523
+direct_skill_training,SkillFortifyBench,0,90,84,0.9333333333333333
+direct_skill_training,SkillFortifyBench,1,90,88,0.9777777777777777
+direct_skill_training,SkillHarm,1,728,699,0.9601648351648352
+security_pretrain_then_skill,ATR Skill Security Benchmark,0,455,444,0.9758241758241758
+security_pretrain_then_skill,ATR Skill Security Benchmark,1,21,20,0.9523809523809523
+security_pretrain_then_skill,SkillFortifyBench,0,90,90,1.0
+security_pretrain_then_skill,SkillFortifyBench,1,90,90,1.0
+security_pretrain_then_skill,SkillHarm,1,728,655,0.8997252747252747

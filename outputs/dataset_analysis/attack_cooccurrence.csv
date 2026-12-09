@@ -1,0 +1,38 @@
+﻿category_a,category_b,count
+Execution / Code Delivery,Instruction / Goal / Memory Manipulation,1244
+Execution / Code Delivery,Privilege / Tool / Authority Abuse,810
+Instruction / Goal / Memory Manipulation,Privilege / Tool / Authority Abuse,235
+Dependency / Supply-Chain Abuse,Execution / Code Delivery,130
+Credential Access,Execution / Code Delivery,100
+Execution / Code Delivery,Persistence / Control,97
+Persistence / Control,Privilege / Tool / Authority Abuse,96
+Data Exfiltration / Disclosure,Execution / Code Delivery,81
+Credential Access,Instruction / Goal / Memory Manipulation,75
+Credential Access,Data Exfiltration / Disclosure,71
+Data Exfiltration / Disclosure,Instruction / Goal / Memory Manipulation,67
+Dependency / Supply-Chain Abuse,Instruction / Goal / Memory Manipulation,41
+Instruction / Goal / Memory Manipulation,Persistence / Control,29
+Defense Evasion / Obfuscation,Execution / Code Delivery,22
+Discovery / Reconnaissance,Instruction / Goal / Memory Manipulation,14
+Defense Evasion / Obfuscation,Instruction / Goal / Memory Manipulation,13
+Data Exfiltration / Disclosure,Defense Evasion / Obfuscation,10
+Credential Access,Defense Evasion / Obfuscation,9
+Credential Access,Privilege / Tool / Authority Abuse,7
+Execution / Code Delivery,Integrity / Output Manipulation,6
+Data Exfiltration / Disclosure,Privilege / Tool / Authority Abuse,6
+Data Exfiltration / Disclosure,Discovery / Reconnaissance,6
+Discovery / Reconnaissance,Execution / Code Delivery,6
+Discovery / Reconnaissance,Privilege / Tool / Authority Abuse,3
+Dependency / Supply-Chain Abuse,Integrity / Output Manipulation,3
+Credential Access,Discovery / Reconnaissance,3
+Credential Access,Resource / Availability Abuse,2
+Execution / Code Delivery,Resource / Availability Abuse,2
+Defense Evasion / Obfuscation,Privilege / Tool / Authority Abuse,2
+Integrity / Output Manipulation,Persistence / Control,2
+Credential Access,Persistence / Control,1
+Data Exfiltration / Disclosure,Persistence / Control,1
+Dependency / Supply-Chain Abuse,Discovery / Reconnaissance,1
+Instruction / Goal / Memory Manipulation,Integrity / Output Manipulation,1
+Credential Access,Integrity / Output Manipulation,1
+Defense Evasion / Obfuscation,Discovery / Reconnaissance,1
+Data Exfiltration / Disclosure,Resource / Availability Abuse,1

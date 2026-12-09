@@ -1,0 +1,4 @@
+protocol,train,test,macro_f1,recall,fpr,scope
+random,6814,1947,0.9315165874145137,0.9653333333333334,0.09619686800894854,fixed official baseline test reproduction; not candidate selection
+m_structural_disjoint,6814,1947,0.9148480209927837,0.946,0.0894854586129754,fixed official baseline test reproduction; not candidate selection
+source_disjoint,7510,1384,0.6653288836064596,0.9558998808104887,0.6238532110091743,fixed official baseline test reproduction; not candidate selection

@@ -1,0 +1,29 @@
+{
+  "neural": [
+    {
+      "model": "fasttext_original",
+      "selected_epoch": 2,
+      "threshold": -2.3986730575561523,
+      "validation_target_fpr": 0.34210526315789475,
+      "validation_macro_f1": 0.799525277909556
+    },
+    {
+      "model": "minilm384",
+      "selected_epoch": 2,
+      "threshold": -1.8547061681747437,
+      "validation_target_fpr": 0.06859846244825547,
+      "validation_macro_f1": 0.932145359340548
+    }
+  ],
+  "svm_threshold": -0.2629803497401334,
+  "evaluation_sets": [
+    "test",
+    "external_eval",
+    "pooled_holdout"
+  ],
+  "policies": [
+    "high_recall",
+    "default_0"
+  ],
+  "selection_used_test": false
+}
