@@ -195,7 +195,7 @@ function renderTruth() {
   reference.hidden = !state.showTruth;
   if (!state.showTruth) { reference.textContent = ""; return; }
   const error = modelError(trace, activeFrame().decision);
-  reference.innerHTML = `${t("trueLabel")} <strong>${escapeHtml(classLabel(trace.true_label))}</strong>${error ? ` · <strong class="model-error">${escapeHtml(error)}</strong>` : ""}`;
+  reference.innerHTML = `<span>${t("trueLabel")} <strong>${escapeHtml(classLabel(trace.true_label))}</strong></span><strong class="model-error">${escapeHtml(error)}</strong>`;
 }
 
 function renderEvidence(trace, frame, decision) {
@@ -228,7 +228,7 @@ function renderEvidence(trace, frame, decision) {
   byId("multi-step").dataset.idle = String(!decision.multi_called);
   setText("multi-score", t(decision.multi_called ? "multiCount" : "multiSkipped"));
   setText("multi-route", multiRoute(decision));
-  byId("multi-summary").hidden = !decision.multi_called;
+  byId("multi-summary").inert = !decision.multi_called;
   if (decision.multi_called) {
     const rankedAttacks = Object.entries(decision.attack_scores).filter(([name]) => name !== "benign");
     const [topAttack] = rankedAttacks.reduce((top, candidate) => candidate[1] > top[1] ? candidate : top);
@@ -304,11 +304,11 @@ function renderOperator() {
   if (action.disposition === "release") { summary = "operatorReleased"; tag = "statusRelease"; }
   if (action.disposition === "escalate") { summary = "operatorEscalated"; tag = "statusEscalate"; }
 
-  byId("operator-actions").hidden = decision.verdict === "NORMAL";
+  byId("operator-actions").inert = decision.verdict === "NORMAL";
   byId("ack").disabled = decision.verdict === "NORMAL" || Boolean(action.acknowledged) || Boolean(action.disposition);
   const canResolve = decision.verdict === "CAUTION" && !action.disposition;
   for (const id of ["release", "escalate"]) {
-    byId(id).hidden = decision.verdict !== "CAUTION";
+    byId(id).inert = decision.verdict !== "CAUTION";
     byId(id).disabled = !canResolve;
   }
   setText("operator-summary", t(summary));

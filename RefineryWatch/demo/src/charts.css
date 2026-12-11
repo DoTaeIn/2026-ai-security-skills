@@ -146,13 +146,28 @@
 }
 
 .rw-gantt-detail {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 8ch max-content max-content 1fr;
   gap: 4px 11px;
   align-items: baseline;
   color: var(--rw-quiet);
   font-size: 14px;
   line-height: 1.35;
+}
+
+/* Allocate detail rows by panel width, independent of the current verdict and score. */
+@container replay (max-width: 1060px) {
+  .rw-gantt-controls { grid-template-columns: 1fr; gap: 0; }
+  .rw-gantt-detail { grid-template-columns: 8ch minmax(0, 1fr) auto; }
+  .rw-chart-time { grid-column: 1 / -1; grid-row: 2; }
+  .rw-chart-route { grid-column: 3; grid-row: 1; }
+}
+@container replay (max-width: 500px) {
+  .rw-gantt-detail { grid-template-columns: 8ch minmax(0, 1fr); }
+  .rw-chart-route { grid-column: 1 / -1; grid-row: 3; }
+}
+@container replay (max-width: 365px) {
+  .rw-chart-time { min-block-size: 2lh; }
 }
 
 .rw-chart-status {

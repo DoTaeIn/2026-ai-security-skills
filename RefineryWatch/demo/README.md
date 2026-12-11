@@ -27,3 +27,5 @@ node demo/verify_runtime.cjs
 ```
 
 검증기는 7 × 50개 연속창과 동일 시각 비교창 10개에 대해 브라우저의 모델 호출, 확률, 분기, 판정을 Python 실험 결과와 대조합니다.
+
+화면 배치는 Playwright와 Chromium이 설치된 환경에서 `node demo/verify_layout.cjs`로 검증합니다. 시스템 Chrome을 사용하려면 `CHROME_BIN`에 실행 파일 경로를 지정합니다. 이 검사는 6개 화면 크기와 두 언어에서 각 구간을 이동하며 공정도, 판정 카드, 타임라인의 좌표와 크기를 비교하고 자동 재생도 확인합니다.
