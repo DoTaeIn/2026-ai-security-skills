@@ -1,0 +1,6 @@
+/rebuild*/
+/results/*_scores.csv.gz
+/results/*_by_device_record.csv.gz
+/results/captures.csv
+/results/excluded_windows.csv
+/results/models/

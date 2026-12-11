@@ -1,0 +1,108 @@
+{
+  "dataset": "DataSense team combined_dataset.csv",
+  "source_url": "https://www.unb.ca/cic/datasets/iiot-dataset-2025.html",
+  "source_sha256": "4db33c7b73a6e715d1b4484f4d4c77747a5e9355abf70c394c043cd27579a9f9",
+  "source_bytes": 3302457978,
+  "source_rows": 685671,
+  "retained_rows": 680655,
+  "excluded_windows": 5016,
+  "excluded_by_reason": {
+    "normal_partition_guard": 4864,
+    "crosses_normal_block": 152
+  },
+  "feature_columns": [
+    "network_packets_all_count",
+    "network_packets_dst_count",
+    "network_packets_src_count",
+    "network_packet-size_avg",
+    "network_packet-size_min",
+    "network_packet-size_max",
+    "network_packet-size_std_deviation",
+    "network_tcp-flags-ack_count",
+    "network_tcp-flags-fin_count",
+    "network_tcp-flags-psh_count",
+    "network_tcp-flags-rst_count",
+    "network_tcp-flags-syn_count",
+    "network_tcp-flags-urg_count",
+    "network_time-delta_avg",
+    "network_time-delta_min",
+    "network_time-delta_max",
+    "network_time-delta_std_deviation",
+    "network_ip-length_avg",
+    "network_ip-length_min",
+    "network_ip-length_max",
+    "network_ip-length_std_deviation",
+    "network_payload-length_avg",
+    "network_payload-length_min",
+    "network_payload-length_max",
+    "network_payload-length_std_deviation",
+    "network_ports_all_count",
+    "network_ports_dst_count",
+    "network_ports_src_count",
+    "network_protocols_all_count",
+    "network_protocols_dst_count",
+    "network_protocols_src_count"
+  ],
+  "nonfinite_feature_values": 0,
+  "all_zero_feature_rows": 137326,
+  "normal_recordings": 1,
+  "normal_block_seconds": 720,
+  "separation_seconds": 10,
+  "captures_by_truth_partition": {
+    "benign": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    },
+    "bruteforce": {
+      "train": 5,
+      "validation": 1,
+      "test": 2
+    },
+    "ddos": {
+      "train": 176,
+      "validation": 59,
+      "test": 59
+    },
+    "dos": {
+      "train": 192,
+      "validation": 64,
+      "test": 64
+    },
+    "malware": {
+      "train": 10,
+      "validation": 3,
+      "test": 3
+    },
+    "mitm": {
+      "train": 36,
+      "validation": 12,
+      "test": 12
+    },
+    "recon": {
+      "train": 140,
+      "validation": 46,
+      "test": 47
+    },
+    "web": {
+      "train": 3,
+      "validation": 1,
+      "test": 1
+    }
+  },
+  "rows_by_partition": {
+    "train": 436659,
+    "validation": 123444,
+    "test": 120552
+  },
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "train_and_score_seconds": 13.315
+}

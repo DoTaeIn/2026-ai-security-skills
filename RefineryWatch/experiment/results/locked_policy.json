@@ -1,0 +1,344 @@
+{
+  "example": {
+    "low": 0.15,
+    "atk": 0.38,
+    "benign_safe": 0.6,
+    "strong_attack": 0.65,
+    "benign_cap": 0.3,
+    "type_min": 0.45,
+    "type_gap": 0.15
+  },
+  "selected": {
+    "low": 0.115,
+    "atk": 0.93,
+    "benign_safe": 0.6,
+    "strong_attack": 0.65,
+    "benign_cap": 0.3,
+    "type_min": 0.45,
+    "type_gap": 0.15
+  },
+  "selection": {
+    "evaluated": 7821,
+    "feasible": 2614,
+    "protected": [
+      "attack_normal",
+      "capture_missed",
+      "capture_without_urgent"
+    ],
+    "grid": {
+      "low_min": 0.0,
+      "low_max": 1.0,
+      "atk_min": 0.0,
+      "atk_max": 1.0,
+      "universal_step": 0.01,
+      "extra_low_min": 0.025,
+      "extra_low_max": 0.355,
+      "extra_low_step": 0.01,
+      "equality_allowed": false
+    },
+    "minimum_loss_pairs": [
+      {
+        "low": 0.115,
+        "atk": 0.93
+      }
+    ],
+    "nearby_selected_lower": [
+      {
+        "low": 0.09,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47610
+      },
+      {
+        "low": 0.095,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47772
+      },
+      {
+        "low": 0.1,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47857
+      },
+      {
+        "low": 0.105,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47745
+      },
+      {
+        "low": 0.11,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47269
+      },
+      {
+        "low": 0.115,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47267
+      },
+      {
+        "low": 0.12,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47417
+      },
+      {
+        "low": 0.125,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47395
+      },
+      {
+        "low": 0.13,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47484
+      },
+      {
+        "low": 0.135,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47461
+      },
+      {
+        "low": 0.14,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47440
+      }
+    ],
+    "nearby_selected_upper": [
+      {
+        "low": 0.115,
+        "atk": 0.88,
+        "feasible": true,
+        "loss": 47313
+      },
+      {
+        "low": 0.115,
+        "atk": 0.89,
+        "feasible": true,
+        "loss": 47330
+      },
+      {
+        "low": 0.115,
+        "atk": 0.9,
+        "feasible": true,
+        "loss": 47325
+      },
+      {
+        "low": 0.115,
+        "atk": 0.91,
+        "feasible": true,
+        "loss": 47289
+      },
+      {
+        "low": 0.115,
+        "atk": 0.92,
+        "feasible": true,
+        "loss": 47287
+      },
+      {
+        "low": 0.115,
+        "atk": 0.93,
+        "feasible": true,
+        "loss": 47267
+      },
+      {
+        "low": 0.115,
+        "atk": 0.94,
+        "feasible": true,
+        "loss": 47269
+      },
+      {
+        "low": 0.115,
+        "atk": 0.95,
+        "feasible": true,
+        "loss": 47813
+      },
+      {
+        "low": 0.115,
+        "atk": 0.96,
+        "feasible": true,
+        "loss": 47803
+      },
+      {
+        "low": 0.115,
+        "atk": 0.97,
+        "feasible": true,
+        "loss": 47795
+      },
+      {
+        "low": 0.115,
+        "atk": 0.98,
+        "feasible": true,
+        "loss": 47803
+      }
+    ],
+    "loss_weights": {
+      "attack_normal": 20,
+      "attack_caution": 2,
+      "benign_attack": 5,
+      "benign_caution": 1
+    },
+    "objective": "Validation window loss with no increase in attack-window misses, attack-capture misses, or attack captures without an urgent verdict, versus the example.",
+    "validation_example": {
+      "attack_normal": 1178,
+      "attack_caution": 1006,
+      "attack_attack": 43588,
+      "benign_attack": 1739,
+      "benign_caution": 21350,
+      "capture_missed": 0,
+      "capture_without_urgent": 0,
+      "all_caution": 22356,
+      "multi_called": 69924,
+      "loss": 55617
+    },
+    "validation_selected": {
+      "low": 0.115,
+      "atk": 0.93,
+      "feasible": true,
+      "attack_normal": 927,
+      "attack_caution": 1882,
+      "attack_attack": 42963,
+      "benign_attack": 468,
+      "benign_caution": 22623,
+      "capture_missed": 0,
+      "capture_without_urgent": 0,
+      "all_caution": 24505,
+      "multi_called": 74777,
+      "loss": 47267,
+      "selected": true,
+      "is_example": false
+    },
+    "fixed_alternatives": [
+      {
+        "low": 0.05,
+        "atk": 0.38,
+        "feasible": true,
+        "attack_normal": 787,
+        "attack_caution": 1321,
+        "attack_attack": 43664,
+        "benign_attack": 1845,
+        "benign_caution": 24655,
+        "capture_missed": 0,
+        "capture_without_urgent": 0,
+        "all_caution": 25976,
+        "multi_called": 92867,
+        "loss": 52262,
+        "selected": false,
+        "is_example": false
+      },
+      {
+        "low": 0.1,
+        "atk": 0.38,
+        "feasible": true,
+        "attack_normal": 891,
+        "attack_caution": 1249,
+        "attack_attack": 43632,
+        "benign_attack": 1797,
+        "benign_caution": 22548,
+        "capture_missed": 0,
+        "capture_without_urgent": 0,
+        "all_caution": 23797,
+        "multi_called": 76849,
+        "loss": 51851,
+        "selected": false,
+        "is_example": false
+      },
+      {
+        "low": 0.15,
+        "atk": 0.38,
+        "feasible": true,
+        "attack_normal": 1178,
+        "attack_caution": 1006,
+        "attack_attack": 43588,
+        "benign_attack": 1739,
+        "benign_caution": 21350,
+        "capture_missed": 0,
+        "capture_without_urgent": 0,
+        "all_caution": 22356,
+        "multi_called": 69924,
+        "loss": 55617,
+        "selected": false,
+        "is_example": true
+      },
+      {
+        "low": 0.16,
+        "atk": 0.38,
+        "feasible": false,
+        "attack_normal": 1418,
+        "attack_caution": 768,
+        "attack_attack": 43586,
+        "benign_attack": 1734,
+        "benign_caution": 15410,
+        "capture_missed": 0,
+        "capture_without_urgent": 0,
+        "all_caution": 16178,
+        "multi_called": 63187,
+        "loss": 53976,
+        "selected": false,
+        "is_example": false
+      },
+      {
+        "low": 0.15,
+        "atk": 0.5,
+        "feasible": false,
+        "attack_normal": 1184,
+        "attack_caution": 1096,
+        "attack_attack": 43492,
+        "benign_attack": 1040,
+        "benign_caution": 21660,
+        "capture_missed": 0,
+        "capture_without_urgent": 0,
+        "all_caution": 22756,
+        "multi_called": 69924,
+        "loss": 52732,
+        "selected": false,
+        "is_example": false
+      },
+      {
+        "low": 0.25,
+        "atk": 0.6,
+        "feasible": false,
+        "attack_normal": 2095,
+        "attack_caution": 215,
+        "attack_attack": 43462,
+        "benign_attack": 775,
+        "benign_caution": 1123,
+        "capture_missed": 0,
+        "capture_without_urgent": 0,
+        "all_caution": 1338,
+        "multi_called": 46702,
+        "loss": 47328,
+        "selected": false,
+        "is_example": false
+      }
+    ],
+    "alternate_cost_sensitivity": {
+      "miss_40": {
+        "low": 0.0,
+        "atk": 0.88,
+        "validation_cost": 62302
+      },
+      "urgent_10": {
+        "low": 0.115,
+        "atk": 0.93,
+        "validation_cost": 49607
+      },
+      "review_2": {
+        "low": 0.145,
+        "atk": 0.93,
+        "validation_cost": 69750
+      },
+      "equal_benign_2": {
+        "low": 0.145,
+        "atk": 0.46,
+        "validation_cost": 67050
+      }
+    }
+  }
+}

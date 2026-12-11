@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#131a1c">
+<meta name="description" content="An offline test replay of a two-stage security monitor for a conceptual crude distillation unit.">
+<title>RefineryWatch | Monitoring console</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #111719;
+  --panel: #192123;
+  --map: #141d1e;
+  --line: #344245;
+  --line-soft: #29373a;
+  --text: #f2f5ef;
+  --muted: #a7b5b3;
+  --faint: #81938f;
+  --accent: #d9f8a3;
+  --normal: #b5e796;
+  --hold: #f9c975;
+  --urgent: #ffa19a;
+  --error: #a8cdf4;
+  --process: #d6a765;
+  --telemetry: #7ccccc;
+  --control: #a6b99d;
+  --safety: #c98d83;
+  --font: "Aptos", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); min-width: 320px; }
+button, select { font: inherit; }
+button, select, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+button:focus-visible, select:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+a { color: var(--accent); }
+.skip-link { position: absolute; z-index: 4; left: 12px; top: 8px; transform: translateY(-200%); background: var(--accent); color: var(--bg); padding: 10px 16px; }
+.skip-link:focus { transform: none; }
+.masthead { height: 61px; border-bottom: 1px solid var(--line-soft); }
+.shell { max-width: 1740px; margin: 0 auto; padding: 0 33px; }
+.masthead .shell { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--text); font-size: 21px; font-weight: 750; letter-spacing: -.8px; }
+.brand-mark { display: grid; grid-template-columns: 4px 4px 4px; gap: 3px; align-items: center; justify-content: center; height: 33px; width: 33px; border: 1px solid #b7d88965; border-radius: 7px; background: #2a3629; }
+.brand-mark i { display: block; border-radius: 1px; height: 12px; background: var(--accent); transform: skewY(-21deg); }
+.brand-mark i:nth-child(2) { height: 18px; }
+.brand-mark i:nth-child(3) { height: 9px; }
+.top-actions { display: flex; align-items: center; gap: 14px; }
+.offline { color: var(--muted); font: 650 10.5px var(--mono); letter-spacing: .065em; text-transform: uppercase; white-space: nowrap; }
+.offline i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-right: 5px; box-shadow: 0 0 0 3px #d9f8a322; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 37px; border: 1px solid #455653; border-radius: 6px; padding: 6px 12px; background: #222e2d; color: var(--text); font-size: 12px; font-weight: 650; line-height: 1.2; transition: background .16s, border-color .16s; }
+.button:hover:not(:disabled) { background: #32413f; border-color: #72857b; }
+.button:disabled { opacity: .39; }
+.button.quiet { background: transparent; color: var(--muted); }
+.button.quiet:hover:not(:disabled) { color: var(--text); }
+.button.primary { background: var(--accent); color: #1b2914; border-color: var(--accent); }
+.button.primary:hover:not(:disabled) { background: #edffd1; }
+.button.release { color: var(--normal); }
+.button.escalate { color: var(--urgent); }
+.button.icon { width: 37px; padding: 0; font-size: 17px; }
+.intro { display: flex; align-items: end; justify-content: space-between; gap: 24px; padding: 24px 0 22px; }
+h1, h2, h3, p { margin: 0; }
+.kicker { color: var(--accent); font: 700 10px var(--mono); letter-spacing: .11em; text-transform: uppercase; }
+h1 { margin: 6px 0 7px; font-size: clamp(26px, 3vw, 46px); line-height: 1; font-weight: 690; letter-spacing: -.054em; }
+.subtitle { color: var(--muted); font-size: 14px; }
+.scenario-picker { display: grid; align-content: end; gap: 7px; min-width: 270px; }
+.scenario-picker label, .field-label { color: var(--muted); font: 650 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+select { border: 1px solid #4d605a; border-radius: 6px; color: var(--text); background: #222f2d; width: 100%; padding: 9px 11px; min-height: 38px; }
+.workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(350px, 29%); gap: 15px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.panel-header { min-height: 55px; display: flex; align-items: center; justify-content: space-between; padding: 10px 15px; gap: 9px; }
+.panel-header h2 { font-size: 17px; line-height: 1.2; font-weight: 720; letter-spacing: -.025em; }
+.panel-header p { color: var(--muted); font-size: 11px; margin-top: 4px; }
+.tag { display: inline-flex; align-items: center; gap: 6px; padding: 5px 7px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); white-space: nowrap; font: 650 9.5px var(--mono); letter-spacing: .035em; text-transform: uppercase; }
+.map-scroll { overflow-x: auto; overflow-y: hidden; position: relative; background: var(--map); border-block: 1px solid var(--line-soft); scrollbar-color: #506462 #1a2524; }
+.diagram { position: relative; isolation: isolate; min-width: 690px; aspect-ratio: 1000 / 344; }
+#plant-drawing { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scope-name { position: absolute; left: 22%; top: 5.38%; color: #b8d5ae; font: 660 clamp(8px,.78vw,11px) var(--mono); letter-spacing: .09em; text-transform: uppercase; background: #1b2725; padding: 0 5px; }
+.map-node { position: absolute; top: 14.6%; left: var(--x); width: var(--w); height: 43.2%; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 4px; padding: 7px 8px 8px; border: 1px solid transparent; border-radius: 8px; text-align: left; background: transparent; color: var(--text); overflow: hidden; }
+.map-node:hover { border-color: #9baaa66b; background: #eafff509; }
+.map-node[data-selected="true"] { border-color: #cddbd988; }
+.map-node .area { display: block; position: absolute; top: 8px; left: 8px; color: #cfc4af; font: 650 clamp(7px,.72vw,10px) var(--mono); letter-spacing: .015em; text-transform: uppercase; }
+.map-node .node-label { font-size: clamp(10px, 1vw, 14px); letter-spacing: -.015em; line-height: 1.17; font-weight: 760; }
+.map-node .node-sub { color: var(--muted); font: 540 clamp(7.5px,.73vw,10px) var(--mono); line-height: 1.11; }
+.map-node[data-active="true"] { border-color: var(--status); box-shadow: inset 0 0 22px color-mix(in srgb, var(--status) 13%, transparent); }
+.map-node[data-active="true"] .area { color: var(--status); }
+.map-node[data-active="true"] .area::before { content: ""; width: 6px; height: 6px; border-radius: 50%; display: inline-block; margin-right: 5px; background: var(--status); }
+.map-service { position: absolute; top: 76%; left: var(--x); width: var(--w); height: 17%; padding: 6px 8px; background: transparent; color: var(--text); border: 1px solid transparent; border-radius: 8px; text-align: left; overflow: hidden; }
+.map-service:hover, .map-service[data-selected="true"] { border-color: #cddbd988; }
+.map-service .service-title { display: block; margin-bottom: 2px; font-weight: 700; font-size: clamp(10px, 1vw, 14px); }
+.map-service .service-sub { display: block; color: var(--muted); font-size: clamp(8px,.76vw,11px); }
+.map-service .service-title, .map-service .service-sub { margin-left: 24px; }
+.map-service[data-active="true"] { color: var(--status); }
+.map-footer { padding: 10px 15px 11px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 14px; row-gap: 8px; }
+.map-scroll-hint { display: none; color: var(--muted); font-size: 11px; }
+.map-legend { display: flex; gap: 11px; align-items: center; flex-wrap: wrap; }
+.map-legend span { color: var(--muted); display: inline-flex; gap: 5px; align-items: center; font-size: 10px; white-space: nowrap; }
+.legend-line { position: relative; display: inline-block; width: 15px; border-top: 2px solid var(--process); }
+.legend-line.telemetry { border-top: 2px dashed var(--telemetry); }
+.legend-line.control { border-top: 2px dotted var(--control); }
+.legend-line.safety { border-top: 2px dashed var(--safety); }
+#asset-note { color: var(--muted); font-size: 11px; }
+#asset-note strong { color: var(--text); font-weight: 670; }
+[data-state="NORMAL"] { --status: var(--normal); }
+[data-state="CAUTION"] { --status: var(--hold); }
+[data-state="ATTACK"] { --status: var(--urgent); }
+[data-state="ERROR"] { --status: var(--error); }
+.evidence { display: flex; flex-direction: column; }
+.evidence .panel-header .button { min-height: 30px; padding-inline: 8px; }
+.evidence-body { padding: 0 14px 13px; display: grid; grid-template-rows: auto auto 1fr; flex: 1; }
+.verdict-card { display: flex; align-items: center; gap: 10px; min-height: 61px; padding: 9px 11px; border: 1px solid color-mix(in srgb, var(--status) 45%, var(--line)); border-radius: 7px; background: color-mix(in srgb, var(--status) 9%, var(--panel)); }
+.verdict-symbol { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid color-mix(in srgb, var(--status) 70%, var(--line)); border-radius: 5px; color: var(--status); background: color-mix(in srgb, var(--status) 10%, transparent); font: 700 18px var(--mono); flex: 0 0 34px; }
+.verdict-card h3 { color: var(--status); font-size: 20px; line-height: 1.03; letter-spacing: -.035em; }
+.verdict-card p { margin-top: 5px; color: #d5dcd7; font-size: 11px; line-height: 1.15; }
+.route { padding: 9px 0 8px; }
+.route-step { position: relative; margin-left: 9px; padding: 5px 1px 7px 15px; border-left: 1px solid #5b7169; }
+.route-step:last-child { border-left-color: transparent; }
+.route-step::before { position: absolute; content: ""; left: -4px; top: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--telemetry); }
+.route-step[data-idle="true"]::before { background: #62746e; }
+.route-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.route-head h3 { font-size: 13px; letter-spacing: -.015em; }
+.route-score { font: 700 13px var(--mono); color: var(--text); white-space: nowrap; }
+.route-step p { color: var(--muted); font-size: 11px; line-height: 1.3; margin-top: 3px; }
+.route-step #multi-summary { font: 660 10.5px/1.3 var(--mono); color: #dce5dc; margin-top: 5px; }
+.operator { align-self: end; border-top: 1px solid var(--line-soft); padding-top: 10px; }
+.operator-header { display: flex; align-items: center; justify-content: space-between; gap: 7px; }
+.operator h3 { font-size: 13px; font-weight: 720; }
+.operator .tag { padding: 3px 5px; font-size: 8px; }
+.operator p { color: var(--muted); font-size: 11px; line-height: 1.33; margin: 6px 0 7px; }
+.operator-actions { display: flex; flex-wrap: wrap; gap: 5px; }
+.operator-actions .button { min-height: 32px; padding-inline: 8px; font-size: 11px; }
+.replay { margin-top: 15px; }
+.replay .panel-header { min-height: 49px; }
+.replay-controls { display: flex; align-items: center; gap: 6px; }
+.replay-controls .button { min-height: 33px; }
+.replay-controls .icon { width: 33px; }
+.replay-controls #play { width: 79px; }
+.replay-controls select { min-height: 33px; width: auto; font: 650 11px var(--mono); padding: 6px; }
+.timeline { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 5px; padding: 0 15px; }
+.tick { position: relative; background: #222c2d; border: 1px solid var(--line); border-radius: 5px; color: var(--muted); min-height: 42px; padding: 4px 4px 6px; font: 650 11px var(--mono); text-align: center; display: grid; place-items: center; gap: 2px; }
+.tick:hover { background: #2f3d3b; }
+.tick[aria-current="step"] { border-color: var(--status); color: var(--text); background: color-mix(in srgb, var(--status) 14%, var(--panel)); }
+.tick .mini { color: var(--status); font: 700 9px var(--mono); text-transform: uppercase; margin-bottom: 1px; white-space: nowrap; }
+.replay-footer { min-height: 42px; display: flex; align-items: center; justify-content: space-between; gap: 8px 15px; flex-wrap: wrap; padding: 8px 15px; }
+.replay-footer p { color: var(--muted); font-size: 11px; line-height: 1.3; }
+.truth-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.replay-footer strong { color: var(--text); font-weight: 680; }
+.replay-footer strong.model-error { color: var(--hold); }
+.replay-footer .trace-meta { font-family: var(--mono); font-size: 10.5px; }
+.link-button { color: var(--accent); border: 0; background: transparent; padding: 5px 0 5px 5px; font-size: 11px; font-weight: 670; }
+.link-button:hover { text-decoration: underline; }
+.site-footer { display: flex; justify-content: space-between; gap: 5px 20px; flex-wrap: wrap; padding: 13px 0 16px; color: var(--faint); font-size: 11px; line-height: 1.4; }
+.site-footer span:last-child { font-family: var(--mono); font-size: 10px; }
+dialog { width: min(585px, calc(100% - 28px)); max-height: calc(100% - 25px); border: 1px solid #597168; border-radius: 11px; padding: 0; background: #1b2425; color: var(--text); box-shadow: 0 15px 55px #0007; }
+dialog::backdrop { background: #091112ce; }
+.dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 17px; border-bottom: 1px solid var(--line); }
+.dialog-header h2 { font-size: 20px; }
+.dialog-body { padding: 14px 17px 17px; font-size: 13px; line-height: 1.5; }
+.dialog-body h3 { font-size: 14px; margin: 12px 0 4px; }
+.dialog-body h3:first-child { margin-top: 0; }
+.dialog-body p + p { margin-top: 9px; }
+.dialog-body p, .dialog-body li { color: #c4d0cc; }
+.dialog-body strong { color: var(--text); }
+.evidence-summary { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 7px 12px; margin: 8px 0 12px; }
+.evidence-summary div { background: #222e2e; border: 1px solid var(--line); border-radius: 5px; padding: 7px 9px; overflow-wrap: anywhere; }
+.evidence-summary dt { color: var(--muted); font-size: 10px; }
+.evidence-summary dd { margin: 0; font: 650 12px/1.4 var(--mono); }
+.bar-row { display: grid; grid-template-columns: minmax(90px, 1fr) minmax(50px, 2fr) 64px; gap: 8px; align-items: center; margin: 5px 0; }
+.bar-row meter { width: 100%; height: 14px; accent-color: var(--telemetry); }
+.bar-row b { font: 640 11px var(--mono); text-align: right; }
+.dialog-body .log { margin: 0; padding-left: 18px; }
+.dialog-body .log li { margin: 8px 0; }
+#ready[hidden], .operator-actions[hidden], #multi-summary[hidden] { display: none; }
+#empty { margin: 24px 0; padding: 20px; }
+#empty[hidden] { display: none; }
+@media (min-width: 1550px) {
+  .shell { padding-inline: 38px; }
+  .map-footer { padding-block: 13px; }
+  .panel-header { padding-inline: 17px; }
+  .operator p, .route-step p, .verdict-card p { font-size: 12px; }
+  .evidence-body { padding-inline: 16px; }
+}
+@media (max-width: 1110px) {
+  .shell { padding-inline: 18px; }
+  .workspace { grid-template-columns: minmax(0, 1fr) minmax(315px, 31%); gap: 10px; }
+}
+@media (max-width: 855px) {
+  .workspace { grid-template-columns: 1fr; }
+  .intro { align-items: flex-start; }
+  .map-footer { min-height: 45px; }
+  .operator { padding-bottom: 3px; }
+  .operator-actions .button, .panel-header .button { min-height: 38px; }
+}
+@media (max-width: 725px) { .map-scroll-hint { display: block; width: 100%; } }
+@media (max-width: 560px) {
+  .shell { padding-inline: 11px; }
+  .masthead { height: 57px; }
+  .brand { font-size: 17px; gap: 7px; }
+  .brand-mark { width: 27px; height: 27px; }
+  .top-actions { gap: 0; }
+  .offline { display: none; }
+  .intro { display: grid; gap: 15px; padding: 19px 0 15px; }
+  .scenario-picker { min-width: 0; }
+  .panel-header { padding-inline: 10px; }
+  .evidence-body, .map-footer { padding-inline: 10px; }
+  .timeline { grid-template-columns: repeat(5,minmax(0,1fr)); padding-inline: 10px; }
+  .tick { min-height: 44px; }
+  .replay .panel-header { flex-wrap: wrap; }
+  .replay-footer { padding-inline: 10px; }
+  .site-footer { padding-block: 10px; }
+  button.button, select, .link-button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0s !important; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to replay</a>
+<header class="masthead">
+  <div class="shell">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>RefineryWatch</div>
+    <div class="top-actions">
+      <span class="offline"><i></i>Offline replay</span>
+      <button type="button" class="button quiet" id="sources-open">Source notes</button>
+    </div>
+  </div>
+</header>
+<main id="content" class="shell">
+  <section class="intro" aria-labelledby="title">
+    <div>
+      <p class="kicker">CDU 1 · Security operations</p>
+      <h1 id="title">Refinery monitoring console</h1>
+      <p class="subtitle">Replay a test record through the binary gate and multiclass verification.</p>
+    </div>
+    <div class="scenario-picker">
+      <label for="scenario">Replay case</label>
+      <select id="scenario" disabled></select>
+    </div>
+  </section>
+  <section class="panel" id="empty" hidden role="status"><h2>Replay data unavailable</h2><p>The embedded replay data or models could not be read. Use the complete release of this demo.</p></section>
+  <div id="ready" hidden>
+    <div class="workspace" id="workspace" data-state="CAUTION">
+      <section class="panel plant" aria-labelledby="plant-title">
+        <div class="panel-header">
+          <div><h2 id="plant-title">Plant overview</h2><p>Crude to products · Atmospheric distillation</p></div>
+          <span class="tag">Illustrative plant</span>
+        </div>
+        <div class="map-scroll" tabindex="0" aria-label="Process schematic, scroll horizontally if needed">
+          <div class="diagram" id="diagram">
+            <canvas id="plant-drawing" aria-hidden="true"></canvas>
+            <span class="scope-name">CDU 1 · Diagnostic scope</span>
+            <button class="map-node" style="--x:2%;--w:16%" data-asset="crude" aria-pressed="false"><span class="area">Linked zone</span><span class="node-label">Crude receipt &amp; storage</span><span class="node-sub">Tank PLC · flow / pressure</span></button>
+            <button class="map-node" style="--x:22%;--w:15%" data-asset="preheat" aria-pressed="false"><span class="area">CDU 1</span><span class="node-label">Preheat &amp; desalting</span><span class="node-sub">DCS · remote I/O</span></button>
+            <button class="map-node" style="--x:40%;--w:15%" data-asset="heater" aria-pressed="false"><span class="area">CDU 1</span><span class="node-label">Fired heater</span><span class="node-sub">DCS · burner management</span></button>
+            <button class="map-node" style="--x:58%;--w:16%" data-asset="distill" aria-pressed="false"><span class="area">CDU 1</span><span class="node-label">Atmospheric distillation</span><span class="node-sub">DCS · temperature / level</span></button>
+            <button class="map-node" style="--x:78%;--w:20%" data-asset="product" aria-pressed="false"><span class="area">Linked zone</span><span class="node-label">Product storage &amp; shipping</span><span class="node-sub">Tank PLC · transfer pumps</span></button>
+            <button class="map-service" style="--x:3%;--w:31%" data-asset="control" aria-pressed="false"><span class="service-title">Control room</span><span class="service-sub">Operator HMI · DCS · EWS · historian</span></button>
+            <button class="map-service" style="--x:37%;--w:25%" data-asset="collector" aria-pressed="false"><span class="service-title">Read-only collector</span><span class="service-sub">Copied network features</span></button>
+            <button class="map-service" style="--x:65%;--w:32%" data-asset="safety" aria-pressed="false"><span class="service-title">Independent safety systems</span><span class="service-sub">SIS · ESD · Fire &amp; Gas</span></button>
+          </div>
+        </div>
+        <div class="map-footer">
+          <p class="map-scroll-hint">Scroll the map to inspect all units.</p>
+          <div class="map-legend" aria-label="Schematic line legend">
+            <span><i class="legend-line"></i>Process flow</span>
+            <span><i class="legend-line telemetry"></i>Copied data</span>
+            <span><i class="legend-line control"></i>Control signal</span>
+            <span><i class="legend-line safety"></i>Safety signal</span>
+          </div>
+          <p id="asset-note"></p>
+        </div>
+      </section>
+      <section class="panel evidence" aria-labelledby="evidence-title">
+        <div class="panel-header">
+          <div><h2 id="evidence-title">Window evidence</h2><p id="window-description"></p></div>
+          <button type="button" class="button quiet" id="scores-open">View scores</button>
+        </div>
+        <div class="evidence-body">
+          <div class="verdict-card" role="status" aria-live="polite" aria-atomic="true">
+            <span class="verdict-symbol" id="verdict-symbol" aria-hidden="true">!</span>
+            <div><h3 id="verdict-title"></h3><p id="verdict-note"></p></div>
+          </div>
+          <div class="route">
+            <div class="route-step" id="binary-step">
+              <div class="route-head"><h3 id="binary-model"></h3><span class="route-score" id="binary-score"></span></div>
+              <p id="binary-route"></p>
+            </div>
+            <div class="route-step" id="multi-step">
+              <div class="route-head"><h3 id="multi-model"></h3><span class="route-score" id="multi-score"></span></div>
+              <p id="multi-route"></p>
+              <p id="multi-summary" hidden></p>
+            </div>
+          </div>
+          <div class="operator">
+            <div class="operator-header"><h3>Operator workflow</h3><span class="tag" id="operator-tag">Simulation</span></div>
+            <p id="operator-summary" role="status"></p>
+            <div class="operator-actions" id="operator-actions">
+              <button type="button" class="button" id="ack">Acknowledge</button>
+              <button type="button" class="button release" id="release">Release hold</button>
+              <button type="button" class="button escalate" id="escalate">Escalate</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="panel replay" aria-labelledby="replay-title">
+      <div class="panel-header">
+        <div><h2 id="replay-title">Replay timeline</h2><p id="timeline-description"></p></div>
+        <div class="replay-controls">
+          <button type="button" class="button primary" id="play">▶&nbsp; Play</button>
+          <button type="button" class="button icon" id="previous" aria-label="Previous window" title="Previous window">‹</button>
+          <button type="button" class="button icon" id="next" aria-label="Next window" title="Next window">›</button>
+          <button type="button" class="button icon" id="restart" aria-label="Reset replay position" title="Reset replay position">↺</button>
+          <select id="speed" aria-label="Playback speed" title="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+        </div>
+      </div>
+      <div id="timeline" class="timeline" aria-label="Observation windows"></div>
+      <div class="replay-footer">
+        <p id="trace-meta" class="trace-meta"></p>
+        <div class="truth-controls">
+          <button type="button" class="link-button" id="truth-toggle" aria-controls="reference-label" aria-expanded="false">Reveal label</button>
+          <p id="reference-label" hidden></p>
+        </div>
+        <button type="button" class="link-button" id="log-open">Activity log <span id="log-count">(0)</span></button>
+      </div>
+    </section>
+  </div>
+  <footer class="site-footer">
+    <span>The refinery map, asset locations and operator actions are simulated. The console has no plant connection.</span>
+    <span>DataSense test replay · CDU 1 design case</span>
+  </footer>
+</main>
+<dialog id="sources">
+  <div class="dialog-header"><h2>Source notes</h2><button type="button" class="button quiet" data-close>Close</button></div>
+  <div class="dialog-body">
+    <h3>Measured evidence</h3>
+    <p>The browser runs the exported binary trees and, when the gate calls for it, multiclass trees on selected held-out DataSense feature rows. The reference labels come from the dataset. The selection illustrates workflow branches. Its case counts cannot estimate model accuracy or operational alert frequency.</p>
+    <p>Ordinary cases replay consecutive rows at a fixed duration. The same-start comparison uses overlapping windows and switches to the matching model as the duration changes.</p>
+    <p>The dataset describes an IIoT environment. Window scores are model outputs and do not measure equipment condition, process risk, or the severity of an incident.</p>
+    <p><a href="https://www.unb.ca/cic/datasets/iiot-dataset-2025.html" target="_blank" rel="noopener noreferrer">Official DataSense dataset</a> · <a href="https://www.kaggle.com/datasets/muhammadirfangull/cic-iiot-2025" target="_blank" rel="noopener noreferrer">Team’s preaggregated CSV source</a></p>
+    <h3>Scenarios and plant layout</h3>
+    <p>The plant follows the course team’s <strong>정유공장.pptx</strong> diagrams for the conceptual SD Refining Yeosu CDU 1. The diagram simplifies the receipt and transfer interfaces. Each test record is placed on an illustrative asset. The telemetry outage case uses no test scores.</p>
+    <h3>Operator actions</h3>
+    <p>Hold, release, escalation and acknowledgement update the replay session’s activity log. The original model decision stays visible. The collector receives a visualization of copied data and has no control path to the process or independent safety systems.</p>
+  </div>
+</dialog>
+<dialog id="scores">
+  <div class="dialog-header"><h2>Scores and routing</h2><button type="button" class="button quiet" data-close>Close</button></div>
+  <div class="dialog-body" id="scores-content"></div>
+</dialog>
+<dialog id="log">
+  <div class="dialog-header"><h2>Simulated activity log</h2><button type="button" class="button quiet" data-close>Close</button></div>
+  <div class="dialog-body" id="log-content"></div>
+</dialog>
+<script id="embedded-traces">
+/* EMBED_TEST_TRACES */
+</script>
+<script id="embedded-models" type="application/json">
+/* EMBED_BROWSER_BUNDLE */
+</script>
+<script>
+/* EMBED_MODEL_RUNTIME */
+</script>
+<script>
+/* EMBED_CONSOLE_CODE */
+</script>
+</body>
+</html>

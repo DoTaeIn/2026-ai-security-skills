@@ -1,0 +1,1662 @@
+{
+  "B1": {
+    "selection": {
+      "max_depth": 14,
+      "class_weight": "balanced",
+      "macro_f1": 0.9648434386546209
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9568310555310877
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9569318037199357
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9590385761298905
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9581238137765078
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9576195623606717
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9648434386546209
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 144365,
+    "validation_rows": 41102,
+    "test_rows": 40204,
+    "feature_importance": {
+      "network_packets_all_count": 0.6672677347374452,
+      "network_packets_dst_count": 0.00583434244139033,
+      "network_packets_src_count": 0.0005776211191626816,
+      "network_packet-size_avg": 0.0012908762807504104,
+      "network_packet-size_min": 0.14675896148991344,
+      "network_packet-size_max": 0.0011154619067012788,
+      "network_packet-size_std_deviation": 0.0011477307772578176,
+      "network_tcp-flags-ack_count": 0.07301847203730438,
+      "network_tcp-flags-fin_count": 6.341910530702774e-05,
+      "network_tcp-flags-psh_count": 0.00015771579476775072,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.0007207251223140763,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.020218998585653965,
+      "network_time-delta_min": 0.004627947239089802,
+      "network_time-delta_max": 0.004644168689157456,
+      "network_time-delta_std_deviation": 0.0017160975961399586,
+      "network_ip-length_avg": 0.025364759995418214,
+      "network_ip-length_min": 0.03657359570031863,
+      "network_ip-length_max": 0.0003828750023103568,
+      "network_ip-length_std_deviation": 0.003216462772919933,
+      "network_payload-length_avg": 0.0012095728325135825,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 0.0014792739055172108,
+      "network_payload-length_std_deviation": 0.0008888415093498066,
+      "network_ports_all_count": 0.0003193701127947408,
+      "network_ports_dst_count": 0.00022374270311545697,
+      "network_ports_src_count": 7.909928742357664e-06,
+      "network_protocols_all_count": 0.00014297342720846447,
+      "network_protocols_dst_count": 0.0006788557511958844,
+      "network_protocols_src_count": 0.00035149343623994107
+    },
+    "sha256": "680b9f884beb3477814454c9fdcee7d180e73a36977c2dbe3bd0b7650233ddb5"
+  },
+  "M1": {
+    "selection": {
+      "max_depth": 6,
+      "class_weight": "balanced",
+      "macro_f1": 0.6149602802843745
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.5515946552476396
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.6149602802843745
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.5708456323740397
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.5946043043245066
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.584944616171432
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.5918494861665278
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 144365,
+    "validation_rows": 41102,
+    "test_rows": 40204,
+    "feature_importance": {
+      "network_packets_all_count": 0.06595511772575498,
+      "network_packets_dst_count": 0.27680367042729254,
+      "network_packets_src_count": 0.0035804710179491456,
+      "network_packet-size_avg": 0.0,
+      "network_packet-size_min": 0.02021384239569798,
+      "network_packet-size_max": 0.02494046668952961,
+      "network_packet-size_std_deviation": 0.009058269821115152,
+      "network_tcp-flags-ack_count": 0.0,
+      "network_tcp-flags-fin_count": 0.1665781346298983,
+      "network_tcp-flags-psh_count": 0.003340080735087006,
+      "network_tcp-flags-rst_count": 0.09469121053384437,
+      "network_tcp-flags-syn_count": 0.0011809894061601402,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.0035645894762760494,
+      "network_time-delta_min": 0.0,
+      "network_time-delta_max": 0.0003027195877756616,
+      "network_time-delta_std_deviation": 0.03444302111732169,
+      "network_ip-length_avg": 0.18782495066978466,
+      "network_ip-length_min": 0.0,
+      "network_ip-length_max": 0.0,
+      "network_ip-length_std_deviation": 0.0018151895254857856,
+      "network_payload-length_avg": 0.011626746301693837,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 3.0448282991645834e-15,
+      "network_payload-length_std_deviation": 0.015491147621131901,
+      "network_ports_all_count": 0.0,
+      "network_ports_dst_count": 0.061264144359097675,
+      "network_ports_src_count": 0.013488329770403257,
+      "network_protocols_all_count": 0.0,
+      "network_protocols_dst_count": 0.003836908188697397,
+      "network_protocols_src_count": 0.0
+    },
+    "sha256": "d2ee15691a1d9ea5d28bb02f9d8c84397f481774034399e7611646ae34afd62a"
+  },
+  "B2": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": null,
+      "macro_f1": 0.9601069611722248
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9539689657047561
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9539689657047561
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9601069611722248
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9601014298162569
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.958328105129292
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9571666805445012
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 71873,
+    "validation_rows": 20480,
+    "test_rows": 20031,
+    "feature_importance": {
+      "network_packets_all_count": 0.6785902830966841,
+      "network_packets_dst_count": 0.07829916926661865,
+      "network_packets_src_count": 0.0009625075283768511,
+      "network_packet-size_avg": 0.0014078796083319437,
+      "network_packet-size_min": 0.1342938960884498,
+      "network_packet-size_max": 0.002996049309101423,
+      "network_packet-size_std_deviation": 0.0008279387814351967,
+      "network_tcp-flags-ack_count": 0.005496971918205457,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 0.00027573103045889954,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.0,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.027183351747022053,
+      "network_time-delta_min": 0.0030153795714250153,
+      "network_time-delta_max": 0.0039439747624870816,
+      "network_time-delta_std_deviation": 0.00043206985847942783,
+      "network_ip-length_avg": 0.012490040903494745,
+      "network_ip-length_min": 0.034824720420539926,
+      "network_ip-length_max": 0.002135120462521956,
+      "network_ip-length_std_deviation": 0.004541407365521826,
+      "network_payload-length_avg": 0.004600241903190158,
+      "network_payload-length_min": 0.00019458672118442688,
+      "network_payload-length_max": 0.0012788052180852467,
+      "network_payload-length_std_deviation": 0.0007070178341403962,
+      "network_ports_all_count": 4.795486850116373e-05,
+      "network_ports_dst_count": 0.0,
+      "network_ports_src_count": 0.0004698053528570609,
+      "network_protocols_all_count": 0.000576516729017719,
+      "network_protocols_dst_count": 0.0,
+      "network_protocols_src_count": 0.00040857965386937174
+    },
+    "sha256": "eecdef4371a2cc42b8d020c181842fb270db5ead5e7a22e62e672be58cf5ac5a"
+  },
+  "M2": {
+    "selection": {
+      "max_depth": 14,
+      "class_weight": "balanced",
+      "macro_f1": 0.6299710627344259
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.5666472459579281
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.5955109018782899
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.5974991964966798
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.5911535234479481
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.6097932515330948
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6299710627344259
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 71873,
+    "validation_rows": 20480,
+    "test_rows": 20031,
+    "feature_importance": {
+      "network_packets_all_count": 0.05758069472507489,
+      "network_packets_dst_count": 0.237980975208273,
+      "network_packets_src_count": 0.003846213784628336,
+      "network_packet-size_avg": 0.006564323417054067,
+      "network_packet-size_min": 0.023264121304543885,
+      "network_packet-size_max": 0.02213112318099984,
+      "network_packet-size_std_deviation": 0.014303682770570711,
+      "network_tcp-flags-ack_count": 0.007677723379077557,
+      "network_tcp-flags-fin_count": 0.13662953078379592,
+      "network_tcp-flags-psh_count": 0.009566987726863012,
+      "network_tcp-flags-rst_count": 0.08470602984782637,
+      "network_tcp-flags-syn_count": 0.0026762420154531497,
+      "network_tcp-flags-urg_count": 0.00031584712912795574,
+      "network_time-delta_avg": 0.022024487484734265,
+      "network_time-delta_min": 0.014008397429938702,
+      "network_time-delta_max": 0.03113467899272866,
+      "network_time-delta_std_deviation": 0.014839200801913184,
+      "network_ip-length_avg": 0.11094230697492828,
+      "network_ip-length_min": 0.044971123059330105,
+      "network_ip-length_max": 0.006801492578547037,
+      "network_ip-length_std_deviation": 0.0038010289709094467,
+      "network_payload-length_avg": 0.027700525685257847,
+      "network_payload-length_min": 6.44797018567248e-05,
+      "network_payload-length_max": 0.009391478374308202,
+      "network_payload-length_std_deviation": 0.004606693104873106,
+      "network_ports_all_count": 0.01419630806968339,
+      "network_ports_dst_count": 0.05893932181621423,
+      "network_ports_src_count": 0.01831911287682183,
+      "network_protocols_all_count": 0.003724102625357059,
+      "network_protocols_dst_count": 0.001823789291771759,
+      "network_protocols_src_count": 0.005467976887537515
+    },
+    "sha256": "dcc10efeda4179d84ae5b42710b2dc6fb65bf77768b04c374c1b27e15d4dbe4b"
+  },
+  "B3": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": null,
+      "macro_f1": 0.9766685650695959
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9515904550935168
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9547743466505045
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9766685650695959
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9757827322477288
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9743553759475331
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9732349714207864
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 47764,
+    "validation_rows": 13564,
+    "test_rows": 13291,
+    "feature_importance": {
+      "network_packets_all_count": 0.002486230794002824,
+      "network_packets_dst_count": 0.7534708734817026,
+      "network_packets_src_count": 0.0007970125474224914,
+      "network_packet-size_avg": 0.004577446925491901,
+      "network_packet-size_min": 0.1253552527130014,
+      "network_packet-size_max": 1.6569699609378845e-05,
+      "network_packet-size_std_deviation": 0.0010318533339728811,
+      "network_tcp-flags-ack_count": 0.0013867226973842722,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 0.0,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.0,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.03246613083572534,
+      "network_time-delta_min": 0.002112321617989232,
+      "network_time-delta_max": 0.0033697864255299945,
+      "network_time-delta_std_deviation": 0.00044501501986443366,
+      "network_ip-length_avg": 0.012275783690237227,
+      "network_ip-length_min": 0.038433344166553224,
+      "network_ip-length_max": 0.0004932581613262083,
+      "network_ip-length_std_deviation": 0.01130796304901848,
+      "network_payload-length_avg": 1.1705921405073886e-05,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 0.0018429711300981162,
+      "network_payload-length_std_deviation": 0.0038266793495871083,
+      "network_ports_all_count": 0.0008025856727126899,
+      "network_ports_dst_count": 0.0007487352550353896,
+      "network_ports_src_count": 0.0004333732277348493,
+      "network_protocols_all_count": 0.0,
+      "network_protocols_dst_count": 0.00015558246100749767,
+      "network_protocols_src_count": 0.0021528018235873283
+    },
+    "sha256": "ff2b8d836bbda2862600092c9d62139e0498e158d6f67ce559ad5b4ea563f429"
+  },
+  "M3": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": null,
+      "macro_f1": 0.6701871959971107
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.6106194545228758
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.6213238040326168
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.6701871959971107
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.6408379119796095
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.6539912106832301
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6598583591905349
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 47764,
+    "validation_rows": 13564,
+    "test_rows": 13291,
+    "feature_importance": {
+      "network_packets_all_count": 0.054628117122501235,
+      "network_packets_dst_count": 0.5186282282807819,
+      "network_packets_src_count": 0.0020406403100044737,
+      "network_packet-size_avg": 0.03454737630614485,
+      "network_packet-size_min": 0.05808644105909184,
+      "network_packet-size_max": 0.00012774269763297195,
+      "network_packet-size_std_deviation": 0.005108673068493483,
+      "network_tcp-flags-ack_count": 0.0037553484574967553,
+      "network_tcp-flags-fin_count": 0.0188498532383942,
+      "network_tcp-flags-psh_count": 0.0008640460420359458,
+      "network_tcp-flags-rst_count": 0.008437218618284519,
+      "network_tcp-flags-syn_count": 0.009776481536185579,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.05601846602631013,
+      "network_time-delta_min": 0.007884631616934252,
+      "network_time-delta_max": 0.0021387287642897425,
+      "network_time-delta_std_deviation": 0.007404776594222072,
+      "network_ip-length_avg": 0.11704553465151005,
+      "network_ip-length_min": 0.04239997314999886,
+      "network_ip-length_max": 0.0015845440705024737,
+      "network_ip-length_std_deviation": 0.0072403425612120155,
+      "network_payload-length_avg": 0.0028514639105051177,
+      "network_payload-length_min": 0.00030692911014188466,
+      "network_payload-length_max": 0.006834315226082941,
+      "network_payload-length_std_deviation": 0.003175381468158527,
+      "network_ports_all_count": 0.0031336307863398406,
+      "network_ports_dst_count": 0.02163915936560865,
+      "network_ports_src_count": 0.0010846698264432254,
+      "network_protocols_all_count": 0.0,
+      "network_protocols_dst_count": 0.0013911484249274004,
+      "network_protocols_src_count": 0.00301613770976522
+    },
+    "sha256": "0f877549abc8a578f44cc2501e5ae9bed42a108343178dddd1949201a7024400"
+  },
+  "B4": {
+    "selection": {
+      "max_depth": 6,
+      "class_weight": null,
+      "macro_f1": 0.9694998930059275
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9694998930059275
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9517422296050351
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9661872717423661
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9559637754191107
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9643889027494696
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9532200803511184
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 35775,
+    "validation_rows": 10170,
+    "test_rows": 9964,
+    "feature_importance": {
+      "network_packets_all_count": 0.6961763173626704,
+      "network_packets_dst_count": 0.059459021883976095,
+      "network_packets_src_count": 0.0,
+      "network_packet-size_avg": 0.0016584175796254613,
+      "network_packet-size_min": 0.1207874601208126,
+      "network_packet-size_max": 0.0,
+      "network_packet-size_std_deviation": 0.0,
+      "network_tcp-flags-ack_count": 0.0,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 2.3554198586522255e-05,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.03970828568033893,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.02938790887510567,
+      "network_time-delta_min": 0.0,
+      "network_time-delta_max": 0.0,
+      "network_time-delta_std_deviation": 0.0005341358569874556,
+      "network_ip-length_avg": 0.0001362256941381987,
+      "network_ip-length_min": 0.028918286607814456,
+      "network_ip-length_max": 0.0,
+      "network_ip-length_std_deviation": 0.011121629929743231,
+      "network_payload-length_avg": 0.0,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 0.0,
+      "network_payload-length_std_deviation": 0.0,
+      "network_ports_all_count": 0.0,
+      "network_ports_dst_count": 0.0,
+      "network_ports_src_count": 0.00041077984540720735,
+      "network_protocols_all_count": 0.006671744154949025,
+      "network_protocols_dst_count": 0.0,
+      "network_protocols_src_count": 0.005006232209844689
+    },
+    "sha256": "ac5d420e88afa693991dc7ba65a1b3379f19a7d812b3f18f155f3d889d76a5e5"
+  },
+  "M4": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": null,
+      "macro_f1": 0.6599107761410513
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.6109990212917107
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.5767881835166568
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.6599107761410513
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.6288929426791292
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.6341579441649499
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6462864201888141
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 35775,
+    "validation_rows": 10170,
+    "test_rows": 9964,
+    "feature_importance": {
+      "network_packets_all_count": 0.3829786928000196,
+      "network_packets_dst_count": 0.1739872769380112,
+      "network_packets_src_count": 0.00406828827942751,
+      "network_packet-size_avg": 0.0018800905506456721,
+      "network_packet-size_min": 0.05489427243657547,
+      "network_packet-size_max": 0.0001791935011841182,
+      "network_packet-size_std_deviation": 0.006357664057656994,
+      "network_tcp-flags-ack_count": 0.003980611308394301,
+      "network_tcp-flags-fin_count": 0.01842238445964288,
+      "network_tcp-flags-psh_count": 0.001283649102458781,
+      "network_tcp-flags-rst_count": 0.02092792110435403,
+      "network_tcp-flags-syn_count": 0.02833677258009945,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.04634334415973074,
+      "network_time-delta_min": 0.005107513997684565,
+      "network_time-delta_max": 0.0033144386591295624,
+      "network_time-delta_std_deviation": 0.009085610184751718,
+      "network_ip-length_avg": 0.1400110534651562,
+      "network_ip-length_min": 0.04425053058186007,
+      "network_ip-length_max": 0.004875367653491292,
+      "network_ip-length_std_deviation": 0.011062201731686814,
+      "network_payload-length_avg": 0.0,
+      "network_payload-length_min": 0.004193135618015833,
+      "network_payload-length_max": 0.0012110664985628592,
+      "network_payload-length_std_deviation": 0.00044282123297806927,
+      "network_ports_all_count": 0.0023191709170164135,
+      "network_ports_dst_count": 0.005350642719285969,
+      "network_ports_src_count": 0.018532430502336543,
+      "network_protocols_all_count": 0.00460228828195578,
+      "network_protocols_dst_count": 0.0008667066689481947,
+      "network_protocols_src_count": 0.0011348600089394112
+    },
+    "sha256": "069fed5bd339d8bd221796a08d4bf3abd3d4bcae44a461d093c2fd358c28b9bf"
+  },
+  "B5": {
+    "selection": {
+      "max_depth": 6,
+      "class_weight": null,
+      "macro_f1": 0.9777942076998798
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9777942076998798
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9609116389936478
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9762531175989929
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9760141163734346
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9714591874867401
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9691813243859482
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 28604,
+    "validation_rows": 8164,
+    "test_rows": 7983,
+    "feature_importance": {
+      "network_packets_all_count": 0.6911816366348341,
+      "network_packets_dst_count": 0.05060817590527249,
+      "network_packets_src_count": 0.0,
+      "network_packet-size_avg": 0.0007151566954623329,
+      "network_packet-size_min": 0.12357835342239462,
+      "network_packet-size_max": 0.0,
+      "network_packet-size_std_deviation": 0.0,
+      "network_tcp-flags-ack_count": 0.0,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 0.0007738622853387984,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.04479073765492969,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.03369351376089061,
+      "network_time-delta_min": 0.0,
+      "network_time-delta_max": 0.0,
+      "network_time-delta_std_deviation": 0.0,
+      "network_ip-length_avg": 0.00016267411342697665,
+      "network_ip-length_min": 0.0302054204808409,
+      "network_ip-length_max": 0.0,
+      "network_ip-length_std_deviation": 0.011776653042390457,
+      "network_payload-length_avg": 0.0033035876454478655,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 0.0,
+      "network_payload-length_std_deviation": 3.3385502521342395e-05,
+      "network_ports_all_count": 0.0,
+      "network_ports_dst_count": 0.0,
+      "network_ports_src_count": 0.0007469255695173123,
+      "network_protocols_all_count": 0.0025562834972967558,
+      "network_protocols_dst_count": 0.0,
+      "network_protocols_src_count": 0.0058736337894358965
+    },
+    "sha256": "4c778a2cf10d36b4099555b2a996f11313f5b4df19c9e87fc9812d6434587764"
+  },
+  "M5": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": null,
+      "macro_f1": 0.7241602972483833
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.7038662610329072
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.6051654833091001
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.7241602972483833
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.7116045183731521
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.7177011507302472
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6901939581651386
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 28604,
+    "validation_rows": 8164,
+    "test_rows": 7983,
+    "feature_importance": {
+      "network_packets_all_count": 0.37923302680386606,
+      "network_packets_dst_count": 0.1373429078466785,
+      "network_packets_src_count": 0.0022285883202370865,
+      "network_packet-size_avg": 0.035062193125528385,
+      "network_packet-size_min": 0.05530003970399935,
+      "network_packet-size_max": 0.0026649358674720736,
+      "network_packet-size_std_deviation": 0.0026361501473038634,
+      "network_tcp-flags-ack_count": 0.01685231054665033,
+      "network_tcp-flags-fin_count": 0.01811449137049052,
+      "network_tcp-flags-psh_count": 0.0006514092095140711,
+      "network_tcp-flags-rst_count": 0.010879796063387554,
+      "network_tcp-flags-syn_count": 0.028999403133024813,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.05598872691534597,
+      "network_time-delta_min": 0.029537467968742032,
+      "network_time-delta_max": 0.006389869478963032,
+      "network_time-delta_std_deviation": 0.008838450923198144,
+      "network_ip-length_avg": 0.125428064591969,
+      "network_ip-length_min": 0.023473851243835542,
+      "network_ip-length_max": 0.0002805243627328088,
+      "network_ip-length_std_deviation": 0.005179625405521517,
+      "network_payload-length_avg": 0.007533519245627273,
+      "network_payload-length_min": 0.0012490606393575545,
+      "network_payload-length_max": 0.0005681165245722562,
+      "network_payload-length_std_deviation": 0.008435441608870543,
+      "network_ports_all_count": 0.004970982253375654,
+      "network_ports_dst_count": 0.008127791897356532,
+      "network_ports_src_count": 0.017931878770516496,
+      "network_protocols_all_count": 0.0014682646989718905,
+      "network_protocols_dst_count": 0.00040730000122662344,
+      "network_protocols_src_count": 0.004225811331664469
+    },
+    "sha256": "b7fc514199e293eeeafce2da63f9e47de47dcfbc2b3717391cd79ed545096a64"
+  },
+  "B6": {
+    "selection": {
+      "max_depth": 6,
+      "class_weight": null,
+      "macro_f1": 0.9835123393772944
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9835123393772944
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9572096932770502
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.983256262210185
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9718154974035231
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9779714840945747
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9699017597427104
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 23805,
+    "validation_rows": 6776,
+    "test_rows": 6638,
+    "feature_importance": {
+      "network_packets_all_count": 0.6818080850953417,
+      "network_packets_dst_count": 0.060285932810720776,
+      "network_packets_src_count": 0.003287906371679183,
+      "network_packet-size_avg": 0.0003044511278403666,
+      "network_packet-size_min": 0.12529020093754276,
+      "network_packet-size_max": 0.0,
+      "network_packet-size_std_deviation": 0.0,
+      "network_tcp-flags-ack_count": 0.0,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 0.0,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.046196607085406946,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.0334217917567422,
+      "network_time-delta_min": 0.0,
+      "network_time-delta_max": 0.0,
+      "network_time-delta_std_deviation": 0.0,
+      "network_ip-length_avg": 0.00012960327935001518,
+      "network_ip-length_min": 0.02943915177450975,
+      "network_ip-length_max": 0.0,
+      "network_ip-length_std_deviation": 0.011887968979821431,
+      "network_payload-length_avg": 0.004850886347309463,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 0.0,
+      "network_payload-length_std_deviation": 0.0007141829286459411,
+      "network_ports_all_count": 0.0,
+      "network_ports_dst_count": 0.0,
+      "network_ports_src_count": 0.0,
+      "network_protocols_all_count": 0.0023832315050894247,
+      "network_protocols_dst_count": 0.0,
+      "network_protocols_src_count": 0.0
+    },
+    "sha256": "6d395b8dcf0fd1d83d9bf0357af98bc9cb0598ba8fe81f06fa10501b19833114"
+  },
+  "M6": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": null,
+      "macro_f1": 0.6520608358722766
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.6242768147499277
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.6026490411767128
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.6520608358722766
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.6492661611559901
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.6478699472797314
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6508774567328787
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 23805,
+    "validation_rows": 6776,
+    "test_rows": 6638,
+    "feature_importance": {
+      "network_packets_all_count": 0.37919624764620763,
+      "network_packets_dst_count": 0.18039196565152668,
+      "network_packets_src_count": 0.007215779343839043,
+      "network_packet-size_avg": 0.03792783872213608,
+      "network_packet-size_min": 0.05295822170911989,
+      "network_packet-size_max": 0.0009611150548792407,
+      "network_packet-size_std_deviation": 0.0016642191214245553,
+      "network_tcp-flags-ack_count": 0.0028134206578665673,
+      "network_tcp-flags-fin_count": 0.017842197857270467,
+      "network_tcp-flags-psh_count": 0.0007996470578260969,
+      "network_tcp-flags-rst_count": 0.02214443385147918,
+      "network_tcp-flags-syn_count": 0.032416228542275514,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.05036305190529604,
+      "network_time-delta_min": 0.0028512257650038643,
+      "network_time-delta_max": 0.012353205296552339,
+      "network_time-delta_std_deviation": 0.002143297413990791,
+      "network_ip-length_avg": 0.10605301183022683,
+      "network_ip-length_min": 0.02589535487377508,
+      "network_ip-length_max": 0.0072621869199111806,
+      "network_ip-length_std_deviation": 0.009894800027202263,
+      "network_payload-length_avg": 0.00668402530590599,
+      "network_payload-length_min": 0.0001685556385235785,
+      "network_payload-length_max": 0.0020677589844350593,
+      "network_payload-length_std_deviation": 0.008252023259639675,
+      "network_ports_all_count": 0.005282094654174447,
+      "network_ports_dst_count": 0.0032039015040770265,
+      "network_ports_src_count": 0.01800679138141533,
+      "network_protocols_all_count": 0.0012259518297805193,
+      "network_protocols_dst_count": 0.0015167986877556829,
+      "network_protocols_src_count": 0.00044464950648314495
+    },
+    "sha256": "45ae01fd8f894a9194b5d6f3a1208b8ace8ccd23904a23827bbc4cf17a66efe7"
+  },
+  "B7": {
+    "selection": {
+      "max_depth": 6,
+      "class_weight": null,
+      "macro_f1": 0.9850550520893739
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9850550520893739
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9575320512820513
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9819931064667906
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9827671618147193
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9829826437578373
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9789312648670785
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 19965,
+    "validation_rows": 5724,
+    "test_rows": 5589,
+    "feature_importance": {
+      "network_packets_all_count": 0.6821355749027118,
+      "network_packets_dst_count": 0.05174733248124722,
+      "network_packets_src_count": 0.0058556718145875595,
+      "network_packet-size_avg": 0.0,
+      "network_packet-size_min": 0.11760783576516293,
+      "network_packet-size_max": 0.0,
+      "network_packet-size_std_deviation": 0.0007816584794063399,
+      "network_tcp-flags-ack_count": 0.0,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 0.0,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.05743763505095629,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.025528652909718782,
+      "network_time-delta_min": 0.0,
+      "network_time-delta_max": 0.0,
+      "network_time-delta_std_deviation": 0.0,
+      "network_ip-length_avg": 0.0,
+      "network_ip-length_min": 0.04158590147880258,
+      "network_ip-length_max": 0.0,
+      "network_ip-length_std_deviation": 0.010243284144257347,
+      "network_payload-length_avg": 0.004981568186265276,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 0.0,
+      "network_payload-length_std_deviation": 0.0001078003422537981,
+      "network_ports_all_count": 0.0004205670795469988,
+      "network_ports_dst_count": 0.0,
+      "network_ports_src_count": 0.0,
+      "network_protocols_all_count": 0.001566517365083081,
+      "network_protocols_dst_count": 0.0,
+      "network_protocols_src_count": 0.0
+    },
+    "sha256": "ea87e51cf198a2e4d80f35d27b21af39a2aad6f6dc4daf2fe3112667beb15e01"
+  },
+  "M7": {
+    "selection": {
+      "max_depth": 14,
+      "class_weight": null,
+      "macro_f1": 0.6445151186981328
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.6287069825477241
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.6155572936316027
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.621267663293598
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.5708197941667825
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.6445151186981328
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6101815664299451
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 19965,
+    "validation_rows": 5724,
+    "test_rows": 5589,
+    "feature_importance": {
+      "network_packets_all_count": 0.43524102336433756,
+      "network_packets_dst_count": 0.017692070345599522,
+      "network_packets_src_count": 0.005804677089855306,
+      "network_packet-size_avg": 0.03753041732877517,
+      "network_packet-size_min": 0.051475081140296086,
+      "network_packet-size_max": 0.00041060934434168845,
+      "network_packet-size_std_deviation": 0.006245175863561797,
+      "network_tcp-flags-ack_count": 0.003159472567364389,
+      "network_tcp-flags-fin_count": 0.017581621609243234,
+      "network_tcp-flags-psh_count": 0.0018114849431144042,
+      "network_tcp-flags-rst_count": 0.040140550947420334,
+      "network_tcp-flags-syn_count": 0.040936917249308286,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.09331451699185418,
+      "network_time-delta_min": 0.004584627782658042,
+      "network_time-delta_max": 0.010941551630843266,
+      "network_time-delta_std_deviation": 0.01002714669023821,
+      "network_ip-length_avg": 0.1176219892451921,
+      "network_ip-length_min": 0.03410232950549306,
+      "network_ip-length_max": 0.0022040035523067246,
+      "network_ip-length_std_deviation": 0.0321901608086459,
+      "network_payload-length_avg": 0.006409067398348318,
+      "network_payload-length_min": 0.006591461441530675,
+      "network_payload-length_max": 6.495926117451538e-05,
+      "network_payload-length_std_deviation": 0.005402410301652651,
+      "network_ports_all_count": 0.006121020067301878,
+      "network_ports_dst_count": 0.004404047373086796,
+      "network_ports_src_count": 0.0015262849521250382,
+      "network_protocols_all_count": 0.001850875389638766,
+      "network_protocols_dst_count": 0.003247438283828363,
+      "network_protocols_src_count": 0.0013670075308636546
+    },
+    "sha256": "d39c2ef013b9e1d62cb8ead41a5cbdd7ca0d40c43bf450a396e2191d09483fa4"
+  },
+  "B8": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": "balanced",
+      "macro_f1": 0.9824840887747843
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9477648957191402
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.972513567796209
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9580284011757241
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9824840887747843
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9512379127033762
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9787056920044773
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 24604,
+    "validation_rows": 6624,
+    "test_rows": 6388,
+    "feature_importance": {
+      "network_packets_all_count": 0.6371355295088112,
+      "network_packets_dst_count": 0.057659169409038605,
+      "network_packets_src_count": 0.0053206856030882784,
+      "network_packet-size_avg": 0.003162682275249828,
+      "network_packet-size_min": 0.1077378276676225,
+      "network_packet-size_max": 0.0,
+      "network_packet-size_std_deviation": 0.0010611583748263603,
+      "network_tcp-flags-ack_count": 0.0012288274452856654,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 0.0,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.0612663326952837,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.03589793070445891,
+      "network_time-delta_min": 0.002497713712888105,
+      "network_time-delta_max": 0.003171255144935369,
+      "network_time-delta_std_deviation": 0.0012417601105700303,
+      "network_ip-length_avg": 0.00024358687849498055,
+      "network_ip-length_min": 0.04615295710915422,
+      "network_ip-length_max": 0.0,
+      "network_ip-length_std_deviation": 0.006626124919574874,
+      "network_payload-length_avg": 0.002114786480262212,
+      "network_payload-length_min": 0.005226666465683949,
+      "network_payload-length_max": 0.0,
+      "network_payload-length_std_deviation": 0.011218117217544473,
+      "network_ports_all_count": 0.0,
+      "network_ports_dst_count": 0.0012306537749421375,
+      "network_ports_src_count": 0.00034693447999675493,
+      "network_protocols_all_count": 0.00945930002228783,
+      "network_protocols_dst_count": 0.0,
+      "network_protocols_src_count": 0.0
+    },
+    "sha256": "8a6287e2053f0c592e2c50d63524797f58c5fd391fee6f248c79aa67bd8093cf"
+  },
+  "M8": {
+    "selection": {
+      "max_depth": 14,
+      "class_weight": "balanced",
+      "macro_f1": 0.6321716927216543
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.6251133060865445
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.6234686540814485
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.6269590775243814
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.6048561711359415
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.6211704519331969
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6321716927216543
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 24604,
+    "validation_rows": 6624,
+    "test_rows": 6388,
+    "feature_importance": {
+      "network_packets_all_count": 0.050095973057150966,
+      "network_packets_dst_count": 0.17023959471815153,
+      "network_packets_src_count": 0.005912739615576855,
+      "network_packet-size_avg": 0.023491628028517064,
+      "network_packet-size_min": 0.029434598748402895,
+      "network_packet-size_max": 0.011137984835381731,
+      "network_packet-size_std_deviation": 0.0055876615420929875,
+      "network_tcp-flags-ack_count": 0.0030070653171842456,
+      "network_tcp-flags-fin_count": 0.1219374711797728,
+      "network_tcp-flags-psh_count": 0.007154878353431728,
+      "network_tcp-flags-rst_count": 0.015406028589922165,
+      "network_tcp-flags-syn_count": 0.009716125790830955,
+      "network_tcp-flags-urg_count": 1.7441021073680712e-19,
+      "network_time-delta_avg": 0.11484218313915355,
+      "network_time-delta_min": 0.00755514903579308,
+      "network_time-delta_max": 0.009267512427567,
+      "network_time-delta_std_deviation": 0.028257546480545494,
+      "network_ip-length_avg": 0.1579810881330164,
+      "network_ip-length_min": 0.021603514744169206,
+      "network_ip-length_max": 0.00799731999964935,
+      "network_ip-length_std_deviation": 0.009169311474653092,
+      "network_payload-length_avg": 0.018919055281198156,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 0.0007705100207087941,
+      "network_payload-length_std_deviation": 0.002463798393234493,
+      "network_ports_all_count": 0.02059655841396753,
+      "network_ports_dst_count": 0.1423723625083746,
+      "network_ports_src_count": 0.00015545025030258658,
+      "network_protocols_all_count": 0.0012042664711999357,
+      "network_protocols_dst_count": 0.0017271616998594326,
+      "network_protocols_src_count": 0.001995461750191349
+    },
+    "sha256": "337736382d16cdd19e07379feef98b807b129aaedd053a372f3cd934439cf462"
+  },
+  "B9": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": "balanced",
+      "macro_f1": 0.986073886265401
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.9546700312231646
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9824601461572858
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9590292631285366
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.986073886265401
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9617852067368846
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9844489910266314
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 20419,
+    "validation_rows": 5538,
+    "test_rows": 5373,
+    "feature_importance": {
+      "network_packets_all_count": 0.6470242010844112,
+      "network_packets_dst_count": 0.0002564200083044219,
+      "network_packets_src_count": 0.008564942293007876,
+      "network_packet-size_avg": 0.0005400614380159591,
+      "network_packet-size_min": 0.10422294766135626,
+      "network_packet-size_max": 0.0006550541797204268,
+      "network_packet-size_std_deviation": 0.001133220987880476,
+      "network_tcp-flags-ack_count": 0.019445363004478074,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 0.00010193034085169902,
+      "network_tcp-flags-rst_count": 1.4714158956892575e-16,
+      "network_tcp-flags-syn_count": 0.060495596910612674,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.023105164099744332,
+      "network_time-delta_min": 0.05031004997378489,
+      "network_time-delta_max": 0.007171813051620339,
+      "network_time-delta_std_deviation": 0.003263450499090992,
+      "network_ip-length_avg": 0.0004943088797581431,
+      "network_ip-length_min": 0.04404697470538048,
+      "network_ip-length_max": 0.0,
+      "network_ip-length_std_deviation": 0.01078611095873681,
+      "network_payload-length_avg": 5.342831865247752e-19,
+      "network_payload-length_min": 0.0,
+      "network_payload-length_max": 0.0018715121795597814,
+      "network_payload-length_std_deviation": 0.009514207414681817,
+      "network_ports_all_count": 0.0023548969331029413,
+      "network_ports_dst_count": 0.0017756395520445733,
+      "network_ports_src_count": 0.001670239232534718,
+      "network_protocols_all_count": 0.0005903242458825365,
+      "network_protocols_dst_count": 0.000509284184760131,
+      "network_protocols_src_count": 9.628618067858108e-05
+    },
+    "sha256": "9222d59511559d355b654d2040b80c7e92d75a1abf1a83885b52e490d843ab89"
+  },
+  "M9": {
+    "selection": {
+      "max_depth": 14,
+      "class_weight": null,
+      "macro_f1": 0.7648202537674239
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.6426329083702864
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.6212468769815667
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.7622136315196527
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.6227102346769375
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.7648202537674239
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6083898117939016
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 20419,
+    "validation_rows": 5538,
+    "test_rows": 5373,
+    "feature_importance": {
+      "network_packets_all_count": 0.29743536197925297,
+      "network_packets_dst_count": 0.1503992132363063,
+      "network_packets_src_count": 0.009270767413148034,
+      "network_packet-size_avg": 0.0417993313191022,
+      "network_packet-size_min": 0.05727243230457524,
+      "network_packet-size_max": 0.002626167534881458,
+      "network_packet-size_std_deviation": 0.004560291375398347,
+      "network_tcp-flags-ack_count": 0.008180866803930483,
+      "network_tcp-flags-fin_count": 0.01954921524759985,
+      "network_tcp-flags-psh_count": 0.004245960315134282,
+      "network_tcp-flags-rst_count": 0.007460679587542928,
+      "network_tcp-flags-syn_count": 0.011321018591821006,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.07202677432702198,
+      "network_time-delta_min": 0.0067881687547563675,
+      "network_time-delta_max": 0.016698052153280876,
+      "network_time-delta_std_deviation": 0.008780817955498985,
+      "network_ip-length_avg": 0.11709129534657375,
+      "network_ip-length_min": 0.028588134967476714,
+      "network_ip-length_max": 0.008621004669295522,
+      "network_ip-length_std_deviation": 0.04883557911310473,
+      "network_payload-length_avg": 0.005693154183974888,
+      "network_payload-length_min": 0.00019745994437704768,
+      "network_payload-length_max": 0.00015263299543599173,
+      "network_payload-length_std_deviation": 0.009222331342251358,
+      "network_ports_all_count": 0.002508287240821082,
+      "network_ports_dst_count": 0.008120420565517539,
+      "network_ports_src_count": 0.04484780971359321,
+      "network_protocols_all_count": 0.00010841073473797132,
+      "network_protocols_dst_count": 0.005826028348302915,
+      "network_protocols_src_count": 0.0017723319352856376
+    },
+    "sha256": "fffb05071e522b84a95ece07fa38e1d94342264560a43f341a6bb4d2d4068719"
+  },
+  "B10": {
+    "selection": {
+      "max_depth": 10,
+      "class_weight": null,
+      "macro_f1": 0.9883061930177524
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.982080575117874
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.9792526131134927
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.9883061930177524
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.9881176808699486
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.9813257913292782
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.9824586848677475
+      }
+    ],
+    "classes": [
+      "attack",
+      "benign"
+    ],
+    "train_rows": 19485,
+    "validation_rows": 5302,
+    "test_rows": 5091,
+    "feature_importance": {
+      "network_packets_all_count": 0.6158969480800542,
+      "network_packets_dst_count": 0.08924608138831731,
+      "network_packets_src_count": 0.01667909489580361,
+      "network_packet-size_avg": 0.000758914515320159,
+      "network_packet-size_min": 0.1310307681046906,
+      "network_packet-size_max": 6.281246960585588e-05,
+      "network_packet-size_std_deviation": 0.0031793054162030866,
+      "network_tcp-flags-ack_count": 0.000301482515634173,
+      "network_tcp-flags-fin_count": 0.0,
+      "network_tcp-flags-psh_count": 0.0001552084295816432,
+      "network_tcp-flags-rst_count": 0.0,
+      "network_tcp-flags-syn_count": 0.006023174460914286,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.041204504059247075,
+      "network_time-delta_min": 0.007989566988823752,
+      "network_time-delta_max": 0.0023823406218134386,
+      "network_time-delta_std_deviation": 0.005393312092610432,
+      "network_ip-length_avg": 0.0055956642858257825,
+      "network_ip-length_min": 0.04562515946803724,
+      "network_ip-length_max": 0.0,
+      "network_ip-length_std_deviation": 0.005170387112342956,
+      "network_payload-length_avg": 0.0,
+      "network_payload-length_min": 0.0026531483943730877,
+      "network_payload-length_max": 0.0,
+      "network_payload-length_std_deviation": 0.017268547509212803,
+      "network_ports_all_count": 0.002032111388338931,
+      "network_ports_dst_count": 0.000505567217117777,
+      "network_ports_src_count": 0.0006142148012279348,
+      "network_protocols_all_count": 0.0002316857849038507,
+      "network_protocols_dst_count": 0.0,
+      "network_protocols_src_count": 0.0
+    },
+    "sha256": "072250ca6d668aa6fb48a26fb8350cf2d02768a384746e2037ee42016f9ffab9"
+  },
+  "M10": {
+    "selection": {
+      "max_depth": 14,
+      "class_weight": "balanced",
+      "macro_f1": 0.6897324246060534
+    },
+    "candidates": [
+      {
+        "max_depth": 6,
+        "class_weight": null,
+        "macro_f1": 0.6198902361426557
+      },
+      {
+        "max_depth": 6,
+        "class_weight": "balanced",
+        "macro_f1": 0.5838784918686853
+      },
+      {
+        "max_depth": 10,
+        "class_weight": null,
+        "macro_f1": 0.6148334070858411
+      },
+      {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "macro_f1": 0.6764905503570326
+      },
+      {
+        "max_depth": 14,
+        "class_weight": null,
+        "macro_f1": 0.6242415973524571
+      },
+      {
+        "max_depth": 14,
+        "class_weight": "balanced",
+        "macro_f1": 0.6897324246060534
+      }
+    ],
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train_rows": 19485,
+    "validation_rows": 5302,
+    "test_rows": 5091,
+    "feature_importance": {
+      "network_packets_all_count": 0.0496903585091877,
+      "network_packets_dst_count": 0.2237905504956738,
+      "network_packets_src_count": 0.004995804161226273,
+      "network_packet-size_avg": 0.02926419136907662,
+      "network_packet-size_min": 0.034697486545487544,
+      "network_packet-size_max": 0.005736765625603252,
+      "network_packet-size_std_deviation": 0.01627083297234493,
+      "network_tcp-flags-ack_count": 0.002612592855806566,
+      "network_tcp-flags-fin_count": 0.11775978412475671,
+      "network_tcp-flags-psh_count": 0.014088452849401651,
+      "network_tcp-flags-rst_count": 0.007664855752147007,
+      "network_tcp-flags-syn_count": 0.009977680517500441,
+      "network_tcp-flags-urg_count": 0.0,
+      "network_time-delta_avg": 0.06339267532966605,
+      "network_time-delta_min": 0.0058493466542720715,
+      "network_time-delta_max": 0.019833589088084465,
+      "network_time-delta_std_deviation": 0.022308547813618955,
+      "network_ip-length_avg": 0.13103073196578313,
+      "network_ip-length_min": 0.021838935570772818,
+      "network_ip-length_max": 0.0007256172048863169,
+      "network_ip-length_std_deviation": 0.005651083001882106,
+      "network_payload-length_avg": 0.005127350327555913,
+      "network_payload-length_min": 0.00018880960196724907,
+      "network_payload-length_max": 0.0008738178158887129,
+      "network_payload-length_std_deviation": 0.006457350123036662,
+      "network_ports_all_count": 0.012475139186801786,
+      "network_ports_dst_count": 0.1492362718805804,
+      "network_ports_src_count": 0.01782706097759348,
+      "network_protocols_all_count": 0.005418402351913198,
+      "network_protocols_dst_count": 0.008085818322520923,
+      "network_protocols_src_count": 0.007130097004963416
+    },
+    "sha256": "6619f76c63d407189865ddc7472b5772fab804cc8d5304c28d91a3dd931abc97"
+  }
+}

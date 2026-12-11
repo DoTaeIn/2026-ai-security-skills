@@ -1,0 +1,5 @@
+{
+  "case": "Fired heater · held-out 4 s replay",
+  "finding": "One packet. The binary model scored 42%, and the 8-class recheck returned CAUTION.",
+  "handoff": "Acknowledge the alert and choose a simulated disposition. Then select Reveal label to check the benchmark."
+}
