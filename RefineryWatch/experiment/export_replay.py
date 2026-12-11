@@ -1,4 +1,4 @@
-"""Export short timestamped examples of held-out traffic for offline replay."""
+"""Export consecutive 50-window examples of held-out traffic for offline replay."""
 
 import argparse
 import json
@@ -9,6 +9,8 @@ import pandas as pd
 
 from evaluate import Rule, decisions, read_scores
 from train import LABELS, WIDTHS, save_json
+
+TRACE_WINDOWS = 50
 
 
 def frame(row, packet_counts):
@@ -37,7 +39,8 @@ def run(source, destination):
     test = test.sort_values(["group", "device_id", "k", "end", "start", "csv_record"]).reset_index(drop=True)
     cols = ("group", "device_id", "k")
     starts = test.groupby(list(cols), sort=False).cumcount().eq(0)
-    split_here = test.start.gt(test.end.shift()) | starts
+    # A replay track advances through disjoint windows, with no filled gaps or overlaps.
+    split_here = test.start.ne(test.end.shift()) | starts
     test["continuous"] = split_here.cumsum()
     lengths = test.continuous.value_counts()
     test["run_size"] = test.continuous.map(lengths)
@@ -48,20 +51,18 @@ def run(source, destination):
         ("reverified-normal", "Normal after recheck", normal & test.verification.eq("REVERIFIED_NORMAL"), "benign", (3, 4, 7)),
         ("caution", "Uncertain traffic for review", test.caution & normal, "caution", (4, 3, 2)),
         ("primary-attack", "Primary attack alert", ~normal & test.route.eq("B_PRIMARY_ATTACK") &
-         test.attack_type.eq(test.label2), "high", (5, 6, 4)),
+         test.attack_type.eq(test.label2), "high", (5, 6, 4, 3, 2, 1)),
         ("rescued-attack", "Attack promoted by recheck", ~normal & test.verification.eq("REVERIFIED_ATTACK") &
-         test.attack_type.eq(test.label2), "high", (6, 7, 8)),
+         test.attack_type.eq(test.label2), "high", (6, 7, 8, 2, 1)),
         ("false-alarm", "Benign traffic with a false urgent alert", normal & test.urgent, "high", (7, 8, 9)),
-        ("missed-attack", "An attack-labelled window passed the gate", ~normal & test.verdict.eq("NORMAL"), "low", (8, 9, 10)),
+        ("missed-attack", "An attack-labelled window passed the gate", ~normal & test.verdict.eq("NORMAL"), "low", (8, 9, 10, 6, 5, 4)),
     )
     examples = []
     used_records = set()
     for key, title, mask, priority, widths in tests:
-        rows = test.loc[mask & test.run_size.ge(10)].copy()
+        rows = test.loc[mask & test.run_size.ge(TRACE_WINDOWS)].copy()
         if rows.empty:
-            rows = test.loc[mask].copy()
-        if rows.empty:
-            continue
+            raise ValueError(f"No uninterrupted {TRACE_WINDOWS}-window test track for {key}")
         rows["preference"] = rows.k.map({k: i for i, k in enumerate(widths)}).fillna(len(widths))
         rows["balance"] = np.minimum(rows.index_in_run, rows.run_size - 1 - rows.index_in_run)
         rows["score"] = {
@@ -73,8 +74,8 @@ def run(source, destination):
                                  ascending=[True, True, False, False, True]).iloc[0]
         used_records.add(focus.group)
         same_run = test.loc[test.continuous.eq(focus.continuous)]
-        first = max(0, min(int(focus.index_in_run) - 4, len(same_run) - 10))
-        sequence = same_run.iloc[first:first + 10]
+        first = max(0, min(int(focus.index_in_run) - (TRACE_WINDOWS - 1) // 2, len(same_run) - TRACE_WINDOWS))
+        sequence = same_run.iloc[first:first + TRACE_WINDOWS]
         focus_at = int(np.flatnonzero(sequence.csv_record.eq(focus.csv_record))[0])
         examples.append((key, title, focus, focus_at, sequence))
     if not examples:
@@ -108,6 +109,7 @@ def run(source, destination):
 
     save_json(destination / "replay.json", {
         "schema_version": 1, "data_split": "held-out test", "label_order": LABELS,
+        "trace_windows": TRACE_WINDOWS,
         "time_order": "Fixed-width real aggregate rows, sorted by UTC window end on one capture and one device.",
         "width_comparisons_note": "10 verified same-start aggregate widths on a shared capture/device. "
                                   "Inspect each width independently. The windows overlap.",

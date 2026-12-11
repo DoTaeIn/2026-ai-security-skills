@@ -402,29 +402,29 @@ def heldout(deck, test, short_review_share):
 
 
 def demo(deck, values, source, draft=False):
-    deck.start(dark=True, label="Replay demonstration")
+    deck.start(label="Replay demonstration")
     deck.header("The operator sees where to investigate",
-                "A simplified CDU 1 map links network verdicts to the equipment and time an operator can check.", True)
+                "Follow a held-out network window from the Gantt timeline to the highlighted equipment and model scores.")
     x, top, w, h = MARGIN, 203, 762, 429
     if source.is_file():
         ww, hh = deck.photo(source, x, top, w, h)
-        deck.rect(x, top, ww, hh, stroke=DARK_GRID)
+        deck.rect(x, top, ww, hh, stroke=RULE)
     elif draft:
-        deck.rect(x, top, w, h, fill=DARK_GRID)
-        deck.text(x + w / 2, top + h / 2, "Draft replay frame", 25, LIGHT, align="center")
+        deck.rect(x, top, w, h, fill=SOFT)
+        deck.text(x + w / 2, top + h / 2, "Draft replay frame", 25, MUTED, align="center")
     else:
         raise FileNotFoundError(source)
     side = 861
-    deck.text(side, 228, values["case"], 20, MINT, True)
-    deck.para(side, 270, values["finding"], 331, 23, 28, WHITE, True)
-    deck.para(side, 379, values["handoff"], 331, 20, 25, LIGHT)
-    deck.text(side, 497, "Open this PDF in Adobe Reader.", 17, MINT, True)
+    deck.text(side, 228, values["case"], 20, TEAL, True)
+    deck.para(side, 270, values["finding"], 331, 23, 28, INK, True)
+    deck.para(side, 379, values["handoff"], 331, 20, 25, MUTED)
+    deck.text(side, 497, "Open this PDF in Adobe Reader.", 17, TEAL, True)
     deck.para(side, 525, "Open Attachments, save the demo ZIP, then unzip it and open index.html.",
-              329, 17, 22, LIGHT)
-    deck.link(side, 588, "Team repository ZIP", ZIP, 17, color=MINT)
+              329, 17, 22, MUTED)
+    deck.link(side, 588, "Team repository ZIP", ZIP, 17, color=TEAL)
     deck.para(side, 612, "With team access, open RefineryWatch/demo/index.html from the unzipped repository.",
-              329, 14, 18, LIGHT)
-    deck.finish(dark=True, sources=("Project replay screenshot",
+              329, 14, 18, MUTED)
+    deck.finish(sources=("Project replay screenshot",
                                     "Fictional refinery map adapted from the refinery brief",
                                     ("Demo source", f"{REPO}/demo")))
 

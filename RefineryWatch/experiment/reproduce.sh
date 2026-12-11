@@ -14,4 +14,5 @@ export PYTHONDONTWRITEBYTECODE=1
 "$python_bin" "$here/train.py" --source "$source_csv" --output "$output_dir"
 "$python_bin" "$here/evaluate.py" --output "$output_dir"
 "$python_bin" "$here/export_replay.py" --source "$source_csv" --output "$output_dir"
+"$python_bin" "$here/export_browser.py" --source "$source_csv" --output "$output_dir"
 "$python_bin" "$here/verify.py" --output "$output_dir"

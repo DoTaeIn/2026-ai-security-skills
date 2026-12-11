@@ -1,5 +1,5 @@
 {
-  "case": "Fired heater · held-out 4 s replay",
-  "finding": "One packet. The binary model scored 42%, and the 8-class recheck returned CAUTION.",
-  "handoff": "Acknowledge the alert and choose a simulated disposition. Then select Reveal label to check the benchmark."
+  "case": "Fired heater · Window 25 of 50",
+  "finding": "One packet in four seconds. The binary score was 42%. The multiclass check sent the window for review.",
+  "handoff": "Find the heater marker, then select a Gantt bar. Acknowledge the hold and reveal the dataset label."
 }

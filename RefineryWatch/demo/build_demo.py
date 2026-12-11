@@ -32,12 +32,18 @@ def build():
         if not models["rows"].get(record) or models["widths"].get(record) != width:
             raise ValueError(f"Missing browser feature vector for CSV record {record} at width {width}.")
 
-    template = (DEMO / "src" / "console.html").read_text(encoding="utf-8")
+    source = DEMO / "src"
+    template = (source / "console.html").read_text(encoding="utf-8")
     replacements = {
         "/* EMBED_TEST_TRACES */": f"window.REFINERY_TRACES = {inline_json(replay)};",
         "/* EMBED_BROWSER_BUNDLE */": inline_json(models),
         "/* EMBED_MODEL_RUNTIME */": (DEMO / "model_runtime.js").read_text(encoding="utf-8"),
-        "/* EMBED_CONSOLE_CODE */": (DEMO / "src" / "console.js").read_text(encoding="utf-8"),
+        "/* EMBED_CONSOLE_STYLE */": (source / "console.css").read_text(encoding="utf-8"),
+        "/* EMBED_CHART_STYLE */": (source / "charts.css").read_text(encoding="utf-8"),
+        "/* EMBED_CONSOLE_LOCALE */": (source / "i18n.js").read_text(encoding="utf-8"),
+        "/* EMBED_PLANT */": (source / "plant3d.js").read_text(encoding="utf-8"),
+        "/* EMBED_CHARTS */": (source / "charts.js").read_text(encoding="utf-8"),
+        "/* EMBED_CONSOLE_CODE */": (source / "console.js").read_text(encoding="utf-8"),
     }
     for marker, replacement in replacements.items():
         if template.count(marker) != 1:

@@ -1,19 +1,29 @@
-# RefineryWatch console
+# RefineryWatch 시뮬레이터
 
-Double-click [index.html](index.html) to open the English console in a current browser. The page includes the trained tree exports and held-out replay rows. No server or internet connection is required. [Console screenshot](console.png)
+[index.html](index.html)을 브라우저에서 열면 오프라인으로 실행됩니다. 오른쪽 위에서 **한국어** 또는 **English**를 선택합니다. [화면 미리보기](console.png)
 
-1. The console opens on **Uncertain traffic for review**, window **05**. The 4-second test row contains one packet and carries the dataset label BENIGN. The binary attack score is **42.04%**. The multiclass model gives BENIGN **40.00%** and ranks RECON highest among the attack classes at **57.60%**. The policy sends the window for simulated review.
-2. Click **Acknowledge** and **Release hold**. The operator disposition and original model decision remain visible. Click **Reveal label** in the timeline to compare against the dataset. Window **08** provides a second hold for trying **Escalate**. **Activity log** keeps simulated actions until the page refreshes.
-3. Choose **Primary attack alert**, **Benign traffic with a false urgent alert**, or **An attack-labelled window passed the gate** to compare correct and incorrect decisions. **View scores** shows the selected window and the multiclass scores when that model ran.
-4. Choose **Same-start windows** to compare independent model decisions for ten overlapping window lengths. **Telemetry unavailable** shows an illustrated failure state with no test record or model scores.
+## 발표 시연
 
-The other measured cases show consecutive records at a fixed observation duration. Playback advances through those records at the selected presentation speed. The plant overview follows the team's `정유공장.pptx` CDU 1 diagrams. Plant locations and signals illustrate where the network records might appear in the UI. The activity log models the alert workflow, with every plant action confined to the browser.
+1. 처음 열리는 **검토가 필요한 경계 구간**은 원유 가열로의 25번째 관측창입니다. 간트 차트에서 선택한 4초 동안 패킷 1개가 관측됐습니다. 이진 모델의 공격 확률은 **42.04%**입니다. 다중 분류에서는 정상이 **40.00%**, 정찰이 **57.60%**여서 모델이 관제자에게 검토를 요청합니다.
+2. 3D 공정도에서 가열로 위의 경보 표식과 오른쪽 판정을 함께 확인합니다. 드래그로 지도를 회전하거나 확대 버튼으로 설비를 자세히 볼 수 있습니다. 다른 설비를 선택하면 그 설비의 모의 압력·온도·유량 추이가 표시됩니다. 경보 표식은 판정이 발생한 설비에 남습니다.
+3. **확인 → 보류 해제**를 선택한 뒤 **정답 라벨 보기**를 누르면 이 시험 구간의 데이터셋 정답인 ‘정상’을 확인할 수 있습니다. **보안팀 이관**도 시연할 수 있으며, 선택한 조치는 **조치 기록**에서 확인합니다.
+4. 간트 막대를 클릭하거나 슬라이더의 화살표 키로 관측창을 바꿉니다. **재생**을 누르면 공정도, 모델 판정, 계측 그래프의 재생 시각이 함께 이동합니다. 실제 시험 자료를 사용하는 일곱 사례는 각각 같은 장비에서 같은 길이로 연속 관측한 50개 창을 담고 있습니다.
+5. **같은 시작 시각 · 1~10초 비교**에서는 같은 시점에 시작하는 열 가지 길이의 관측창을 비교합니다. **계측 데이터 수집 불가**에서는 수집기 장애 표시와 비어 있는 계측 화면을 확인합니다.
 
-Run the following from the project root after regenerating `experiment/results/replay.json` and `experiment/results/browser_bundle.json`.
+시험 근거는 DataSense 네트워크 기록과 브라우저에서 실행되는 학습 모델의 판정입니다. 설비 배정은 팀의 정유공장 도면에 따른 시연 설정입니다. 원본 CSV에는 정유 압력·온도·유량 채널이 없어 세 추세를 모의 값으로 생성합니다. 단위는 각각 bar(g), °C, m³/h입니다.
+
+## English quick start
+
+Open [index.html](index.html) in a browser. Select **English** in the upper right. The initial case opens at window **25 of 50**. Locate the review marker on the fired heater and open **View scores**. Choose **Acknowledge → Release hold**, then **Reveal label** to compare the verdict with the dataset. Click a Gantt bar to move to another window or press **Play**. Select equipment on the 3D map to inspect its simulated instrument trends at the same time.
+
+## 빌드와 검증
+
+프로젝트의 RefineryWatch 폴더에서 실행합니다. 재생 기록 또는 모델을 변경했다면 먼저 experiment/results의 replay.json과 browser_bundle.json을 다시 생성합니다.
 
 ```sh
 python3 demo/build_demo.py
 python3 demo/build_demo.py --check
+node demo/verify_runtime.cjs
 ```
 
-The build uses `src/console.html`, `src/console.js`, and `model_runtime.js`. An offline Chrome check matched the browser’s scores, model calls, route and disposition to all 80 exported test rows across every supported window length.
+검증기는 7 × 50개 연속창과 동일 시각 비교창 10개에 대해 브라우저의 모델 호출, 확률, 분기, 판정을 Python 실험 결과와 대조합니다.

@@ -72,8 +72,10 @@ def verify(directory):
         assert records.device_id.eq(item["device"]).all()
         assert records.label2.eq(item["true_label"]).all()
         if "focus_index" in item:
+            assert len(values) == replay["trace_windows"] == 50 and records.index.is_unique
+            assert 0 <= item["focus_index"] < len(values)
             assert records.end.is_monotonic_increasing and records.k.eq(item["k"]).all()
-            assert (records.start.iloc[1:].array <= records.end.iloc[:-1].array).all()
+            assert (records.start.iloc[1:].array == records.end.iloc[:-1].array).all()
         else:
             assert records.start.nunique() == 1 and tuple(records.k) == WIDTHS
         for row in values:

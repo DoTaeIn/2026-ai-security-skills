@@ -2,11 +2,11 @@
 
 **Team 5 · refinery control-room alert triage**
 
-Open the [English presentation](presentation/RefineryWatch.pdf) for the five-minute talk. To operate the [offline console](demo/index.html), save the HTML file to your computer and open it in a browser. The PDF also carries the same console in its Attachments panel as `RefineryWatch-demo.zip`. Save and extract the ZIP, then open `index.html`. This works for audience members without access to the team repository.
+Open the [English presentation](presentation/RefineryWatch.pdf) for the five-minute talk. Save the [offline console](demo/index.html) and open it in a browser. The upper-right language selector switches between English and 한국어. The PDF includes the same console in its Attachments panel as `RefineryWatch-demo.zip`. Save and extract the ZIP, then open `index.html`.
 
 ## 발표에서 보여줄 장면
 
-1. **어느 설비에서 온 신호인가?** 원유 저장·이송 → 예열·탈염 → 가열로 → 상압증류 → 유분 저장·이송 순서로 공정을 따라간다. 시나리오의 공정 위치는 팀의 정유공장 구조를 적용한 예시다. 신호와 정답은 DataSense 시험 기록에서 가져왔다.
+1. **어느 설비에서 온 신호인가?** 3D 공장에서 경보가 표시된 설비를 찾고, 간트 차트에서 시간창을 골라 전후 판정을 비교한다. 7개 시나리오마다 같은 장비의 관측 50개가 끊김 없이 이어진다. 통신 판정은 DataSense 시험 기록을 사용한다. 정유공장 배치와 설비별 압력·온도·유량은 시연용 모의 데이터다.
 2. **왜 관제원을 부르는가?** 보류 사례에서는 같은 시간창의 이진 점수와 다중 분류 결과를 보고 모의 보류를 해제하거나 공격으로 상향한다. 정상 통과, 1차 공격, 재검증 후 공격, 정상의 긴급 오경보, 공격을 정상으로 통과시킨 사례도 비교할 수 있다.
 3. **무엇을 줄였는가?** 기존 임계값과 선택한 임계값을 같은 시험창에서 비교한다. 긴급 오경보는 줄었고 검토함으로 가는 창은 늘었다. 사람의 확인 시간과 교대당 업무량은 현장 검증 과제로 남는다.
 
