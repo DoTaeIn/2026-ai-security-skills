@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>정유 공장 보안 관제</title>
+<meta name="claude:search" content="정유 공장의 장비 38대에 1시간 동안 들어오는 사이버 공격과 경보를 재생하는 시뮬레이션. 돌려볼 수 있는 3D 공장에서 공격받는 장비가 빛나고, 관리자 화면에서 위험도순 알림, 점수의 이유, 권장 조치를 보며 결정을 기록한다. 짙은 남색 제어실 분위기. 보안 관제 대시보드, SOC 콘솔, 침입 탐지 데모.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#06121a;--pan:#0c1e29;--up:#132b38;--line:#23414f;--ink:#e8f3f4;--dim:#9db7be;--teal:#5fdccb;--red:#ff6a62;--redbg:#c8322d;--org:#ffa54e;--yel:#f0d264}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans KR","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+button,select,input{font:inherit;color:inherit}
+button,select{cursor:pointer;border:1px solid var(--line);background:var(--up);border-radius:6px;min-height:44px;padding:0 14px}
+button:hover,select:hover{border-color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+.num{font-variant-numeric:tabular-nums}
+.sm{font-size:14px;color:var(--dim)}
+[hidden]{display:none!important}
+header{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px max(16px,1.6vw)}
+.ttl{margin-right:auto}
+h1{font-size:26px;font-weight:700;line-height:1.15}
+#clock{font-size:34px;font-weight:700;line-height:1;margin:0 4px}
+#play{background:var(--teal);border-color:var(--teal);color:#05201f;font-weight:700;min-width:92px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px;padding:0 max(16px,1.6vw) 12px;align-items:start}
+.col{display:grid;gap:12px;align-content:start}
+.pan{background:var(--pan);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.hd{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;justify-content:space-between;padding:8px 16px;min-height:52px}
+h2{font-size:19px;font-weight:600;line-height:1.25}
+.sw{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:36px;font-size:15px}
+.sw input{width:20px;height:20px;accent-color:var(--teal)}
+/* 3D */
+#stage{position:relative;height:clamp(330px,52vh,580px);background:radial-gradient(ellipse at 50% 38%,#17394a,#0a1a24 72%);overflow:hidden;touch-action:pan-y;cursor:grab}
+#stage:active{cursor:grabbing}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+#labels{position:absolute;inset:0;pointer-events:none}
+.lb{position:absolute;left:0;top:0;white-space:nowrap;font-size:14px;line-height:1.3;padding:3px 9px;border-radius:5px;background:#081820e0;border:1px solid #47707d}
+.lb.z.hot{border-color:var(--red)}
+.lb.z b{color:var(--red)}
+.lb.d{background:var(--redbg);border-color:#ff9a93;color:#fff;font-weight:600}
+.lb.a{background:#3b2608f0;border:1px dashed var(--org);color:#ffd9ad}
+.lb.h{background:var(--ink);color:#06202a;border-color:#fff}
+.cam{position:absolute;right:12px;top:12px;display:grid;gap:6px}
+.cam button{width:44px;padding:0;font-size:20px;background:#0b1f2acc}
+.cam svg{width:20px;height:20px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2}
+#kpi{position:absolute;left:14px;bottom:10px;display:flex;gap:20px;pointer-events:none;text-shadow:0 1px 4px #06121a}
+#kpi div{font-size:14px;color:#c3d8dc;line-height:1.25}
+#kpi b{display:block;font-size:30px;line-height:1.1;color:#fff}
+#places{display:flex;flex-wrap:wrap;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+#places button{flex:1 1 130px;font-size:15px;padding:0 8px}
+#places button[aria-pressed=true]{background:#14484b;color:#c9fff6;border-color:var(--teal)}
+#places b{color:var(--red)}
+#board{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px;min-height:86px;align-content:start}
+.dev{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:2px 10px;font-size:14px;line-height:1.2;border:1px solid var(--line);background:#0f2430;border-radius:17px}
+.dev::before{content:"";width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 2px #5b747d;flex:none}
+.dev.on::before{background:var(--teal);box-shadow:none}
+.dev.atk{border:1px dashed var(--org)}.dev.atk::before{background:var(--org);box-shadow:none}
+.dev.recent{border-color:var(--org)}
+.dev.det{background:var(--redbg);border-color:#ff9a93;color:#fff}.dev.det::before{background:#fff;box-shadow:none}
+.dev.pick{outline:2px solid #fff}
+/* 실시간 시연: 공격 보내기 */
+#inject{margin:0 max(16px,1.6vw) 12px;padding:12px 16px;display:grid;gap:10px}
+#inject[hidden]{display:none}
+#inject .r{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#inject h2{margin-right:6px}
+#inject label{font-size:15px;color:var(--dim);display:inline-flex;align-items:center;gap:8px}
+#inject .k{border-color:#7d4a22;background:#33220f;font-weight:600}
+#inject .k:hover{border-color:var(--org)}
+#inject button:disabled{opacity:.45;cursor:not-allowed}
+#say{font-size:16px;min-height:24px}
+#say b{color:var(--red)}
+/* 타임라인 */
+#tl{padding:0 16px 14px}
+.ln{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;font-size:14px;color:var(--dim)}
+.ln svg{width:100%;height:30px;display:block;border-top:1px solid #183342}
+.ln:last-of-type svg{border-bottom:1px solid #183342}
+.seekrow input{width:100%;margin:0;height:26px;accent-color:var(--teal);display:block}
+#ph{display:flex;font-size:14px}
+#ph span{border-left:1px solid #47707d;padding-left:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ph .cur{color:var(--teal);font-weight:600}
+.b{fill:none;stroke-width:9}
+.hint i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 5px 0 10px}
+/* 공격 데이터 */
+.lt{display:flex;gap:6px;flex-wrap:wrap}
+.lt button{font-weight:600}
+.lt button[aria-selected=true]{background:var(--ink);color:#06202a;border-color:var(--ink)}
+#raw{padding:0 16px 16px}
+.rb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.rb .sm{margin-left:auto}
+#raw h3{font-size:20px;line-height:1.25}
+.res{display:inline-block;font-size:14px;font-weight:600;border-radius:4px;padding:1px 8px;margin-left:8px;vertical-align:2px;background:var(--redbg);color:#fff}
+.res.miss{background:var(--yel);color:#2b2300}
+.fig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.fig div{background:var(--up);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;color:var(--dim);line-height:1.35}
+.fig b{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.fig .hot b{color:var(--red)}
+.scroll{overflow-x:auto}
+#raw table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+#raw th,#raw td{padding:5px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid #183342}
+#raw th:first-child,#raw td:first-child{text-align:left;padding-left:0}
+#raw th{color:var(--dim);font-weight:500}
+#raw td.x{color:#ffb3ae;background:#4a1d20;font-weight:600}
+#raw td.nm{color:var(--dim)}
+#raw td.no{color:#6c8892}
+.full{max-height:420px;overflow:auto}
+/* 관리자 */
+#tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 16px 12px}
+#tiers div{border-radius:8px;padding:8px 12px;background:var(--up);font-size:15px;border:1px solid var(--line)}
+#tiers b{display:block;font-size:38px;line-height:1.05}
+#tiers .t2.has{background:var(--redbg);border-color:var(--redbg);color:#fff}
+#tiers .t1.has b{color:var(--org)}#tiers .t0.has b{color:var(--yel)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 12px}
+.tabs button{flex:1 1 auto;padding:0 8px;font-size:15px}
+.tabs button[aria-selected=true]{background:var(--ink);color:#06202a;border-color:var(--ink);font-weight:600}
+#detail{margin:0 16px 12px}
+.one{background:linear-gradient(160deg,#17333f,#102632);border:1px solid #37606e;border-radius:10px;padding:14px 16px}
+.one.new{border-color:var(--red);box-shadow:0 0 0 2px var(--red)}
+.one .r1{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}
+.dial{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:13px;line-height:1.1;background:radial-gradient(closest-side,#102632 79%,#0000 80%),conic-gradient(var(--c) calc(var(--v)*1%),#2a4856 0)}
+.dial b{display:block;font-size:27px;line-height:1}
+.one h3{font-size:21px;line-height:1.2}
+.c2{--c:var(--red)}.c1{--c:var(--org)}.c0{--c:var(--yel)}
+.why{margin-top:12px;display:grid;gap:5px}
+.why div{display:grid;grid-template-columns:104px minmax(0,1fr) 64px;gap:8px;align-items:center;font-size:14px}
+.why i{display:block;height:9px;border-radius:5px;background:#274553;overflow:hidden}
+.why i::before{content:"";display:block;height:100%;width:var(--w);background:var(--teal);border-radius:5px}
+.why span:last-child{text-align:right;color:var(--dim)}
+.do{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:15px}
+.warn{color:var(--org);font-size:15px;margin-top:5px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.act .go{background:var(--redbg);border-color:var(--redbg);color:#fff;font-weight:600}
+#queue{padding:0 16px 16px;display:grid;gap:6px;max-height:430px;overflow-y:auto}
+.q{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;padding:7px 12px;min-height:54px;background:#0f2430}
+.q .v{font-size:21px;font-weight:700;color:var(--c)}
+.q .n{font-weight:600;line-height:1.3;display:block}
+.q .sm{display:block;line-height:1.35}
+.q time{font-size:14px;color:var(--dim);text-align:right}
+.q[aria-current=true]{border-color:var(--teal);background:#133440}
+.q.done{opacity:.66}
+div.q{cursor:default}
+.empty{padding:22px 14px;color:var(--dim);border:1px dashed var(--line);border-radius:8px}
+/* 검증 */
+#proof{margin:0 max(16px,1.6vw) 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px 36px;padding:16px 18px 18px}
+#proof h2{font-size:17px;margin-bottom:8px}
+.hb{display:grid;grid-template-columns:112px minmax(0,1fr) 62px;gap:8px;align-items:center;font-size:15px;min-height:28px}
+.hb i{height:12px;background:#1b3542;border-radius:3px;overflow:hidden}.hb i::before{content:"";display:block;height:100%;width:var(--w);background:#6f929c}
+.hb.k i::before{background:var(--teal)}.hb.k b{color:var(--teal)}.hb b{text-align:right}
+footer{padding:4px max(16px,1.6vw) 28px;font-size:14px;color:var(--dim)}
+footer p{max-width:110ch}
+#stage.no{height:auto;padding:18px;cursor:default}#stage.no>*:not(p){display:none}
+@media(max-width:980px){main{grid-template-columns:minmax(0,1fr)}#queue{max-height:none}.ttl{width:100%}}
+@media(max-width:560px){.fig{grid-template-columns:minmax(0,1fr)}#stage{height:350px}h1{font-size:22px}.ln{grid-template-columns:76px minmax(0,1fr)}.ln,#ph{font-size:13px}#ph span:nth-child(odd){color:transparent}#kpi{gap:13px;left:10px}#kpi b{font-size:23px}#kpi div{font-size:13px}.why div{grid-template-columns:84px minmax(0,1fr) 58px}#places button{flex-basis:45%}#tiers b{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="ttl"><h1>정유 공장 보안 관제</h1><span class="sm" id="head"></span></div>
+  <span id="clock" class="num">00:00</span>
+  <button id="play">재생</button>
+  <select id="speed" aria-label="재생 속도"><option value="1">1배</option><option value="5" selected>5배</option><option value="20">20배</option><option value="60">60배</option></select>
+  <button id="next">다음 소리 알림</button>
+  <button id="first">처음부터</button>
+  <button id="snd" aria-pressed="false">경보음 꺼짐</button>
+</header>
+<section class="pan" id="inject" aria-label="공격 보내기" hidden>
+  <div class="r"><h2>공격 보내기</h2><span class="r" id="kinds"></span><button id="burst">5곳 동시에</button><button id="auto" aria-pressed="false">자동 공격 꺼짐</button></div>
+  <div class="r"><label>장비 <select id="to"></select></label><label>길이 <select id="len"></select></label><p id="say" class="num" role="status"></p></div>
+</section>
+<main>
+  <div class="col">
+    <section class="pan" aria-label="3D 공장">
+      <div class="hd"><h2>공장 현황</h2><label class="sw" for="truth"><input type="checkbox" id="truth" checked>실제 공격 함께 보기</label></div>
+      <div id="stage"><canvas id="gl" aria-hidden="true"></canvas><div id="labels" aria-hidden="true"></div><div id="kpi" class="num"></div>
+        <div class="cam"><button id="zin" aria-label="확대">+</button><button id="zout" aria-label="축소">−</button><button id="home" aria-label="처음 시점으로"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5"/></svg></button></div></div>
+      <div id="places"></div>
+      <div id="board"></div>
+    </section>
+    <section class="pan" id="low" aria-label="타임라인과 공격 데이터">
+      <div class="hd"><div class="lt" role="tablist"><button role="tab" id="lt-tl" aria-selected="true">공격 타임라인</button><button role="tab" id="lt-raw" aria-selected="false">공격 데이터</button></div><span class="sm hint" id="hint"></span></div>
+      <div id="tl"></div>
+      <div id="raw" hidden></div>
+    </section>
+  </div>
+  <section class="pan" aria-label="관리자 화면">
+    <div class="hd"><h2 id="lead"></h2></div>
+    <div id="tiers" class="num"></div>
+    <div class="tabs num" role="tablist" id="tabs"></div>
+    <div id="detail"></div>
+    <div id="queue"></div>
+  </section>
+</main>
+<section class="pan" id="proof" aria-label="검증 결과"></section>
+<footer><p id="foot">트래픽은 DataSense(CIC IoT 2025) 데이터셋의 기록이고 경보는 탐지 시스템을 실행한 결과(근사 평가)입니다. 공장 배치, 장비 역할, 공격 일정은 가상입니다. 버튼은 관리자의 결정을 이 화면에 기록할 뿐 장비를 차단하지 않으며, 새로고침하면 사라집니다. 장비 중요도, 위험도 가중치, 권장 조치는 임시로 정한 예시입니다.</p></footer>
+<script src="data.js"></script>
+<script src="attack_rows.js"></script>
+<script src="plant3d.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),D=DATA,V=D.devices,T=D.T,WIN=600,LIVE=!!D.live; // LIVE: live_server.py가 보낸 화면
+const KIND={recon:'정찰',bruteforce:'비밀번호 대입',web:'웹 공격',mitm:'중간자 공격',malware:'악성코드',ddos:'DDoS',dos:'DoS'};
+const TODO={
+ recon:'같은 출발지가 다른 장비도 훑고 있는지 확인하고, 외부 주소라면 방화벽에서 차단을 검토합니다.',
+ ddos:'여러 출발지에서 몰리는 트래픽의 속도를 제한하고, 공장 운전에 필요한 통신을 먼저 확보합니다.',
+ dos:'출발지를 확인해 차단을 검토하고, 장비가 정상으로 응답하는지 점검합니다.',
+ mitm:'ARP 표와 게이트웨이 주소가 바뀌었는지 확인합니다. 그동안 이 장비가 보내는 값을 믿지 않습니다.',
+ malware:'장비를 다른 장비와 분리할지 검토하고, 외부로 나가는 연결과 최근 실행된 파일을 확인합니다.',
+ bruteforce:'로그인 기록에서 성공한 시도가 있는지 먼저 확인하고, 계정 잠금과 비밀번호 변경을 검토합니다.',
+ web:'웹 서버 기록에서 의심스러운 요청을 확인하고, 해당 주소의 접근 제한을 검토합니다.'};
+const FACTOR={severity:'공격 심각도',device:'장비 중요도',confidence:'공격 확률',duration:'지속 시간',repeat:'반복'};
+const SAFE=new Set(['gas-sensor','flame-sensor','steam-sensor','water-sensor']);
+const ZONES=['탱크 저장','펌프·보일러실','통신·관제실','출입·출하장','전원 관리'],PN=z=>z==='전원 관리'?'전원실':z;
+const hm=t=>String(t/60|0).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
+const tier=r=>r>=80?2:r>=60?1:0,TN=['보통','높음','긴급'];
+const traffic=D.traffic.map(s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)));
+let on=[]; // 실시간: on[초][장비]
+const hasTraffic=(d,t)=>LIVE?on[t]?.[d]:traffic[d][t>>3]>>(7-(t&7))&1;
+const upto=(x,t)=>{let r=x.h[0];for(const a of x.h)if(a[0]<=t)r=a;return r};
+// 같은 구역·종류가 10분 안에 이어지면 다시 울려도 한 카드(c)로 묶는다
+function link(){D.incidents.forEach((x,i)=>{x.id=i;x.s=x.h[0][0];x.e=x.h.at(-1)[0]});
+  const prev={};D.sounds.forEach((g,i)=>{const k=g.zone+g.type,p=prev[k],end=Math.max(...D.incidents.filter(x=>x.g===i).map(x=>x.ring));
+  g.c=p&&g.t-p.end<WIN?p.c:i;prev[k]={c:g.c,end}})}
+link();
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let t=LIVE?-1:D.open,play=false,tab='sound',dev=-1,sel=-1,place='',hover=-1,acc=0,last=0,down=false,audio=null;
+const acts={},log=[],cache={};
+const put=(id,h)=>{if(cache[id]===h)return;cache[id]=h;const f=document.activeElement?.id;$(id).innerHTML=h;if(f&&$(f)&&$(f)!==document.activeElement)$(f).focus({preventScroll:true})};
+const truth=()=>$('truth').checked,names=ids=>ids.map(i=>V[i].name+(V[i].zone==='전원 관리'?' 플러그':''));
+
+let plant=null;try{plant=Plant($('gl'),V.map(v=>v.id),still)}catch(e){console.error(e)}
+if(!plant){$('stage').className='no';$('stage').insertAdjacentHTML('beforeend','<p>이 브라우저에서는 3D를 그릴 수 없습니다. 아래 장비 목록에서 같은 내용을 볼 수 있습니다.</p>')}
+$('places').innerHTML='';
+
+// ---------- 타임라인 ----------
+{const row=k=>`<div class="ln"><span>${KIND[k]}</span><svg viewBox="0 0 ${T} 20" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="cp-${k}"><rect class="clip" width="0" height="20"/></clipPath></defs><path class="b tr" stroke="#25404d" id="p0${k}"/><g clip-path="url(#cp-${k})"><path class="b tr" stroke="#ff6a62" id="p1${k}"/><path class="b tr" stroke="#f0d264" id="p2${k}"/><path id="p3${k}" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke"/></g><path class="nowl" stroke="#5fdccb" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>`;
+$('tl').innerHTML=Object.keys(KIND).map(row).join('')+`<div class="ln seekrow"><label for="seek">재생 위치</label><input id="seek" type="range" min="0" max="${T-1}" step="1"></div><div class="ln"><span></span><div id="ph">${D.phases.map(p=>`<span style="width:${(p[2]-p[1])/T*100}%">${p[0]}</span>`).join('')}</div></div>`}
+function paths(){for(const k in KIND){const A=D.attacks.filter(a=>a[3]===k),seg=A=>A.map(a=>`M${a[1]} 10h${Math.max(a[2]-a[1],T/514)}`).join(''),put=(i,d)=>$(i+k).setAttribute('d',d);
+  put('p0',seg(A));put('p1',seg(A.filter(a=>a[4]>=0)));put('p2',seg(A.filter(a=>a[4]<0&&(!LIVE||a[2]<=t))));put('p3',D.sounds.filter(s=>s.type===k).map(s=>`M${s.t} 1v18`).join(''))}}
+paths();
+const clips=[...document.querySelectorAll('.clip')],lines=[...document.querySelectorAll('.nowl')],trs=[...document.querySelectorAll('.tr')],phs=[...$('ph').children];
+
+// ---------- 검증 결과 ----------
+{const bars=(h,rows,max,u)=>`<section><h2>${h}</h2>${rows.map(r=>`<div class="hb ${r[2]?'k':''}"><span>${r[0]}</span><i style="--w:${r[1]/max*100}%"></i><b class="num">${r[1]}${u}</b></div>`).join('')}</section>`;
+$('proof').innerHTML=bars('시나리오 300개의 평균 탐지율은 81.5%',[['전체',81.5,1],['일반 장비',95.7],['스마트 플러그',54]],100,'%')+
+ bars('새 장비는 3분만 배워도 오경보가 크게 줄어듦',[['바로 사용',64],['3분 학습',9,1],['30분 학습',3,1]],64,'건')+
+ bars('알림을 묶어 1시간 소리를 82% 줄임',[['묶지 않음',468],['장비별',175],['구역별 (채택)',86,1]],468,'번')}
+
+// ---------- 계산 ----------
+function groups(){ // 지금까지 울린 소리 알림. 이후에 추가될 사건은 아직 보이지 않는다
+  const g={};
+  for(const x of D.incidents)if(x.ring!==null&&x.ring<=t){
+    const s=D.sounds[x.g],a=g[s.c]??={id:x.g,c:s.c,t0:D.sounds[s.c].t,...s,devs:[],n:0,risk:0,last:0,top:x};
+    if(x.g>a.id)Object.assign(a,s,{id:x.g}); // id는 마지막 소리. 다시 울리면 확인한 알림도 다시 열린다
+    const u=upto(x,t);a.n++;if(u[2]>a.risk){a.risk=u[2];a.top=x}a.last=Math.max(a.last,x.ring);
+    if(!a.devs.includes(x.d))a.devs.push(x.d)}
+  return Object.values(g)}
+function factors(x){ // 위험도 점수의 구성 (alerting.py와 같은 식)
+  const u=upto(x,t),n=x.h.indexOf(u)+1,v={severity:D.severity[u[1]],device:V[x.d].imp,confidence:u[3],duration:Math.min(n/5,1),repeat:Math.min(x.rep/3,1)};
+  return Object.keys(D.weights).map(k=>[k,v[k]*D.weights[k]*100,D.weights[k]*100])}
+const act=(k,list)=>acts[k]?`<b>${acts[k]} 기록됨</b><button data-u="${k}" id="u${k}">되돌리기</button>`:list.map((x,i)=>`<button data-k="${k}" data-v="${x}" id="a${k}-${i}" ${x==='격리 요청'?'class="go"':''}>${x}</button>`).join('');
+
+function detail(a){
+  const n=tier(a.risk),done=acts['s'+a.id],safe=a.devs.filter(i=>SAFE.has(V[i].id));
+  return `<article class="one c${n} ${t-a.t<8&&!done?'new':''}"><div class="r1"><div class="dial num" style="--v:${a.risk}"><span><b>${Math.round(a.risk)}</b>${TN[n]}</span></div><div><h3>${a.zone} · ${KIND[a.type]}</h3>
+  <p class="sm num">${hm(a.t0)}${a.last>a.t0?' ~ '+hm(a.last):''}, 장비 ${a.devs.length}대, ${a.n}건</p><p>${names(a.devs).join(', ')}</p></div></div>
+  ${a.why==='중요 장비 추가'?`<p class="warn">중요 장비가 새로 공격받아 ${hm(a.t)}에 다시 울림: ${V[a.first].name}</p>`:a.t>a.t0?`<p class="warn">공격이 이어져 ${hm(a.t)}에 다시 울림</p>`:''}
+  <div class="why num" aria-label="위험도 구성">${factors(a.top).map(f=>`<div><span>${FACTOR[f[0]]}</span><i style="--w:${f[1]/f[2]*100}%"></i><span>${f[1].toFixed(0)} / ${f[2].toFixed(0)}</span></div>`).join('')}<p class="sm">가장 위험한 사건 기준: ${names([a.top.d])}</p></div>
+  <div class="do"><p>${TODO[a.type]}</p>${safe.length?`<p class="warn">안전 장비(${names(safe).join(', ')})는 격리하기 전에 현장 감시를 먼저 확보하세요.</p>`:''}</div>
+  <div class="act">${act('s'+a.id,['격리 요청','확인','오경보'])}<button data-look="${a.top.d}" id="look">3D에서 보기</button>${truth()&&a.top.real?`<button data-raw="${a.top.id}" id="toraw">공격 데이터</button>`:''}</div></article>`}
+const item=(a,on)=>{const n=tier(a.risk),d=acts['s'+a.id];return `<button class="q c${n} ${d?'done':''}" id="q${a.c}" data-c="${a.c}" aria-current="${on}"><span class="v num">${Math.round(a.risk)}</span><span><span class="n">${a.zone} · ${KIND[a.type]}</span><span class="sm">${d?d+' 기록됨':`${TN[n]}, 장비 ${a.devs.length}대, ${a.n}건`}</span></span><time class="num">${hm(a.last)}</time></button>`};
+function row(x){
+  const u=upto(x,t),n=tier(u[2]),ring=x.ring!==null&&x.ring<=t;
+  return `<div class="q c${n}"><span class="v num">${Math.round(u[2])}</span><span><span class="n">${names([x.d])} · ${KIND[u[1]]}</span><span class="sm">확률 ${(Math.floor(u[3]*1000)/10).toFixed(1)}%, ${x.stage}초 모델이 판정, ${ring?'소리':'목록에만'}${truth()&&!x.real?' <span class="warn">(실제로는 오경보)</span>':''}</span></span><time class="num">${hm(x.s)}</time></div>`}
+
+// ---------- 공격 데이터: 시나리오에 들어간 DataSense 원본 행 ----------
+const R=typeof ROWS==='undefined'?null:ROWS;
+const HOW={
+ 'syn-flood':['SYN 폭주','연결 요청(SYN)만 잔뜩 보내고 끝맺지 않아, 장비가 받을 수 있는 연결 자리를 채웁니다.'],
+ 'push-ack-flood':['PUSH-ACK 폭주','이미 연결된 것처럼 꾸민 패킷을 쏟아부어, 장비가 하나씩 확인하느라 바쁘게 만듭니다.'],
+ 'rst-fin-flood':['RST-FIN 폭주','연결을 끊으라는 신호를 쏟아부어 장비를 바쁘게 만들고 정상 연결까지 방해합니다.'],
+ 'ack-frag-flood':['ACK 조각 폭주','큰 패킷을 잘게 조각내 보내, 장비가 다시 맞추느라 자원을 쓰게 만듭니다.'],
+ 'udp-frag-flood':['UDP 조각 폭주','큰 UDP 패킷을 잘게 조각내 보내, 장비가 다시 맞추느라 자원을 쓰게 만듭니다.'],
+ 'icmp-frag-flood':['ICMP 조각 폭주','큰 핑 패킷을 잘게 조각내 보내, 장비가 다시 맞추느라 자원을 쓰게 만듭니다.'],
+ 'synonymousip-flood':['같은 주소 SYN 폭주','출발지를 피해 장비 자신의 주소로 꾸민 연결 요청을 쏟아붓습니다.'],
+ 'tcp-flood':['TCP 폭주','TCP 패킷을 한꺼번에 쏟아부어 장비와 통신망을 막습니다.'],
+ 'udp-flood':['UDP 폭주','연결 절차가 필요 없는 UDP 패킷을 쏟아부어 통신망을 막습니다.'],
+ 'icmp-flood':['핑 폭주','응답을 요구하는 핑 패킷을 쏟아부어 장비를 바쁘게 만듭니다.'],
+ 'http-flood':['HTTP 폭주','웹 요청을 반복해 서버가 정상 요청을 처리하지 못하게 합니다.'],
+ 'slowloris':['느린 요청 공격','웹 요청을 일부러 아주 천천히 보내 연결을 오래 붙잡습니다. 패킷 수가 적어 티가 덜 납니다.'],
+ 'connect-flood':['연결 폭주','실제로 연결을 맺는 일을 반복해 장비의 연결 자리를 채웁니다.'],
+ 'host-disc-arp-ping':['ARP 장비 찾기','같은 통신망에 "이 주소를 쓰는 장비가 있나요?"라고 물어 살아 있는 장비를 찾습니다.'],
+ 'host-disc-udp-ping':['UDP 장비 찾기','여러 포트에 UDP 패킷을 보내 보고 반응으로 살아 있는 장비를 찾습니다.'],
+ 'host-disc-tcp-ack-ping':['ACK 장비 찾기','확인 응답(ACK)을 보내 보고, 돌아오는 거절 신호로 장비가 있는지 알아냅니다.'],
+ 'host-disc-tcp-syn-ping':['SYN 장비 찾기','연결 요청을 보내 보고 반응으로 살아 있는 장비를 찾습니다.'],
+ 'host-disc-tcp-syn-stealth':['몰래 훑기','연결을 끝까지 맺지 않고 요청만 보내, 기록을 덜 남기며 열린 포트를 찾습니다.'],
+ 'ping-sweep':['핑 훑기','주소마다 핑을 한 번씩 보내 살아 있는 장비를 찾습니다. 장비 하나가 받는 패킷은 몇 개뿐입니다.'],
+ 'port-scan':['포트 훑기','포트를 차례로 두드려 열린 문을 찾습니다.'],
+ 'os-scan':['운영체제 알아내기','특이한 패킷을 보내 응답 방식의 차이로 운영체제를 추측합니다.'],
+ 'vuln-scan':['약점 훑기','알려진 약점이 있는지 하나씩 시험해 봅니다.'],
+ 'dictionary-telnet':['Telnet 비밀번호 대입','흔한 비밀번호 목록으로 Telnet 로그인을 반복해서 시도합니다.'],
+ 'dictionary-ssh':['SSH 비밀번호 대입','흔한 비밀번호 목록으로 SSH 로그인을 반복해서 시도합니다.'],
+ 'arp-spoofing':['ARP 속이기','자신이 게이트웨이인 것처럼 속여, 장비의 통신이 공격자를 거쳐 가게 만듭니다.'],
+ 'ip-spoofing':['IP 속이기','출발지 주소를 다른 장비의 주소로 꾸며 패킷을 보냅니다.'],
+ 'impersonation':['장비 사칭','정상 장비인 척하며 통신에 끼어듭니다.'],
+ 'mirai-syn-flood':['Mirai SYN 폭주','IoT 장비를 감염시키는 Mirai 악성코드의 SYN 폭주입니다.'],
+ 'mirai-udp-flood':['Mirai UDP 폭주','IoT 장비를 감염시키는 Mirai 악성코드의 UDP 폭주입니다.'],
+ 'xss':['스크립트 심기(XSS)','웹 화면에 악성 스크립트를 넣어, 화면을 보는 사람의 브라우저에서 실행되게 합니다.'],
+ 'backdoor-upload':['뒷문 파일 올리기','나중에 다시 들어올 수 있는 파일을 웹 서버에 올립니다.'],
+ 'command-injection':['명령어 끼워 넣기','웹 입력란에 서버 명령어를 섞어 넣어 실행시키려 합니다.'],
+ 'sql-injection':['SQL 끼워 넣기','웹 입력란에 데이터베이스 명령을 섞어 넣어 정보를 빼내려 합니다.'],
+ 'sql-injection-blind':['SQL 끼워 넣기(응답 추측)','데이터베이스 명령을 섞어 넣고, 응답의 차이로 정보를 조금씩 알아냅니다.']};
+const KEYS=[['network_packets_all_count','전체 패킷 수'],['network_packets_dst_count','장비로 들어온 패킷'],['network_packets_src_count','장비가 보낸 패킷'],['network_ports_all_count','서로 다른 포트 수'],['network_ips_all_count','서로 다른 IP 수'],
+ ['network_packet-size_avg','평균 패킷 크기 (바이트)'],['network_time-delta_avg','패킷 사이 시간 (ms)',1000],['network_tcp-flags-syn_count','연결 요청 (SYN)'],['network_tcp-flags-ack_count','확인 응답 (ACK)'],['network_tcp-flags-rst_count','연결 거절 (RST)'],['network_fragmented-packets','조각난 패킷'],['log_messages_count','장비가 남긴 로그 수']];
+let low='tl',pin=-1,full=false,kindF='';
+const okK=a=>!kindF||a[3]===kindF;
+function atkNow(){if(pin>=0)return pin;let r=-1;D.attacks.forEach((a,i)=>{if(okK(a)&&a[1]<=t)r=i});return r<0?D.attacks.findIndex(okK):r}
+const out=(d,j,v)=>{const N=R.normal[d];return v<N[0][j]*(1-1e-3)-1e-9?-1:v>N[2][j]*(1+1e-3)+1e-9?1:0};
+const fm=v=>Math.abs(v)>=100||Number.isInteger(v)?Math.round(v).toLocaleString('ko-KR'):String(+v.toPrecision(3));
+const missZero=R?D.attacks.filter((a,i)=>a[4]<0&&R.rows[i].some(Boolean)&&R.rows[i].every(r=>!r||r.every((v,j)=>!out(a[0],j,v)))).length:0,missAll=D.attacks.filter(a=>a[4]<0).length,missQuiet=R?D.attacks.filter((a,i)=>a[4]<0&&!R.rows[i].some(Boolean)).length:0;
+function raw(){
+  if(low!=='raw')return;
+  if(!R)return put('raw','<p class="empty">attack_rows.js 파일을 찾을 수 없습니다. index.html과 같은 폴더에 두세요.</p>');
+  if(!truth())return put('raw','<p class="empty">무엇이 공격인지는 관리자가 미리 알 수 없는 정답입니다. 보려면 위의 "실제 공격 함께 보기"를 켜세요.</p>');
+  const i=atkNow();if(i<0||!R.rows[i])return put('raw','<p class="empty">아직 보낸 공격이 없습니다. 위에서 공격을 보내면 실제로 들어간 값이 여기에 나타납니다.</p>');
+  const a=D.attacks[i],[d,s,e,k,det]=a,rs=LIVE?R.rows[i].slice(0,Math.max(t-s+1,0)):R.rows[i],now=LIVE&&t<e-1,w=HOW[R.variant[i].split('_')[1].replace(/-port-\d+$/,'')]||[R.variant[i],''],port=R.variant[i].match(/port-(\d+)$/),N=R.normal[d],F=R.feats,P=F.indexOf('network_packets_all_count');
+  const live=rs.filter(Boolean),peak=Math.max(0,...live.map(r=>r[P])),odd=Math.max(0,...live.map(r=>r.filter((v,j)=>out(d,j,v)).length)),qs=rs.length-live.length;
+  const list=full?F.map((f,j)=>[f,j,1]):KEYS.map(x=>[x[1],F.indexOf(x[0]),x[2]||1]);
+  const cell=(r,j,m)=>{if(!r)return '<td class="no">없음</td>';const o=out(d,j,r[j]);return `<td class="${o?'x':''}">${o>0?'▲ ':o<0?'▼ ':''}${fm(r[j]*m)}</td>`};
+  const tb=`<div class="scroll ${full?'full':''}"><table><thead><tr><th scope="col">${full?'DataSense 열 이름':'값'}</th><th scope="col">평소 범위</th>${rs.map((_,n)=>`<th scope="col">${n+1}초째</th>`).join('')}</tr></thead><tbody>${list.map(([n,j,m])=>`<tr><td>${n}</td><td class="nm">${fm(N[0][j]*m)} ~ ${fm(N[2][j]*m)}</td>${rs.map(r=>cell(r,j,m)).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const why=!live.length?'공격 시간 내내 이 장비에 오간 패킷이 없어, 탐지할 데이터 자체가 없습니다.'+(det<0&&!LIVE?` 놓친 공격 ${missAll}회 중 ${missQuiet}회가 이런 경우입니다.`:''):odd?'':`71개 값이 모두 이 장비의 평소 범위 안이라 정상과 구별하기 어렵습니다.${det<0&&!LIVE?` 놓친 공격 ${missAll}회 중 ${missZero}회가 이런 경우입니다.`:''}`;
+  put('raw',`<div class="rb"><button id="rp" data-step="-1">이전 공격</button><button id="rn" data-step="1">다음 공격</button><select id="rk" aria-label="공격 종류"><option value="">모든 종류</option>${Object.keys(KIND).map(x=>`<option value="${x}" ${x===kindF?'selected':''}>${KIND[x]}</option>`).join('')}</select><span class="sm num">${i+1}번째 / ${D.attacks.length}회</span></div>
+  <h3>${KIND[k]}: ${w[0]}${port?` (${port[1]}번 포트)`:''}<span class="res ${det<0?'miss':''}">${det<0?now?'진행 중':'놓침':`${det-s+1}초째 탐지`}</span></h3>
+  <p class="num">${hm(s)}부터 ${e-s}초 동안 <b>${names([d])}</b>에 들어감</p><p class="sm">${w[1]}</p>
+  <div class="fig num"><div class="${peak>N[2][P]?'hot':''}"><b>${fm(peak)}개</b>가장 많았던 1초의 패킷</div><div><b>${fm(N[2][P])}개</b>이 장비가 평소 바쁠 때 1초의 패킷</div><div class="${odd?'hot':''}"><b>${odd} / 71</b>평소 범위를 벗어난 값 (가장 심한 1초)</div></div>
+  ${why?`<p class="warn" style="margin:0 0 10px">${why}</p>`:''}${qs&&live.length?`<p class="sm" style="margin-bottom:8px">"없음"은 그 1초에 오간 패킷이 없다는 뜻입니다. 이런 초는 모델에 넣지 않습니다.</p>`:''}
+  ${tb}<div class="act"><button id="rf" aria-pressed="${full}">${full?'주요 값만 보기':'71개 값 모두 보기'}</button><button id="rc">원본 행 복사 (CSV)</button></div>
+  <p class="sm" style="margin-top:10px">공격자가 보내는 것은 패킷이고, DataSense는 그 결과를 장비별로 1초마다 71개 숫자로 요약한 데이터입니다. 모델은 이 숫자만 봅니다. 패킷의 실제 내용은 들어 있지 않습니다. 평소 범위는 같은 장비의 정상 ${LIVE?'트래픽(시연 구간 제외)':'1시간'}에서 위아래 1%를 뺀 값입니다.<br>원본 위치: attack_samples_1sec.csv, ${R.source[i]}, 시작 후 ${R.source_sec[i]}초부터</p>`)}
+
+// ---------- 실시간 연결 ----------
+const net={s:{},ms:0,lost:false,watch:[],
+  head(){return this.lost?'서버와 연결이 끊겼습니다. 다시 연결하는 중입니다':this.s.err||(this.s.end?'12분 시연이 끝났습니다. 처음부터를 누르면 다시 시작합니다':this.s.running?'실시간 판정 중, 모델 20개가 1초마다 판정':'멈춤. 시작을 누르거나 공격을 보내세요')},
+  async cmd(c){try{const r=await fetch('/cmd',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c)}),j=await r.json();if(!r.ok)throw Error(j.error);return j}catch(e){$('say').textContent=e.message==='Failed to fetch'?'서버에 연결할 수 없습니다.':e.message}},
+  async send(c){const n=Math.max(t+1,0),j=await this.cmd(c);if(!j)return;this.watch=j.sent.map(x=>({d:x[0],k:x[1],n:x[2],from:n}));this.tell()},
+  tell(){ // 방금 보낸 공격이 어떻게 됐는지
+    const w=this.watch;if(!w.length)return;
+    const kindOf=a=>{const x=D.incidents.findLast(x=>x.d===a[0]&&x.s<a[2]&&x.e>=a[1]),k=x&&upto(x,t)[1];return !k?'':k===a[3]?', 종류도 맞힘':`, 종류는 ${KIND[k]}(으)로 판정`};
+    const st=w.map(x=>{const a=D.attacks.findLast(a=>a[0]===x.d&&a[3]===x.k&&a[1]>=x.from);return !a?'곧 시작':a[4]>=0?`<b>${a[4]-a[1]+1}초째 탐지</b>${kindOf(a)}`:t>=a[2]-1?'놓침':'진행 중'});
+    put('say',w.length===1?`${names([w[0].d])}에 ${KIND[w[0].k]} ${w[0].n}초: ${st[0]}`:`${w.length}곳에 동시 공격: 탐지 ${st.filter(x=>x.includes('탐지')).length}, 놓침 ${st.filter(x=>x==='놓침').length}, 진행 중 ${st.filter(x=>x==='진행 중'||x==='곧 시작').length}`)},
+  got(s){
+    const rings=D.sounds.length;this.s=s;this.lost=false;this.ms=s.ms;
+    if(s.full){if(s.t<0||s.t<t){for(const k in acts)delete acts[k];log.length=0;dev=sel=pin=-1;this.watch=[];put('say','')}
+      on=s.on;R.rows.length=R.variant.length=R.source.length=R.source_sec.length=0}
+    else if(s.on){if(on.length!==s.t)while(on.length<s.t)on.push(s.on[0]);on[s.t]=s.on[0]}
+    s.rows.forEach((r,i)=>{for(const k of ['rows','variant','source','source_sec'])R[k][s.from+i]=r[k]});
+    t=s.t;for(const k of ['attacks','incidents','sounds','caution'])D[k]=s[k];
+    link();paths();this.tell();
+    $('play').textContent=s.running?'일시 정지':'시작';$('auto').textContent=s.auto?'자동 공격 켜짐':'자동 공격 꺼짐';$('auto').setAttribute('aria-pressed',!!s.auto);
+    if(!s.full&&D.sounds.length>rings)beep(D.sounds.slice(rings).find(x=>x.why==='중요 장비 추가')||D.sounds.at(-1));
+    draw()}};
+
+// ---------- 그리기 ----------
+let picked=[],zoneHot={},chips='';
+function panel(){
+  const g=groups(),live=g.filter(a=>t-a.last<WIN),open=live.filter(a=>!acts['s'+a.id]),cmp=(a,b)=>b.risk-a.risk||b.last-a.last;
+  const seen=D.incidents.filter(x=>x.s<=t),recent=seen.filter(x=>t-upto(x,t)[0]<WIN),cau=D.caution.map((c,i)=>({...c,i})).filter(c=>c.t<=t);
+  const n=[0,0,0];open.forEach(a=>n[tier(a.risk)]++);
+  put('lead',n[2]?`긴급 알림 ${n[2]}건을 먼저 확인하세요`:open.length?`확인할 알림이 ${open.length}건 있습니다`:'확인할 알림이 없습니다');
+  put('tiers',[2,1,0].map(i=>`<div class="t${i} ${n[i]?'has':''}"><b>${n[i]}</b>${TN[i]}</div>`).join(''));
+  put('tabs',[['sound','소리 알림',live.length],['list','사건',recent.length],['watch','관찰',cau.length],['log','처리 기록',log.length]].map(x=>`<button role="tab" id="tab-${x[0]}" aria-selected="${tab===x[0]&&dev<0}" data-tab="${x[0]}">${x[1]} ${x[2]}</button>`).join(''));
+  let d='',q='';picked=[];
+  if(dev>=0){
+    const v=V[dev],xs=seen.filter(x=>x.d===dev).reverse();picked=[dev];
+    d=`<article class="one"><h3>${names([dev])}</h3><p>${v.role}</p><p class="sm">${v.id}, 구역 ${v.zone}, 중요도 ${v.imp}${v.critical?' (중요 장비)':''}, 지금까지 경보 ${xs.length}건</p><div class="act"><button data-close id="close">알림 목록으로</button></div></article>`;
+    q=xs.slice(0,30).map(row).join('')||'<p class="empty">아직 이 장비에 경보가 없습니다.</p>';
+  }else if(tab==='sound'){
+    const all=[...open.sort(cmp),...live.filter(a=>acts['s'+a.id]).sort(cmp)],cur=all.find(a=>a.c===sel)||all[0];
+    if(cur){d=detail(cur);if(sel>=0)picked=cur.devs}
+    q=all.map(a=>item(a,a===cur)).join('')||'<p class="empty">최근 10분 동안 울린 알림이 없습니다. 공장이 조용합니다.</p>';
+  }else if(tab==='list'){
+    const xs=recent.sort((a,b)=>upto(b,t)[2]-upto(a,t)[2]||b.s-a.s);
+    q=(xs.length?'<p class="sm">최근 10분의 경보, 위험도순</p>':'')+xs.slice(0,40).map(row).join('')+(xs.length>40?`<p class="sm">위험도가 높은 40건입니다. 나머지 ${xs.length-40}건은 장비를 누르면 볼 수 있습니다.</p>`:'')||'<p class="empty">최근 10분 동안 경보가 없습니다.</p>';
+  }else if(tab==='watch'){
+    q=(cau.length?'<p class="sm">10초까지 봐도 공격인지 정상인지 정하지 못한 트래픽입니다. 소리는 울리지 않습니다.</p>':'')+cau.reverse().map(c=>`<div class="q"><span class="sm">의심</span><span><span class="n">${names([c.d])}</span>${truth()?`<span class="sm">실제로는 ${c.real?'공격':'정상'}</span>`:''}</span><time class="num">${hm(c.s)}</time></div>`).join('')||'<p class="empty">아직 애매한 트래픽이 없습니다.</p>';
+  }else q=log.slice().reverse().map(x=>`<div class="q" style="grid-template-columns:minmax(0,1fr) auto"><span><span class="n">${x.v}</span><span class="sm">${x.n}</span></span><time class="num">${hm(x.t)}</time></div>`).join('')||'<p class="empty">알림에서 격리 요청이나 확인을 누르면 여기에 남습니다.</p>';
+  put('detail',d);put('queue',q);raw()}
+
+function map(){
+  const A={},I={},st=[];zoneHot={};
+  for(const a of D.attacks)if(a[1]<=t&&t<a[2])A[a[0]]=a;
+  for(const x of D.incidents)if(x.s<=t&&t<=x.e+10)I[x.d]=x;
+  V.forEach((v,i)=>{const a=truth()&&A[i],x=I[i],hot=x&&t<=x.e;
+    st.push({k:hot?'det':a?'atk':x?'recent':hasTraffic(i,t)?'on':'quiet',on:hasTraffic(i,t),pick:picked.includes(i),kind:hot?KIND[upto(x,t)[1]]:a?KIND[a[3]]:''});
+    if(hot)zoneHot[v.place]=(zoneHot[v.place]||0)+1});
+  const pads={};if(place)pads[place]='sel';for(const z in zoneHot)pads[z]='det';
+  plant?.set(st,pads);
+  put('places',ZONES.map((z,i)=>`<button data-z="${z}" id="z${i}" aria-pressed="${place===z}">${PN(z)} ${zoneHot[z]?`<b>${zoneHot[z]}</b>`:''}</button>`).join(''));
+  put('board',V.map((v,i)=>!place||v.place===place?`<button class="dev ${st[i].on?'on':''} ${st[i].k} ${st[i].pick?'pick':''}" id="dev${i}" title="${v.id}, ${v.role}">${names([i])}${st[i].kind?' <b>'+st[i].kind+'</b>':''}</button>`:'').filter((h,i)=>h&&(place||st[i].kind||st[i].k==='recent'||st[i].pick)).join('')||`<span class="sm">지금 공격받는 장비가 없습니다. 장소를 누르면 그곳의 장비가 모두 보입니다.</span>`);
+  cur=st;
+  const past=D.attacks.filter(a=>a[1]<=t),det=past.filter(a=>a[4]>=0&&a[4]<=t).length,miss=past.filter(a=>a[2]<=t&&a[4]<0).length,rings=D.sounds.filter(g=>g.t<=t).length;
+  put('kpi',(truth()?[[past.length,'실제 공격'],[det,'탐지'],[miss,'놓침']]:[]).concat([[rings,'소리 알림']],LIVE?[[net.ms+'ms','이번 1초 판정 시간']]:[]).map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join(''));
+  put('hint',truth()?'<i style="background:#ff6a62"></i>탐지<i style="background:#f0d264"></i>놓침<i style="background:#fff;width:3px"></i>소리 알림':'<i style="background:#fff;width:3px"></i>소리 알림');
+  const p=D.phases.findIndex(p=>t<p[2]);put('clock',hm(Math.max(t,0)));put('head',LIVE?net.head():`${D.phases[p][0]} 단계, 기록 재생 중`);
+  phs.forEach((e,i)=>e.className=i===p?'cur':'');
+  clips.forEach(c=>c.setAttribute('width',t+1));lines.forEach(l=>l.setAttribute('d',`M${t} 0v20`));trs.forEach(e=>e.style.display=truth()?'':'none');
+  $('seek').value=t;$('seek').setAttribute('aria-valuetext',hm(t))}
+let cur=[];
+function labels(){
+  if(!plant)return;const W=$('stage').clientWidth,H=$('stage').clientHeight,L=[];
+  for(const z of ZONES)if(!place||z===place)L.push({k:'z'+z,c:'z'+(zoneHot[z]?' hot':''),h:PN(z)+(zoneHot[z]?` <b>${zoneHot[z]}</b>`:''),p:plant.label(z)});
+  const tiny=W<500; // 좁은 화면과 확대 상태에서는 꼭 필요한 이름표만
+  cur.forEach((s,i)=>{if(s.k==='det'||s.k==='atk'&&!tiny||s.pick||hover===i){const p=plant.project(i);if(p[0]<0||p[0]>W||p[1]<0||p[1]>H)return;L.push({k:'d'+i,c:s.k==='det'?'d':s.k==='atk'?'a':'h',h:names([i])+(s.kind&&!tiny?' '+s.kind:''),p:[p[0],p[1]-14]})}});
+  const box=$('labels'),key=L.map(l=>l.k+l.c+l.h).join('|');
+  if(key!==chips){chips=key;box.innerHTML=L.map(l=>`<span class="lb ${l.c}">${l.h}</span>`).join('');box._w=[...box.children].map(e=>[e.offsetWidth,e.offsetHeight])}
+  const done=[];L.map((l,i)=>({...l,i})).sort((a,b)=>b.p[1]-a.p[1]).forEach(l=>{
+    const [w,h]=box._w[l.i];let x=Math.min(Math.max(l.p[0]-w/2,6),W-w-62),y=Math.min(l.p[1]-h,H-h-6);
+    for(let n=0;n<14;n++){const o=done.find(o=>x<o[0]+o[2]+4&&o[0]<x+w+4&&y<o[1]+o[3]+3&&o[1]<y+h+3);if(!o)break;y=o[1]-h-4}
+    y=Math.max(y,4);done.push([x,y,w,h]);box.children[l.i].style.transform=`translate(${x|0}px,${y|0}px)`})}
+function draw(force){if(force||!down)panel();map();labels()}
+
+// ---------- 재생 ----------
+function beep(g){
+  if(!audio)return;const now=audio.currentTime,hi=g.why==='중요 장비 추가';
+  for(let i=0;i<(hi?3:2);i++){const o=audio.createOscillator(),v=audio.createGain(),s=now+i*.16;o.frequency.value=hi?990:740;v.gain.setValueAtTime(.0001,s);v.gain.exponentialRampToValueAtTime(.16,s+.02);v.gain.exponentialRampToValueAtTime(.0001,s+.14);o.connect(v).connect(audio.destination);o.start(s);o.stop(s+.15)}}
+let lastPanel=0;
+function loop(ms){
+  if(play&&!LIVE){acc+=Math.min(ms-last,250)/1000*+$('speed').value;const n=acc|0;
+    if(n){acc-=n;const b=t;t=Math.min(T-1,t+n);const g=D.sounds.filter(g=>g.t>b&&g.t<=t);if(g.length)beep(g.find(x=>x.why==='중요 장비 추가')||g[0]);
+      if(!down&&(ms-lastPanel>400||g.length)){panel();lastPanel=ms}map();labels();if(t===T-1)setPlay(false)}}
+  last=ms;if(plant?.frame(ms))labels();requestAnimationFrame(loop)}
+function setPlay(p){if(p)pin=-1;if(p&&t===T-1)t=0;play=p;acc=0;$('play').textContent=p?'일시 정지':'재생';draw(true)}
+
+$('play').onclick=()=>LIVE?net.cmd({do:'run',on:!net.s.running}):setPlay(!play);
+$('seek').oninput=e=>{pin=-1;t=+e.target.value;draw(true)};
+$('next').onclick=()=>{const g=D.sounds.filter(g=>g.t>t).sort((a,b)=>a.t-b.t)[0];if(g){t=g.t;pin=-1;tab='sound';dev=-1;sel=g.c;draw(true);beep(g)}};
+$('first').onclick=()=>{if(LIVE)return net.cmd({do:'reset'});t=0;pin=-1;dev=sel=-1;place='';plant?.reset();for(const k in acts)delete acts[k];log.length=0;draw(true)};
+$('truth').onchange=()=>draw(true);
+$('snd').onclick=()=>{if(audio){audio.close();audio=null}else{audio=new(window.AudioContext||window.webkitAudioContext)();beep({})}
+  $('snd').textContent=audio?'경보음 켜짐':'경보음 꺼짐';$('snd').setAttribute('aria-pressed',!!audio)};
+function setLow(v){low=v;for(const x of ['tl','raw']){$(x).hidden=x!==v;$('lt-'+x).setAttribute('aria-selected',x===v)}$('hint').hidden=v!=='tl'}
+$('lt-tl').onclick=()=>setLow('tl');$('lt-raw').onclick=()=>{setLow('raw');draw(true)};
+$('raw').onclick=async e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.step){const st=+b.dataset.step;let i=atkNow()+st;while(D.attacks[i]&&!okK(D.attacks[i]))i+=st;if(!D.attacks[i])return;pin=i;if(!LIVE){if(play)setPlay(false);pin=i;t=D.attacks[i][1]}draw(true)}
+  if(b.id==='rf'){full=!full;draw(true)}
+  if(b.id==='rc'){const i=atkNow(),csv=[['label_full','second',...R.feats].join(','),...R.rows[i].map((r,n)=>[R.source[i],R.source_sec[i]+n,...(r||R.feats.map(()=>0))].join(','))].join('\n');
+    try{await navigator.clipboard.writeText(csv);b.textContent='복사했습니다'}catch{b.textContent='복사할 수 없습니다'}setTimeout(()=>{if(b.isConnected)b.textContent='원본 행 복사 (CSV)'},1800)}};
+$('raw').onchange=e=>{if(e.target.id==='rk'){kindF=e.target.value;pin=-1;cache.raw='';draw(true)}};
+const pickDev=i=>{dev=dev===i?-1:i;draw(true)};
+$('board').onclick=e=>{const b=e.target.closest('.dev');if(b)pickDev(+b.id.slice(3))};
+$('places').onclick=e=>{const b=e.target.closest('[data-z]');if(!b)return;place=place===b.dataset.z?'':b.dataset.z;place?plant?.focus(place):plant?.reset();draw(true)};
+$('tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;dev=-1;sel=-1;draw(true);$('queue').scrollTop=0}};
+$('queue').onclick=e=>{const b=e.target.closest('[data-c]');if(b){sel=+b.dataset.c;draw(true)}};
+$('detail').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.k){acts[d.k]=d.v;const s=D.sounds[+d.k.slice(1)];log.push({t,k:d.k,v:d.v,n:`${s.zone} · ${KIND[s.type]} 알림 (${hm(s.t)})`});sel=-1}
+  if(d.u){delete acts[d.u];const i=log.findLastIndex(x=>x.k===d.u);if(i>=0)log.splice(i,1)}
+  if(d.look){const i=+d.look;const g=groups().find(a=>a.top.d===i&&acts['s'+a.id]===undefined);if(sel<0&&g)sel=g.c;plant?.look(i);$('stage').scrollIntoView({block:'nearest'})}
+  if(d.raw){const x=D.incidents[+d.raw];pin=D.attacks.findIndex(a=>a[0]===x.d&&a[1]<=x.e&&x.s<a[2]);kindF='';setLow('raw');$('low').scrollIntoView({block:'nearest'})}
+  if('close' in d)dev=-1;
+  draw(true)};
+for(const i of ['raw','detail','queue','tabs','board','places'])$(i).addEventListener('pointerdown',()=>down=true);
+for(const n of ['pointerup','pointercancel'])addEventListener(n,()=>setTimeout(()=>down=false,0));
+if(plant){
+  const S=$('stage');let drag=null,moved=0;
+  const at=e=>{const r=S.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+  $('gl').onpointerdown=e=>{drag=[e.clientX,e.clientY];moved=0;$('gl').setPointerCapture(e.pointerId)};
+  $('gl').onpointermove=e=>{if(drag){const x=e.clientX-drag[0],y=e.clientY-drag[1];moved+=Math.abs(x)+Math.abs(y);drag=[e.clientX,e.clientY];if(moved>4)plant.turn(x,e.pointerType==='touch'?0:y)}
+    else{const h=plant.pick(...at(e));if(h!==hover){hover=h;S.style.cursor=h>=0?'pointer':'';labels()}}};
+  $('gl').onpointerup=e=>{if(drag&&moved<=4){const i=plant.pick(...at(e),22);if(i>=0)pickDev(i)}drag=null};
+  $('gl').onpointercancel=()=>drag=null;$('gl').onpointerleave=()=>{if(hover>=0){hover=-1;labels()}};
+  $('zin').onclick=()=>plant.zoom(.8);$('zout').onclick=()=>plant.zoom(1.25);$('home').onclick=()=>{place='';plant.reset();draw(true)};
+  const ro=new ResizeObserver(()=>plant.touch());ro.observe(S);
+  $('gl').addEventListener('webglcontextlost',()=>location.reload())}
+document.fonts?.ready.then(()=>{chips='';plant?.touch()});
+addEventListener('keydown',e=>{if(e.code==='Space'&&!e.target.closest('button,select,input')){e.preventDefault();$('play').click()}});
+
+// ---------- 실시간 시연 (live_server.py) ----------
+if(LIVE){
+  for(const i of ['speed','next'])$(i).hidden=true;
+  $('seek').closest('.ln').hidden=true;$('inject').hidden=false;
+  $('foot').textContent='DataSense(CIC IoT 2025)에 기록된 실제 트래픽을 1초마다 흘려 보내고, 모델이 그 자리에서 판정합니다. 이 공격과 정상 트래픽은 모델 학습에서 뺐습니다(웹 공격과 비밀번호 대입은 기록이 적어 같은 공격의 다른 시점을 학습했습니다). 네트워크로 실제 공격을 보내지 않으며, 패킷을 직접 수집하지도 않습니다. 공장 배치와 장비 역할은 가상입니다. 버튼은 관리자의 결정을 기록할 뿐 장비를 차단하지 않습니다.';
+  $('kinds').innerHTML=Object.keys(KIND).map(k=>`<button class="k" data-kind="${k}">${KIND[k]}</button>`).join('');
+  $('to').innerHTML='<option value="">무작위</option>'+V.map((v,i)=>`<option value="${v.id}">${names([i])}</option>`).join('');
+  $('len').innerHTML='<option value="">무작위</option>'+[1,2,3,4,5,6,7,8,9,10].map(n=>`<option>${n}</option>`).join('');
+  const can=()=>{const v=V.find(v=>v.id===$('to').value);for(const b of $('kinds').children){b.disabled=!!v&&!v.can.includes(b.dataset.kind);b.title=b.disabled?'이 장비가 받은 기록이 없는 공격입니다':''}};
+  $('to').onchange=can;
+  $('kinds').onclick=e=>{const b=e.target.closest('[data-kind]');if(b)net.send({do:'attack',kind:b.dataset.kind,dev:$('to').value||null,dur:+$('len').value||null})};
+  $('burst').onclick=()=>net.send({do:'burst'});
+  $('auto').onclick=()=>net.cmd({do:'auto',on:!net.s.auto});
+  const es=new EventSource('/events');
+  es.onmessage=e=>net.got(JSON.parse(e.data));
+  es.onerror=()=>{net.lost=true;draw(true)};
+}
+plant?.frame(0);draw(true);requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
