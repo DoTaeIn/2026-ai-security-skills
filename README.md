@@ -1,6 +1,6 @@
 # Beyond Detection: Reducing Alert Fatigue in Industrial IoT
 
-**Artificial Intelligence & Security · Team 5**  
+**Artificial Intelligence & Security Technology · Team 5**  
 Ahn, Jin · Park, Younghyeon · Shim, Sungmin · Jeong, Jiyun
 
 [Presentation (PDF)](./Beyond%20Detection_%20Reducing%20Alert%20Fatigue%20in%20Industrial%20IoT%20%E2%80%94%20Team%205.pdf) · [PowerPoint](./Beyond%20Detection_%20Reducing%20Alert%20Fatigue%20in%20Industrial%20IoT%20%E2%80%94%20Team%205.pptx) · [30-second video](./Refinery_3D_3x_30s.mp4) · [Interactive demo](./Refinery_3D.html) · [Model code](./Model_Code/)
