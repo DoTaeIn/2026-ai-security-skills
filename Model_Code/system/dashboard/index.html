@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DataSense · Refinery Control</title>
+<style>
+:root{color-scheme:dark;--bg:#06121a;--pan:#0c1e29;--up:#132b38;--line:#23414f;--ink:#e8f3f4;--dim:#9db7be;--teal:#5fdccb;--red:#ff6a62;--redbg:#c8322d;--org:#ffa54e;--yel:#f0d264}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans KR","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+button,select,input{font:inherit;color:inherit}
+button,select{cursor:pointer;border:1px solid var(--line);background:var(--up);border-radius:6px;min-height:44px;padding:0 14px}
+button:hover,select:hover{border-color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+.num{font-variant-numeric:tabular-nums}
+.sm{font-size:14px;color:var(--dim)}
+[hidden]{display:none!important}
+header{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px max(16px,1.6vw)}
+.ttl{margin-right:auto}
+h1{font-size:26px;font-weight:700;line-height:1.15}
+#clock{font-size:34px;font-weight:700;line-height:1;margin:0 4px}
+#play{background:var(--teal);border-color:var(--teal);color:#05201f;font-weight:700;min-width:92px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px;padding:0 max(16px,1.6vw) 12px;align-items:start}
+.col{display:grid;gap:12px;align-content:start}
+.pan{background:var(--pan);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.hd{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;justify-content:space-between;padding:8px 16px;min-height:52px}
+h2{font-size:19px;font-weight:600;line-height:1.25}
+.sw{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:36px;font-size:15px}
+.sw input{width:20px;height:20px;accent-color:var(--teal)}
+/* 3D */
+#stage{position:relative;height:clamp(330px,52vh,580px);background:radial-gradient(ellipse at 50% 38%,#17394a,#0a1a24 72%);overflow:hidden;touch-action:pan-y;cursor:grab}
+#stage:active{cursor:grabbing}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+#labels{position:absolute;inset:0;pointer-events:none}
+.lb{position:absolute;left:0;top:0;white-space:nowrap;font-size:14px;line-height:1.3;padding:3px 9px;border-radius:5px;background:#081820e0;border:1px solid #47707d}
+.lb.z.hot{border-color:var(--red)}
+.lb.z b{color:var(--red)}
+.lb.d{background:var(--redbg);border-color:#ff9a93;color:#fff;font-weight:600}
+.lb.a{background:#3b2608f0;border:1px dashed var(--org);color:#ffd9ad}
+.lb.h{background:var(--ink);color:#06202a;border-color:#fff}
+.cam{position:absolute;right:12px;top:12px;display:grid;gap:6px}
+.cam button{width:44px;padding:0;font-size:20px;background:#0b1f2acc}
+.cam svg{width:20px;height:20px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2}
+#kpi{position:absolute;left:14px;bottom:10px;display:flex;gap:20px;pointer-events:none;text-shadow:0 1px 4px #06121a}
+#kpi div{font-size:14px;color:#c3d8dc;line-height:1.25}
+#kpi b{display:block;font-size:30px;line-height:1.1;color:#fff}
+#places{display:flex;flex-wrap:wrap;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+#places button{flex:1 1 130px;font-size:15px;padding:0 8px}
+#places button[aria-pressed=true]{background:#14484b;color:#c9fff6;border-color:var(--teal)}
+#places b{color:var(--red)}
+#board{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px;min-height:86px;align-content:start}
+.dev{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:2px 10px;font-size:14px;line-height:1.2;border:1px solid var(--line);background:#0f2430;border-radius:17px}
+.dev::before{content:"";width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 2px #5b747d;flex:none}
+.dev.on::before{background:var(--teal);box-shadow:none}
+.dev.atk{border:1px dashed var(--org)}.dev.atk::before{background:var(--org);box-shadow:none}
+.dev.recent{border-color:var(--org)}
+.dev.det{background:var(--redbg);border-color:#ff9a93;color:#fff}.dev.det::before{background:#fff;box-shadow:none}
+.dev.pick{outline:2px solid #fff}
+
+#inject{margin:0 max(16px,1.6vw) 12px;padding:12px 16px;display:grid;gap:10px}
+#inject[hidden]{display:none}
+#inject .r{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#inject h2{margin-right:6px}
+#inject label{font-size:15px;color:var(--dim);display:inline-flex;align-items:center;gap:8px}
+#inject .k{border-color:#7d4a22;background:#33220f;font-weight:600}
+#inject .k:hover{border-color:var(--org)}
+#inject button:disabled{opacity:.45;cursor:not-allowed}
+#say{font-size:16px;min-height:24px}
+#say b{color:var(--red)}
+
+#tl{padding:0 16px 14px}
+.ln{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;font-size:14px;color:var(--dim)}
+.ln svg{width:100%;height:30px;display:block;border-top:1px solid #183342}
+.ln:last-of-type svg{border-bottom:1px solid #183342}
+.seekrow input{width:100%;margin:0;height:26px;accent-color:var(--teal);display:block}
+#ph{display:flex;font-size:14px}
+#ph span{border-left:1px solid #47707d;padding-left:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ph .cur{color:var(--teal);font-weight:600}
+.b{fill:none;stroke-width:9}
+.hint i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 5px 0 10px}
+/* Evidence */
+.lt{display:flex;gap:6px;flex-wrap:wrap}
+.lt button{font-weight:600}
+.lt button[aria-selected=true]{background:var(--ink);color:#06202a;border-color:var(--ink)}
+#raw{padding:0 16px 16px}
+.rb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.rb .sm{margin-left:auto}
+#raw h3{font-size:20px;line-height:1.25}
+.res{display:inline-block;font-size:14px;font-weight:600;border-radius:4px;padding:1px 8px;margin-left:8px;vertical-align:2px;background:var(--redbg);color:#fff}
+.res.miss{background:var(--yel);color:#2b2300}
+.fig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.fig div{background:var(--up);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;color:var(--dim);line-height:1.35}
+.fig b{display:block;font-size:26px;line-height:1.2;color:var(--ink)}
+.fig .hot b{color:var(--red)}
+.scroll{overflow-x:auto}
+#raw table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+#raw th,#raw td{padding:5px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid #183342}
+#raw th:first-child,#raw td:first-child{text-align:left;padding-left:0}
+#raw th{color:var(--dim);font-weight:500}
+#raw td.x{color:#ffb3ae;background:#4a1d20;font-weight:600}
+#raw td.nm{color:var(--dim)}
+#raw td.no{color:#6c8892}
+.full{max-height:420px;overflow:auto}
+
+#tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 16px 12px}
+#tiers div{border-radius:8px;padding:8px 12px;background:var(--up);font-size:15px;border:1px solid var(--line)}
+#tiers b{display:block;font-size:38px;line-height:1.05}
+#tiers .t2.has{background:var(--redbg);border-color:var(--redbg);color:#fff}
+#tiers .t1.has b{color:var(--org)}#tiers .t0.has b{color:var(--yel)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 12px}
+.tabs button{flex:1 1 auto;padding:0 8px;font-size:15px}
+.tabs button[aria-selected=true]{background:var(--ink);color:#06202a;border-color:var(--ink);font-weight:600}
+#detail{margin:0 16px 12px}
+.one{background:linear-gradient(160deg,#17333f,#102632);border:1px solid #37606e;border-radius:10px;padding:14px 16px}
+.one.new{border-color:var(--red);box-shadow:0 0 0 2px var(--red)}
+.one .r1{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}
+.dial{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:13px;line-height:1.1;background:radial-gradient(closest-side,#102632 79%,#0000 80%),conic-gradient(var(--c) calc(var(--v)*1%),#2a4856 0)}
+.dial b{display:block;font-size:27px;line-height:1}
+.one h3{font-size:21px;line-height:1.2}
+.c2{--c:var(--red)}.c1{--c:var(--org)}.c0{--c:var(--yel)}
+.why{margin-top:12px;display:grid;gap:5px}
+.why div{display:grid;grid-template-columns:104px minmax(0,1fr) 64px;gap:8px;align-items:center;font-size:14px}
+.why i{display:block;height:9px;border-radius:5px;background:#274553;overflow:hidden}
+.why i::before{content:"";display:block;height:100%;width:var(--w);background:var(--teal);border-radius:5px}
+.why span:last-child{text-align:right;color:var(--dim)}
+.do{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:15px}
+.warn{color:var(--org);font-size:15px;margin-top:5px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.act .go{background:var(--redbg);border-color:var(--redbg);color:#fff;font-weight:600}
+#queue{padding:0 16px 16px;display:grid;gap:6px;max-height:430px;overflow-y:auto}
+.q{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;padding:7px 12px;min-height:54px;background:#0f2430}
+.q .v{font-size:21px;font-weight:700;color:var(--c)}
+.q .n{font-weight:600;line-height:1.3;display:block}
+.q .sm{display:block;line-height:1.35}
+.q time{font-size:14px;color:var(--dim);text-align:right}
+.q[aria-current=true]{border-color:var(--teal);background:#133440}
+.q.done{opacity:.66}
+div.q{cursor:default}
+.empty{padding:22px 14px;color:var(--dim);border:1px dashed var(--line);border-radius:8px}
+
+#proof{margin:0 max(16px,1.6vw) 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px 36px;padding:16px 18px 18px}
+#proof h2{font-size:17px;margin-bottom:8px}
+.hb{display:grid;grid-template-columns:112px minmax(0,1fr) 62px;gap:8px;align-items:center;font-size:15px;min-height:28px}
+.hb i{height:12px;background:#1b3542;border-radius:3px;overflow:hidden}.hb i::before{content:"";display:block;height:100%;width:var(--w);background:#6f929c}
+.hb.k i::before{background:var(--teal)}.hb.k b{color:var(--teal)}.hb b{text-align:right}
+footer{padding:4px max(16px,1.6vw) 28px;font-size:14px;color:var(--dim)}
+footer p{max-width:110ch}
+#stage.no{height:auto;padding:18px;cursor:default}#stage.no>*:not(p){display:none}
+@media(max-width:980px){main{grid-template-columns:minmax(0,1fr)}#queue{max-height:none}.ttl{width:100%}}
+@media(max-width:560px){.fig{grid-template-columns:minmax(0,1fr)}#stage{height:350px}h1{font-size:22px}.ln{grid-template-columns:76px minmax(0,1fr)}.ln,#ph{font-size:13px}#ph span:nth-child(odd){color:transparent}#kpi{gap:13px;left:10px}#kpi b{font-size:23px}#kpi div{font-size:13px}.why div{grid-template-columns:84px minmax(0,1fr) 58px}#places button{flex-basis:45%}#tiers b{font-size:30px}}
+#scenario-nav:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:7px;font-size:14px}
+#scenario-nav button{font-size:14px;padding:5px 8px}
+/* Bright theme for the original operator tools. */
+:root{color-scheme:light;--bg:#edf3f7;--pan:#fff;--up:#f2f6fa;--line:#d4e1ea;--ink:#132f43;--dim:#536d81;--teal:#007e77;--red:#cf3644;--redbg:#cd3543;--org:#b64c0a;--yel:#816017}
+body{font-family:"Helvetica Neue","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif}
+#stage{background:radial-gradient(ellipse at 48% 40%,#fff,#e3eef5)}
+#play,.lt button[aria-selected=true],.tabs button[aria-selected=true],#places button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+header{background:#fff;border-bottom:1px solid var(--line);margin-bottom:12px;gap:8px}
+h1{font-size:20px}#clock{font-size:27px}button,select{min-height:36px;padding:0 10px}
+#backOps{color:white;background:#133d58;font-weight:bold}
+#classic #stage{height:clamp(290px,40vh,500px)}
+#classic #scene-caption{background:#d4f2ed!important;color:#074d48!important;margin-bottom:10px}
+.lb,.cam button,.dev,.one,.q,#inject .k,.fig div{background:#fff;border-color:#c3d6e1}
+.lb{box-shadow:0 2px 5px #21517017}.lb.h{background:#15394e;color:#fff}.lb.a{background:#fff2da;color:#a54c0a}.lb.d,.dev.det{background:var(--redbg);color:white}
+#kpi{background:#ffffffec;box-shadow:0 2px 12px #193a5314;border-radius:9px;padding:8px 16px;text-shadow:none}
+#kpi div{color:var(--dim)}#kpi b{color:var(--ink);font-size:23px}
+#board{min-height:48px;max-height:110px;overflow:auto}
+#tiers b{font-size:29px}#tiers div{display:flex;align-items:center;justify-content:space-between}
+.q[aria-current=true]{background:#e4f7f3}.q{min-height:46px}.q.done{opacity:.8}
+.dial{background:radial-gradient(closest-side,white 79%,#0000 80%),conic-gradient(var(--c) calc(var(--v)*1%),#e7eff4 0)}
+.one{padding:11px 14px}.one.new{border-color:var(--red)}.why{gap:1px}.why i,.hb i{background:#e3ebf1}.do,.act,.why{margin-top:6px}
+#queue{max-height:32vh}.ln svg{height:23px;border-color:#dbe7ee}.ln path[id^=p0]{stroke:#d3e0e9}.ln path[id^=p1]{stroke:#df4052}.ln path[id^=p2]{stroke:#d5921b}.ln path[id^=p3]{stroke:#163a52}.ln .nowl{stroke:#008d84}
+#hint i:last-child{background:#163a52!important}#raw th,#raw td{border-color:var(--line)}
+#raw td.x,.res.miss{background:#ffebec;color:#bb2235}.res{background:#dcf5ed;color:#076655}
+#proof{scroll-margin-top:10px}#low{scroll-margin-top:12px}
+body.monitor{overflow:hidden;background:#eaf0f6}
+#ops{position:absolute;top:50%;left:50%;width:1920px;height:1080px;transform-origin:center;isolation:isolate;user-select:none;touch-action:manipulation}
+#ops>canvas,#hotspots{position:absolute;inset:0;width:100%;height:100%;display:block}
+#ops #stage{position:absolute;left:25px;top:219px;width:866px;height:401px;background:transparent;touch-action:none}
+#ops #stage #labels,#ops #stage #kpi,#ops #stage .cam{display:none}
+#pins,#hotspots{pointer-events:none}
+#hotspots button,#hotspots input{position:absolute;pointer-events:auto;padding:0;border:0;background:transparent;margin:0;min-height:0;cursor:pointer}
+#hotspots button:hover{background:#0c537c0c;box-shadow:inset 0 0 0 1.5px #0c537c29}
+#hotspots input{opacity:0}
+#hotspots :focus-visible{outline:3px solid #2183dd;outline-offset:1px}
+#hotspots input:focus-visible{opacity:.65}
+#screenreader{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#tip{position:absolute;background:#103349;color:#fff;padding:8px 14px;border-radius:7px;pointer-events:none;white-space:nowrap;font-size:17px}
+#scenario-nav a{font-weight:600}
+#demo{border:none;border-radius:14px;padding:0;width:min(94vw,155vh);height:auto;aspect-ratio:16/9;background:white;overflow:visible}
+#demo::backdrop{background:#071e32a6}#demo iframe{width:100%;height:100%;border:none;display:block;border-radius:14px}
+#demo button{position:absolute;right:0;bottom:calc(100% + 7px);background:white;min-height:30px}
+@media(min-width:1100px){#classic header{position:sticky;z-index:5;top:0}#classic #proof,#classic #low{scroll-margin-top:105px}}
+#classic .ttl{max-width:420px}#classic #head{display:block}#classic #board{max-height:150px;padding-top:3px}
+#classic #stage #labels{pointer-events:none}
+#ops #hotspots button:is(#op-flow,#op-risk,#op-time){cursor:crosshair;box-shadow:none;background:transparent}
+
+#casePick{position:absolute;left:651px;top:16px;width:321px;height:51px;opacity:0;cursor:pointer;font:18px Arial;color:#113047;background:white}
+#ops:has(#casePick:focus-visible){outline:2px solid #097c75}
+#alarm{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(640px,47vw,85vh);z-index:24;aspect-ratio:10/3;box-shadow:0 10px 45px #24162352,0 0 0 2px #ba2035;background:white}
+#banner{display:block;width:100%;height:100%}
+#alarm button{position:absolute;top:72.92%;height:20.83%;border:none;background:transparent;min-height:0}
+#alarm button:hover{background:#07b7cc33}
+#inspect{left:55.62%;width:22.34%}#dismiss{left:79.69%;width:18.12%}
+#classic .pan,#classic button,#classic .one{border-radius:3px}
+#classic .ln{grid-template-columns:138px minmax(0,1fr)}
+#classic #scenario-nav{margin:0}#classic button{font-size:14px}
+#classic .why div{grid-template-columns:120px minmax(0,1fr) 70px}
+#classic .q{grid-template-columns:45px minmax(0,1fr) 60px}
+#classic #ph span{font-size:12px}
+</style>
+</head>
+<body>
+<div id="ops" hidden aria-label="Refinery security console">
+ <canvas id="overview" width="1920" height="1080"></canvas>
+ <canvas id="pins" width="1920" height="1080" aria-hidden="true"></canvas>
+ <select id="casePick" aria-label="Select a ten-minute scenario"></select><div id="hotspots"></div><div id="tip" hidden></div><div id="screenreader"></div>
+</div>
+<div id="alarm" role="alert" hidden><canvas id="banner" width="640" height="192"></canvas><button id="inspect" aria-label="Inspect alarm"></button><button id="dismiss" aria-label="Dismiss alarm"></button></div>
+<dialog id="demo"  aria-label="Policy demo"><button id="demoClose">Return to console ×</button><iframe id="demoFrame" title="Three sensor replay" allowfullscreen></iframe></dialog>
+<div id="classic">
+<header><button id="backOps">← Overview</button>
+  <div class="ttl"><h1>DataSense · Refinery operator station</h1><span class="sm" id="head"></span></div>
+  <span id="clock" class="num">00:00</span>
+  <button id="play">Play</button>
+  <select id="speed" aria-label="Playback speed"><option value="1" selected>1x</option><option value="5">5x</option><option value="20">20x</option><option value="60">60x</option></select>
+  <button id="next">Next alarm</button>
+  <button id="first">Restart</button>
+  <button id="snd">Last alarm</button>
+  <div id="scenario-nav" class="r" aria-label="Bookmarks">
+    <strong>Jump to</strong>
+    <button data-scene="374">06:14 Gas</button>
+    <button data-scene="384">06:24 Soil</button>
+    <button data-scene="406">06:46 Drain</button>
+    <a id="classic-demo" style="color:var(--teal)" href="../../final/Replay.html">Policy demo</a>
+  </div>
+</header>
+<div id="scene-caption" hidden aria-live="polite" style="padding:12px 2vw;background:#123b43;color:#bef5e9;font-size:18px"></div>
+<section class="pan" id="inject" aria-label="Simulate event" hidden>
+  <div class="r"><h2>Simulate event</h2><span class="r" id="kinds"></span><button id="burst">Five devices</button><button id="auto" aria-pressed="false">Auto events off</button></div>
+  <div class="r"><label>Device <select id="to"></select></label><label>Duration <select id="len"></select></label><p id="say" class="num" role="status"></p></div>
+</section>
+<main>
+  <div class="col">
+    <section class="pan" aria-label="3D refinery">
+      <div class="hd"><h2>Plant overview</h2><label class="sw" for="truth"><input type="checkbox" id="truth" checked>Show ground truth</label></div>
+      <div id="stage"><canvas id="gl" aria-hidden="true"></canvas><div id="labels" aria-hidden="true"></div><div id="kpi" class="num"></div>
+        <div class="cam"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="home" aria-label="Reset camera"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5"/></svg></button></div></div>
+      <div id="places"></div>
+      <div id="board"></div>
+    </section>
+    <section class="pan" id="low" aria-label="Timeline and evidence">
+      <div class="hd"><div class="lt" role="tablist"><button role="tab" id="lt-tl" aria-selected="true">Attack timeline</button><button role="tab" id="lt-raw" aria-selected="false">Evidence</button></div><span class="sm hint" id="hint"></span></div>
+      <div id="tl"></div>
+      <div id="raw" hidden></div>
+    </section>
+  </div>
+  <section class="pan" aria-label="Alarm manager">
+    <div class="hd"><h2 id="lead"></h2></div>
+    <div id="tiers" class="num"></div>
+    <div class="tabs num" role="tablist" id="tabs"></div>
+    <div id="detail"></div>
+    <div id="queue"></div>
+  </section>
+</main>
+<section class="pan" id="proof" aria-label="Metrics"></section>
+<footer><p id="foot">DataSense · CIC IIoT 2025. Recorded traffic and approximate detector results. Plant layout, oil flow and event schedules are simulated. Actions are logged locally and do not control machinery. The priority threshold is 99.8% confidence. Events are grouped by zone and type for ten minutes. A new critical device triggers another alarm.</p></footer></div>
+<script src="data.js"></script>
+<script src="attack_rows.js"></script>
+<script src="decision_traces.js"></script>
+<script src="plant3d.js"></script>
+<script>
+if (typeof DATA==='undefined' || typeof ROWS==='undefined') {
+ document.body.innerHTML='<main style="display:block;padding:3em"><h1>DataSense</h1><p>Full replay requires the generated dashboard files. See the project README for rebuild instructions.</p><a style="color:#9fead9" href="../../final/Replay.html">Open the English three-event demo</a></main>'
+} else {
+const $=i=>document.getElementById(i),LIVE=!!DATA.live,WIN=600,T=LIVE?DATA.T:600;
+const sites=['Tank farm','Process unit','Control room','Loading bay','Substation'];
+const designations=['Gas sensor','Flame sensor','Tank level','Drain sensor','Soil sensor','Weather station','Steam sensor','Pump vibration','Acoustic sensor','Pipe vibration','RFID reader','Motion sensor','Proximity sensor','Light sensor','Gate camera','Tank camera','Loading camera','Boiler camera','Warehouse camera','Control camera','Router','Switch','Access point','Edge server','MQTT broker','Camera supply','Sensor supply','SBC supply','Camera pair','Boiler camera','Control camera','Edge server','MQTT broker','Flame sensor','Motion sensor','Proximity sensor','RFID reader','Pump vibration'];
+const roles=['Gas monitoring','Flame monitoring','Liquid level','Drainage monitoring','Soil condition','Local weather','Steam monitoring','Pump condition','Equipment noise','Pipe condition','Access control','Movement detection','Collision avoidance','Illumination'];
+const V=DATA.devices.map((v,i)=>{
+ const place=sites[i<6?0:i<10?1:i<14?3:i<20?[3,0,3,1,3,2][i-14]:i<25?2:4];
+ return {...v,name:designations[i],place,zone:i>=14&&i<20?'Video monitoring':place,role:roles[i]||(i<20?'Video surveillance':i<25?'Industrial communications':'Power monitoring')}
+});
+const cases=[
+ ['01   Tank farm survey','Routine shift','First sensor alert','Grouped alerts','Critical device','Area review'],
+ ['02   Network discovery','Device activity','New targets','Network survey','Access points','Escalation'],
+ ['03   Access anomalies','Login activity','Access review','Traffic changes','Web activity','Follow-up'],
+ ['04   Malware alerts','Anomalies','Endpoint alerts','Control room','Multiple devices','Follow-up'],
+ ['05   Service disruption','Baseline','Load spike','Service alerts','Availability','Review'],
+ ['06   Recovery watch','Disruption','Final alerts','Recovery','Monitoring','Review'],
+ ['07   Night shift incident','Initial signals','Access alerts','Host alerts','Second device','Service impact']
+];
+let scenario=LIVE?0:(/^#s[1-7]$/.test(location.hash)?+location.hash[2]-1:/^#(374|384|406)$/.test(location.hash)?0:3);
+const sourceBits=DATA.traffic.map(s=>Uint8Array.from(atob(s),ch=>ch.charCodeAt(0)));
+const D={...DATA,devices:V,T},R={...ROWS};
+const traffic=V.map(()=>new Uint8Array(Math.ceil(T/8)));
+let guided=null;
+function loadCase(id){
+ guided=null;D.traceAt=Array.from({length:T},()=>[]);
+ if(LIVE){D.phases=DATA.phases.map((p,i)=>['T+'+(i*2)+' min',p[1],p[2]]);return}
+ scenario=id;
+ const base=600*id,custom=id===6,end=base+600;
+ D.open=0;D.phases=cases[id].slice(1).map((s,i)=>[s,i*120,(i+1)*120]);
+ D.incidents=[];D.sounds=[];D.attacks=[];D.caution=[];
+ const fields=['rows','source','source_sec','variant'];for(const k of fields)R[k]=[];
+ const sample=(d,to,sec)=>{
+  const mask=1<<(7-to%8);
+  if(sourceBits[d][sec>>3]&(1<<(7-sec%8)))traffic[d][to>>3]|=mask;
+  else traffic[d][to>>3]&=~mask
+ };
+ V.forEach((_,d)=>{for(let i=0;i<T;i++)sample(d,i,custom?i%340:base+i)});
+ // The night shift is a composite training exercise. Each excerpt retains its own recorded features and detector history.
+ const clips=[[23,695,18],[23,1091,76],[23,1262,151],[23,1987,275],[24,1987,367],[24,2207,417],[24,2631,504],[23,2538,545]];
+ const slices=custom?clips.map(([d,s,offset])=>[d,s,DATA.attacks.find(a=>a[0]===d&&a[1]===s)[2],offset]):[[-1,base,end,0]];
+ for(const [device,start,stop,offset] of slices){
+  const shift=offset-start;
+  if(typeof DECISIONS!=='undefined')for(const [d,sec,steps] of DECISIONS){
+   if(sec<start||sec>=stop||custom&&d!==device)continue;
+   const path={d,start:sec+shift,steps};
+   for(let j=0;j<steps.length&&sec+j<stop&&path.start+j<T;j++)D.traceAt[path.start+j].push(path)
+  }
+  if(custom)for(let sec=start;sec<stop;sec++)sample(device,sec+shift,sec);
+  DATA.attacks.forEach(([d,a,b,k,det],i)=>{
+   if((custom&&(device!==d||a!==start))||a<start||a>=stop||b<=start)return;
+   let first=Math.max(a,start),last=Math.min(b,stop);
+   D.attacks.push([d,first+shift,last+shift,k,det>=start&&det<stop?det+shift:-1]);
+   for(const key of fields){let v=ROWS[key][i];if(key==='rows')v=v.slice(first-a,last-a);if(key==='source_sec')v+=first-a;R[key].push(v)}
+  });
+  for(const x of DATA.incidents){
+   if(custom&&x.d!==device)continue;
+   const h=x.h.filter(u=>u[0]>=start&&u[0]<stop).map(([sec,...v])=>[sec+shift,...v]);
+   if(!h.length)continue;
+   const ring=x.ring!==null&&x.ring>=start&&x.ring<stop?x.ring+shift:null;
+   D.incidents.push({...x,h,ring,g:null,kind:ring===null?null:DATA.sounds[x.g].type})
+  }
+  if(!custom)D.caution=DATA.caution.filter(x=>x.t>=start&&x.t<stop).map(x=>({...x,t:x.t+shift,s:Math.max(0,x.s+shift)}))
+ }
+ // Recompute the original 600 s zone/type rule in a clean session, using the recorded eligibility times.
+ const buckets=new Map();
+ for(const x of D.incidents.filter(x=>x.ring!==null).sort((a,b)=>a.ring-b.ring||V[b.d].imp-V[a.d].imp)){
+  const v=V[x.d],key=v.zone+'/'+x.kind,prior=buckets.get(key);
+  const fresh=!prior||x.ring-prior.at>=WIN,again=!fresh&&v.critical&&!prior.seen.has(x.d);
+  if(fresh||again){
+   const g=D.sounds.length;D.sounds.push({t:x.ring,zone:v.zone,type:x.kind,first:x.d,why:again?'Critical device added':'New alert'});
+   buckets.set(key,{g,at:x.ring,seen:fresh?new Set():prior.seen})
+  }
+  const group=buckets.get(key);group.seen.add(x.d);x.g=group.g
+ }
+}
+loadCase(scenario);
+const KIND={recon:'Recon',bruteforce:'Brute force',web:'Web',mitm:'MITM',malware:'Malware',ddos:'DDoS',dos:'DoS'};
+const TODO={recon:'Check for related detections across other devices.',bruteforce:'Review authentication records for successful logins.',mitm:'Check gateway identity and signal integrity.',malware:'Review endpoint activity with the shift supervisor.',web:'Review the affected service and its access logs.',dos:'Verify service availability and process continuity.',ddos:'Check service capacity and essential communications.'};
+const FACTOR={severity:'Severity',device:'Criticality',confidence:'Confidence',duration:'Duration',repeat:'Recurrence'};
+const SAFE=new Set(['gas-sensor','flame-sensor','steam-sensor','water-sensor']);
+const ZONES=['Tank farm','Process unit','Control room','Loading bay','Substation'],PN=z=>z==='Substation'?'Substation':z;
+const hm=t=>String(t/60|0).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
+const tier=r=>r>=80?2:r>=60?1:0,TN=['Medium','High','Critical'];
+let on=[]; 
+const hasTraffic=(d,t)=>LIVE?on[t]?.[d]:traffic[d][t>>3]>>(7-(t&7))&1;
+const upto=(x,t)=>{let r=x.h[0];for(const a of x.h)if(a[0]<=t)r=a;return r};
+
+function link(){D.incidents.forEach((x,i)=>{x.id=i;x.s=x.h[0][0];x.e=x.h.at(-1)[0]});
+  const prev={};D.sounds.forEach((g,i)=>{const k=g.zone+g.type,p=prev[k],end=Math.max(...D.incidents.filter(x=>x.g===i).map(x=>x.ring));
+  g.c=p&&g.t-p.end<WIN?p.c:i;prev[k]={c:g.c,end}})}
+link();
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let t=LIVE?-1:D.open,play=false,tab='sound',dev=-1,sel=-1,place='',hover=-1,acc=0,last=0,down=false,audio=null;
+const acts={},log=[],cache={};
+const put=(id,h)=>{if(cache[id]===h)return;cache[id]=h;const f=document.activeElement?.id;$(id).innerHTML=h;if(f&&$(f)&&$(f)!==document.activeElement)$(f).focus({preventScroll:true})};
+const truth=()=>$('truth').checked,names=ids=>ids.map(i=>V[i].name+(V[i].zone==='Substation'?' plug':''));
+
+let plant=null;try{plant=Plant($('gl'),V.map(v=>v.id),still)}catch(e){console.error(e)}
+if(!plant){$('stage').className='no';$('stage').insertAdjacentHTML('beforeend','<p>3D rendering unavailable. Open Devices to inspect activity.</p>')}
+$('places').innerHTML='';
+
+
+{const row=k=>`<div class="ln"><span>${KIND[k]}</span><svg viewBox="0 0 ${T} 20" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="cp-${k}"><rect class="clip" width="0" height="20"/></clipPath></defs><path class="b tr" stroke="#25404d" id="p0${k}"/><g clip-path="url(#cp-${k})"><path class="b tr" stroke="#ff6a62" id="p1${k}"/><path class="b tr" stroke="#f0d264" id="p2${k}"/><path id="p3${k}" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke"/></g><path class="nowl" stroke="#5fdccb" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>`;
+$('tl').innerHTML=Object.keys(KIND).map(row).join('')+`<div class="ln seekrow"><label for="seek">Playhead</label><input id="seek" type="range" min="0" max="${T-1}" step="1"></div><div class="ln"><span></span><div id="ph">${D.phases.map(p=>`<span style="width:${(p[2]-p[1])/T*100}%">${p[0]}</span>`).join('')}</div></div>`}
+function paths(){for(const k in KIND){const A=D.attacks.filter(a=>a[3]===k),seg=A=>A.map(a=>`M${a[1]} 10h${Math.max(a[2]-a[1],T/514)}`).join(''),put=(i,d)=>$(i+k).setAttribute('d',d);
+  put('p0',seg(A));put('p1',seg(A.filter(a=>a[4]>=0)));put('p2',seg(A.filter(a=>a[4]<0&&(!LIVE||a[2]<=t))));put('p3',D.sounds.filter(s=>s.type===k).map(s=>`M${s.t} 1v18`).join(''))}}
+paths();
+const clips=[...document.querySelectorAll('.clip')],lines=[...document.querySelectorAll('.nowl')],trs=[...document.querySelectorAll('.tr')],phs=[...$('ph').children];
+
+
+{const bars=(h,rows,max,u)=>`<section><h2>${h}</h2>${rows.map(r=>`<div class="hb ${r[2]?'k':''}"><span>${r[0]}</span><i style="--w:${r[1]/max*100}%"></i><b class="num">${r[1]}${u}</b></div>`).join('')}</section>`;
+$('proof').innerHTML=bars('Detection rate across 300 simulations (approx.)',[['All',81.5,1],['Other devices',95.7],['Smart plugs',54]],100,'%')+
+ bars('False alerts in the next 30 min (approx.)',[['No baseline',64],['3 min baseline',9,1],['30 min baseline',3,1]],64,'')+
+ bars('Reference run · 599 intervals in one hour',[['Ungrouped',468],['Grouped',61],['With exception',86,1]],468,'')+
+ bars('Among detected intervals · 300 runs',[['Within 1 s',87.8,1],['Correct type',97.1]],100,'%')+
+ '<p class="sm" style="grid-column:1/-1">Reference study only · Using the same 57 critical first appearances, 38 remained silent under simple grouping and 11 under the exception. The 81.6% reduction measures alarm volume.</p>'+
+ '<h2 style="grid-column:1/-1">Why extend only uncertain decisions? &nbsp; · &nbsp; 20 LightGBM models, 10 window sizes</h2>'+
+ bars('Detection rate · fixed thresholds',[['1 s only',84.2],['Up to 3 s',84.6],['Up to 5 s',84.7],['Up to 10 s',84.8,1]],100,'%')+
+ bars('Unresolved · approximate windows',[['1 s only',1388],['Up to 3 s',528],['Up to 5 s',233],['Up to 10 s',18,1]],1388,'')+
+ bars('Unresolved · strict windows',[['1 s only',1388],['Up to 3 s',1068],['Up to 5 s',915],['Up to 10 s',716,1]],1388,'')+
+ bars('False alerts · one benign hour',[['1 s only',4],['Up to 3 s',5],['Up to 5 s',6],['Up to 10 s',9,1]],10,'')+
+ '<p class="sm" style="grid-column:1/-1">Calibration comparison · 16,525 simulated attack intervals for detection. A separate benign hour measures unresolved decisions and false alerts. No false alerts crossed the priority gate. Approximate windows use nearby samples. Strict windows require exact starts.</p>'}
+
+
+function groups(){ 
+  const g={};
+  for(const x of D.incidents)if(x.ring!==null&&x.ring<=t){
+    const s=D.sounds[x.g],a=g[s.c]??={id:x.g,c:s.c,t0:D.sounds[s.c].t,...s,devs:[],n:0,risk:0,last:0,top:x};
+    if(x.g>a.id)Object.assign(a,s,{id:x.g}); 
+    const u=upto(x,t);a.n++;if(u[2]>a.risk){a.risk=u[2];a.top=x}a.last=Math.max(a.last,x.ring);
+    if(!a.devs.includes(x.d))a.devs.push(x.d)}
+  return Object.values(g)}
+function factors(x){ 
+  const u=upto(x,t),n=x.h.indexOf(u)+1,v={severity:D.severity[u[1]],device:V[x.d].imp,confidence:u[3],duration:Math.min(n/5,1),repeat:Math.min(x.rep/3,1)};
+  return Object.keys(D.weights).map(k=>[k,v[k]*D.weights[k]*100,D.weights[k]*100])}
+const act=(k,list)=>acts[k]?`<b>${acts[k]} recorded</b><button data-u="${k}" id="u${k}">Undo</button>`:list.map((x,i)=>`<button data-k="${k}" data-v="${x}" id="a${k}-${i}" ${x==='Request isolation'?'class="go"':''}>${x}</button>`).join('');
+
+function detail(a){
+  const n=tier(a.risk),done=acts['s'+a.id],safe=a.devs.filter(i=>SAFE.has(V[i].id));
+  return `<article class="one c${n} ${t-a.t<8&&!done?'new':''}"><div class="r1"><div class="dial num" style="--v:${a.risk}"><span><b>${Math.round(a.risk)}</b>${TN[n]}</span></div><div><h3>${a.zone} · ${KIND[a.type]}</h3>
+  <p class="sm num">${hm(a.t0)}${a.last>a.t0?' ~ '+hm(a.last):''}, ${a.devs.length} devices, ${a.n} incidents</p><p>${names(a.devs).join(', ')}</p></div></div>
+  ${a.why==='Critical device added'?`<p class="warn">New critical device at ${hm(a.t)} · ${V[a.first].name}</p>`:a.t>a.t0?`<p class="warn">Repeated alarm at ${hm(a.t)}</p>`:''}
+  <div class="why num" aria-label="Risk components">${factors(a.top).map(f=>`<div><span>${FACTOR[f[0]]}</span><i style="--w:${f[1]/f[2]*100}%"></i><span>${f[1].toFixed(0)} / ${f[2].toFixed(0)}</span></div>`).join('')}<p class="sm">Highest-risk device · ${names([a.top.d])}</p></div>
+  <div class="do"><p>${TODO[a.type]}</p>${safe.length?`<p class="warn">Keep field monitoring available for ${names(safe).join(', ')} before requesting isolation.</p>`:''}</div>
+  <div class="act">${act('s'+a.id,['Request isolation','Acknowledge','False alarm'])}<button data-look="${a.top.d}" id="look">Locate in 3D</button>${truth()&&a.top.real?`<button data-raw="${a.top.id}" id="toraw">Evidence</button>`:''}</div></article>`}
+const item=(a,on)=>{const n=tier(a.risk),d=acts['s'+a.id];return `<button class="q c${n} ${d?'done':''}" id="q${a.c}" data-c="${a.c}" aria-current="${on}"><span class="v num">${Math.round(a.risk)}</span><span><span class="n">${a.zone} · ${KIND[a.type]}</span><span class="sm">${d?d+' recorded':`${TN[n]}, ${a.devs.length} devices, ${a.n} incidents`}</span></span><time class="num">${hm(a.last)}</time></button>`};
+function row(x){
+  const u=upto(x,t),n=tier(u[2]),ring=x.ring!==null&&x.ring<=t&&D.sounds[x.g].t===x.ring&&D.sounds[x.g].first===x.d;
+  return `<div class="q c${n}"><span class="v num">${Math.round(u[2])}</span><span><span class="n">${names([x.d])} · ${KIND[u[1]]}</span><span class="sm">Confidence ${(Math.floor(u[3]*1000)/10).toFixed(1)}%, ${x.stage} s model, ${ring?'Alarm':'Log only'}${truth()&&!x.real?' <span class="warn">(Ground truth · False alarm)</span>':''}</span></span><time class="num">${hm(x.s)}</time></div>`}
+
+
+const HOW=new Proxy({}, {get:(_,key)=>[String(key).replaceAll('-',' '),'Recorded network features']});
+const KEYS=[['network_packets_all_count','Total packets'],['network_packets_dst_count','Inbound packets'],['network_packets_src_count','Outbound packets'],['network_ports_all_count','Unique ports'],['network_ips_all_count','Unique IPs'],
+ ['network_packet-size_avg','Mean packet size (bytes)'],['network_time-delta_avg','Interarrival time (ms)',1000],['network_tcp-flags-syn_count','SYN'],['network_tcp-flags-ack_count','ACK'],['network_tcp-flags-rst_count','RST'],['network_fragmented-packets','Fragments'],['log_messages_count','Log entries']];
+let low='tl',pin=-1,full=false,kindF='';
+const okK=a=>!kindF||a[3]===kindF;
+function atkNow(){if(pin>=0)return pin;let r=-1;D.attacks.forEach((a,i)=>{if(okK(a)&&a[1]<=t)r=i});return r<0?D.attacks.findIndex(okK):r}
+const out=(d,j,v)=>{const N=R.normal[d];return v<N[0][j]*(1-1e-3)-1e-9?-1:v>N[2][j]*(1+1e-3)+1e-9?1:0};
+const fm=v=>Math.abs(v)>=100||Number.isInteger(v)?Math.round(v).toLocaleString('en-US'):String(+v.toPrecision(3));
+
+function raw(){
+  if(low!=='raw')return;
+  if(!R)return put('raw','<p class="empty">Missing attack_rows.js. Place it next to index.html.</p>');
+  if(!truth())return put('raw','<p class="empty">Enable Show ground truth to view the labeled attack records.</p>');
+  const i=atkNow();if(i<0||!R.rows[i])return put('raw','<p class="empty">No samples yet. Start a simulation to see recorded features.</p>');
+  const a=D.attacks[i],[d,s,e,k,det]=a,rs=LIVE?R.rows[i].slice(0,Math.max(t-s+1,0)):R.rows[i],now=LIVE&&t<e-1,w=HOW[R.variant[i].split('_')[1].replace(/-port-\d+$/,'')]||[R.variant[i],''],port=R.variant[i].match(/port-(\d+)$/),N=R.normal[d],F=R.feats,P=F.indexOf('network_packets_all_count');
+  const live=rs.filter(Boolean),peak=Math.max(0,...live.map(r=>r[P])),odd=Math.max(0,...live.map(r=>r.filter((v,j)=>out(d,j,v)).length)),qs=rs.length-live.length;
+  const list=full?F.map((f,j)=>[f,j,1]):KEYS.map(x=>[x[1],F.indexOf(x[0]),x[2]||1]);
+  const cell=(r,j,m)=>{if(!r)return '<td class="no">No data</td>';const o=out(d,j,r[j]);return `<td class="${o?'x':''}">${o>0?'▲ ':o<0?'▼ ':''}${fm(r[j]*m)}</td>`};
+  const tb=`<div class="scroll ${full?'full':''}"><table><thead><tr><th scope="col">${full?'DataSense feature':'Value'}</th><th scope="col">Normal range</th>${rs.map((_,n)=>`<th scope="col">${n+1} s</th>`).join('')}</tr></thead><tbody>${list.map(([n,j,m])=>`<tr><td>${n}</td><td class="nm">${fm(N[0][j]*m)} ~ ${fm(N[2][j]*m)}</td>${rs.map(r=>cell(r,j,m)).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const why=!live.length?'No traffic was recorded in this interval.':odd?'':'All 71 features fell inside the normal range.';
+  put('raw',`<div class="rb"><button id="rp" data-step="-1">Previous</button><button id="rn" data-step="1">Next</button><select id="rk" aria-label="Attack type"><option value="">All types</option>${Object.keys(KIND).map(x=>`<option value="${x}" ${x===kindF?'selected':''}>${KIND[x]}</option>`).join('')}</select><span class="sm num">${i+1} / ${D.attacks.length}</span></div>
+  <h3>${KIND[k]}: ${w[0]}${port?` (${port[1]} port)`:''}<span class="res ${det<0?'miss':''}">${det<0?now?'In progress':'Missed':`${det-s+1} s to detection`}</span></h3>
+  <p class="num">${hm(s)} · ${e-s} s · <b>${names([d])}</b></p><p class="sm">${w[1]}</p>
+  <div class="fig num"><div class="${peak>N[2][P]?'hot':''}"><b>${fm(peak)}</b>Peak packets per second</div><div><b>${fm(N[2][P])}</b>Normal upper bound (packets/s)</div><div class="${odd?'hot':''}"><b>${odd} / 71</b>Peak out-of-range features</div></div>
+  ${why?`<p class="warn" style="margin:0 0 10px">${why}</p>`:''}${qs&&live.length?`<p class="sm" style="margin-bottom:8px">Seconds with no packets are excluded from inference.</p>`:''}
+  ${tb}<div class="act"><button id="rf" aria-pressed="${full}">${full?'Key features':'All 71 features'}</button><button id="rc">Copy rows as CSV</button></div>
+  <p class="sm" style="margin-top:10px">DataSense aggregates 71 features per device per second. The baseline excludes the outer 1% at each end. Source · attack_samples_1sec.csv, ${R.source[i]} at ${R.source_sec[i]} s</p>`)}
+
+
+const net={s:{},ms:0,lost:false,watch:[],
+  head(){return this.lost?'Connection lost. Reconnecting…':(this.s.err?"Simulation error":"")||(this.s.end?'Simulation complete. Select Restart.':this.s.running?'Inference running · 20 models · one-second sampling':'Paused. Start playback or select an event.')},
+  async cmd(c){try{const r=await fetch('/cmd',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c)}),j=await r.json();if(!r.ok)throw Error('Simulation request failed');return j}catch(e){$('say').textContent=e.message==='Failed to fetch'?'Connection unavailable.':e.message}},
+  async send(c){const n=Math.max(t+1,0),j=await this.cmd(c);if(!j)return;this.watch=j.sent.map(x=>({d:x[0],k:x[1],n:x[2],from:n}));this.tell()},
+  tell(){ 
+    const w=this.watch;if(!w.length)return;
+    const kindOf=a=>{const x=D.incidents.findLast(x=>x.d===a[0]&&x.s<a[2]&&x.e>=a[1]),k=x&&upto(x,t)[1];return !k?'':k===a[3]?', type matched':`, classified as ${KIND[k]}`};
+    const st=w.map(x=>{const a=D.attacks.findLast(a=>a[0]===x.d&&a[3]===x.k&&a[1]>=x.from);return !a?'Pending':a[4]>=0?`<b>${a[4]-a[1]+1} s to detection</b>${kindOf(a)}`:t>=a[2]-1?'Missed':'In progress'});
+    put('say',w.length===1?names([w[0].d])[0]+' · '+KIND[w[0].k]+' · '+st[0]:w.length+' events · '+st.filter(x=>x.includes('to detection')).length+' detected')},
+  got(s){
+    const rings=D.sounds.length;this.s=s;this.lost=false;this.ms=s.ms;
+    if(s.full){clearAlarm();if(s.t<0||s.t<t){for(const k in acts)delete acts[k];log.length=0;dev=sel=pin=-1;this.watch=[];put('say','')}
+      on=s.on;R.rows.length=R.variant.length=R.source.length=R.source_sec.length=0}
+    else if(s.on){if(on.length!==s.t)while(on.length<s.t)on.push(s.on[0]);on[s.t]=s.on[0]}
+    s.rows.forEach((r,i)=>{for(const k of ['rows','variant','source','source_sec'])R[k][s.from+i]=r[k]});
+    t=s.t;D.livePaths=s.traces||[];for(const k of ['attacks','incidents','sounds','caution'])D[k]=s[k];
+    for(const g of D.sounds){g.zone=V[g.first].zone;g.why=g.why==='Critical device added'||(g.why!=='New alert'&&g.why.length>5)?'Critical device added':'New alert'}
+    link();paths();this.tell();
+    $('play').textContent=s.running?'Pause':'Start';$('auto').textContent=s.auto?'Auto events on':'Auto events off';$('auto').setAttribute('aria-pressed',!!s.auto);
+    if(!s.full&&D.sounds.length>rings)signal(D.sounds.slice(rings));
+    draw()}};
+
+
+let picked=[],zoneHot={},chips='',allDevices=false;
+function panel(){
+  const g=groups(),live=g.filter(a=>t-a.last<WIN),open=live.filter(a=>!acts['s'+a.id]),cmp=(a,b)=>b.risk-a.risk||b.last-a.last;
+  const seen=D.incidents.filter(x=>x.s<=t),recent=seen.filter(x=>t-upto(x,t)[0]<WIN),cau=D.caution.map((c,i)=>({...c,i})).filter(c=>c.t<=t);
+  const n=[0,0,0];open.forEach(a=>n[tier(a.risk)]++);
+  put('lead',n[2]?n[2]+' critical alarms need review':open.length?open.length+' pending alarms':'No pending alarms');
+  put('tiers',[2,1,0].map(i=>`<div class="t${i} ${n[i]?'has':''}"><b>${n[i]}</b>${TN[i]}</div>`).join(''));
+  put('tabs',[['sound','Alarms',live.length],['list','Incidents',recent.length],['watch','Watch',cau.length],['log','History',log.length]].map(x=>`<button role="tab" id="tab-${x[0]}" aria-selected="${tab===x[0]&&dev<0}" data-tab="${x[0]}">${x[1]} ${x[2]}</button>`).join(''));
+  let d='',q='';picked=[];
+  if(dev>=0){
+    const v=V[dev],xs=seen.filter(x=>x.d===dev).reverse();picked=[dev];
+    d=`<article class="one"><h3>${names([dev])}</h3><p>${v.role}</p><p class="sm">${v.id}, Area ${v.zone}, Criticality ${v.imp}${v.critical?' (Critical device)':''}, Incidents so far · ${xs.length}</p><div class="act"><button data-close id="close">Back to alarms</button></div></article>`;
+    q=xs.slice(0,30).map(row).join('')||'<p class="empty">No incidents for this device.</p>';
+  }else if(tab==='sound'){
+    const all=[...open.sort(cmp),...live.filter(a=>acts['s'+a.id]).sort(cmp)],cur=all.find(a=>a.c===sel)||all[0];
+    if(cur){d=detail(cur);if(sel>=0)picked=cur.devs}
+    q=all.map(a=>item(a,a===cur)).join('')||'<p class="empty">No alarms in the last 10 minutes.</p>';
+  }else if(tab==='list'){
+    const xs=recent.sort((a,b)=>upto(b,t)[2]-upto(a,t)[2]||b.s-a.s);
+    q=(xs.length?'<p class="sm">Last 10 minutes, highest risk first</p>':'')+xs.slice(0,40).map(row).join('')+(xs.length>40?`<p class="sm">Showing the top 40. Select a device to see its history.</p>`:'')||'<p class="empty">No incidents in the last 10 minutes.</p>';
+  }else if(tab==='watch'){
+    q=(cau.length?'<p class="sm">Uncertain after 10 seconds. No priority alarm was raised.</p>':'')+cau.reverse().map(c=>`<div class="q"><span class="sm">Review</span><span><span class="n">${names([c.d])}</span>${truth()?`<span class="sm">Ground truth · ${c.real?'Attacks':'Normal'}</span>`:''}</span><time class="num">${hm(c.s)}</time></div>`).join('')||'<p class="empty">No uncertain samples.</p>';
+  }else q=log.slice().reverse().map(x=>`<div class="q" style="grid-template-columns:minmax(0,1fr) auto"><span><span class="n">${x.v}</span><span class="sm">${x.n}</span></span><time class="num">${hm(x.t)}</time></div>`).join('')||'<p class="empty">Operator actions will appear here.</p>';
+  put('detail',d);put('queue',q);raw()}
+
+function map(){
+  const A={},I={},st=[];zoneHot={};
+  for(const a of D.attacks)if(a[1]<=t&&t<a[2])A[a[0]]=a;
+  for(const x of D.incidents)if(x.s<=t&&t<=x.e+10)I[x.d]=x;
+  V.forEach((v,i)=>{const a=truth()&&A[i],x=I[i],hot=x&&t<=x.e;
+    st.push({k:hot?'det':a?'atk':x?'recent':hasTraffic(i,t)?'on':'quiet',on:hasTraffic(i,t),pick:picked.includes(i),kind:hot?KIND[upto(x,t)[1]]:a?KIND[a[3]]:''});
+    if(hot)zoneHot[v.place]=(zoneHot[v.place]||0)+1});
+  const pads={};if(place)pads[place]='sel';for(const z in zoneHot)pads[z]='det';
+  plant?.set(st,pads);
+  put('places',ZONES.map((z,i)=>`<button data-z="${z}" id="z${i}" aria-pressed="${place===z}">${PN(z)} ${zoneHot[z]?`<b>${zoneHot[z]}</b>`:''}</button>`).join(''));
+  put('board',V.map((v,i)=>!place||v.place===place?`<button class="dev ${st[i].on?'on':''} ${st[i].k} ${st[i].pick?'pick':''}" id="dev${i}" title="${v.id}, ${v.role}">${names([i])}${st[i].kind?' <b>'+st[i].kind+'</b>':''}</button>`:'').filter((h,i)=>h&&(allDevices||place||st[i].kind||st[i].k==='recent'||st[i].pick)).join('')||`<span class="sm">No current detections. Select an area to list devices.</span>`);
+  cur=st;
+  const past=D.attacks.filter(a=>a[1]<=t),det=past.filter(a=>a[4]>=0&&a[4]<=t).length,miss=past.filter(a=>a[2]<=t&&a[4]<0).length,rings=D.sounds.filter(g=>g.t<=t).length;
+  put('kpi',(truth()?[[past.length,'Attacks'],[det,'Hits'],[miss,'Missed']]:[]).concat([[rings,'Alarms']],LIVE?[[net.ms+'ms','Inference latency']]:[]).map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join(''));
+  put('hint',truth()?'<i style="background:#ff6a62"></i>Hits<i style="background:#f0d264"></i>Missed<i style="background:#fff;width:3px"></i>Alarms':'<i style="background:#fff;width:3px"></i>Alarms');
+  const p=D.phases.findIndex(p=>t<p[2]);put('clock',hm(Math.max(t,0)));put('head',LIVE?net.head():`${D.phases[p][0]}  · Replay`);
+  phs.forEach((e,i)=>e.className=i===p?'cur':'');
+  clips.forEach(c=>c.setAttribute('width',t+1));lines.forEach(l=>l.setAttribute('d',`M${t} 0v20`));trs.forEach(e=>e.style.display=truth()?'':'none');
+  $('seek').value=t;$('seek').setAttribute('aria-valuetext',hm(t))}
+let cur=[];
+function labels(){
+  if(screenMode.active){screenMode.paintPins(false);return}if(!plant?.ready)return;const W=$('stage').clientWidth,H=$('stage').clientHeight,L=[];
+  for(const z of ZONES)if(!place||z===place)L.push({k:'z'+z,c:'z'+(zoneHot[z]?' hot':''),h:PN(z)+(zoneHot[z]?` <b>${zoneHot[z]}</b>`:''),p:plant.label(z)});
+  const tiny=W<500; 
+  cur.forEach((s,i)=>{if(s.k==='det'||s.k==='atk'&&!tiny||s.pick||hover===i){const p=plant.project(i);if(p[0]<0||p[0]>W||p[1]<0||p[1]>H)return;L.push({k:'d'+i,c:s.k==='det'?'d':s.k==='atk'?'a':'h',h:names([i])+(s.kind&&!tiny?' '+s.kind:''),p:[p[0],p[1]-14]})}});
+  const box=$('labels'),key=L.map(l=>l.k+l.c+l.h).join('|');
+  if(key!==chips){chips=key;box.innerHTML=L.map(l=>`<span class="lb ${l.c}">${l.h}</span>`).join('');box._w=[...box.children].map(e=>[e.offsetWidth,e.offsetHeight])}
+  const done=[];L.map((l,i)=>({...l,i})).sort((a,b)=>b.p[1]-a.p[1]).forEach(l=>{
+    const [w,h]=box._w[l.i];let x=Math.min(Math.max(l.p[0]-w/2,6),W-w-62),y=Math.min(l.p[1]-h,H-h-6);
+    for(let n=0;n<14;n++){const o=done.find(o=>x<o[0]+o[2]+4&&o[0]<x+w+4&&y<o[1]+o[3]+3&&o[1]<y+h+3);if(!o)break;y=o[1]-h-4}
+    y=Math.max(y,4);done.push([x,y,w,h]);box.children[l.i].style.transform=`translate(${x|0}px,${y|0}px)`})}
+function draw(force){
+ const caption=$('scene-caption');
+   const scenes={374:'Gas sensor · First alarm',384:'Soil sensor · Logged without a new alarm',406:'Drain sensor · Critical device added'};
+ caption.hidden=LIVE||scenario!==0||play||!scenes[t]||place!==sites[0];
+ if(!caption.hidden)caption.textContent=scenes[t]+'   /   Network activity only';
+ if(force||!down)panel();map();labels();screenMode.paint()}
+
+
+const popupMs=2500,highlightMs=6300;
+let alarmState=null,alarmTimer=0,highlight=null;
+function closePopup(){
+ clearTimeout(alarmTimer);alarmState=null;$('alarm').hidden=true
+}
+function clearAlarm(){closePopup();highlight=null}
+function expirePopup(now){
+ if(alarmState&&now-alarmState.start>=popupMs)closePopup()
+}
+function signal(events){
+ if(!events.length)return;
+ const combined=[...events,...(alarmState?.events||[])].filter((v,i,a)=>a.findIndex(g=>g.t===v.t&&g.first===v.first&&g.type===v.type)===i);
+ const g=events.findLast(x=>x.why==='Critical device added')||events.at(-1);
+ const v=V[g.first],inc=D.incidents.find(x=>x.ring===g.t&&x.d===g.first);
+ const u=inc?upto(inc,g.t):null;
+ const message=KIND[g.type]+'  /  '+names([g.first])[0];
+ const sub=v.place+'   ·   '+hm(g.t)+(u?'   ·   Confidence '+(100*u[3]).toFixed(2)+'%   ·   Risk '+Math.round(u[2])+'/100':'');
+ const start=performance.now();
+ alarmState={events:[g,...combined.filter(a=>a!==g)],g,start};
+ highlight={events:alarmState.events,until:start+highlightMs};
+ const A=$('alarm'),ctx=$('banner').getContext('2d');
+ A.style.opacity='1';A.hidden=false;A.setAttribute('aria-label',message+' '+sub+' '+TODO[g.type]);
+ const box=(x,y,w,h,col)=>{ctx.fillStyle=col;ctx.fillRect(x,y,w,h)};
+ const text=(s,x,y,n,w,col,max=570)=>{ctx.fillStyle=col;ctx.textBaseline='middle';ctx.font=w+' '+n+'px Arial,sans-serif';ctx.fillText(s,x,y,max)};
+ box(0,0,640,192,'#ffffff');box(0,0,640,43,'#b01f31');box(0,43,5,149,'#b01f31');
+ text('!    SECURITY ALARM',21,23,18,700,'#fff');
+ text(combined.length>1?combined.length+' ALARMS':'VISUAL ONLY',489,23,15,700,'#fff',140);
+ text(message,24,66,27,700,'#152f46',590);text(sub,24,95,18,600,'#425e75');
+ text(TODO[g.type],24,122,17,500,'#28485e',593);
+ text(g.why==='Critical device added'?'New critical device in this group':'New incident group',24,163,17,600,'#ac2536',313);
+ box(356,140,143,40,'#18394e');text('Inspect',394,162,18,700,'#fff');box(510,140,116,40,'#e3ecf2');text('Dismiss',534,162,18,700,'#17374f');
+ clearTimeout(alarmTimer);alarmTimer=setTimeout(closePopup,popupMs)
+}
+$('dismiss').onclick=clearAlarm;
+$('inspect').onclick=()=>{const g=alarmState?.g;if(!g)return;clearAlarm();if(!LIVE)setPlay(false);tab='sound';dev=-1;place=V[g.first].place;sel=g.c;plant?.focus(place);screenMode.show('inspect')};
+function lastAlarm(){const item=D.sounds.filter(g=>g.t<=t).at(-1);if(item){clearAlarm();signal(D.sounds.filter(g=>g.t===item.t))}}
+let lastPanel=0;
+function loop(ms){
+  if(play&&!LIVE){acc+=(last?Math.min(ms-last,250):0)/1000*+$('speed').value;const n=acc|0;
+    if(n){acc-=n;const b=t;t=Math.min(T-1,t+n);const g=D.sounds.filter(g=>g.t>b&&g.t<=t);if(g.length)signal(g);
+      if(!down&&(ms-lastPanel>400||g.length)){panel();lastPanel=ms}map();labels();screenMode.paint();if(t===T-1||guided&&t>=guided.start+guided.k-1)setPlay(false)}}
+  expirePopup(ms);last=ms;const moved=plant?.frame(ms);if(moved&&!screenMode.active)labels();screenMode.paintPins(moved&&$('gl').dataset.renderer==='software',ms);requestAnimationFrame(loop)}
+function setPlay(p){if(p&&guided&&t>=guided.start+guided.k-1)guided=null;if(p)pin=-1;if(p&&t===T-1){clearAlarm();$('first').click()}play=p;acc=0;$('play').textContent=p?'Pause':'Play';draw(true)}
+
+$('play').onclick=()=>LIVE?net.cmd({do:'run',on:!net.s.running}):setPlay(!play);
+$('seek').oninput=e=>{guided=null;clearAlarm();pin=-1;t=+e.target.value;draw(true)};
+$('next').onclick=()=>{guided=null;const g=D.sounds.filter(g=>g.t>t).sort((a,b)=>a.t-b.t)[0];if(g){clearAlarm();if(play)setPlay(false);if(place!==V[g.first].place){place='';plant?.reset()}t=g.t;pin=-1;tab='sound';dev=-1;sel=g.c;draw(true);signal(D.sounds.filter(a=>a.t===g.t))}};
+$('first').onclick=()=>{guided=null;clearAlarm();if(LIVE)return net.cmd({do:'reset'});t=0;pin=-1;dev=sel=-1;place='';plant?.reset();for(const k in acts)delete acts[k];log.length=0;draw(true)};
+$('truth').onchange=()=>draw(true);
+$('snd').onclick=lastAlarm;
+function setLow(v){low=v;for(const x of ['tl','raw']){$(x).hidden=x!==v;$('lt-'+x).setAttribute('aria-selected',x===v)}$('hint').hidden=v!=='tl'}
+$('lt-tl').onclick=()=>setLow('tl');$('lt-raw').onclick=()=>{setLow('raw');draw(true)};
+$('raw').onclick=async e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.step){const st=+b.dataset.step;let i=atkNow()+st;while(D.attacks[i]&&!okK(D.attacks[i]))i+=st;if(!D.attacks[i])return;pin=i;if(!LIVE){if(play)setPlay(false);pin=i;t=D.attacks[i][1]}draw(true)}
+  if(b.id==='rf'){full=!full;draw(true)}
+  if(b.id==='rc'){const i=atkNow(),csv=[['label_full','second',...R.feats].join(','),...R.rows[i].map((r,n)=>[R.source[i],R.source_sec[i]+n,...(r||R.feats.map(()=>0))].join(','))].join('\n');
+    try{await navigator.clipboard.writeText(csv);b.textContent='Copied'}catch{b.textContent='Copy unavailable'}setTimeout(()=>{if(b.isConnected)b.textContent='Copy rows as CSV'},1800)}};
+$('raw').onchange=e=>{if(e.target.id==='rk'){kindF=e.target.value;pin=-1;cache.raw='';draw(true)}};
+const pickDev=i=>{dev=dev===i?-1:i;draw(true)};
+$('board').onclick=e=>{const b=e.target.closest('.dev');if(b)pickDev(+b.id.slice(3))};
+$('places').onclick=e=>{const b=e.target.closest('[data-z]');if(!b)return;place=place===b.dataset.z?'':b.dataset.z;allDevices=!place;place?plant?.focus(place):plant?.reset();draw(true)};
+$('tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;dev=-1;sel=-1;draw(true);$('queue').scrollTop=0}};
+$('queue').onclick=e=>{const b=e.target.closest('[data-c]');if(b){sel=+b.dataset.c;draw(true)}};
+$('detail').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.k){acts[d.k]=d.v;const s=D.sounds[+d.k.slice(1)];log.push({t,k:d.k,v:d.v,n:`${s.zone} · ${KIND[s.type]} Alarm (${hm(s.t)})`});sel=-1}
+  if(d.u){delete acts[d.u];const i=log.findLastIndex(x=>x.k===d.u);if(i>=0)log.splice(i,1)}
+  if(d.look){const i=+d.look;const g=groups().find(a=>a.top.d===i&&acts['s'+a.id]===undefined);if(sel<0&&g)sel=g.c;plant?.look(i);$('stage').scrollIntoView({block:'nearest'})}
+  if(d.raw){const x=D.incidents[+d.raw];pin=D.attacks.findIndex(a=>a[0]===x.d&&a[1]<=x.e&&x.s<a[2]);kindF='';setLow('raw');$('low').scrollIntoView({block:'nearest'})}
+  if('close' in d)dev=-1;
+  draw(true)};
+for(const i of ['raw','detail','queue','tabs','board','places'])$(i).addEventListener('pointerdown',()=>down=true);
+for(const n of ['pointerup','pointercancel'])addEventListener(n,()=>setTimeout(()=>down=false,0));
+if(plant){
+  const S=$('stage');let drag=null,moved=0;
+  const at=e=>{const r=S.getBoundingClientRect();return[(e.clientX-r.left)/screenMode.scale,(e.clientY-r.top)/screenMode.scale]};
+  $('gl').onpointerdown=e=>{drag=[e.clientX,e.clientY];moved=0;$('gl').setPointerCapture(e.pointerId)};
+  $('gl').onpointermove=e=>{if(drag){const x=e.clientX-drag[0],y=e.clientY-drag[1];moved+=Math.abs(x)+Math.abs(y);drag=[e.clientX,e.clientY];if(moved>4)plant.turn(x/screenMode.scale,e.pointerType==='touch'?0:y/screenMode.scale)}
+    else{const h=plant.pick(...at(e));if(h!==hover){hover=h;S.style.cursor=h>=0?'pointer':'';labels()}}};
+  $('gl').onpointerup=e=>{if(drag&&moved<=4){const i=plant.pick(...at(e),22);if(i>=0){pickDev(i);if(screenMode.active)screenMode.show('device')}}drag=null};
+  $('gl').onpointercancel=()=>drag=null;$('gl').onpointerleave=()=>{if(hover>=0){hover=-1;labels()}};
+  $('zin').onclick=()=>plant.zoom(.8);$('zout').onclick=()=>plant.zoom(1.25);$('home').onclick=()=>{place='';plant.reset();draw(true)};
+  if(typeof ResizeObserver!=='undefined'){const ro=new ResizeObserver(()=>plant.touch());ro.observe(S)}
+  else addEventListener('resize',()=>plant.touch());
+}
+document.fonts?.ready.then(()=>{chips='';plant?.touch()});
+addEventListener('keydown',e=>{if(e.code==='Space'&&e.target.tagName!=='SELECT'&&!$('demo').open&&(screenMode.active||!e.target.closest('button,select,input'))){e.preventDefault();$('play').click()}});
+
+// The overview and operator tools share the same simulation clock and 3D renderer.
+// The overview and operator tools share the same simulation clock and 3D renderer.
+const screenMode=(()=>{
+ const root=$('ops'),canvas=$('overview'),c=canvas.getContext('2d'),pins=$('pins').getContext('2d');
+ const stage=$('stage'),dock=stage.parentNode;
+ const ink='#112f47',dim='#536e85',muted='#6a8296',line='#dce6ee',white='#fff',blue='#2768d8',aqua='#00877e',mint='#def4ef',red='#d6384d',amber='#c86b12';
+ const colors=['#286ad8','#0c998c','#eda237','#e15861','#765bc7','#42a5d3','#889db6'];
+ const kinds=Object.keys(KIND),short=['Recon','Brute force','Web','MITM','Malware','DDoS','DoS'];
+ const fixed=Array.from({length:T},(_,i)=>LIVE?0:V.reduce((n,_,d)=>n+hasTraffic(d,i),0));
+ let active=true,scale=1,rows=[],windowData=[],lastPin='',range;
+ function rect(x,y,w,h,fill,r=0,border,ctx=c){
+  ctx.beginPath();if(ctx.roundRect)ctx.roundRect(x,y,w,h,r);else ctx.rect(x,y,w,h);
+  if(fill){ctx.fillStyle=fill;ctx.fill()}if(border){ctx.strokeStyle=border;ctx.lineWidth=1.4;ctx.stroke()}
+ }
+ function txt(s,x,y,size=18,bold=500,col=ink,align='left',max=2000,ctx=c){
+  ctx.font=bold+' '+size+'px "Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+  ctx.fillStyle=col;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(String(s),x,y,max)
+ }
+ function stroke(x,y,a,b,col=line,width=1.5,ctx=c){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(a,b);ctx.lineWidth=width;ctx.strokeStyle=col;ctx.stroke()}
+ function dot(x,y,r,col,ctx=c){ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fillStyle=col;ctx.fill()}
+ function card(x,y,w,h){rect(x,y,w,h,white,3,'#b6c8d5');stroke(x+1,y+1,x+36,y+1,'#307480',3)}
+ function pill(x,y,w,h,s,bg,fg,sz=17,edge){rect(x,y,w,h,bg,3,edge);txt(s,x+w/2,y+h/2+1,sz,600,fg,'center',w-10)}
+ function symbol(k,x,y,col=ink){
+  const icons={bell:'M5 10 A7 7 0 0 1 19 10 L19 14 L21 17 H3 L5 14 Z M10 21H14',cross:'M3 3L21 21',full:'M9 4H4V9M15 4H20V9M4 15V20H9M15 20V15H20',reset:'M4 10A8 8 0 1 1 5 17M4 4V10H10',next:'M5 4L16 12L5 20Z M20 4V20',restart:'M18 4L7 12L18 20Z M3 4V20',plus:'M4 12H20M12 4V20',minus:'M4 12H20',arrow:'M8 5L15 12L8 19',check:'M5 12L10 17L19 7'};
+  c.save();c.translate(x-12,y-12);c.strokeStyle=col;c.lineWidth=2.1;c.lineCap='round';c.lineJoin='round';c.stroke(new Path2D(icons[k]));c.restore()
+ }
+ function button(id,x,y,w,h,label,fn){
+  const b=document.createElement('button');b.type='button';b.id='op-'+id;b.title=label;b.setAttribute('aria-label',label);
+  Object.assign(b.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});b.onclick=fn;$('hotspots').append(b);return b
+ }
+ const jump=s=>{if(LIVE)return;guided=null;clearAlarm();t=Math.min(T-1,Math.max(0,Math.round(s)));pin=-1;sel=dev=-1;acc=0;draw(true)};
+ const running=()=>LIVE?net.s.running:play;
+ function top(){
+  rect(0,0,1920,80,'#f8fbfd');rect(0,79,1920,61,'#d9e4ed');
+  rect(0,0,1920,5,'#12616c');stroke(0,79,1920,79,'#b1c4d0');stroke(0,140,1920,140,'#aabfce');
+  [16,29,41,29,16].forEach((h,i)=>rect(29+i*9,41-h/2,6,h,i===2?'#12a295':aqua,1));
+  txt('DataSense',84,41,30,700);stroke(267,22,267,60,'#b3c6d3');
+  txt('REFINERY  01',288,32,21,700);txt('SECURITY CONTROL',288,56,14,600,dim);
+  const hot=running(),status=LIVE?(net.lost?'LINK LOST':hot?'ONLINE':'STANDBY'):hot?'REPLAY':'PAUSED';
+  dot(520,42,6,hot?aqua:amber);txt(status,536,43,18,700,hot?aqua:dim);
+  rect(651,16,321,51,white,3,'#a0b8c8');
+  txt(LIVE?'MODEL MONITOR':'SCENARIO   /   '+String(scenario+1).padStart(2,'0')+' OF 07',664,30,13,700,dim);
+  txt(LIVE?'Live inference':cases[scenario][0].slice(5),664,52,19,700,ink,'left',260);
+  if(!LIVE){stroke(938,38,945,45,dim,2);stroke(945,45,952,38,dim,2)}
+  txt(hm(Math.max(0,t)),1083,41,31,700,ink,'right');txt('/ '+hm(T),1095,43,20,500,dim);
+  pill(1198,17,140,46,'',aqua,aqua);
+  if(hot){rect(1220,32,5,16,white,1);rect(1229,32,5,16,white,1)}else{c.beginPath();c.moveTo(1221,31);c.lineTo(1235,40);c.lineTo(1221,49);c.fillStyle=white;c.fill()}
+  txt(hot?'Pause':'Play',1280,41,19,700,white,'center');
+  if(!LIVE){pill(1350,17,86,46,$('speed').value+'×   ',white,ink,19,line);stroke(1409,38,1414,43,dim,2);stroke(1414,43,1419,38,dim,2);pill(1448,17,156,46,'     Next alarm',white,ink,18,line);symbol('next',1473,40)}
+  else pill(1350,17,254,46,'Simulation controls',mint,aqua,18);
+  pill(1616,17,134,46,'     Restart',white,ink,18,line);symbol('restart',1638,40);
+  rect(1762,17,55,46,white,3,line);symbol('bell',1790,40,dim);dot(1800,29,4,red);
+  rect(1829,17,63,46,white,3,line);symbol('full',1860,40);
+  ['OVERVIEW','ALARMS','EVIDENCE','METRICS'].forEach((s,i)=>{txt(s,84+i*142,111,17,700,i?dim:ink,'center');stroke(155+i*142,95,155+i*142,125,'#b3c6d4')});
+  rect(24,136,120,4,aqua);
+  if(!LIVE){
+   txt('JUMP TO',698,111,15,700,dim,'right');
+   markers().forEach(([s,k],i)=>pill(716+i*179,92,170,36,hm(s)+'   '+k,t===s?mint:'#eef5f9',t===s?aqua:ink,16,'#b4c8d6'));
+   pill(1261,92,172,36,'Policy demo  ›',white,blue,17,'#b4c8d6');txt('Alarm gate ≥99.8%',1543,111,16,700,dim,'center');
+  }else txt(net.head(),630,111,17,600,dim,'left',840);
+  rect(1656,99,23,23,truth()?aqua:white,3,truth()?aqua:line);if(truth())symbol('check',1667,110,white);
+  txt('Show ground truth',1691,112,18,600,dim);
+ }
+ function markers(){
+  if(scenario===3)return [D.sounds[0],D.sounds.find(g=>g.t===187)||D.sounds.find(g=>g.type==='malware'),D.sounds.at(-1)].map(g=>[g.t,short[kinds.indexOf(g.type)]]);
+  if(!scenario)return [[374,'Gas'],[384,'Soil'],[406,'Drain']];
+  const a=D.sounds;
+  if(scenario===5)return [[7,'Plug review'],...a.slice(-2).map(g=>[g.t,short[kinds.indexOf(g.type)]])];
+  return [0,Math.floor(a.length/2),a.length-1].map(i=>[a[i].t,short[kinds.indexOf(a[i].type)]])
+ }
+ function chooseCase(id,run=true){
+  if(LIVE)return;
+  if(active===false)show();
+  clearAlarm();loadCase(id);link();paths();
+  fixed.forEach((_,i)=>fixed[i]=V.reduce((n,_,d)=>n+hasTraffic(d,i),0));
+  t=0;place='';tab='sound';dev=sel=pin=hover=-1;kindF='';full=false;allDevices=false;log.length=0;
+  for(const k in acts)delete acts[k];
+  for(const k in cache)delete cache[k];
+  $('casePick').value=String(id);
+  phs.forEach((p,i)=>p.textContent=D.phases[i][0]);
+  markers().forEach(([s,k],i)=>{
+   const a=document.querySelectorAll('[data-scene]')[i];a.textContent=hm(s)+' '+k;a.dataset.scene=String(s);
+   const b=$('op-scene'+i);b.title=a.textContent;b.setAttribute('aria-label',a.textContent)
+  });
+  plant?.reset();setLow('tl');setPlay(run&&!still)
+ }
+ function locate(sec){
+  if(LIVE)return;
+  clearAlarm();setPlay(false);jump(sec);
+  const alarms=D.sounds.filter(g=>g.t===sec),sound=alarms.at(-1);
+  if(scenario!==0){place='';plant?.reset()}if(sound){sel=sound.c;tab='sound';signal(alarms)}
+  if(!scenario&&[374,384,406].includes(sec)){reference=false;place=sites[0];plant?.focus(place);const x=D.incidents.find(x=>x.ring===sec&&V[x.d].place===place);if(x)sel=D.sounds[x.g].c}
+  draw(true)
+ }
+ function refinery(s){
+  card(24,160,868,523);
+  txt('UNIT MAP',47,191,21,700);pill(210,173,115,35,'Devices  ›','#ecf4fd',blue,16);
+  const totals=truth()?[['Attacks',s.past,ink],['Hits',s.detected,aqua],['Missed',s.missed,amber],['Alarms',s.sounds,blue]]:[['Incidents',s.total,aqua],['Alarms',s.sounds,blue]];
+  let right=870;
+  for(const [key,n,col] of totals.reverse()){
+   txt(n,right,191,23,700,col,'right');right-=c.measureText(String(n)).width+9;txt(key,right,192,17,500,dim,'right');right-=c.measureText(key).width+26
+  }
+  const g=c.createLinearGradient(0,219,0,620);g.addColorStop(0,'#f7fbfe');g.addColorStop(1,'#dceaf4');rect(25,219,866,401,g);
+  for(let y=228;y<618;y+=21)for(let x=34;x<889;x+=21)dot(x,y,.95,'#c7dbe8');
+  c.save();c.translate(455,493);c.scale(1,.32);const shadow=c.createRadialGradient(0,0,8,0,0,352);shadow.addColorStop(0,'#27526e3b');shadow.addColorStop(1,'#213e5400');rect(-353,-353,706,706,shadow);c.restore();
+  ['plus','minus','reset'].forEach((k,i)=>{rect(830,236+48*i,43,42,white,9,line);symbol(k,851,257+48*i,dim)});
+  const highlight=(!LIVE&&scenario===0&&place===sites[0]&&!play)?({374:'Gas  /  First alarm',384:'Soil  /  Log only',406:'Drain  /  Re-alert'})[t]:null;
+  txt(highlight||'●   '+s.now+' FLAGGED',42,242,15,700,s.now?red:dim,'left',260);
+  stroke(51,264,77,264,'#d79516',4);txt('Oil flow  /  simulated',84,265,14,600,dim);
+  ['All',...ZONES].forEach((z,i)=>{const sel=place===z||!place&&!i,x=42+i*140;
+   pill(x,633,132,37,PN(z),sel?'#143b55':'#eff4f8',sel?white:dim,17);
+   if(zoneHot[z])dot(x+122,638,5,red)
+  });
+ }
+ function series(y,title,arr,max,hue,unit,danger){
+  const x=910,w=656,l=x+59,r=x+w-25,top=y+76,b=y+206;
+  card(x,y,w,253);txt(title,x+22,y+32,22,700);txt('2 min',x+242,y+33,16,500,dim);
+  txt(arr.at(-1)+unit,r,y+32,25,700,hue,'right');
+  const X=i=>l+(r-l)*i/120,Y=v=>b-(b-top)*v/max;
+  for(const n of (danger?[0,40,80,100]:[0,10,20,30,38])){
+   const py=Y(n);stroke(l,py,r,py,'#e4ecf2',1);txt(n,l-12,py,15,500,dim,'right')
+  }
+  if(danger){txt('Critical ≥80',x+305,y+33,15,600,red);c.setLineDash([5,4]);stroke(l,Y(80),r,Y(80),'#e5848a',1.5);c.setLineDash([])}
+  const g=c.createLinearGradient(0,top,0,b);g.addColorStop(0,hue+'50');g.addColorStop(1,hue+'08');
+  c.beginPath();let start=Math.max(0,120-Math.max(0,t));c.moveTo(X(start),b);
+  for(let i=start;i<=120;i++)c.lineTo(X(i),Y(arr[i]));
+  c.lineTo(r,b);c.fillStyle=g;c.fill();
+  c.beginPath();
+  for(let i=start;i<=120;i++)c.lineTo(X(i),Y(arr[i]));
+  c.lineJoin='round';c.lineWidth=2.7;c.strokeStyle=hue;c.stroke();
+  if(danger)windowData.forEach((p,i)=>{if(p.first){dot(X(i),Y(p.risk),5,white);dot(X(i),Y(p.risk),3.3,p.risk>=80?red:amber)}});
+  dot(r,Y(arr.at(-1)),8,hue+'30');dot(r,Y(arr.at(-1)),4.3,hue);
+  for(let i=0;i<=120;i+=30)if(t+i>=120)txt(hm(t+i-120),X(i),b+25,15,500,dim,'center')
+ }
+ const examples=[
+  {label:'1s hit',id:3,d:23,start:187,k:1,title:'Edge server · immediate detection'},
+  {label:'3s hit',id:3,d:11,start:576,k:3,title:'Motion sensor · extend twice, then detect'},
+  {label:'5s clear',id:0,d:1,start:84,k:5,title:'Flame sensor · resolve a suspicious reading as normal'}
+ ];
+ let reference=!LIVE,byArea=false,trafficView=false;
+ function launch(i){
+  const e=examples[i];
+  if(scenario!==e.id)chooseCase(e.id,false);
+  clearAlarm();play=false;place='';plant?.reset();$('speed').value='1';
+  jump(e.start-(e.k===1?1:0));guided=e;
+  if(e.k===1&&still)locate(e.start);
+  else setPlay(!still);
+ }
+ function focusDevice(){
+  if(guided&&t>=guided.start&&t<guided.start+guided.k)return guided.d;
+  if(!LIVE&&scenario===0&&[374,384,406].includes(t))return ({374:0,384:4,406:3})[t];
+  if(!LIVE&&scenario===5&&t===7&&truth())return 36;
+  const alarms=D.sounds.filter(g=>g.t===t);
+  return (alarms.findLast(g=>g.why==='Critical device added')||alarms.at(-1))?.first
+ }
+ function currentTrace(){
+  const list=LIVE?(D.livePaths||[]):(D.traceAt?.[t]||[]);
+  if(!LIVE&&scenario===5&&t===7&&truth()){
+   // Inspect the first path after the labeled five-second interval closes.
+   const prior=D.traceAt[4].find(a=>a.d===36&&a.start===2);
+   if(prior)return {...prior,until:4}
+  }
+  if(guided&&scenario===guided.id){
+   const focus=list.find(a=>a.d===guided.d&&a.start===guided.start);
+   if(focus)return focus;
+  }
+  const d=focusDevice();
+  if(d!=null){
+   const focused=list.filter(a=>a.d===d);
+   if(focused.length)return focused.find(a=>a.steps[t-a.start]?.[3]==='hit')||focused[0]
+  }
+  // Rank on the visible prefix only. A later decision must never change an earlier display.
+  let best=null,score=-1;
+  for(const a of list){
+   const k=t-a.start+1,p=a.steps[k-1];
+   const rank=(p?(k>1?10+k:0):-0.5)+(p?.[3]==='hit'?5:p?.[3]==='extend'?3:0)+(p?.[0]||0);
+   if(rank>score){score=rank;best=a}
+  }
+  return best
+ }
+ function adaptive(s){
+  card(910,160,656,253);txt('ADAPTIVE DETECTION',931,188,23,700);
+  if(!LIVE)examples.forEach((e,i)=>{
+   const active=guided===e;
+   pill(1231+107*i,170,98,35,'▶ '+e.label,active?aqua:'#edf5fa',active?white:blue,17,active?aqua:'#c0d4df')
+  });
+  else txt('MODEL MONITOR',1544,189,16,700,dim,'right');
+  const a=currentTrace(),k=a?(a.until??t)-a.start+1:0,step=a?.steps[k-1];
+  const [q,ben,top,outcome]=step||[],hit=outcome==='hit',clear=outcome==='clear';
+  const code=a?.until?'MISSED':hit?'ATTACK':clear?'NORMAL':k===10?'WATCH':'RECHECK';
+  const col=a?.until?amber:hit?red:clear?aqua:amber;
+  const pct=v=>v==null?'—':(v*100).toFixed(2)+'%';
+  const last=LIVE&&!D.livePaths?s.seen.reduce((b,x)=>!b||b.s<x.s?x:b,null):null;
+  const name=a?names([a.d])[0]+'   /   '+hm(a.start):LIVE&&last?names([last.d])[0]+'   /   '+hm(last.s):'No recorded decision';
+  txt(name,932,224,19,600,ink,'left',292);
+  const heading=a&&!step&&k===10?'Step 10   ·   Watch':a&&!step?'Step '+k+'   ·   No sample':a?'b'+k+(q>=.15?' → m'+k:'')+'    '+pct(q)+'   ·   '+code:LIVE&&last?'Last detection   /   '+last.stage+' s':'Awaiting sample';
+  txt(heading,1544,224,19,700,a?col:dim,'right',313);
+  const X=j=>984+j*39,Y=p=>349-101*p;
+  const left=964,width=391;
+  rect(left,Y(1)-4,width,Y(.95)-Y(1)+4,'#ffe0e3');
+  rect(left,Y(.95),width,Y(.15)-Y(.95),'#fff5df');
+  rect(left,Y(.15),width,Y(0)-Y(.15),'#d6f3ea');
+  for(const n of [95,15]){
+   stroke(left,Y(n/100),left+width,Y(n/100),n===95?'#e6858e':'#51ac9c',1.4);
+   txt(n+'%',956,Y(n/100),15,600,dim,'right')
+  }
+  for(let j=0;j<10;j++){
+   stroke(X(j),245,X(j),349,'#b8c8cf66',1);
+   txt(j+1+'s',X(j),364,15,600,j+1===k?ink:dim,'center')
+  }
+  if(a)for(let j=0;j<k;j++){
+   const v=a.steps[j]?.[0],prev=a.steps[j-1]?.[0];if(v==null)continue;
+   if(prev!=null)stroke(X(j-1),Y(prev),X(j),Y(v),blue,3);
+   dot(X(j),Y(v),7,white);dot(X(j),Y(v),5,j===k-1?col:blue);
+   if(k>1){
+    const y=Y(v)+(v>.5?19:-19);
+    rect(X(j)-18,y-9,36,18,'#ffffffeb',3);
+    txt(v>.995?'>99%':v<.005?'<1%':Math.round(100*v)+'%',X(j),y,14,700,ink,'center',35)
+   }
+  }
+  txt('BINARY SCORE',1375,252,16,700,dim);
+  [['≥95%   Detect',red],['15% to <95%   Verify',amber],['<15%   Clear',aqua]].forEach(([label,hue],i)=>{
+   dot(1380,282+i*31,5,hue);txt(label,1393,282+i*31,17,600,hue,'left',160)
+  });
+  let note=windowData.at(-1).flow?'10 binary + 10 multiclass models   /   1–10 s windows':'No traffic   ·   No new inference';
+  if(a){
+   const inc=s.seen.find(x=>x.d===a.d&&x.e>=t);
+   if(hit)note=(inc?KIND[upto(inc,t)[1]]:'Attack')+'   ·   '+(q>=.95?'Binary ≥95%':'Top attack ≥99%')+'   ·   '+(inc?disposition(inc):'Detected');
+   else if(clear)note=(q<.15?'Binary <15%':'Multiclass benign '+pct(ben)+' ≥60%')+'   ·   Stop after '+k+' s   ·   No alert';
+   else if(k===10)note='Unresolved at 10 s   ·   Watch candidate';
+   else note=(step?'Benign '+pct(ben)+' <60%   ·   Top attack '+pct(top)+' <99%':'Window unavailable')+'   ·   Add 1 s';
+  }else if(LIVE&&last)note='Reported decision only   ·   '+KIND[last.h[0][1]]+'   ·   '+disposition(last);
+  if(!LIVE&&t===T-1&&a&&!clear&&!hit&&k<10)note='Replay window ended   ·   Decision still pending';
+  if(!LIVE&&scenario===5&&truth()&&t===7)note='Missed recon   ·   RFID reader plug   ·   No attack decision in 5 s';
+  rect(927,378,622,28,'#eef4f8',3);txt(note,939,393,17,600,ink,'left',598);
+  return name+' · '+heading+' · '+note
+ }
+ function disposition(x){
+  if(x.ring===null||x.ring>t)return 'Log only';
+  const g=D.sounds[x.g];
+  if(!g||g.first!==x.d||g.t!==x.ring)return 'Grouped';
+  return g.why==='Critical device added'?'Re-alert':'Alarm'
+ }
+ function reduction(){
+  // Same-session counterfactual, with a fresh 600 s window only when the group expires.
+  const eligible=D.incidents.filter(x=>x.ring!==null&&x.ring<=t).sort((a,b)=>a.ring-b.ring);
+  let grouped=0;const stamps=new Map();
+  for(const x of eligible){
+   const key=V[x.d].zone+'/'+D.sounds[x.g].type;
+   if(!stamps.has(key)||x.ring-stamps.get(key)>=WIN){grouped++;stamps.set(key,x.ring)}
+  }
+  const actual=D.sounds.filter(g=>g.t<=t);
+  // Fixed continuous-hour counts and paired cohort from final/rehearsal/paired.csv (approx).
+  const counts=reference?[468,61,86]:[eligible.length,grouped,actual.length];
+  const [base,,ours]=counts;
+  const saved=base?((base-ours)*100/base).toFixed(1)+'% fewer':'No eligible alerts';
+  card(1584,160,312,523);
+  txt('ALERT REDUCTION',1604,190,21,700);
+  const x=1604,w=272;
+  ['Session','1h replay'].forEach((label,i)=>{
+   const selected=reference===!!i;
+   pill(x+139*i,215,133,34,label,selected?'#18546a':'#edf4fa',selected?white:dim,16);
+   $('op-scope'+i).setAttribute('aria-pressed',String(selected))
+  });
+  const rate=base?((base-ours)*100/base).toFixed(1)+'%':'—';
+  txt(rate,x,289,40,700,base?aqua:dim);
+  txt(base?'fewer alarms':'No eligible alerts',x+w,294,17,600,dim,'right',142);
+  txt(reference?'Continuous 1-hour replay':'Session through '+hm(Math.max(0,t)),x,326,16,500,dim);
+  stroke(x,347,x+w,347);
+  const labels=['Ungrouped','10 min grouping','+ Critical device rule'];
+  counts.forEach((n,i)=>{
+   const y=376+i*64,color=['#8299ac',blue,aqua][i];
+   txt(labels[i],x,y,17,600,i===2?aqua:ink);
+   txt(n,x+w,y,22,700,i===2?aqua:ink,'right');
+   rect(x,y+18,w,13,'#e9f0f5',3);
+   if(n)rect(x,y+18,w*n/base,13,color,3)
+  });
+  rect(1600,558,280,109,'#eef7f7',4);
+  if(reference){
+   txt('Critical devices without an alarm',1612,580,16,600,ink,'left',256);
+   txt('38',1612,615,29,700,dim);txt('→',1660,614,25,600,dim);
+   txt('11',1701,615,29,700,aqua);
+   txt('of 57 first appearances',1612,646,15,500,dim)
+  }else{
+   const extra=actual.filter(g=>g.why==='Critical device added').length;
+   txt('Critical device re-alerts',1612,580,16,600,ink);
+   txt(extra,1612,615,29,700,aqua);
+   txt('New devices in existing groups',1612,646,15,500,dim,'left',254)
+  }
+  return (reference?'One-hour replay':'Current session')+' · '+counts.join(' / ')+' · '+saved
+ }
+ function riskView(s){
+  const activeCount=windowData.at(-1).flow;
+  $('op-traffic').style.top=(trafficView?471:611)+'px';
+  $('op-risk').style.top=(trafficView?501:487)+'px';
+  $('op-risk').style.height=(trafficView?146:121)+'px';
+  if(trafficView)series(430,'ACTIVE DEVICES',windowData.map(p=>p.flow),V.length,aqua,' / '+V.length,false);
+  else {
+   card(910,430,656,253);txt('PEAK RISK',932,459,23,700);
+   txt('2 min   /   Critical ≥80',1091,459,17,600,dim);
+   const l=969,r=1541,X=i=>l+(r-l)*i/120,Y=v=>582-v*.96;
+   const activeInc=s.seen.filter(x=>x.e>=t).sort((a,b)=>upto(b,t)[2]-upto(a,t)[2])[0];
+   const current=windowData.at(-1).risk;
+   txt(current+' / 100',1544,460,25,700,current>=80?red:ink,'right');
+   for(const n of [0,40,80,100]){
+    const y=Y(n);stroke(l,y,r,y,n===80?'#ed9da7':line,1);
+    txt(n,956,y,15,500,n===80?red:dim,'right')
+   }
+   const start=120-Math.min(120,Math.max(t,0));
+   c.beginPath();c.moveTo(X(start),Y(0));
+   for(let i=start;i<=120;i++)c.lineTo(X(i),Y(windowData[i].risk));
+   c.lineTo(r,Y(0));c.fillStyle='#ffeaed';c.fill();
+   c.beginPath();
+   for(let i=start;i<=120;i++)c.lineTo(X(i),Y(windowData[i].risk));
+   c.lineJoin='round';c.strokeStyle=red;c.lineWidth=2.5;c.stroke();
+   dot(r,Y(current),4,red);
+   for(let i=0;i<=120;i+=30)if(t+i>=120)txt(hm(t+i-120),X(i),598,15,500,dim,'center');
+   const subject=activeInc||s.seen.slice().sort((a,b)=>b.e-a.e)[0];
+   const parts=subject?factors(subject):Object.keys(D.weights).map(key=>[key,0,100*D.weights[key]]);
+   txt(subject?(activeInc?'Peak':'Last')+'  ·  '+names([subject.d])[0]+'  /  '+Math.round(upto(subject,t)[2]):'Risk components',931,623,17,700,dim,'left',395);
+   parts.forEach(([key,val,max],i)=>{
+    const x=932+124*i;
+    rect(x,641,115,7,'#e3ebf1',2);if(val)rect(x,641,115*val/max,7,colors[i],2);
+    txt(['Severity','Device','Confidence','Duration','Repeat'][i]+' '+Math.round(val),x,664,16,600,ink,'left',116)
+   })
+  }
+  pill(1338,trafficView?471:611,206,26,trafficView?'‹  Back to risk':'Traffic   '+activeCount+' / '+V.length+'   ›','#eaf4fb',blue,15);
+ }
+ function feed(s){
+  card(610,701,538,265);
+  txt('EVENT STREAM',630,730,21,700);
+  txt('Alarms',1100,731,17,600,blue,'right');symbol('arrow',1118,730,blue);
+  stroke(630,753,1128,753);
+  rows=s.seen.slice().sort((a,b)=>b.s-a.s||upto(b,t)[2]-upto(a,t)[2]).slice(0,5);
+  if(!rows.length)txt('Awaiting detections',879,851,18,500,dim,'center');
+  for(let i=0;i<5;i++){
+   const b=$('op-row'+i),x=rows[i];b.hidden=!x;if(!x)continue;
+   const y=757+i*40,u=upto(x,t),n=tier(u[2]),col=[blue,amber,red][n];
+   const name=names([x.d])[0],state=disposition(x),ring=state==='Alarm'||state==='Re-alert';
+   if(t-x.s<8)rect(620,y,518,39,['#eef5ff','#fff7ec','#ffeff1'][n],4);
+   if(i)stroke(630,y-1,1128,y-1,line,1);
+   dot(634,y+19,4.5,col);txt(hm(x.s),646,y+20,15,600,dim);
+   txt(name,704,y+11,16,700,ink,'left',154);
+   txt(V[x.d].place,704,y+29,14,500,dim,'left',154);
+   txt(KIND[u[1]],869,y+11,16,600,ink,'left',85);
+   txt(x.stage+' s model',869,y+29,14,500,dim);
+   pill(963,y+7,84,25,state,ring?'#fee1e5':'#e6eff6',ring?'#b42238':dim,14);
+   txt(TN[n]+' '+Math.round(u[2]),1129,y+20,15,700,col,'right',75);
+   b.title=[hm(x.s),name,V[x.d].place,KIND[u[1]],x.stage+' s model',state,'Risk '+Math.round(u[2])].join(' · ');
+   b.setAttribute('aria-label',b.title)
+  }
+ }
+ function distribution(s){
+  card(24,701,568,265);txt(byArea?'INCIDENTS BY AREA':'THREAT MIX',47,734,21,700);
+  pill(432,718,136,32,byArea?'Threat mix  ›':'By area  ›','#ecf4fd',blue,16);
+  ZONES.forEach((_,i)=>$('op-bar'+i).hidden=!byArea);
+  if(byArea){
+   const max=Math.max(1,...s.zones);
+   s.zones.forEach((n,j)=>{
+    const y=786+j*38;txt(PN(ZONES[j]),47,y,17,600,place===ZONES[j]?aqua:dim,'left',126);
+    rect(184,y-8,318,16,'#ecf2f7',5);if(n)rect(184,y-8,318*n/max,16,n===max?'#0b9387':'#69b7c5',5);
+    txt(n,565,y,19,700,n===max?aqua:ink,'right')
+   });return
+  }
+  const arc=(start,end,col)=>{c.beginPath();c.arc(145,857,76,start,end);c.lineWidth=23;c.strokeStyle=col;c.stroke()};
+  arc(0,Math.PI*2,'#ecf2f6');let a=-Math.PI/2;
+  s.count.forEach((n,i)=>{if(n){let delta=2*Math.PI*n/s.total;arc(a,a+delta-Math.min(.015,delta*.15),colors[i]);a+=delta}});
+  txt(s.total,145,849,37,700,ink,'center');txt('Incidents',145,883,16,500,dim,'center');
+  s.count.map((n,i)=>({n,i})).sort((a,b)=>b.n-a.n).forEach(({n,i},j)=>{
+   const y=771+j*27;dot(267,y,5.5,colors[i]);txt(short[i],283,y,17,500,dim);
+   rect(396,y-4,106,8,'#edf2f7',4);if(n)rect(396,y-4,Math.max(2,106*n/Math.max(...s.count)),8,colors[i],4);
+   txt(n,565,y,18,600,ink,'right')
+  });
+ }
+ function timeline(s){
+  card(1166,701,730,265);txt('EVENT TRACE',1189,734,20,700);txt('5 min',1362,735,16,500,dim);
+  let l=1320,r=1863;
+  if(truth()){dot(1546,735,5,red);txt('Hits',1557,736,16,500,dim);dot(1615,735,5,'#dc8d23');txt('Missed',1626,736,16,500,dim)}
+  stroke(1693,727,1693,743,blue,3);txt('Alarms',1704,736,16,500,dim);
+  symbol('arrow',1860,734,blue);
+  const X=i=>Math.max(l,r+(i-t)*(r-l)/300);
+  kinds.forEach((k,i)=>{const y=775+i*23;txt(short[i],1190,y,16,500,dim);rect(l,y-6,r-l,12,'#f0f4f8',3)});
+  for(let i=0;i<=5;i++){
+   const time=t-300+60*i,px=l+i*(r-l)/5;stroke(px,764,px,924,line,1);if(time>=0)txt(hm(time),px,943,15,500,dim,'center')
+  }
+  const segment=(k,a,b,col)=>{if(b<t-300||a>t)return;const x=X(a);rect(Math.min(x,r-4),770+kinds.indexOf(k)*23,Math.max(4,X(Math.min(b,t))-x),10,col,2)};
+  if(truth())for(const [,a,b,k,at]of D.attacks){if(b<=t&&at<0)segment(k,a,b,'#df962e');else if(at>=0&&at<=t)segment(k,a,b,red)}
+  else for(const x of s.seen)segment(upto(x,t)[1],x.s,x.e,red);
+  D.sounds.forEach(g=>{if(g.t>t||g.t<t-300)return;const y=775+23*kinds.indexOf(g.type);stroke(X(g.t),y-9,X(g.t),y+9,blue,3)});
+  stroke(r+2,761,r+2,924,aqua,2);
+ }
+ function bottom(){
+  card(24,984,1872,76);txt(LIVE?'Live':'Playhead',46,1022,19,700);
+  const l=163,r=1790,p=l+(r-l)*Math.max(0,t)/(T-1);
+  rect(l,1007,r-l,7,'#dfe9f0',4);if(p>l)rect(l,1007,p-l,7,aqua,4);
+  for(const [name,a,b] of D.phases){
+   const x=l+(r-l)*a/T;dot(x,1010,4,a<=t?aqua:'#b8c8d5');txt(name,x,1038,16,a<=t&&t<b?700:500,a<=t&&t<b?aqua:dim);
+  }
+  dot(p,1010,10,white);dot(p,1010,7.5,aqua);if(!LIVE&&scenario===6)txt('COMPOSITE DRILL',1870,1039,13,700,amber,'right');txt(hm(T),1873,1011,18,600,dim,'right');
+ }
+ function stats(){
+  const seen=D.incidents.filter(x=>x.s<=t),past=D.attacks.filter(a=>a[1]<=t);
+  const count=kinds.map(()=>0),zones=ZONES.map(()=>0);
+  windowData=Array.from({length:121},(_,i)=>{const sec=t-120+i;return {sec,flow:sec<0?0:LIVE?V.filter((v,d)=>hasTraffic(d,sec)).length:fixed[sec],risk:0,first:false}});
+  for(const x of seen){
+   count[kinds.indexOf(upto(x,t)[1])]++;
+   if(t-x.s<600)zones[ZONES.indexOf(V[x.d].place)]++;
+   if(x.e<t-120)continue;
+   for(let i=Math.max(x.s,t-120);i<=Math.min(t,x.e);i++){
+    const p=windowData[i-t+120];p.risk=Math.max(p.risk,Math.round(upto(x,i)[2]));if(i===x.s)p.first=true
+   }
+  }
+  return {seen,count,zones,total:seen.length,now:cur.filter(x=>x.k==='det').length,past:past.length,detected:past.filter(a=>a[4]>=0&&a[4]<=t).length,missed:past.filter(a=>a[4]<0&&a[2]<=t).length,sounds:D.sounds.filter(g=>g.t<=t).length}
+ }
+ function paint(){
+  if(!active)return;
+  const s=stats();
+  rect(0,0,1920,1080,'#e2ebf2');top();refinery(s);feed(s);
+  const decision=adaptive(s),alerts=reduction();riskView(s);
+  distribution(s);timeline(s);bottom();range.value=Math.max(t,0);range.setAttribute('aria-valuetext',hm(Math.max(t,0)));
+  $('screenreader').textContent=hm(Math.max(t,0))+' · Incidents '+s.total+' · Active detections '+s.now+' · Alarms '+s.sounds+' · '+decision+' · '+alerts;
+  $('op-play').setAttribute('aria-label',running()?'Pause':'Play');$('op-truth').setAttribute('aria-pressed',truth());
+  paintPins(true)
+ }
+ // World-space overlays follow the camera, even when software rendering is used.
+ const pipeRoutes=[
+  [[-16.4,1,.4],[-16.4,3.15,.4],[-16.4,3.15,2.35],[-16.4,2.45,2.35],[3,2.45,2.35],[3,3.15,2.35],[3,3.15,-1.6],[3,1,-1.6]],
+  [[-10,.6,.4],[-10,3.15,.4],[-10,3.15,2.35],[-10,2.45,2.35]],
+  [[3,1,-1.6],[3,2.45,2.72],[-8,2.45,2.72],[-8,3.15,2.35],[-8,3.15,6.8],[-8,1.85,6.8]]
+ ];
+ const P=v=>{const [x,y]=plant.point(v);return [x+25,y+219]};
+ function animateRoute(nodes,ms,i){
+  const pts=nodes.map(P),path=()=>{pins.beginPath();for(const p of pts)pins.lineTo(...p)};
+  pins.lineJoin='round';pins.lineCap='round';path();pins.lineWidth=6;pins.strokeStyle='#604426';pins.stroke();
+  pins.lineWidth=3.8;pins.strokeStyle=i===2?'#e48215':'#f3af24';pins.stroke();
+  pins.setLineDash([6,21]);pins.lineDashOffset=-(ms*.041+i*9)%27;pins.strokeStyle='#fff8c4';pins.lineWidth=2.8;pins.stroke();pins.setLineDash([]);pins.lineDashOffset=0;
+ }
+ function paintPins(force=false,now=performance.now()){
+  if(!active||!plant?.ready)return;
+  if(!force&&now-(paintPins.last||0)<33)return;
+  paintPins.last=now;
+  pins.clearRect(0,0,1920,1080);pins.save();pins.beginPath();pins.rect(25,219,866,401);pins.clip();
+  const flash=highlight&&now<highlight.until?highlight.events:[],priority=new Set(flash.map(g=>V[g.first].place));
+  const phase=.6;
+  for(const z of priority){
+   const [x,y,w,d]=PLACES[z].pad;
+   pins.beginPath();for(const [a,b] of [[-1,-1],[1,-1],[1,1],[-1,1]])pins.lineTo(...P([x+a*w/2,.25,y+b*d/2]));
+   pins.closePath();pins.fillStyle='rgba(240,35,52,'+(.17+.12*phase)+')';pins.fill();
+   pins.shadowColor='#ed2939';pins.shadowBlur=12;pins.lineWidth=3.3;pins.strokeStyle='#ef2437';pins.stroke();pins.shadowBlur=0
+  }
+  pipeRoutes.forEach((route,i)=>animateRoute(route,still?0:now,i));
+  const spots=[[42,292],[330,235],[649,268],[42,532],[642,558]];
+  const targets=[[-13.4,4,-4.5],[3.4,8,-9],[16,3,-6],[-13,3,8],[10,1.8,9]];
+  sites.forEach((z,i)=>{
+   const [x,y]=P(targets[i]);if(place&&z!==place&&(x<29||x>881||y<220||y>610))return;
+   const [l,u]=spots[i],hot=priority.has(z),w=[136,165,165,152,164][i],h=29;
+   const col=hot?red:place===z?aqua:'#26475c';
+   const edge=i===2||i===4?l:i===1?l+w/2:l+w;
+   if(x>=25&&x<=891&&y>=219&&y<=620){
+    stroke(edge,u+14,x,y,'#ffffffba',3.6,pins);stroke(edge,u+14,x,y,col,1.4,pins);
+    dot(x,y,4,white,pins);dot(x,y,2.5,col,pins)
+   }
+   rect(l,u,w,h,hot?red:'#fffffff5',3,col,pins);
+   rect(l,u,33,h,col,2,null,pins);txt('0'+(i+1),l+16,u+15,14,700,white,'center',29,pins);
+   txt(z,l+41,u+15,15,700,hot?white:ink,'left',w-47,pins)
+  });
+  const chosen=hover>=0?hover:focusDevice()??flash[0]?.first??cur.findIndex(s=>s.k==='det');
+  if(chosen>=0){
+   const [x,y]=plant.project(chosen),sx=x+25,sy=y+219;
+   const hit=cur[chosen]?.k==='det'||flash.some(g=>g.first===chosen),col=hit?red:blue;
+   if(x>=0&&x<866&&y>=0&&y<401){
+    dot(sx,sy,12+phase*7,col+'36',pins);dot(sx,sy,7,white,pins);dot(sx,sy,5,col,pins)
+   }
+   const msg=names([chosen])[0]+(!LIVE&&scenario===5&&t===7&&truth()&&chosen===36?'  /  Missed':cur[chosen]?.kind?'  /  '+cur[chosen].kind:'');
+   rect(38,578,310,30,hit?'#fff1f1':'#ffffff',2,col,pins);
+   dot(54,593,4,col,pins);txt(msg,67,594,16,700,col,'left',270,pins)
+  }
+  pins.restore()
+ }
+ function fit(){
+  scale=Math.min(innerWidth/1920,innerHeight/1080);
+  root.style.transform='translate(-50%,-50%) scale('+scale+')';
+  const k=Math.max(1,Math.min(2,scale*(devicePixelRatio||1)));
+  for(const ctx of [c,pins]){
+   ctx.canvas.width=Math.round(1920*k);ctx.canvas.height=Math.round(1080*k);
+   ctx.setTransform(ctx.canvas.width/1920,0,0,ctx.canvas.height/1080,0,0)
+  }
+  paint();plant?.touch()
+ }
+ function show(which='ops'){
+  allDevices=which==='devices';active=which==='ops';root.hidden=!active;$('classic').hidden=active;
+  document.body.classList.toggle('monitor',active);
+  if(active){root.insertBefore(stage,$('pins'));fit()}
+  else{
+   dock.insertBefore(stage,$('places'));
+   if(which==='alerts'||which==='devices'){tab='sound';dev=-1;sel=-1}
+   setLow(which==='raw'?'raw':'tl');
+  }
+  plant?.touch();plant?.frame(performance.now());chips='';draw(true);
+  if(which==='raw'||which==='proof'||which==='timeline')$(which==='proof'?'proof':'low').scrollIntoView({block:'start'});
+  else scrollTo(0,0)
+ }
+ function demo(){
+  if(LIVE)return;
+  clearAlarm();if(play)setPlay(false);const f=$('demoFrame');
+  if(!f.getAttribute('src')&&!f.getAttribute('srcdoc'))f.src='../../final/Replay.html';
+  $('demo').showModal()
+ }
+ function zone(z){place=place===z?'':z;place?plant?.focus(place):plant?.reset();draw(true)}
+ function focusRow(i){
+  const x=rows[i];if(!x)return;
+  dev=x.d;place=V[x.d].place;plant?.focus(place);show('device')
+ }
+ function fullScreen(){
+  if(document.fullscreenElement)document.exitFullscreen();
+  else document.documentElement.requestFullscreen?.().catch(()=>{})
+ }
+ function setup(){
+  button('play',1198,17,140,46,'Play / Pause (Space)',()=>$('play').click());
+  if(!LIVE){
+   button('speed',1350,17,86,46,'Change speed · 1 / 5 / 20 / 60x',()=>{const v=[1,5,20,60];guided=null;$('speed').value=String(v[(v.indexOf(+$('speed').value)+1)%4]);paint()});
+   button('next',1448,17,156,46,'Next alarm',()=>$('next').click())
+  }else button('control',1350,17,254,46,'Simulation controls',()=>show('alerts'));
+  button('first',1616,17,134,46,'Restart',()=>$('first').click());
+  button('sound',1762,17,55,46,'Repeat the last visual alarm',()=>{$('snd').click();paint()});
+  button('fs',1829,17,63,46,'Full screen (F)',fullScreen);
+  ['alerts','raw','proof'].forEach((name,i)=>button(name,163+i*142,87,126,47,['Alarms','Evidence','Metrics'][i],()=>show(name)));
+  if(!LIVE){
+   const pick=$('casePick');pick.innerHTML=cases.map((a,i)=>'<option value="'+i+'">'+a[0]+'</option>').join('');
+   pick.value=String(scenario);pick.onchange=()=>{chooseCase(+pick.value);pick.blur()};
+   [0,1,2].forEach(i=>button('scene'+i,716+i*179,92,170,36,'Jump to event',()=>locate(markers()[i][0])));
+   button('demo',1261,92,172,36,'Alarm policy demo',demo)
+  }else $('casePick').hidden=true;
+  button('truth',1666,86,221,48,'Show ground truth',()=>{$('truth').checked=!truth();draw(true)});
+  ['zin','zout','home'].forEach((k,i)=>button(k,830,236+48*i,43,42,['Zoom in','Zoom out','Reset view'][i],() => $(k).click()));
+  ['',...ZONES].forEach((z,i)=>button('zone'+i,42+i*140,633,132,37,z||'All areas',()=>zone(z)));
+  button('devices',210,173,115,35,'Area and device list',()=>show('devices'));
+  button('manage',620,707,518,46,'Open alarm manager',()=>show('alerts'));
+  for(let i=0;i<5;i++)button('row'+i,620,757+i*40,518,39,'Device history',()=>focusRow(i));
+  ZONES.forEach((z,i)=>button('bar'+i,40,769+i*38,527,35,z+' locate area',()=>zone(z)));
+  if(!LIVE)examples.forEach((e,i)=>button('trace'+i,1231+107*i,170,98,35,e.title,()=>launch(i)));
+  button('areaMix',432,718,136,32,'Switch between threat mix and incidents by area',()=>{byArea=!byArea;paint()});
+  button('traffic',1338,611,206,26,'Switch between risk and active devices',()=>{trafficView=!trafficView;paint()});
+  ['Session','Continuous one-hour replay'].forEach((label,i)=>button('scope'+i,1604+i*139,215,133,34,label,()=>{reference=!!i;paint()}));
+  button('tl',1171,706,720,49,'Open full timeline',()=>show('timeline'));
+  range=document.createElement('input');range.type='range';range.min=0;range.max=T-1;range.step=1;range.hidden=LIVE;
+  range.setAttribute('aria-label','Playhead');range.oninput=()=>{const v=+range.value;if(play)setPlay(false);jump(v)};
+  Object.assign(range.style,{left:'155px',width:'1643px',height:'42px',top:'990px'});$('hotspots').append(range);
+  for(const [id,l,r,y,h,span] of [['risk',969,1541,487,121,120],['time',1320,1863,762,167,300]]){
+   const b=button(id,l,y,r-l,h,'Inspect time sample',()=>{});b.title='';
+   const at=e=>Math.max(0,Math.min(t,t-span+Math.round(span*(e.clientX-b.getBoundingClientRect().left)/((r-l)*scale))));
+   b.onpointermove=e=>{
+    if(t<0)return;const sec=at(e),p=windowData[120+sec-t],tip=$('tip');
+    tip.textContent=hm(sec)+(p?'   ·   Active '+p.flow+'   ·   Risk '+p.risk:'')+(LIVE?'':'   ·   Click to seek');
+    tip.style.left=Math.max(24,Math.min(1545,l+(sec-t+span)/span*(r-l)-120))+'px';tip.style.top=(y-27)+'px';tip.hidden=false
+   };
+   b.onpointerleave=()=>$('tip').hidden=true;
+   b.onclick=e=>{if(LIVE||!e.detail)return;const target=at(e);setPlay(false);jump(target);$('tip').hidden=true}
+  }
+  $('backOps').onclick=()=>show();$('demoClose').onclick=()=>$('demo').close();
+  $('classic-demo').onclick=e=>{e.preventDefault();demo()};
+  addEventListener('resize',()=>{if(active)fit()});
+  addEventListener('keydown',e=>{
+   if(e.key==='Escape'&&alarmState){clearAlarm();return}
+   if($('demo').open||e.ctrlKey||e.metaKey||e.altKey||e.repeat)return;
+   if(e.key==='Escape'&&!active){show();return}
+   if(e.key.toLowerCase()==='f')fullScreen();
+   
+   if(!active||LIVE||['INPUT','SELECT'].includes(e.target.tagName))return;
+   if(/^[1-7]$/.test(e.key)){chooseCase(Number(e.key)-1);return}
+   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    const points=markers().map(o=>o[0]);e.preventDefault();
+    locate(e.key==='ArrowRight'?points.find(a=>a>t)??points[0]:points.slice().reverse().find(a=>a<t)??points.at(-1))
+   }
+  });
+  show()
+ }
+ return {chooseCase,locate,setup,paint,paintPins,show,get active(){return active},get scale(){return active?scale:1}}
+})();
+
+
+if(LIVE){
+  for(const i of ['speed','next'])$(i).hidden=true;
+  $('seek').closest('.ln').hidden=true;$('inject').hidden=false;
+  $('foot').textContent='Recorded traffic. Live model decisions. No control actions are sent to equipment.';
+  $('kinds').innerHTML=Object.keys(KIND).map(k=>`<button class="k" data-kind="${k}">${KIND[k]}</button>`).join('');
+  $('to').innerHTML='<option value="">Random</option>'+V.map((v,i)=>`<option value="${v.id}">${names([i])}</option>`).join('');
+  $('len').innerHTML='<option value="">Random</option>'+[1,2,3,4,5,6,7,8,9,10].map(n=>`<option>${n}</option>`).join('');
+  const can=()=>{const v=V.find(v=>v.id===$('to').value);for(const b of $('kinds').children){b.disabled=!!v&&!v.can.includes(b.dataset.kind);b.title=b.disabled?'No matching sample for this device.':''}};
+  $('to').onchange=can;
+  $('kinds').onclick=e=>{const b=e.target.closest('[data-kind]');if(b)net.send({do:'attack',kind:b.dataset.kind,dev:$('to').value||null,dur:+$('len').value||null})};
+  $('burst').onclick=()=>net.send({do:'burst'});
+  $('auto').onclick=()=>net.cmd({do:'auto',on:!net.s.auto});
+  const es=new EventSource('/events');
+  es.onmessage=e=>net.got(JSON.parse(e.data));
+  es.onerror=()=>{net.lost=true;draw(true)};
+}
+function goToScene(sec){if(!LIVE)screenMode.locate(sec)}
+// Initialize the camera before goToScene() attempts to place labels.
+screenMode.setup();
+plant?.frame(0);
+$('scenario-nav').hidden=LIVE;
+if(!LIVE){
+  document.querySelectorAll('[data-scene]').forEach(el=>el.onclick=()=>goToScene(Number(el.dataset.scene)));
+  const h=Number(location.hash.slice(1));screenMode.chooseCase(scenario,false);
+  if([374,384,406].includes(h))goToScene(h);
+  else {if(!location.hash&&scenario===3)t=182;setPlay(!still)}
+}
+draw(true);requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

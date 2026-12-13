@@ -1,0 +1,11 @@
+type,count
+exact_dup_rows_excl_time,78570
+feature_dup_rows (numeric features only),79794
+feature_dup_rows_same_label2,79755
+feature_vectors_with_conflicting_label2,22
+rows_in_conflicting_vectors,79131
+all_zero_or_nan_feature_rows,78859
+nonzero_rows,148332
+nonzero_feature_dup_rows,936
+nonzero_conflicting_vectors,21
+nonzero_rows_in_conflicting_vectors,272

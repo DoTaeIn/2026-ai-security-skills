@@ -1,0 +1,600 @@
+﻿id,phase,start,end,dur,device,zone,role,type,variant,quiet_sec,source,source_sec,detected,rang,delay,pred,risk,p_max,watch_strict,watch_approx
+1,2 정찰,369,371,2,geeni-camera,영상 감시,보일러실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_geeni-camera,56,True,True,1.0,recon,51.0,0.9999677569364016,False,False
+2,2 정찰,374,384,10,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_gas-sensor,6,True,True,1.0,recon,63.0,0.9999652416996097,False,False
+3,2 정찰,378,384,6,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_plug-rfid,1,True,True,2.0,recon,51.0,0.9999662836295556,False,False
+4,2 정찰,384,386,2,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_soil-sensor,35,True,True,1.0,recon,51.0,0.999949364230435,False,False
+5,2 정찰,386,388,2,rfid-sensor,출입·출하장,출입 카드 인식,recon,recon_port-scan,0,attack_recon_port-scan_rfid-sensor,5,True,True,1.0,recon,51.0,0.9999598760774197,False,False
+6,2 정찰,387,391,4,steam-sensor,펌프·보일러실,스팀 누출 감지,recon,recon_port-scan,0,attack_recon_port-scan_steam-sensor,44,True,True,1.0,recon,61.0,0.9999578699846228,False,False
+7,2 정찰,402,409,7,geeni-camera,영상 감시,보일러실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_geeni-camera,5,True,True,1.0,recon,60.3,0.9999702891531164,False,False
+8,2 정찰,402,409,7,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_os-scan,0,attack_recon_os-scan_plug-rfid,13,True,True,1.0,recon,54.3,0.9999640108776195,False,False
+9,2 정찰,405,410,5,light-sensor,출입·출하장,조도 감지,recon,recon_os-scan,0,attack_recon_os-scan_light-sensor,40,True,True,1.0,recon,57.0,0.999952739191399,False,False
+10,2 정찰,406,412,6,water-sensor,탱크 저장,배수·침수 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_water-sensor,45,True,True,1.0,recon,63.0,0.9999538703914214,False,False
+11,2 정찰,410,417,7,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_ultrasonic-sensor,21,True,True,1.0,recon,57.0,0.9999652416996097,False,False
+12,2 정찰,437,442,5,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_weather-sensor,50,True,True,1.0,recon,57.0,0.9999584031820736,False,False
+13,2 정찰,437,441,4,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_vibration-sensor,3,True,True,1.0,recon,55.0,0.9999604612524436,False,False
+14,2 정찰,445,451,6,water-sensor,탱크 저장,배수·침수 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_water-sensor,13,True,True,1.0,recon,66.3,0.9999605897755328,False,False
+15,2 정찰,448,458,10,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_port-scan,0,attack_recon_port-scan_proximity-collision-sensor,13,True,True,1.0,recon,57.0,0.9999699225444828,False,False
+16,2 정찰,455,456,1,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_accelerometer-sensor,42,True,True,1.0,recon,49.0,0.9999195533590712,False,False
+17,2 정찰,459,466,7,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_os-scan,5,attack_recon_os-scan_plug-rfid,3,False,False,,,,,False,False
+18,2 정찰,467,477,10,geeni-camera,영상 감시,보일러실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_geeni-camera,12,True,True,1.0,recon,63.7,0.999966447054899,False,False
+19,2 정찰,478,487,9,rfid-sensor,출입·출하장,출입 카드 인식,recon,recon_port-scan,0,attack_recon_port-scan_rfid-sensor,4,True,True,1.0,recon,60.3,0.9999598760774197,False,False
+20,2 정찰,481,491,10,ap,통신·관제실,무선 장비 연결,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_ap,38,True,True,1.0,recon,66.0,0.9999725332140278,False,False
+21,2 정찰,485,493,8,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_soil-sensor,49,True,True,1.0,recon,60.3,0.999953524215037,False,False
+22,2 정찰,486,487,1,water-sensor,탱크 저장,배수·침수 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_water-sensor,52,True,True,1.0,recon,61.7,0.9999588423069168,False,False
+23,2 정찰,487,492,5,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_port-scan,0,attack_recon_port-scan_ultrasonic-sensor,30,True,True,1.0,recon,60.3,0.9999637242749024,False,False
+24,2 정찰,490,499,9,mqtt-broker,통신·관제실,센서 메시지 중계 서버,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_mqtt-broker,23,True,True,1.0,recon,69.0,0.9999710464689388,False,False
+25,2 정찰,492,493,1,geeni-camera,영상 감시,보일러실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_geeni-camera,36,True,True,1.0,recon,59.0,0.9999645885050034,False,False
+26,2 정찰,493,500,7,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_vuln-scan,2,attack_recon_vuln-scan_sound-sensor,46,True,True,2.0,recon,55.0,0.9999417692345504,False,False
+27,2 정찰,496,506,10,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_vibration-sensor,50,True,True,1.0,recon,60.3,0.9999574921997434,False,False
+28,2 정찰,514,521,7,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_port-scan,0,attack_recon_port-scan_ultrasonic-sensor,16,True,True,1.0,recon,63.7,0.9999623168482992,False,False
+29,2 정찰,518,523,5,dekco-camera,영상 감시,출하장 카메라,recon,recon_port-scan,0,attack_recon_port-scan_dekco-camera,33,True,True,1.0,recon,57.0,0.9999729168163112,False,False
+30,2 정찰,519,525,6,water-sensor,탱크 저장,배수·침수 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_water-sensor,23,True,True,1.0,recon,73.0,0.9999577058792904,False,False
+31,2 정찰,519,524,5,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_port-scan,0,attack_recon_port-scan_proximity-collision-sensor,12,True,True,1.0,recon,60.3,0.9999699225444828,False,False
+32,2 정찰,521,530,9,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_plug-all-rpb,40,True,True,1.0,recon,51.0,0.9999563651463694,False,False
+33,2 정찰,527,536,9,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_plug-rfid,4,True,True,1.0,recon,57.7,0.9999674586923184,False,False
+34,2 정찰,532,540,8,yi-camera,영상 감시,관제실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_yi-camera,31,True,True,1.0,recon,57.0,0.999969457980398,False,False
+35,2 정찰,552,561,9,dekco-camera,영상 감시,출하장 카메라,recon,recon_port-scan,1,attack_recon_port-scan_dekco-camera,42,True,True,1.0,recon,60.3,0.9999714012296914,False,False
+36,2 정찰,555,558,3,light-sensor,출입·출하장,조도 감지,recon,recon_os-scan,0,attack_recon_os-scan_light-sensor,35,True,True,1.0,recon,56.3,0.9999571789242226,False,False
+37,2 정찰,562,566,4,ap,통신·관제실,무선 장비 연결,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_ap,42,True,True,1.0,recon,67.3,0.9999753286319516,False,False
+38,2 정찰,563,569,6,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_blurams-camera,48,True,True,1.0,recon,60.3,0.999973213603894,False,False
+39,2 정찰,565,575,10,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_plug-rfid,49,True,True,1.0,recon,61.0,0.9999674160465104,False,False
+40,2 정찰,569,578,9,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_vuln-scan,3,attack_recon_vuln-scan_sound-sensor,46,True,True,2.0,recon,60.3,0.9999417692345504,False,False
+41,2 정찰,573,574,1,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_plug-all-cameras,39,True,True,1.0,recon,43.0,0.99993128367558,False,False
+42,2 정찰,573,576,3,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_plug-all-rpb,16,True,True,1.0,recon,50.3,0.9999467066124984,False,False
+43,2 정찰,574,584,10,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,recon,recon_port-scan,0,attack_recon_port-scan_accelerometer-sensor,31,True,True,1.0,recon,60.3,0.9999628936388866,False,False
+44,2 정찰,577,578,1,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_port-scan,0,attack_recon_port-scan_proximity-collision-sensor,57,True,True,1.0,recon,55.7,0.999955647461406,False,False
+45,2 정찰,588,595,7,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_vibration-sensor,30,True,True,1.0,recon,63.7,0.9999574921997434,False,False
+46,2 정찰,598,599,1,yi-camera,영상 감시,관제실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_yi-camera,17,True,True,1.0,recon,52.3,0.9999630519686395,False,False
+47,2 정찰,603,609,6,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_vuln-scan,0,attack_recon_vuln-scan_sound-sensor,10,True,True,1.0,recon,63.7,0.999965131868594,False,False
+48,2 정찰,608,610,2,steam-sensor,펌프·보일러실,스팀 누출 감지,recon,recon_port-scan,0,attack_recon_port-scan_steam-sensor,46,True,True,1.0,recon,60.3,0.9999487876510512,False,False
+49,2 정찰,612,616,4,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_ultrasonic-sensor,32,True,True,1.0,recon,65.0,0.9999598439208186,False,False
+50,2 정찰,615,621,6,rfid-sensor,출입·출하장,출입 카드 인식,recon,recon_port-scan,0,attack_recon_port-scan_rfid-sensor,33,True,True,1.0,recon,63.7,0.9999279790850568,False,False
+51,2 정찰,621,631,10,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_plug-all-rpb,7,True,True,1.0,recon,57.7,0.999954169184064,False,False
+52,2 정찰,622,628,6,myq-camera,영상 감시,차고·창고 카메라,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_myq-camera,2,True,True,1.0,recon,57.0,0.9999717454798358,False,False
+53,2 정찰,631,640,9,water-sensor,탱크 저장,배수·침수 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_water-sensor,4,True,True,1.0,recon,73.0,0.999962967665863,False,False
+54,2 정찰,636,637,1,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_gas-sensor,21,True,True,1.0,recon,58.3,0.9999533577962242,False,False
+55,2 정찰,642,644,2,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_flame-sensor,40,True,True,1.0,recon,57.0,0.9999580992279852,False,False
+56,2 정찰,643,651,8,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_blurams-camera,36,True,True,1.0,recon,63.7,0.9999736165155798,False,False
+57,2 정찰,650,660,10,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_vibration-sensor,4,True,True,1.0,recon,67.0,0.9999655518784288,False,False
+58,2 정찰,653,658,5,dekco-camera,영상 감시,출하장 카메라,recon,recon_port-scan,0,attack_recon_port-scan_dekco-camera,44,True,True,1.0,recon,63.7,0.9999714012296914,False,False
+59,2 정찰,671,676,5,geeni-camera,영상 감시,보일러실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_geeni-camera,41,True,True,1.0,recon,67.0,0.9999672886263862,False,False
+60,2 정찰,672,673,1,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_vuln-scan,0,attack_recon_vuln-scan_sound-sensor,40,True,True,1.0,recon,59.0,0.9999370665708824,False,False
+61,2 정찰,688,690,2,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_vibration-sensor,10,True,True,1.0,recon,61.0,0.9999655518784288,False,False
+62,2 정찰,691,700,9,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_blurams-camera,20,True,True,1.0,recon,63.7,0.9999736165155798,False,False
+63,2 정찰,693,699,6,geeni-camera,영상 감시,보일러실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_geeni-camera,47,True,True,1.0,recon,67.0,0.999968495095096,False,False
+64,2 정찰,693,698,5,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_plug-all-rpb,3,True,True,1.0,recon,61.0,0.999950148212394,False,False
+65,2 정찰,695,703,8,edge1,통신·관제실,현장 데이터 처리 서버,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_edge1,3,True,True,1.0,recon,69.0,0.9999744535859744,False,False
+66,2 정찰,699,705,6,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_gas-sensor,6,True,True,1.0,recon,66.3,0.9999649953591084,False,False
+67,2 정찰,707,717,10,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-udp-ping,1,attack_recon_host-disc-udp-ping_flame-sensor,32,True,True,1.0,recon,66.3,0.9999681218045492,False,False
+68,2 정찰,713,718,5,myq-camera,영상 감시,차고·창고 카메라,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_myq-camera,51,True,True,1.0,recon,60.3,0.9999700817001456,False,False
+69,2 정찰,727,729,2,switch,통신·관제실,내부망 연결,recon,recon_host-disc-udp-ping,2,attack_recon_host-disc-udp-ping_whole-network,32,False,False,,,,,False,False
+70,2 정찰,734,735,1,dekco-camera,영상 감시,출하장 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,3,False,False,,,,,False,False
+71,2 정찰,736,741,5,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_vuln-scan,0,attack_recon_vuln-scan_vibration-sensor,5,True,True,1.0,recon,67.0,0.999926152479418,False,False
+72,2 정찰,739,741,2,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,36,True,True,1.0,recon,45.0,0.9999261895323468,False,False
+73,2 정찰,743,747,4,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-udp-ping,4,attack_recon_host-disc-udp-ping_whole-network,38,False,False,,,,,False,False
+74,2 정찰,745,746,1,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_flame-sensor,48,True,True,1.0,recon,61.7,0.9999165543326451,False,False
+75,2 정찰,746,749,3,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-arp-ping,2,attack_recon_host-disc-arp-ping_whole-network,35,False,False,,,,,False,False
+76,2 정찰,751,758,7,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,4,True,True,1.0,recon,69.7,0.9999288956652704,False,False
+77,2 정찰,752,757,5,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-arp-ping,4,attack_recon_host-disc-arp-ping_whole-network,14,True,False,4.0,recon,42.9,0.9933655042153507,False,False
+78,2 정찰,754,761,7,plug-cameras-yi,전원 관리,관제실 카메라 전원,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,16,True,True,1.0,recon,51.0,0.9999317923059008,False,False
+79,2 정찰,757,763,6,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-arp-ping,5,attack_recon_host-disc-arp-ping_whole-network,7,False,False,,,,,False,False
+80,2 정찰,760,768,8,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,20,True,True,1.0,recon,57.0,0.9999361111175517,False,False
+81,2 정찰,765,771,6,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,22,True,True,1.0,recon,61.0,0.9999314991755572,False,False
+82,2 정찰,767,768,1,switch,통신·관제실,내부망 연결,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,52,True,True,1.0,recon,58.0,0.9997484821189904,False,False
+83,2 정찰,769,770,1,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,19,True,True,1.0,recon,59.0,0.999925965633803,False,False
+84,2 정찰,771,780,9,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-arp-ping,7,attack_recon_host-disc-arp-ping_whole-network,23,False,False,,,,,False,False
+85,2 정찰,779,787,8,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,1,True,True,1.0,recon,67.0,0.999927454655084,False,False
+86,2 정찰,780,789,9,plug-motion,전원 관리,움직임 센서 전원,recon,recon_host-disc-arp-ping,7,attack_recon_host-disc-arp-ping_whole-network,32,False,False,,,,,False,True
+87,2 정찰,787,797,10,wisenet-camera,영상 감시,정문 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,2,True,True,1.0,recon,57.0,0.9999284478914374,False,False
+88,2 정찰,790,793,3,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,21,True,True,1.0,recon,47.0,0.999926125071338,False,False
+89,2 정찰,793,799,6,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-udp-ping,1,attack_recon_host-disc-udp-ping_whole-network,5,True,True,2.0,recon,54.3,0.9999268851358624,False,False
+90,2 정찰,793,794,1,plug-flame,전원 관리,화염 센서 전원,recon,recon_host-disc-tcp-ack-ping,1,attack_recon_host-disc-tcp-ack-ping_whole-network,41,False,False,,,,,False,False
+91,2 정찰,795,797,2,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,49,True,True,1.0,recon,48.3,0.9999293850546508,False,False
+92,2 정찰,798,805,7,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-arp-ping,6,attack_recon_host-disc-arp-ping_whole-network,47,False,False,,,,,False,False
+93,2 정찰,800,808,8,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-tcp-ack-ping,5,attack_recon_host-disc-tcp-ack-ping_whole-network,29,False,False,,,,,False,False
+94,2 정찰,802,804,2,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_accelerometer-sensor,46,True,True,1.0,recon,54.3,0.99983313547104,False,False
+95,2 정찰,805,811,6,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,28,True,True,1.0,recon,60.3,0.9999360844771724,False,False
+96,2 정찰,808,811,3,yi-camera,영상 감시,관제실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,25,True,True,1.0,recon,59.7,0.999930310112296,False,False
+97,2 정찰,813,818,5,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,30,True,True,1.0,recon,63.7,0.9999315888877074,False,False
+98,2 정찰,813,814,1,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_whole-network,7,False,False,,,,,False,False
+99,2 정찰,814,819,5,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_soil-sensor,51,True,True,1.0,recon,57.0,0.9998250631704964,False,False
+100,2 정찰,814,819,5,dekco-camera,영상 감시,출하장 카메라,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,14,True,True,1.0,recon,67.0,0.9999350207986542,False,False
+101,2 정찰,814,818,4,myq-camera,영상 감시,차고·창고 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,11,True,True,1.0,recon,61.7,0.9999302381188842,False,False
+102,2 정찰,817,818,1,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-udp-ping,1,attack_recon_host-disc-udp-ping_whole-network,8,False,False,,,,,False,False
+103,2 정찰,820,829,9,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,38,True,True,1.0,recon,73.0,0.9999317923059008,False,False
+104,2 정찰,825,829,4,ap,통신·관제실,무선 장비 연결,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,17,True,True,1.0,recon,67.3,0.9999302381188842,False,False
+105,2 정찰,827,835,8,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-udp-ping,5,attack_recon_host-disc-udp-ping_whole-network,15,False,False,,,,,False,False
+106,2 정찰,830,837,7,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-arp-ping,5,attack_recon_host-disc-arp-ping_whole-network,31,False,False,,,,,False,False
+107,2 정찰,835,839,4,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,23,True,True,1.0,recon,55.7,0.999929599742363,False,False
+108,2 정찰,836,842,6,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-tcp-ack-ping,5,attack_recon_host-disc-tcp-ack-ping_whole-network,51,False,False,,,,,False,False
+109,2 정찰,848,858,10,motion-sensor,출입·출하장,침입 움직임 감지,recon,recon_port-scan,0,attack_recon_port-scan_motion-sensor,31,True,True,1.0,recon,57.0,0.9999207225296226,False,False
+110,2 정찰,849,852,3,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_proximity-collision-sensor,16,True,True,1.0,recon,59.7,0.9999214397236788,False,False
+111,2 정찰,853,862,9,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-arp-ping,2,attack_recon_host-disc-arp-ping_whole-network,47,True,True,4.0,recon,54.3,0.999932957414506,False,False
+112,2 정찰,855,859,4,plug-proximity,전원 관리,근접 센서 전원,recon,recon_host-disc-tcp-ack-ping,3,attack_recon_host-disc-tcp-ack-ping_whole-network,36,False,False,,,,,False,False
+113,2 정찰,860,864,4,wisenet-camera,영상 감시,정문 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,12,True,True,1.0,recon,58.3,0.9999248640069844,False,False
+114,2 정찰,861,870,9,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_weather-sensor,32,True,True,1.0,recon,63.7,0.9999289333215282,False,False
+115,2 정찰,863,867,4,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,3,True,True,1.0,recon,58.3,0.9999253346086272,False,False
+116,2 정찰,863,869,6,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_vibration-sensor,1,True,True,2.0,recon,67.0,0.9999407033901088,False,False
+117,2 정찰,866,869,3,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-arp-ping,2,attack_recon_host-disc-arp-ping_whole-network,39,False,False,,,,,False,False
+118,2 정찰,866,874,8,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-arp-ping,7,attack_recon_host-disc-arp-ping_whole-network,28,False,False,,,,,False,False
+119,2 정찰,867,877,10,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-udp-ping,9,attack_recon_host-disc-udp-ping_whole-network,8,False,False,,,,,False,False
+120,2 정찰,871,873,2,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_host-disc-arp-ping,2,attack_recon_host-disc-arp-ping_whole-network,35,False,False,,,,,False,False
+121,2 정찰,872,881,9,steam-sensor,펌프·보일러실,스팀 누출 감지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,25,True,True,1.0,recon,66.3,0.9999350609653084,False,False
+122,2 정찰,873,875,2,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-tcp-ack-ping,1,attack_recon_host-disc-tcp-ack-ping_whole-network,24,False,False,,,,,False,False
+123,2 정찰,876,877,1,yi-camera,영상 감시,관제실 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,27,True,True,1.0,recon,55.7,0.9999200744224352,False,False
+124,2 정찰,877,886,9,plug-flame,전원 관리,화염 센서 전원,recon,recon_host-disc-arp-ping,6,attack_recon_host-disc-arp-ping_whole-network,43,False,False,,,,,False,False
+125,2 정찰,880,885,5,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_proximity-collision-sensor,48,True,True,1.0,recon,63.7,0.9999188870208152,False,False
+126,2 정찰,883,887,4,motion-sensor,출입·출하장,침입 움직임 감지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_motion-sensor,48,True,True,1.0,recon,58.3,0.9999269662836476,False,False
+127,2 정찰,892,896,4,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_whole-network,29,True,True,1.0,recon,57.0,0.9999292891633323,False,False
+128,2 정찰,895,900,5,edge1,통신·관제실,현장 데이터 처리 서버,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,21,True,True,1.0,recon,72.3,0.9999180307634764,False,False
+129,2 정찰,899,907,8,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-tcp-ack-ping,6,attack_recon_host-disc-tcp-ack-ping_whole-network,5,False,False,,,,,False,False
+130,2 정찰,900,907,7,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_host-disc-arp-ping,6,attack_recon_host-disc-arp-ping_whole-network,36,True,True,4.0,recon,59.0,0.9998049645791214,False,False
+131,2 정찰,906,915,9,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_os-scan,0,attack_recon_os-scan_ultrasonic-sensor,16,True,True,1.0,recon,63.7,0.9999326488429384,False,False
+132,2 정찰,906,907,1,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,51,True,True,1.0,recon,59.0,0.9999179486064196,False,False
+133,2 정찰,906,909,3,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,29,True,True,1.0,recon,63.0,0.9999263028631572,False,False
+134,2 정찰,908,913,5,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,25,True,True,1.0,recon,57.7,0.9999317923059008,False,False
+135,2 정찰,908,915,7,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-arp-ping,5,attack_recon_host-disc-arp-ping_whole-network,8,False,False,,,,,False,False
+136,2 정찰,916,920,4,light-sensor,출입·출하장,조도 감지,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_light-sensor,35,True,True,1.0,recon,55.0,0.999920108707914,False,False
+137,2 정찰,918,924,6,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_host-disc-tcp-ack-ping,4,attack_recon_host-disc-tcp-ack-ping_whole-network,39,False,False,,,,,False,False
+138,2 정찰,919,926,7,plug-proximity,전원 관리,근접 센서 전원,recon,recon_host-disc-arp-ping,6,attack_recon_host-disc-arp-ping_whole-network,26,False,False,,,,,False,False
+139,2 정찰,920,929,9,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_gas-sensor,41,True,True,1.0,recon,73.0,0.9999279757031654,False,False
+140,2 정찰,921,930,9,ap,통신·관제실,무선 장비 연결,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,25,True,True,1.0,recon,69.3,0.9999270343687978,False,False
+141,2 정찰,924,931,7,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-udp-ping,5,attack_recon_host-disc-udp-ping_whole-network,16,False,False,,,,,False,False
+142,2 정찰,925,932,7,plug-flame,전원 관리,화염 센서 전원,recon,recon_host-disc-tcp-ack-ping,5,attack_recon_host-disc-tcp-ack-ping_whole-network,27,False,False,,,,,False,True
+143,2 정찰,927,930,3,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,22,True,True,1.0,recon,53.7,0.9999280734949624,False,False
+144,2 정찰,930,932,2,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_whole-network,40,False,False,,,,,False,False
+145,2 정찰,931,933,2,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,6,True,True,1.0,recon,48.3,0.9980445396343572,False,False
+146,2 정찰,939,947,8,geeni-camera,영상 감시,보일러실 카메라,recon,recon_host-disc-tcp-ack-ping,2,attack_recon_host-disc-tcp-ack-ping_whole-network,38,True,True,1.0,recon,63.7,0.9999277111109128,False,False
+147,2 정찰,939,946,7,plug-motion,전원 관리,움직임 센서 전원,recon,recon_host-disc-udp-ping,6,attack_recon_host-disc-udp-ping_whole-network,24,False,False,,,,,False,False
+148,2 정찰,943,949,6,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-arp-ping,4,attack_recon_host-disc-arp-ping_whole-network,44,False,False,,,,,False,False
+149,2 정찰,947,954,7,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,41,True,True,1.0,recon,61.0,0.9999321016392348,False,False
+150,2 정찰,951,955,4,wisenet-camera,영상 감시,정문 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_wisenet-camera,19,True,True,1.0,recon,61.7,0.9999422914270628,False,False
+151,2 정찰,952,962,10,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,34,True,True,1.0,recon,67.0,0.9999315888877074,False,False
+152,2 정찰,957,959,2,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,59,True,True,1.0,recon,57.7,0.9999227657972604,False,False
+153,2 정찰,957,962,5,mqtt-broker,통신·관제실,센서 메시지 중계 서버,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,5,True,True,1.0,recon,69.0,0.9999359289622224,False,False
+154,2 정찰,961,966,5,water-sensor,탱크 저장,배수·침수 감지,recon,recon_host-disc-tcp-syn-ping,4,attack_recon_host-disc-tcp-syn-ping_water-sensor,40,True,True,3.0,recon,55.0,0.9999155844123836,False,False
+155,2 정찰,961,965,4,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-tcp-ack-ping,1,attack_recon_host-disc-tcp-ack-ping_whole-network,4,True,True,4.0,recon,53.0,0.999926125071338,False,False
+156,2 정찰,962,967,5,plug-motion,전원 관리,움직임 센서 전원,recon,recon_host-disc-udp-ping,3,attack_recon_host-disc-udp-ping_whole-network,32,True,False,3.0,recon,43.0,0.9971887914473788,False,False
+157,2 정찰,969,970,1,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_whole-network,28,False,False,,,,,False,False
+158,2 정찰,971,974,3,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,18,True,True,1.0,recon,56.3,0.999925094707118,False,False
+159,2 정찰,971,980,9,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-tcp-ack-ping,7,attack_recon_host-disc-tcp-ack-ping_whole-network,36,False,False,,,,,False,False
+160,2 정찰,983,990,7,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,29,True,True,1.0,recon,67.0,0.9999318261636692,False,False
+161,2 정찰,991,996,5,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-udp-ping,4,attack_recon_host-disc-udp-ping_whole-network,54,False,False,,,,,False,False
+162,2 정찰,993,1003,10,water-sensor,탱크 저장,배수·침수 감지,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,31,True,True,1.0,recon,66.3,0.9999262081584904,False,False
+163,2 정찰,993,995,2,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,32,True,True,1.0,recon,55.0,0.9999317923059008,False,False
+164,2 정찰,995,1003,8,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-tcp-ack-ping,5,attack_recon_host-disc-tcp-ack-ping_whole-network,21,False,False,,,,,False,False
+165,2 정찰,997,1004,7,ap,통신·관제실,무선 장비 연결,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,9,True,True,1.0,recon,72.7,0.9999271292536992,False,False
+166,2 정찰,999,1004,5,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-udp-ping,2,attack_recon_host-disc-udp-ping_whole-network,0,True,True,5.0,recon,65.0,0.9997546918690896,False,False
+167,2 정찰,999,1006,7,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-tcp-ack-ping,5,attack_recon_host-disc-tcp-ack-ping_whole-network,26,True,False,7.0,recon,49.6,0.9952153954458776,False,False
+168,2 정찰,1002,1010,8,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,18,True,True,1.0,recon,60.3,0.9998660873681638,False,False
+169,2 정찰,1003,1011,8,geeni-camera,영상 감시,보일러실 카메라,recon,recon_vuln-scan,7,attack_recon_vuln-scan_geeni-camera,10,True,True,5.0,recon,52.3,0.999266413286102,False,False
+170,2 정찰,1009,1013,4,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_vuln-scan,0,attack_recon_vuln-scan_vibration-sensor,39,True,True,1.0,recon,65.0,0.999932683970402,False,False
+171,2 정찰,1012,1015,3,plug-motion,전원 관리,움직임 센서 전원,recon,recon_host-disc-arp-ping,2,attack_recon_host-disc-arp-ping_whole-network,31,True,False,1.0,recon,46.1,0.9862475753790846,False,False
+172,2 정찰,1016,1020,4,wisenet-camera,영상 감시,정문 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,45,True,False,4.0,malware,75.1,0.6762533125201796,False,False
+173,2 정찰,1018,1028,10,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-arp-ping,7,attack_recon_host-disc-arp-ping_whole-network,34,False,False,,,,,False,True
+174,2 정찰,1020,1027,7,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,9,True,True,1.0,recon,63.7,0.9999253010133392,False,False
+175,2 정찰,1025,1029,4,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-arp-ping,3,attack_recon_host-disc-arp-ping_whole-network,34,False,False,,,,,False,False
+176,2 정찰,1029,1030,1,light-sensor,출입·출하장,조도 감지,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_light-sensor,35,True,True,1.0,recon,52.3,0.999920108707914,False,False
+177,2 정찰,1031,1035,4,router,통신·관제실,외부망 연결,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_router,48,True,True,1.0,recon,67.0,0.9999425026061902,False,False
+178,2 정찰,1034,1038,4,plug-motion,전원 관리,움직임 센서 전원,recon,recon_host-disc-udp-ping,3,attack_recon_host-disc-udp-ping_whole-network,30,False,False,,,,,False,False
+179,2 정찰,1035,1040,5,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-udp-ping,4,attack_recon_host-disc-udp-ping_whole-network,40,False,False,,,,,False,False
+180,2 정찰,1038,1040,2,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-arp-ping,2,attack_recon_host-disc-arp-ping_whole-network,21,False,False,,,,,False,False
+181,2 정찰,1043,1044,1,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,9,True,True,1.0,recon,53.0,0.999929593690867,False,False
+182,2 정찰,1044,1045,1,rfid-sensor,출입·출하장,출입 카드 인식,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,30,True,False,1.0,recon,48.9,0.992522556759936,False,False
+183,2 정찰,1049,1056,7,yi-camera,영상 감시,관제실 카메라,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,17,True,True,1.0,recon,63.7,0.9999284076298992,False,False
+184,2 정찰,1050,1052,2,plug-proximity,전원 관리,근접 센서 전원,recon,recon_host-disc-tcp-ack-ping,2,attack_recon_host-disc-tcp-ack-ping_whole-network,51,False,False,,,,,False,False
+185,2 정찰,1052,1053,1,plug-flame,전원 관리,화염 센서 전원,recon,recon_host-disc-udp-ping,1,attack_recon_host-disc-udp-ping_whole-network,35,False,False,,,,,False,False
+186,2 정찰,1057,1062,5,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-tcp-ack-ping,3,attack_recon_host-disc-tcp-ack-ping_whole-network,46,False,False,,,,,False,False
+187,2 정찰,1058,1068,10,steam-sensor,펌프·보일러실,스팀 누출 감지,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_steam-sensor,2,True,True,1.0,recon,66.3,0.9999380983451523,False,False
+188,2 정찰,1059,1062,3,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,47,True,True,1.0,recon,62.3,0.9998515028139108,False,False
+189,2 정찰,1066,1073,7,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_whole-network,28,True,True,1.0,recon,55.0,0.9999291069995148,False,False
+190,2 정찰,1067,1077,10,myq-camera,영상 감시,차고·창고 카메라,recon,recon_host-disc-udp-ping,1,attack_recon_host-disc-udp-ping_myq-camera,1,True,True,2.0,recon,60.3,0.9999409132907264,False,False
+191,2 정찰,1067,1070,3,mqtt-broker,통신·관제실,센서 메시지 중계 서버,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,6,True,True,1.0,recon,68.3,0.9999348162626058,False,False
+192,2 정찰,1068,1071,3,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_host-disc-tcp-ack-ping,1,attack_recon_host-disc-tcp-ack-ping_whole-network,7,True,True,3.0,recon,49.7,0.9989798109200207,False,False
+193,2 정찰,1069,1076,7,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_flame-sensor,36,True,True,1.0,recon,69.7,0.999932683970402,False,False
+194,2 정찰,1074,1080,6,plug-cameras-yi,전원 관리,관제실 카메라 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,51,True,True,1.0,recon,49.0,0.9999268328494544,False,False
+195,3 침입 시도,1091,1099,8,edge1,통신·관제실,현장 데이터 처리 서버,web,web_backdoor-upload,2,attack_web_backdoor-upload_edge1,48,True,True,1.0,web,88.1,0.998108106752196,False,False
+196,3 침입 시도,1102,1112,10,water-sensor,탱크 저장,배수·침수 감지,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,4,True,True,1.0,recon,69.7,0.9999253010133392,False,False
+197,3 침입 시도,1128,1137,9,mqtt-broker,통신·관제실,센서 메시지 중계 서버,bruteforce,bruteforce_dictionary-telnet,0,attack_bruteforce_dictionary-telnet_mqtt-broker,70,True,True,1.0,bruteforce,93.2,0.9998550575278126,False,False
+198,3 침입 시도,1130,1139,9,sound-sensor,펌프·보일러실,이상 소음 감지,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_mqtt-broker--sound-sensor,39,True,True,1.0,ddos,77.7,0.9998327243068844,False,False
+199,3 침입 시도,1142,1146,4,router,통신·관제실,외부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_router,44,True,True,1.0,bruteforce,87.8,0.9998696735765952,False,False
+200,3 침입 시도,1145,1147,2,edge1,통신·관제실,현장 데이터 처리 서버,web,web_xss,0,attack_web_xss_edge1,57,True,True,1.0,web,85.4,0.9998165586596892,False,False
+201,3 침입 시도,1148,1150,2,dekco-camera,영상 감시,출하장 카메라,recon,recon_host-disc-udp-ping,1,attack_recon_host-disc-udp-ping_dekco-camera,1,True,True,2.0,recon,49.0,0.999936926315398,False,False
+202,3 침입 시도,1166,1172,6,switch,통신·관제실,내부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_switch,42,True,True,1.0,bruteforce,83.5,0.9998796165598552,False,False
+203,3 침입 시도,1168,1176,8,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_host-disc-arp-ping,5,attack_recon_host-disc-arp-ping_whole-network,35,False,False,,,,,False,False
+204,3 침입 시도,1174,1183,9,yi-camera,영상 감시,관제실 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,18,True,True,1.0,recon,63.7,0.9999301806939358,False,False
+205,3 침입 시도,1176,1185,9,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-tcp-ack-ping,7,attack_recon_host-disc-tcp-ack-ping_whole-network,7,True,False,3.0,recon,42.9,0.9952294411907726,False,False
+206,3 침입 시도,1180,1184,4,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-udp-ping,3,attack_recon_host-disc-udp-ping_whole-network,30,False,False,,,,,False,False
+207,3 침입 시도,1194,1201,7,rfid-sensor,출입·출하장,출입 카드 인식,recon,recon_host-disc-arp-ping,4,attack_recon_host-disc-arp-ping_whole-network,42,True,True,4.0,recon,54.3,0.9998143087181828,False,False
+208,3 침입 시도,1195,1202,7,plug-motion,전원 관리,움직임 센서 전원,recon,recon_host-disc-arp-ping,5,attack_recon_host-disc-arp-ping_whole-network,31,True,False,1.0,recon,49.5,0.9862475753790846,False,False
+209,3 침입 시도,1208,1212,4,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,11,True,True,1.0,recon,67.7,0.9999193664298816,False,False
+210,3 침입 시도,1242,1245,3,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_blurams-camera,39,True,True,1.0,recon,56.3,0.9999422914270628,False,False
+211,3 침입 시도,1247,1250,3,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,26,True,True,1.0,recon,56.3,0.9999254564112562,False,False
+212,3 침입 시도,1252,1261,9,switch,통신·관제실,내부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_switch,30,True,True,1.0,bruteforce,86.8,0.9998729019198244,False,False
+213,3 침입 시도,1260,1269,9,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_os-scan,0,attack_recon_os-scan_ultrasonic-sensor,32,True,True,1.0,recon,57.0,0.999934033747659,False,False
+214,3 침입 시도,1262,1266,4,motion-sensor,출입·출하장,침입 움직임 감지,recon,recon_port-scan,0,attack_recon_port-scan_motion-sensor,14,True,True,1.0,recon,55.0,0.9999250930578748,False,False
+215,3 침입 시도,1262,1263,1,ap,통신·관제실,무선 장비 연결,bruteforce,bruteforce_dictionary-telnet,0,attack_bruteforce_dictionary-telnet_ap,79,True,True,1.0,bruteforce,78.8,0.999901734609225,False,False
+216,3 침입 시도,1262,1269,7,edge1,통신·관제실,현장 데이터 처리 서버,bruteforce,bruteforce_dictionary-ssh,4,attack_bruteforce_dictionary-ssh_edge1,114,True,True,2.0,bruteforce,89.2,0.9994576567514016,False,False
+217,3 침입 시도,1279,1280,1,switch,통신·관제실,내부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_switch,46,True,True,1.0,bruteforce,82.2,0.9997945375456062,False,False
+218,3 침입 시도,1281,1284,3,geeni-camera,영상 감시,보일러실 카메라,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--geeni-camera,19,True,True,1.0,mitm,72.1,0.999894630303828,False,False
+219,3 침입 시도,1290,1291,1,edge1,통신·관제실,현장 데이터 처리 서버,bruteforce,bruteforce_dictionary-telnet,0,attack_bruteforce_dictionary-telnet_edge1,112,True,True,1.0,bruteforce,88.5,0.9995659202924598,False,False
+220,3 침입 시도,1304,1305,1,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,2,False,False,,,,,False,False
+221,3 침입 시도,1306,1307,1,edge1,통신·관제실,현장 데이터 처리 서버,bruteforce,bruteforce_dictionary-telnet,1,attack_bruteforce_dictionary-telnet_edge1,86,False,False,,,,,False,False
+222,3 침입 시도,1311,1314,3,switch,통신·관제실,내부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_switch,43,True,True,1.0,bruteforce,89.5,0.9998062216367648,False,False
+223,3 침입 시도,1312,1314,2,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-arp-ping,2,attack_recon_host-disc-arp-ping_whole-network,20,False,False,,,,,False,False
+224,3 침입 시도,1321,1328,7,wisenet-camera,영상 감시,정문 카메라,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_wisenet-camera,32,True,True,1.0,recon,57.0,0.9999422914270628,False,False
+225,3 침입 시도,1345,1347,2,yi-camera,영상 감시,관제실 카메라,recon,recon_host-disc-arp-ping,0,attack_recon_host-disc-arp-ping_whole-network,54,True,True,1.0,recon,57.7,0.9999333241218636,False,False
+226,3 침입 시도,1345,1353,8,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_whole-network,10,True,True,1.0,recon,51.0,0.999929599742363,False,False
+227,3 침입 시도,1350,1358,8,wisenet-camera,영상 감시,정문 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,7,True,True,1.0,recon,60.3,0.9999284478914374,False,False
+228,3 침입 시도,1355,1358,3,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_whole-network,2,True,False,2.0,recon,55.5,0.9862952430908222,False,False
+229,3 침입 시도,1367,1372,5,ap,통신·관제실,무선 장비 연결,bruteforce,bruteforce_dictionary-telnet,3,attack_bruteforce_dictionary-telnet_ap,76,True,True,1.0,bruteforce,80.8,0.999901734609225,False,False
+230,3 침입 시도,1374,1380,6,mqtt-broker,통신·관제실,센서 메시지 중계 서버,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_mqtt-broker,89,True,True,1.0,bruteforce,89.8,0.999842137459088,False,False
+231,3 침입 시도,1398,1407,9,edge1,통신·관제실,현장 데이터 처리 서버,bruteforce,bruteforce_dictionary-telnet,1,attack_bruteforce_dictionary-telnet_edge1,89,True,True,1.0,bruteforce,96.5,0.9998598005091496,False,False
+232,3 침입 시도,1403,1407,4,geeni-camera,영상 감시,보일러실 카메라,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--geeni-camera,22,True,True,1.0,mitm,74.1,0.999894173028,False,False
+233,3 침입 시도,1421,1422,1,myq-camera,영상 감시,차고·창고 카메라,recon,recon_host-disc-udp-ping,1,attack_recon_host-disc-udp-ping_myq-camera,1,False,False,,,,,False,False
+234,3 침입 시도,1433,1436,3,plug-edge1,전원 관리,현장 서버 전원,recon,recon_host-disc-arp-ping,1,attack_recon_host-disc-arp-ping_whole-network,11,False,False,,,,,False,False
+235,3 침입 시도,1435,1439,4,mqtt-broker,통신·관제실,센서 메시지 중계 서버,bruteforce,bruteforce_dictionary-telnet,0,attack_bruteforce_dictionary-telnet_mqtt-broker,104,True,True,1.0,bruteforce,87.8,0.999836963140292,False,False
+236,3 침입 시도,1450,1460,10,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,13,True,True,1.0,recon,63.7,0.9998182839861168,False,False
+237,3 침입 시도,1453,1457,4,ap,통신·관제실,무선 장비 연결,bruteforce,bruteforce_dictionary-telnet,2,attack_bruteforce_dictionary-telnet_ap,156,True,True,2.0,bruteforce,84.2,0.999770966367265,False,False
+238,3 침입 시도,1455,1464,9,vibration-sensor,펌프·보일러실,펌프 진동 감시,mitm,mitm_arp-spoofing,7,attack_mitm_arp-spoofing_mqtt-broker--vibration-sensor,36,True,False,2.0,mitm,64.7,0.9958551712910574,False,False
+239,3 침입 시도,1460,1464,4,edge1,통신·관제실,현장 데이터 처리 서버,bruteforce,bruteforce_dictionary-telnet,1,attack_bruteforce_dictionary-telnet_edge1,149,True,True,1.0,bruteforce,92.5,0.9990600208304958,False,False
+240,3 침입 시도,1462,1472,10,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,13,True,True,1.0,recon,51.0,0.999857203640408,False,False
+241,3 침입 시도,1471,1475,4,yi-camera,영상 감시,관제실 카메라,recon,recon_os-scan,0,attack_recon_os-scan_whole-network,27,True,True,1.0,recon,61.7,0.9998375055987831,False,False
+242,3 침입 시도,1491,1493,2,light-sensor,출입·출하장,조도 감지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_light-sensor,36,True,True,1.0,recon,51.0,0.9998374515233484,False,False
+243,3 침입 시도,1515,1516,1,router,통신·관제실,외부망 연결,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--blurams-camera,20,True,True,1.0,mitm,76.7,0.9997996547228694,False,False
+244,3 침입 시도,1516,1519,3,edge1,통신·관제실,현장 데이터 처리 서버,web,web_sql-injection-blind,0,attack_web_sql-injection-blind_edge1,544,True,True,1.0,web,90.7,0.9996919589209766,False,False
+245,3 침입 시도,1534,1536,2,router,통신·관제실,외부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_router,58,True,True,1.0,bruteforce,83.8,0.9996818333336462,False,False
+246,3 침입 시도,1556,1564,8,motion-sensor,출입·출하장,침입 움직임 감지,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,17,True,True,1.0,recon,60.3,0.9998602361378284,False,False
+247,3 침입 시도,1562,1567,5,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_plug-vibration,52,True,True,1.0,recon,51.0,0.9998744723714584,False,False
+248,3 침입 시도,1570,1573,3,edge1,통신·관제실,현장 데이터 처리 서버,web,web_xss,0,attack_web_xss_edge1,118,True,True,1.0,web,90.7,0.9997328125359288,False,False
+249,3 침입 시도,1573,1577,4,dekco-camera,영상 감시,출하장 카메라,mitm,mitm_arp-spoofing,2,attack_mitm_arp-spoofing_router--dekco-camera,21,False,False,,,,,False,False
+250,3 침입 시도,1573,1574,1,plug-cameras-yi,전원 관리,관제실 카메라 전원,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,16,True,True,1.0,recon,43.0,0.9998320216527776,False,False
+251,3 침입 시도,1574,1584,10,plug-motion,전원 관리,움직임 센서 전원,recon,recon_os-scan,6,attack_recon_os-scan_plug-motion,38,True,True,8.0,recon,47.0,0.9998722098386372,False,False
+252,3 침입 시도,1579,1582,3,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_os-scan,0,attack_recon_os-scan_whole-network,25,True,True,1.0,recon,53.0,0.999858438913216,False,False
+253,3 침입 시도,1584,1591,7,switch,통신·관제실,내부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_switch,54,True,True,1.0,bruteforce,86.8,0.999559450699434,False,False
+254,3 침입 시도,1588,1598,10,myq-camera,영상 감시,차고·창고 카메라,recon,recon_host-disc-tcp-syn-ping,2,attack_recon_host-disc-tcp-syn-ping_whole-network,4,True,True,3.0,recon,57.0,0.999856330837514,False,False
+255,3 침입 시도,1590,1598,8,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_whole-network,9,True,True,1.0,recon,63.0,0.9998668018976524,False,False
+256,3 침입 시도,1590,1592,2,plug-cameras-yi,전원 관리,관제실 카메라 전원,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_whole-network,17,True,True,1.0,recon,48.3,0.9998612942307676,False,False
+257,3 침입 시도,1593,1597,4,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_os-scan,1,attack_recon_os-scan_whole-network,39,True,False,4.0,recon,42.9,0.9942853446151658,False,False
+258,3 침입 시도,1595,1596,1,blurams-camera,영상 감시,탱크 구역 카메라,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--blurams-camera,19,True,True,1.0,mitm,71.4,0.9998187417272268,False,False
+259,3 침입 시도,1598,1601,3,router,통신·관제실,외부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_router,67,True,True,1.0,bruteforce,89.2,0.9997645380257963,False,False
+260,3 침입 시도,1601,1604,3,ap,통신·관제실,무선 장비 연결,bruteforce,bruteforce_dictionary-telnet,1,attack_bruteforce_dictionary-telnet_ap,143,True,True,1.0,bruteforce,84.2,0.9997895736297622,False,False
+261,3 침입 시도,1619,1625,6,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_whole-network,27,True,True,1.0,recon,54.3,0.9998623349160228,False,False
+262,3 침입 시도,1621,1624,3,edge1,통신·관제실,현장 데이터 처리 서버,recon,recon_host-disc-tcp-syn-ping,2,attack_recon_host-disc-tcp-syn-ping_whole-network,33,True,False,2.0,ddos,84.9,0.99415064712782,False,False
+263,3 침입 시도,1645,1647,2,plug-edge1,전원 관리,현장 서버 전원,recon,recon_port-scan,2,attack_recon_port-scan_whole-network,52,False,False,,,,,False,False
+264,3 침입 시도,1653,1660,7,router,통신·관제실,외부망 연결,bruteforce,bruteforce_dictionary-ssh,0,attack_bruteforce_dictionary-ssh_router,56,True,True,1.0,bruteforce,96.5,0.9997543811137354,False,False
+265,3 침입 시도,1653,1662,9,plug-flame,전원 관리,화염 센서 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_plug-flame,13,True,True,1.0,recon,51.0,0.9998722098386372,False,False
+266,3 침입 시도,1675,1676,1,plug-motion,전원 관리,움직임 센서 전원,recon,recon_port-scan,1,attack_recon_port-scan_whole-network,23,False,False,,,,,False,False
+267,3 침입 시도,1677,1683,6,edge1,통신·관제실,현장 데이터 처리 서버,web,web_command-injection,0,attack_web_command-injection_edge1,457,True,True,1.0,web,94.7,0.9986767174200876,False,False
+268,3 침입 시도,1687,1688,1,motion-sensor,출입·출하장,침입 움직임 감지,mitm,mitm_arp-spoofing,1,attack_mitm_arp-spoofing_mqtt-broker--motion-sensor,46,False,False,,,,,False,False
+269,3 침입 시도,1691,1697,6,mqtt-broker,통신·관제실,센서 메시지 중계 서버,bruteforce,bruteforce_dictionary-telnet,0,attack_bruteforce_dictionary-telnet_mqtt-broker,171,True,True,1.0,bruteforce,89.8,0.9997285448759368,False,False
+270,3 침입 시도,1699,1701,2,flame-sensor,탱크 저장,화염 감지,recon,recon_os-scan,0,attack_recon_os-scan_flame-sensor,10,True,True,1.0,recon,60.3,0.99985094951207,False,False
+271,3 침입 시도,1716,1725,9,myq-camera,영상 감시,차고·창고 카메라,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_whole-network,13,True,True,1.0,recon,60.3,0.9998558463164084,False,False
+272,3 침입 시도,1718,1727,9,mqtt-broker,통신·관제실,센서 메시지 중계 서버,bruteforce,bruteforce_dictionary-telnet,0,attack_bruteforce_dictionary-telnet_mqtt-broker,136,True,True,1.0,bruteforce,93.2,0.999689005306449,False,False
+273,3 침입 시도,1725,1732,7,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,11,True,True,1.0,recon,54.3,0.999857203640408,False,False
+274,3 침입 시도,1733,1735,2,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,34,True,True,1.0,recon,51.0,0.9998602135052662,False,False
+275,3 침입 시도,1735,1736,1,plug-edge1,전원 관리,현장 서버 전원,recon,recon_os-scan,1,attack_recon_os-scan_plug-edge1,1,False,False,,,,,False,False
+276,3 침입 시도,1741,1746,5,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_port-scan,4,attack_recon_port-scan_whole-network,30,False,False,,,,,False,False
+277,3 침입 시도,1774,1776,2,plug-cameras-yi,전원 관리,관제실 카메라 전원,recon,recon_os-scan,0,attack_recon_os-scan_whole-network,12,True,True,1.0,recon,51.7,0.999838630547532,False,False
+278,4 장악·확산,1817,1821,4,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_mqtt-broker--accelerometer-sensor,46,True,True,1.0,ddos,69.0,0.99920876377685,False,False
+279,4 장악·확산,1821,1829,8,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_vuln-scan,0,attack_recon_vuln-scan_ultrasonic-sensor,50,True,True,1.0,recon,60.3,0.9998719877449423,False,False
+280,4 장악·확산,1821,1828,7,wisenet-camera,영상 감시,정문 카메라,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,17,True,True,1.0,recon,57.0,0.9998188660304218,False,False
+281,4 장악·확산,1822,1832,10,plug-edge1,전원 관리,현장 서버 전원,recon,recon_os-scan,2,attack_recon_os-scan_plug-edge1,9,True,True,4.0,recon,51.0,0.9998722098386372,False,False
+282,4 장악·확산,1828,1831,3,rfid-sensor,출입·출하장,출입 카드 인식,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--rfid-sensor,12,True,True,1.0,mitm,68.7,0.9998097172009884,False,False
+283,4 장악·확산,1831,1840,9,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,26,True,True,1.0,recon,51.0,0.9998623349160228,False,False
+284,4 장악·확산,1834,1837,3,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,49,True,True,1.0,recon,59.0,0.9998530593446212,False,False
+285,4 장악·확산,1842,1851,9,yi-camera,영상 감시,관제실 카메라,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--yi-camera,23,True,True,1.0,mitm,72.7,0.9998097172009884,False,False
+286,4 장악·확산,1850,1857,7,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_mqtt-broker--accelerometer-sensor,7,True,True,1.0,mitm,76.1,0.9997063619774028,False,False
+287,4 장악·확산,1858,1868,10,rfid-sensor,출입·출하장,출입 카드 인식,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,34,True,True,1.0,recon,60.3,0.9998618459799096,False,False
+288,4 장악·확산,1860,1868,8,steam-sensor,펌프·보일러실,스팀 누출 감지,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_steam-sensor--edge1,mqtt-broker",18,True,True,1.0,malware,84.0,0.9992016835322852,False,False
+289,4 장악·확산,1862,1865,3,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_weather-sensor,26,True,True,1.0,recon,53.0,0.9998719877449423,False,False
+290,4 장악·확산,1865,1875,10,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_os-scan,2,attack_recon_os-scan_whole-network,3,True,True,3.0,recon,54.3,0.9998605138626248,False,False
+291,4 장악·확산,1869,1878,9,soil-sensor,탱크 저장,방유제 토양 상태 감지,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--soil-sensor,19,True,True,1.0,mitm,76.1,0.9998097172009884,False,False
+292,4 장악·확산,1872,1879,7,myq-camera,영상 감시,차고·창고 카메라,recon,recon_port-scan,2,attack_recon_port-scan_whole-network,7,True,True,3.0,recon,63.7,0.9998557974279972,False,False
+293,4 장악·확산,1895,1899,4,flame-sensor,탱크 저장,화염 감지,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_whole-network,23,True,True,1.0,recon,64.3,0.9998668018976524,False,False
+294,4 장악·확산,1908,1916,8,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_plug-rfid,16,True,True,1.0,recon,51.0,0.9998722098386372,False,False
+295,4 장악·확산,1910,1913,3,steam-sensor,펌프·보일러실,스팀 누출 감지,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_steam-sensor--edge1,mqtt-broker",54,True,True,1.0,malware,83.3,0.9988409317004058,False,False
+296,4 장악·확산,1912,1920,8,vibration-sensor,펌프·보일러실,펌프 진동 감시,mitm,mitm_arp-spoofing,3,attack_mitm_arp-spoofing_mqtt-broker--vibration-sensor,3,True,True,1.0,mitm,72.7,0.9996720017313026,False,False
+297,4 장악·확산,1918,1924,6,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_port-scan,5,attack_recon_port-scan_whole-network,19,False,False,,,,,False,False
+298,4 장악·확산,1922,1932,10,plug-edge1,전원 관리,현장 서버 전원,recon,recon_os-scan,2,attack_recon_os-scan_plug-edge1,39,True,True,1.0,recon,54.3,0.9998722098386372,False,False
+299,4 장악·확산,1923,1924,1,geeni-camera,영상 감시,보일러실 카메라,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,10,True,True,1.0,recon,49.0,0.999847189364592,False,False
+300,4 장악·확산,1923,1931,8,ap,통신·관제실,무선 장비 연결,malware,malware_mirai-syn-flood,1,"attack_malware_mirai-syn-flood_ap--edge1,mqtt-broker",121,True,True,2.0,malware,87.0,0.9997318461547496,False,False
+301,4 장악·확산,1928,1936,8,plug-motion,전원 관리,움직임 센서 전원,recon,recon_port-scan,7,attack_recon_port-scan_whole-network,8,False,False,,,,,False,False
+302,4 장악·확산,1942,1945,3,dekco-camera,영상 감시,출하장 카메라,mitm,mitm_arp-spoofing,1,attack_mitm_arp-spoofing_router--dekco-camera,31,True,False,2.0,recon,48.8,0.989731875767922,False,False
+303,4 장악·확산,1951,1952,1,motion-sensor,출입·출하장,침입 움직임 감지,mitm,mitm_impersonation,1,attack_mitm_impersonation_motion-sensor,44,False,False,,,,,False,False
+304,4 장악·확산,1953,1955,2,plug-motion,전원 관리,움직임 센서 전원,recon,recon_os-scan,1,attack_recon_os-scan_whole-network,23,False,False,,,,,False,False
+305,4 장악·확산,1956,1961,5,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,44,True,True,1.0,recon,57.0,0.9998602135052662,False,False
+306,4 장악·확산,1957,1960,3,yi-camera,영상 감시,관제실 카메라,recon,recon_port-scan,0,attack_recon_port-scan_yi-camera,13,True,True,1.0,recon,56.3,0.9998722098386372,False,False
+307,4 장악·확산,1964,1965,1,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_plug-cameras-geeni,33,True,True,1.0,recon,46.3,0.9998412933405209,False,False
+308,4 장악·확산,1966,1967,1,myq-camera,영상 감시,차고·창고 카메라,recon,recon_host-disc-tcp-syn-ping,1,attack_recon_host-disc-tcp-syn-ping_whole-network,35,False,False,,,,,False,False
+309,4 장악·확산,1971,1973,2,ap,통신·관제실,무선 장비 연결,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_ap--edge1,mqtt-broker",181,True,True,1.0,malware,84.3,0.9998566504336484,False,False
+310,4 장악·확산,1972,1975,3,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-tcp-syn-ping,1,attack_recon_host-disc-tcp-syn-ping_whole-network,24,True,False,2.0,recon,42.9,0.991667889681309,False,False
+311,4 장악·확산,1987,1993,6,edge1,통신·관제실,현장 데이터 처리 서버,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_ap--edge1,mqtt-broker",118,True,True,1.0,malware,90.0,0.9998461276602942,False,False
+312,4 장악·확산,1987,1994,7,mqtt-broker,통신·관제실,센서 메시지 중계 서버,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_ap--edge1,mqtt-broker",35,True,True,1.0,malware,96.7,0.9997155208882954,False,False
+313,4 장악·확산,1990,1993,3,plug-proximity,전원 관리,근접 센서 전원,recon,recon_vuln-scan,2,attack_recon_vuln-scan_plug-proximity,16,False,False,,,,,False,False
+314,4 장악·확산,1991,2001,10,steam-sensor,펌프·보일러실,스팀 누출 감지,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_steam-sensor--edge1,mqtt-broker",100,True,True,1.0,malware,90.7,0.9998499927002984,False,False
+315,4 장악·확산,1998,2003,5,wisenet-camera,영상 감시,정문 카메라,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_whole-network,23,True,True,1.0,recon,60.3,0.9998367799559696,False,False
+316,4 장악·확산,1999,2002,3,motion-sensor,출입·출하장,침입 움직임 감지,mitm,mitm_arp-spoofing,3,attack_mitm_arp-spoofing_mqtt-broker--motion-sensor,12,False,False,,,,,False,False
+317,4 장악·확산,2016,2024,8,gas-sensor,탱크 저장,가연성 가스 누출 감지,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--gas-sensor,45,True,True,1.0,mitm,82.1,0.9998187417272268,False,False
+318,4 장악·확산,2019,2021,2,mqtt-broker,통신·관제실,센서 메시지 중계 서버,malware,malware_mirai-udp-flood,0,attack_malware_mirai-udp-flood_mqtt-broker--edge1,13,True,True,1.0,malware,87.3,0.999719180053762,False,False
+319,4 장악·확산,2019,2025,6,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_port-scan,1,attack_recon_port-scan_whole-network,8,True,True,2.0,recon,57.7,0.9998612942307676,False,False
+320,4 장악·확산,2022,2025,3,light-sensor,출입·출하장,조도 감지,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,23,True,True,1.0,recon,53.0,0.9998626986939642,False,False
+321,4 장악·확산,2025,2031,6,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_proximity-collision-sensor,4,True,True,1.0,recon,57.0,0.999861706791048,False,False
+322,4 장악·확산,2026,2032,6,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_whole-network,35,True,True,1.0,recon,63.7,0.9997905312979428,False,False
+323,4 장악·확산,2041,2051,10,plug-flame,전원 관리,화염 센서 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_plug-flame,4,True,True,1.0,recon,51.0,0.9998722098386372,False,False
+324,4 장악·확산,2046,2053,7,flame-sensor,탱크 저장,화염 감지,recon,recon_os-scan,0,attack_recon_os-scan_whole-network,19,True,True,1.0,recon,66.3,0.9998623349160228,False,False
+325,4 장악·확산,2046,2048,2,water-sensor,탱크 저장,배수·침수 감지,recon,recon_os-scan,0,attack_recon_os-scan_whole-network,15,True,True,1.0,recon,57.0,0.9998396452980112,False,False
+326,4 장악·확산,2046,2053,7,plug-motion,전원 관리,움직임 센서 전원,recon,recon_host-disc-tcp-syn-ping,5,attack_recon_host-disc-tcp-syn-ping_whole-network,11,False,False,,,,,False,False
+327,4 장악·확산,2051,2056,5,gas-sensor,탱크 저장,가연성 가스 누출 감지,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--gas-sensor,40,True,True,1.0,mitm,85.4,0.9998395942630496,False,False
+328,4 장악·확산,2058,2066,8,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_port-scan,0,attack_recon_port-scan_plug-all-cameras,39,True,True,1.0,recon,61.0,0.9998525900440458,False,False
+329,4 장악·확산,2067,2073,6,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_os-scan,0,attack_recon_os-scan_whole-network,5,True,True,1.0,recon,60.3,0.9998730432770228,False,False
+330,4 장악·확산,2069,2079,10,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_os-scan,7,attack_recon_os-scan_whole-network,6,True,False,7.0,recon,46.3,0.9951662023659694,False,False
+331,4 장악·확산,2073,2074,1,steam-sensor,펌프·보일러실,스팀 누출 감지,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_steam-sensor--edge1,mqtt-broker",98,True,True,1.0,malware,86.0,0.999839554290888,False,False
+332,4 장악·확산,2088,2098,10,mqtt-broker,통신·관제실,센서 메시지 중계 서버,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--accelerometer-sensor,33,True,True,1.0,mitm,91.4,0.9998418957049656,False,False
+333,4 장악·확산,2104,2109,5,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--accelerometer-sensor,15,True,True,1.0,mitm,79.4,0.9998187417272268,False,False
+334,4 장악·확산,2105,2115,10,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_weather-sensor,50,True,True,1.0,recon,63.7,0.999867204631551,False,False
+335,4 장악·확산,2113,2116,3,wisenet-camera,영상 감시,정문 카메라,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,3,False,False,,,,,False,False
+336,4 장악·확산,2119,2126,7,vibration-sensor,펌프·보일러실,펌프 진동 감시,mitm,mitm_arp-spoofing,4,attack_mitm_arp-spoofing_mqtt-broker--vibration-sensor,13,True,True,3.0,mitm,70.1,0.9982719763509388,False,False
+337,4 장악·확산,2123,2127,4,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_os-scan,0,attack_recon_os-scan_whole-network,36,True,True,1.0,recon,49.0,0.9998453612000656,False,False
+338,4 장악·확산,2124,2128,4,water-sensor,탱크 저장,배수·침수 감지,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,2,True,True,1.0,recon,64.3,0.9998042968013438,False,False
+339,4 장악·확산,2130,2134,4,plug-flame,전원 관리,화염 센서 전원,recon,recon_os-scan,0,attack_recon_os-scan_whole-network,33,True,True,1.0,recon,52.3,0.999838630547532,False,False
+340,4 장악·확산,2133,2137,4,blurams-camera,영상 감시,탱크 구역 카메라,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--blurams-camera,36,True,True,1.0,mitm,70.7,0.9998187417272268,False,False
+341,4 장악·확산,2137,2139,2,wisenet-camera,영상 감시,정문 카메라,recon,recon_port-scan,0,attack_recon_port-scan_whole-network,38,True,True,1.0,recon,54.3,0.9996487657581744,False,False
+342,4 장악·확산,2141,2148,7,yi-camera,영상 감시,관제실 카메라,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--yi-camera,52,True,True,1.0,mitm,79.4,0.9998187417272268,False,False
+343,4 장악·확산,2151,2159,8,switch,통신·관제실,내부망 연결,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_whole-network,9,True,True,1.0,recon,66.0,0.9998479667223054,False,False
+344,4 장악·확산,2166,2168,2,soil-sensor,탱크 저장,방유제 토양 상태 감지,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_mqtt-broker--soil-sensor,68,True,True,1.0,mitm,70.1,0.9994684779057792,False,False
+345,4 장악·확산,2173,2177,4,steam-sensor,펌프·보일러실,스팀 누출 감지,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--steam-sensor,39,True,True,1.0,mitm,86.7,0.9999376783503144,False,False
+346,4 장악·확산,2175,2184,9,geeni-camera,영상 감시,보일러실 카메라,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_router--geeni-camera,47,True,False,1.0,dos,70.7,0.9943727021747846,False,False
+347,4 장악·확산,2179,2185,6,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,recon,recon_ping-sweep,0,attack_recon_ping-sweep_whole-network,27,True,True,1.0,recon,60.3,0.9998833937827728,False,False
+348,4 장악·확산,2190,2193,3,motion-sensor,출입·출하장,침입 움직임 감지,malware,malware_mirai-udp-flood,0,"attack_malware_mirai-udp-flood_motion-sensor--edge1,mqtt-broker",119,True,True,1.0,malware,74.0,0.999943393452836,False,False
+349,4 장악·확산,2191,2192,1,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,44,True,True,1.0,recon,55.7,0.9999509183229204,False,False
+350,4 장악·확산,2197,2201,4,soil-sensor,탱크 저장,방유제 토양 상태 감지,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_mqtt-broker--soil-sensor,4,True,True,1.0,mitm,74.1,0.999803846637781,False,False
+351,4 장악·확산,2204,2214,10,router,통신·관제실,외부망 연결,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--mqtt-broker,20,True,True,1.0,mitm,84.7,0.9999492887670062,False,False
+352,4 장악·확산,2204,2210,6,edge1,통신·관제실,현장 데이터 처리 서버,malware,malware_mirai-udp-flood,0,"attack_malware_mirai-udp-flood_motion-sensor--edge1,mqtt-broker",6,True,True,1.0,malware,93.3,0.9998386750651296,False,False
+353,4 장악·확산,2204,2210,6,plug-motion,전원 관리,움직임 센서 전원,recon,recon_ping-sweep,4,attack_recon_ping-sweep_whole-network,44,True,False,2.0,recon,42.9,0.9938987268226166,False,False
+354,4 장악·확산,2206,2210,4,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_vuln-scan,3,attack_recon_vuln-scan_whole-network,48,False,False,,,,,False,False
+355,4 장악·확산,2207,2215,8,mqtt-broker,통신·관제실,센서 메시지 중계 서버,malware,malware_mirai-udp-flood,0,"attack_malware_mirai-udp-flood_motion-sensor--edge1,mqtt-broker",85,True,True,1.0,malware,100.0,0.9999348917336942,False,False
+356,4 장악·확산,2221,2230,9,light-sensor,출입·출하장,조도 감지,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_light-sensor,42,True,True,1.0,recon,60.3,0.9999527205458842,False,False
+357,4 장악·확산,2242,2252,10,motion-sensor,출입·출하장,침입 움직임 감지,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--motion-sensor,18,True,True,1.0,mitm,76.1,0.999946052478722,False,False
+358,4 장악·확산,2260,2263,3,weather-sensor,탱크 저장,옥외 기상 측정,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--weather-sensor,28,True,True,1.0,mitm,75.4,0.999925397641351,False,False
+359,4 장악·확산,2264,2270,6,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,34,True,True,1.0,recon,51.0,0.9999576385873558,False,False
+360,4 장악·확산,2265,2274,9,plug-edge1,전원 관리,현장 서버 전원,recon,recon_ping-sweep,6,attack_recon_ping-sweep_whole-network,14,False,False,,,,,False,True
+361,4 장악·확산,2267,2274,7,plug-all-cameras,전원 관리,카메라 전체 전원,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,9,True,True,1.0,recon,57.7,0.9999607907142408,False,False
+362,4 장악·확산,2276,2281,5,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_ping-sweep,0,attack_recon_ping-sweep_whole-network,44,True,True,1.0,recon,69.7,0.999849605043632,False,False
+363,4 장악·확산,2280,2290,10,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_ping-sweep,0,attack_recon_ping-sweep_whole-network,47,True,True,1.0,recon,60.3,0.9998456763406904,False,False
+364,4 장악·확산,2290,2300,10,plug-flame,전원 관리,화염 센서 전원,recon,recon_ping-sweep,5,attack_recon_ping-sweep_whole-network,38,True,False,5.0,recon,51.6,0.9949276399665452,False,False
+365,4 장악·확산,2293,2299,6,geeni-camera,영상 감시,보일러실 카메라,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_router--geeni-camera,47,True,False,1.0,dos,70.7,0.9943727021747846,False,False
+366,4 장악·확산,2298,2303,5,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_ping-sweep,3,attack_recon_ping-sweep_whole-network,24,False,False,,,,,False,False
+367,4 장악·확산,2300,2306,6,water-sensor,탱크 저장,배수·침수 감지,mitm,mitm_impersonation,0,attack_mitm_impersonation_water-sensor,10,True,True,1.0,mitm,85.4,0.9999036863964476,False,False
+368,4 장악·확산,2301,2308,7,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,mitm,mitm_impersonation,0,attack_mitm_impersonation_accelerometer-sensor,49,True,True,1.0,mitm,79.4,0.9999155392413976,False,False
+369,4 장악·확산,2309,2315,6,router,통신·관제실,외부망 연결,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_router--yi-camera,26,True,True,1.0,mitm,88.1,0.9997811524209268,False,False
+370,4 장악·확산,2315,2323,8,plug-flame,전원 관리,화염 센서 전원,recon,recon_ping-sweep,4,attack_recon_ping-sweep_whole-network,5,True,False,4.0,recon,52.9,0.9925838974290504,False,False
+371,4 장악·확산,2319,2328,9,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_vuln-scan,1,attack_recon_vuln-scan_blurams-camera,22,True,True,1.0,recon,60.3,0.9999596653939464,False,False
+372,4 장악·확산,2320,2321,1,wisenet-camera,영상 감시,정문 카메라,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_wisenet-camera,59,True,True,1.0,recon,52.3,0.999956578006616,False,False
+373,4 장악·확산,2331,2338,7,soil-sensor,탱크 저장,방유제 토양 상태 감지,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_mqtt-broker--soil-sensor,46,True,True,1.0,mitm,79.4,0.9997955216201267,False,False
+374,4 장악·확산,2332,2333,1,mqtt-broker,통신·관제실,센서 메시지 중계 서버,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_mqtt-broker--soil-sensor,90,True,True,1.0,mitm,83.4,0.9998720739957316,False,False
+375,4 장악·확산,2335,2343,8,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_ping-sweep,4,attack_recon_ping-sweep_whole-network,3,True,False,6.0,recon,42.9,0.995667102873249,False,False
+376,4 장악·확산,2342,2350,8,yi-camera,영상 감시,관제실 카메라,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_router--yi-camera,20,True,True,1.0,malware,81.3,0.998664575238006,False,False
+377,4 장악·확산,2349,2350,1,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-tcp-ack-ping,0,attack_recon_host-disc-tcp-ack-ping_vibration-sensor,4,True,True,1.0,recon,55.7,0.9999585511145538,False,False
+378,4 장악·확산,2353,2363,10,sound-sensor,펌프·보일러실,이상 소음 감지,mitm,mitm_impersonation,0,attack_mitm_impersonation_sound-sensor,14,True,True,1.0,mitm,72.7,0.999927606918208,False,False
+379,4 장악·확산,2359,2360,1,water-sensor,탱크 저장,배수·침수 감지,mitm,mitm_impersonation,0,attack_mitm_impersonation_water-sensor,44,True,True,1.0,mitm,77.4,0.9999148529432904,False,False
+380,4 장악·확산,2361,2371,10,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_ping-sweep,1,attack_recon_ping-sweep_whole-network,35,True,False,2.0,recon,63.6,0.9964253190160066,False,False
+381,4 장악·확산,2364,2369,5,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,18,True,True,1.0,recon,67.0,0.9999624671776968,False,False
+382,4 장악·확산,2366,2373,7,gas-sensor,탱크 저장,가연성 가스 누출 감지,recon,recon_os-scan,0,attack_recon_os-scan_gas-sensor,2,True,True,1.0,recon,66.3,0.999958283682582,False,False
+383,4 장악·확산,2373,2382,9,flame-sensor,탱크 저장,화염 감지,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--flame-sensor,5,True,True,1.0,mitm,78.7,0.9999351655502862,False,False
+384,4 장악·확산,2376,2385,9,motion-sensor,출입·출하장,침입 움직임 감지,malware,malware_mirai-udp-flood,4,"attack_malware_mirai-udp-flood_motion-sensor--edge1,mqtt-broker",5,True,True,4.0,malware,76.7,0.99986931234946,False,False
+385,4 장악·확산,2377,2380,3,yi-camera,영상 감시,관제실 카메라,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_router--yi-camera,37,True,True,1.0,malware,80.7,0.9989467545752256,False,False
+386,4 장악·확산,2381,2388,7,mqtt-broker,통신·관제실,센서 메시지 중계 서버,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--weather-sensor,35,True,True,1.0,mitm,94.7,0.999948036643466,False,False
+387,4 장악·확산,2382,2392,10,edge1,통신·관제실,현장 데이터 처리 서버,malware,malware_mirai-udp-flood,0,"attack_malware_mirai-udp-flood_motion-sensor--edge1,mqtt-broker",5,True,True,1.0,malware,93.3,0.9998386750651296,False,False
+388,4 장악·확산,2388,2395,7,light-sensor,출입·출하장,조도 감지,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,2,True,True,1.0,recon,60.3,0.9998130475209712,False,False
+389,4 장악·확산,2390,2391,1,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_ping-sweep,1,attack_recon_ping-sweep_whole-network,19,False,False,,,,,False,False
+390,4 장악·확산,2405,2414,9,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,21,True,True,1.0,recon,54.3,0.9999608875444684,False,False
+391,4 장악·확산,2409,2411,2,weather-sensor,탱크 저장,옥외 기상 측정,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_weather-sensor--edge1,mqtt-broker",0,True,True,1.0,recon,57.7,0.9998980603117892,False,False
+392,4 장악·확산,2425,2434,9,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,23,True,True,1.0,recon,60.3,0.99995642023186,False,False
+393,4 장악·확산,2431,2437,6,mqtt-broker,통신·관제실,센서 메시지 중계 서버,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--mqtt-broker,30,True,True,1.0,dos,89.5,0.9999585821367788,False,False
+394,4 장악·확산,2443,2444,1,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,mitm,mitm_impersonation,0,attack_mitm_impersonation_accelerometer-sensor,28,True,True,1.0,mitm,71.4,0.9998960006749316,False,False
+395,4 장악·확산,2447,2448,1,geeni-camera,영상 감시,보일러실 카메라,mitm,mitm_arp-spoofing,0,attack_mitm_arp-spoofing_router--geeni-camera,36,True,True,1.0,recon,55.6,0.998170410094075,False,False
+396,4 장악·확산,2449,2458,9,router,통신·관제실,외부망 연결,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--mqtt-broker,4,True,True,1.0,mitm,91.4,0.9999386226482204,False,False
+397,4 장악·확산,2454,2461,7,flame-sensor,탱크 저장,화염 감지,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--flame-sensor,35,True,True,1.0,mitm,82.1,0.9999533967832592,False,False
+398,4 장악·확산,2459,2461,2,sound-sensor,펌프·보일러실,이상 소음 감지,mitm,mitm_impersonation,0,attack_mitm_impersonation_sound-sensor,9,True,True,1.0,mitm,70.1,0.9999106851891176,False,False
+399,4 장악·확산,2473,2480,7,weather-sensor,탱크 저장,옥외 기상 측정,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--weather-sensor,2,True,True,1.0,mitm,82.7,0.9999543068466904,False,False
+400,4 장악·확산,2475,2480,5,blurams-camera,영상 감시,탱크 구역 카메라,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,33,True,True,1.0,recon,63.7,0.9999404797856648,False,False
+401,4 장악·확산,2481,2484,3,ultrasonic-sensor,탱크 저장,탱크 액위 측정,recon,recon_ping-sweep,0,attack_recon_ping-sweep_whole-network,49,True,True,1.0,recon,59.7,0.9998357190471536,False,False
+402,4 장악·확산,2495,2499,4,mqtt-broker,통신·관제실,센서 메시지 중계 서버,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_mqtt-broker--flame-sensor,57,True,True,1.0,mitm,92.7,0.999948036643466,False,False
+403,4 장악·확산,2502,2509,7,router,통신·관제실,외부망 연결,mitm,mitm_ip-spoofing,0,attack_mitm_ip-spoofing_router--mqtt-broker,52,True,True,1.0,mitm,94.7,0.9999479276523712,False,False
+404,5 운영 방해,2520,2527,7,blurams-camera,영상 감시,탱크 구역 카메라,ddos,ddos_rst-fin-flood-port-80,2,attack_ddos_rst-fin-flood-port-80_blurams-camera,5,True,True,3.0,ddos,81.0,0.9999553484340324,False,False
+405,5 운영 방해,2520,2528,8,dekco-camera,영상 감시,출하장 카메라,ddos,ddos_push-ack-flood-port-80,0,attack_ddos_push-ack-flood-port-80_dekco-camera,13,True,True,1.0,ddos,71.0,0.9999494489834736,False,False
+406,5 운영 방해,2521,2531,10,gas-sensor,탱크 저장,가연성 가스 누출 감지,ddos,ddos_udp-frag-flood,0,attack_ddos_udp-frag-flood_gas-sensor,41,True,True,1.0,ddos,83.7,0.9999389706727908,False,False
+407,5 운영 방해,2523,2530,7,rfid-sensor,출입·출하장,출입 카드 인식,ddos,ddos_ack-frag-flood-port-1883,0,attack_ddos_ack-frag-flood-port-1883_rfid-sensor,44,True,True,1.0,ddos,71.0,0.9999513611377318,False,False
+408,5 운영 방해,2524,2531,7,weather-sensor,탱크 저장,옥외 기상 측정,ddos,ddos_icmp-flood,0,attack_ddos_icmp-flood_weather-sensor,53,True,True,1.0,ddos,81.0,0.9999398235635364,False,False
+409,5 운영 방해,2526,2533,7,yi-camera,영상 감시,관제실 카메라,ddos,ddos_rst-fin-flood-port-80,0,attack_ddos_rst-fin-flood-port-80_yi-camera,14,True,True,1.0,ddos,77.7,0.9999532893653668,False,False
+410,5 운영 방해,2527,2533,6,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_ping-sweep,3,attack_recon_ping-sweep_whole-network,40,False,False,,,,,False,False
+411,5 운영 방해,2528,2536,8,wisenet-camera,영상 감시,정문 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_wisenet-camera,8,True,True,1.0,dos,70.8,0.999947098715187,False,False
+412,5 운영 방해,2536,2544,8,router,통신·관제실,외부망 연결,dos,dos_syn-flood-port-443,0,attack_dos_syn-flood-port-443_router,0,True,True,2.0,dos,89.5,0.9999571018067024,False,False
+413,5 운영 방해,2538,2543,5,edge1,통신·관제실,현장 데이터 처리 서버,ddos,ddos_slowloris-port-80,0,attack_ddos_slowloris-port-80_edge1,29,True,True,1.0,malware,93.3,0.9998661177130284,False,False
+414,5 운영 방해,2540,2541,1,geeni-camera,영상 감시,보일러실 카메라,ddos,ddos_tcp-flood-port-80,0,attack_ddos_tcp-flood-port-80_geeni-camera,15,True,True,1.0,ddos,69.7,0.9999328688204024,False,False
+415,5 운영 방해,2541,2544,3,plug-cameras-yi,전원 관리,관제실 카메라 전원,dos,dos_http-flood-port-6668,0,attack_dos_http-flood-port-6668_plug-cameras-yi,2,True,True,1.0,dos,57.5,0.9998927990456308,False,False
+416,5 운영 방해,2544,2547,3,plug-flame,전원 관리,화염 센서 전원,recon,recon_ping-sweep,2,attack_recon_ping-sweep_whole-network,19,False,False,,,,,False,False
+417,5 운영 방해,2550,2560,10,light-sensor,출입·출하장,조도 감지,ddos,ddos_icmp-flood,0,attack_ddos_icmp-flood_light-sensor,31,True,True,1.0,ddos,74.3,0.9999516576485992,False,False
+418,5 운영 방해,2552,2562,10,ultrasonic-sensor,탱크 저장,탱크 액위 측정,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_ultrasonic-sensor,50,True,True,1.0,dos,77.5,0.9999580924879696,False,False
+419,5 운영 방해,2554,2564,10,blurams-camera,영상 감시,탱크 구역 카메라,ddos,ddos_rst-fin-flood-port-80,0,attack_ddos_rst-fin-flood-port-80_blurams-camera,14,True,True,1.0,ddos,81.0,0.9999517303174148,False,False
+420,5 운영 방해,2559,2567,8,plug-proximity,전원 관리,근접 센서 전원,recon,recon_vuln-scan,7,attack_recon_vuln-scan_whole-network,35,False,False,,,,,False,False
+421,5 운영 방해,2560,2561,1,rfid-sensor,출입·출하장,출입 카드 인식,ddos,ddos_ack-frag-flood-port-1883,0,attack_ddos_ack-frag-flood-port-1883_rfid-sensor,36,True,True,1.0,ddos,66.3,0.9999492797819144,False,False
+422,5 운영 방해,2573,2575,2,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,55,True,True,1.0,recon,51.7,0.9999468356882272,False,False
+423,5 운영 방해,2584,2590,6,plug-vibration,전원 관리,진동 센서 전원,recon,recon_ping-sweep,4,attack_recon_ping-sweep_whole-network,11,True,False,2.0,recon,42.3,0.9527708083236563,False,False
+424,5 운영 방해,2594,2601,7,rfid-sensor,출입·출하장,출입 카드 인식,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_rfid-sensor,20,True,True,1.0,dos,74.2,0.9999582614613948,False,False
+425,5 운영 방해,2596,2605,9,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,dos,dos_syn-flood-port-80,0,attack_dos_syn-flood-port-80_plug-cameras-geeni,51,True,True,1.0,dos,61.5,0.9999605267678192,False,False
+426,5 운영 방해,2597,2603,6,steam-sensor,펌프·보일러실,스팀 누출 감지,ddos,ddos_tcp-flood-port-1883,0,attack_ddos_tcp-flood-port-1883_steam-sensor,26,True,True,1.0,ddos,77.0,0.9999574589427478,False,False
+427,5 운영 방해,2601,2609,8,plug-cameras-yi,전원 관리,관제실 카메라 전원,dos,dos_http-flood-port-6668,0,attack_dos_http-flood-port-6668_plug-cameras-yi,46,True,True,1.0,dos,64.8,0.9997708711927948,False,False
+428,5 운영 방해,2602,2610,8,yi-camera,영상 감시,관제실 카메라,ddos,ddos_rst-fin-flood-port-80,0,attack_ddos_rst-fin-flood-port-80_yi-camera,8,True,True,1.0,ddos,81.0,0.9999553484340324,False,False
+429,5 운영 방해,2602,2610,8,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,39,True,True,1.0,recon,61.0,0.9999570724849548,False,False
+430,5 운영 방해,2603,2605,2,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,54,True,True,1.0,recon,54.3,0.9999521799015356,False,False
+431,5 운영 방해,2603,2605,2,wisenet-camera,영상 감시,정문 카메라,ddos,ddos_http-flood-port-80,0,attack_ddos_http-flood-port-80_wisenet-camera,4,True,False,2.0,malware,76.5,0.9916218354154333,False,False
+432,5 운영 방해,2603,2606,3,geeni-camera,영상 감시,보일러실 카메라,dos,dos_udp-frag-flood,0,attack_dos_udp-frag-flood_geeni-camera,53,False,False,,,,,False,False
+433,5 운영 방해,2607,2616,9,plug-proximity,전원 관리,근접 센서 전원,recon,recon_ping-sweep,5,attack_recon_ping-sweep_whole-network,33,False,False,,,,,False,False
+434,5 운영 방해,2612,2615,3,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_ping-sweep,1,attack_recon_ping-sweep_whole-network,40,False,False,,,,,False,False
+435,5 운영 방해,2614,2617,3,sound-sensor,펌프·보일러실,이상 소음 감지,dos,dos_push-ack-flood-port-1883,0,attack_dos_push-ack-flood-port-1883_sound-sensor,42,True,True,1.0,dos,70.2,0.9999537790666572,False,False
+436,5 운영 방해,2616,2623,7,plug-all-cameras,전원 관리,카메라 전체 전원,dos,dos_icmp-flood,0,attack_dos_icmp-flood_plug-all-cameras,34,True,True,1.0,dos,61.5,0.9999435106419567,False,False
+437,5 운영 방해,2621,2623,2,wisenet-camera,영상 감시,정문 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_wisenet-camera,21,True,True,1.0,dos,68.2,0.9998840986987794,False,False
+438,5 운영 방해,2628,2636,8,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,dos,dos_push-ack-flood-port-80,0,attack_dos_push-ack-flood-port-80_plug-cameras-dekco-blurams,47,True,True,1.0,dos,61.5,0.9999537790666572,False,False
+439,5 운영 방해,2628,2631,3,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,ddos,ddos_icmp-frag-flood,0,attack_ddos_icmp-frag-flood_plug-cameras-geeni,48,True,True,1.0,ddos,64.3,0.9999443111801574,False,False
+440,5 운영 방해,2631,2635,4,mqtt-broker,통신·관제실,센서 메시지 중계 서버,ddos,ddos_push-ack-flood-port-1883,0,attack_ddos_push-ack-flood-port-1883_mqtt-broker,33,True,True,1.0,ddos,91.0,0.9999512279900106,False,False
+441,5 운영 방해,2632,2641,9,flame-sensor,탱크 저장,화염 감지,ddos,ddos_rst-fin-flood-port-1883,0,attack_ddos_rst-fin-flood-port-1883_flame-sensor,51,True,True,1.0,ddos,83.7,0.9999542826618354,False,False
+442,5 운영 방해,2633,2640,7,dekco-camera,영상 감시,출하장 카메라,ddos,ddos_push-ack-flood-port-80,1,attack_ddos_push-ack-flood-port-80_dekco-camera,7,True,True,2.0,ddos,74.3,0.9999494489834736,False,False
+443,5 운영 방해,2637,2645,8,sound-sensor,펌프·보일러실,이상 소음 감지,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_sound-sensor,46,True,True,1.0,dos,77.5,0.999958983650758,False,False
+444,5 운영 방해,2637,2640,3,geeni-camera,영상 감시,보일러실 카메라,dos,dos_syn-flood-port-554,0,attack_dos_syn-flood-port-554_geeni-camera,25,True,True,1.0,dos,70.2,0.9999498862792324,False,False
+445,5 운영 방해,2646,2649,3,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,30,True,True,1.0,recon,47.0,0.9999534752886592,False,False
+446,5 운영 방해,2656,2660,4,plug-vibration,전원 관리,진동 센서 전원,recon,recon_ping-sweep,2,attack_recon_ping-sweep_whole-network,11,True,False,2.0,recon,45.6,0.9527708083236563,False,False
+447,5 운영 방해,2661,2662,1,mqtt-broker,통신·관제실,센서 메시지 중계 서버,dos,dos_syn-flood-port-1883,0,attack_dos_syn-flood-port-1883_mqtt-broker,20,True,True,1.0,dos,81.5,0.9999567536050814,False,False
+448,5 운영 방해,2663,2671,8,soil-sensor,탱크 저장,방유제 토양 상태 감지,dos,dos_ack-frag-flood-port-1883,0,attack_dos_ack-frag-flood-port-1883_soil-sensor,52,True,True,1.0,dos,67.5,0.999951888378805,False,False
+449,5 운영 방해,2664,2667,3,blurams-camera,영상 감시,탱크 구역 카메라,ddos,ddos_rst-fin-flood-port-80,0,attack_ddos_rst-fin-flood-port-80_blurams-camera,56,True,True,1.0,ddos,77.0,0.9999511912222048,False,False
+450,5 운영 방해,2666,2670,4,plug-cameras-yi,전원 관리,관제실 카메라 전원,dos,dos_http-flood-port-6668,1,attack_dos_http-flood-port-6668_plug-cameras-yi,4,True,True,1.0,dos,64.2,0.9999397151057274,False,False
+451,5 운영 방해,2675,2676,1,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,dos,dos_syn-flood-port-80,0,attack_dos_syn-flood-port-80_plug-cameras-geeni,40,True,True,1.0,dos,60.2,0.9999587654695662,False,False
+452,5 운영 방해,2680,2682,2,ultrasonic-sensor,탱크 저장,탱크 액위 측정,ddos,ddos_icmp-frag-flood,0,attack_ddos_icmp-frag-flood_ultrasonic-sensor,20,True,True,1.0,dos,71.5,0.9999368365788636,False,False
+453,5 운영 방해,2682,2688,6,wisenet-camera,영상 감시,정문 카메라,ddos,ddos_http-flood-port-80,0,attack_ddos_http-flood-port-80_wisenet-camera,23,True,True,1.0,ddos,81.0,0.9999126749461904,False,False
+454,5 운영 방해,2688,2690,2,plug-proximity,전원 관리,근접 센서 전원,recon,recon_ping-sweep,1,attack_recon_ping-sweep_whole-network,51,False,False,,,,,False,False
+455,5 운영 방해,2689,2698,9,plug-vibration,전원 관리,진동 센서 전원,recon,recon_ping-sweep,5,attack_recon_ping-sweep_whole-network,41,True,False,5.0,recon,49.6,0.9952590496105326,False,False
+456,5 운영 방해,2694,2701,7,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_ping-sweep,5,attack_recon_ping-sweep_whole-network,42,True,False,4.0,recon,53.0,0.9976119602173636,False,False
+457,5 운영 방해,2699,2702,3,water-sensor,탱크 저장,배수·침수 감지,ddos,ddos_icmp-flood,0,attack_ddos_icmp-flood_water-sensor,18,True,True,1.0,ddos,73.0,0.9999532485076056,False,False
+458,5 운영 방해,2701,2702,1,soil-sensor,탱크 저장,방유제 토양 상태 감지,dos,dos_tcp-flood-port-1883,0,attack_dos_tcp-flood-port-1883_soil-sensor,25,True,True,1.0,dos,62.8,0.9999509877555864,False,False
+459,5 운영 방해,2732,2737,5,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,35,True,True,1.0,recon,63.7,0.9999468944163,False,False
+460,5 운영 방해,2735,2738,3,sound-sensor,펌프·보일러실,이상 소음 감지,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_sound-sensor,28,True,True,1.0,dos,73.5,0.9999575591848978,False,False
+461,5 운영 방해,2742,2745,3,motion-sensor,출입·출하장,침입 움직임 감지,dos,dos_udp-frag-flood,0,attack_dos_udp-frag-flood_motion-sensor,38,True,True,1.0,dos,63.5,0.9999491450579512,False,False
+462,5 운영 방해,2742,2748,6,dekco-camera,영상 감시,출하장 카메라,ddos,ddos_icmp-flood,0,attack_ddos_icmp-flood_dekco-camera,49,True,True,1.0,ddos,77.7,0.9999336819325942,False,False
+463,5 운영 방해,2743,2752,9,weather-sensor,탱크 저장,옥외 기상 측정,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_weather-sensor--edge1,mqtt-broker",10,True,True,1.0,recon,63.7,0.9999177000345586,False,False
+464,5 운영 방해,2745,2747,2,plug-flame,전원 관리,화염 센서 전원,recon,recon_ping-sweep,2,attack_recon_ping-sweep_whole-network,23,False,False,,,,,False,False
+465,5 운영 방해,2746,2751,5,rfid-sensor,출입·출하장,출입 카드 인식,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,34,True,True,1.0,recon,67.0,0.9999580340240865,False,False
+466,5 운영 방해,2752,2758,6,ap,통신·관제실,무선 장비 연결,dos,dos_synonymousip-flood-port-80,0,attack_dos_synonymousip-flood-port-80_ap,12,True,True,1.0,dos,76.5,0.999955684546842,False,False
+467,5 운영 방해,2753,2760,7,flame-sensor,탱크 저장,화염 감지,ddos,ddos_synonymousip-flood-port-1883,0,attack_ddos_synonymousip-flood-port-1883_flame-sensor,53,True,True,1.0,ddos,83.7,0.9999580924879696,False,False
+468,5 운영 방해,2754,2760,6,soil-sensor,탱크 저장,방유제 토양 상태 감지,dos,dos_ack-frag-flood-port-1883,0,attack_dos_ack-frag-flood-port-1883_soil-sensor,11,True,True,1.0,dos,77.5,0.9999503275642744,False,False
+469,5 운영 방해,2762,2771,9,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,dos,dos_tcp-flood-port-1883,0,attack_dos_tcp-flood-port-1883_proximity-collision-sensor,9,True,True,1.0,dos,67.5,0.9999579323375132,False,False
+470,5 운영 방해,2764,2773,9,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,ddos,ddos_icmp-frag-flood,0,attack_ddos_icmp-frag-flood_plug-cameras-geeni,36,True,True,1.0,ddos,75.0,0.9999419281598404,False,False
+471,5 운영 방해,2770,2774,4,motion-sensor,출입·출하장,침입 움직임 감지,dos,dos_udp-frag-flood,0,attack_dos_udp-frag-flood_motion-sensor,12,True,True,1.0,dos,68.8,0.9999471967808164,False,False
+472,5 운영 방해,2771,2773,2,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_ping-sweep,1,attack_recon_ping-sweep_whole-network,56,True,False,1.0,recon,52.9,0.9908560049769692,False,False
+473,5 운영 방해,2773,2774,1,plug-proximity,전원 관리,근접 센서 전원,recon,recon_ping-sweep,0,attack_recon_ping-sweep_whole-network,58,False,False,,,,,False,False
+474,5 운영 방해,2776,2785,9,wisenet-camera,영상 감시,정문 카메라,ddos,ddos_udp-frag-flood,0,attack_ddos_udp-frag-flood_wisenet-camera,14,True,True,1.0,ddos,81.0,0.999940313451956,False,False
+475,5 운영 방해,2778,2784,6,vibration-sensor,펌프·보일러실,펌프 진동 감시,dos,dos_tcp-flood-port-1883,0,attack_dos_tcp-flood-port-1883_vibration-sensor,55,True,True,1.0,dos,67.5,0.9999565346540472,False,False
+476,5 운영 방해,2781,2791,10,plug-vibration,전원 관리,진동 센서 전원,recon,recon_ping-sweep,7,attack_recon_ping-sweep_whole-network,11,True,False,2.0,recon,52.3,0.9527708083236563,False,False
+477,5 운영 방해,2786,2794,8,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,dos,dos_tcp-flood-port-1883,0,attack_dos_tcp-flood-port-1883_proximity-collision-sensor,2,True,True,1.0,dos,70.8,0.9999565346540472,False,False
+478,5 운영 방해,2786,2790,4,plug-cameras-yi,전원 관리,관제실 카메라 전원,dos,dos_http-flood-port-6668,0,attack_dos_http-flood-port-6668_plug-cameras-yi,11,True,True,1.0,dos,69.5,0.9998813888803416,False,False
+479,5 운영 방해,2787,2794,7,water-sensor,탱크 저장,배수·침수 감지,ddos,ddos_ack-frag-flood-port-1883,0,attack_ddos_ack-frag-flood-port-1883_water-sensor,39,True,True,1.0,ddos,80.3,0.9999513611377318,False,False
+480,5 운영 방해,2789,2793,4,gas-sensor,탱크 저장,가연성 가스 누출 감지,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_gas-sensor,7,True,True,1.0,dos,74.8,0.9999588415647644,False,False
+481,5 운영 방해,2793,2794,1,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_port-scan,0,attack_recon_port-scan_plug-mqtt,43,True,True,1.0,recon,53.0,0.9999566018942564,False,False
+482,5 운영 방해,2798,2808,10,dekco-camera,영상 감시,출하장 카메라,ddos,ddos_icmp-flood,7,attack_ddos_icmp-flood_dekco-camera,0,True,True,9.0,ddos,75.0,0.9999336819325942,False,False
+483,5 운영 방해,2799,2805,6,flame-sensor,탱크 저장,화염 감지,ddos,ddos_rst-fin-flood-port-1883,3,attack_ddos_rst-fin-flood-port-1883_flame-sensor,5,True,True,5.0,ddos,77.7,0.9999543149015164,False,False
+484,5 운영 방해,2800,2807,7,steam-sensor,펌프·보일러실,스팀 누출 감지,dos,dos_ack-frag-flood-port-1883,0,attack_dos_ack-frag-flood-port-1883_steam-sensor,26,True,True,1.0,dos,76.8,0.999951888378805,False,False
+485,5 운영 방해,2800,2807,7,rfid-sensor,출입·출하장,출입 카드 인식,ddos,ddos_push-ack-flood-port-1883,0,attack_ddos_push-ack-flood-port-1883_rfid-sensor,21,True,True,1.0,ddos,81.0,0.9999547619501532,False,False
+486,5 운영 방해,2802,2805,3,ultrasonic-sensor,탱크 저장,탱크 액위 측정,ddos,ddos_ack-frag-flood-port-1883,0,attack_ddos_ack-frag-flood-port-1883_ultrasonic-sensor,29,True,True,1.0,ddos,73.7,0.9999492797819144,False,False
+487,5 운영 방해,2808,2818,10,sound-sensor,펌프·보일러실,이상 소음 감지,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_sound-sensor,26,True,True,1.0,dos,77.5,0.9999590662183075,False,False
+488,5 운영 방해,2808,2818,10,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_vuln-scan,6,attack_recon_vuln-scan_whole-network,36,True,False,5.0,recon,42.3,0.9536906931034478,False,False
+489,5 운영 방해,2812,2821,9,motion-sensor,출입·출하장,침입 움직임 감지,ddos,ddos_ack-frag-flood-port-1883,0,attack_ddos_ack-frag-flood-port-1883_motion-sensor,52,True,True,1.0,ddos,77.7,0.9999513611377318,False,False
+490,5 운영 방해,2822,2830,8,steam-sensor,펌프·보일러실,스팀 누출 감지,ddos,ddos_tcp-flood-port-1883,0,attack_ddos_tcp-flood-port-1883_steam-sensor,21,True,True,1.0,ddos,83.7,0.9999566868685305,False,False
+491,5 운영 방해,2827,2828,1,weather-sensor,탱크 저장,옥외 기상 측정,dos,dos_ack-frag-flood-port-1883,0,attack_dos_ack-frag-flood-port-1883_weather-sensor,23,True,True,1.0,dos,62.8,0.999951888378805,False,False
+492,5 운영 방해,2834,2836,2,plug-vibration,전원 관리,진동 센서 전원,recon,recon_vuln-scan,1,attack_recon_vuln-scan_whole-network,21,False,False,,,,,False,False
+493,5 운영 방해,2835,2843,8,gas-sensor,탱크 저장,가연성 가스 누출 감지,dos,dos_push-ack-flood-port-1883,0,attack_dos_push-ack-flood-port-1883_gas-sensor,8,True,True,1.0,dos,76.8,0.999955789381192,False,False
+494,5 운영 방해,2837,2843,6,wisenet-camera,영상 감시,정문 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_wisenet-camera,6,True,True,1.0,dos,77.5,0.9999493583237934,False,False
+495,5 운영 방해,2839,2848,9,vibration-sensor,펌프·보일러실,펌프 진동 감시,dos,dos_tcp-flood-port-1883,0,attack_dos_tcp-flood-port-1883_vibration-sensor,44,True,True,1.0,dos,70.8,0.9999586822116556,False,False
+496,5 운영 방해,2843,2853,10,plug-all-rpb,전원 관리,소형 컴퓨터 전원,recon,recon_vuln-scan,0,attack_recon_vuln-scan_whole-network,25,True,True,1.0,recon,54.3,0.9999591095197432,False,False
+497,5 운영 방해,2845,2855,10,light-sensor,출입·출하장,조도 감지,ddos,ddos_push-ack-flood-port-1883,0,attack_ddos_push-ack-flood-port-1883_light-sensor,9,True,True,1.0,ddos,74.3,0.9999546052403006,False,False
+498,5 운영 방해,2848,2858,10,switch,통신·관제실,내부망 연결,dos,dos_syn-flood-port-80,0,attack_dos_syn-flood-port-80_switch,2,True,True,1.0,dos,76.5,0.9999561383498782,False,False
+499,5 운영 방해,2851,2858,7,plug-flame,전원 관리,화염 센서 전원,recon,recon_ping-sweep,5,attack_recon_ping-sweep_whole-network,18,False,False,,,,,False,False
+500,5 운영 방해,2857,2866,9,ultrasonic-sensor,탱크 저장,탱크 액위 측정,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_ultrasonic-sensor,15,True,True,1.0,dos,74.2,0.9999582614613948,False,False
+501,5 운영 방해,2857,2865,8,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_ping-sweep,4,attack_recon_ping-sweep_whole-network,26,False,False,,,,,False,False
+502,5 운영 방해,2867,2868,1,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_port-scan,0,attack_recon_port-scan_soil-sensor,48,True,True,1.0,recon,59.0,0.9999383364555572,False,False
+503,5 운영 방해,2872,2878,6,light-sensor,출입·출하장,조도 감지,ddos,ddos_syn-flood-port-1883,0,attack_ddos_syn-flood-port-1883_light-sensor,40,True,True,1.0,ddos,74.3,0.9999565701463884,False,False
+504,5 운영 방해,2874,2876,2,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_port-scan,0,attack_recon_port-scan_plug-mqtt,13,True,True,1.0,recon,55.0,0.9999566018942564,False,False
+505,5 운영 방해,2892,2899,7,ultrasonic-sensor,탱크 저장,탱크 액위 측정,dos,dos_udp-frag-flood,0,attack_dos_udp-frag-flood_ultrasonic-sensor,40,True,True,1.0,dos,77.5,0.9999886198772224,False,False
+506,5 운영 방해,2894,2900,6,blurams-camera,영상 감시,탱크 구역 카메라,ddos,ddos_icmp-frag-flood,0,attack_ddos_icmp-frag-flood_blurams-camera,44,True,True,1.0,ddos,74.3,0.999989182733304,False,False
+507,5 운영 방해,2897,2899,2,rfid-sensor,출입·출하장,출입 카드 인식,dos,dos_push-ack-flood-port-1883,0,attack_dos_push-ack-flood-port-1883_rfid-sensor,41,True,True,1.0,dos,68.2,0.999990356597706,False,False
+508,5 운영 방해,2900,2906,6,yi-camera,영상 감시,관제실 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_yi-camera,8,True,True,1.0,dos,70.8,0.999988040274628,False,False
+509,5 운영 방해,2903,2904,1,mqtt-broker,통신·관제실,센서 메시지 중계 서버,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_router--edge1,mqtt-broker",160,True,True,1.0,malware,88.7,0.9999826473511064,False,False
+510,5 운영 방해,2909,2912,3,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-tcp-syn-stealth,1,attack_recon_host-disc-tcp-syn-stealth_whole-network,52,True,True,3.0,recon,43.0,0.999510589298198,False,False
+511,5 운영 방해,2910,2913,3,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,dos,dos_ack-frag-flood-port-1883,0,attack_dos_ack-frag-flood-port-1883_accelerometer-sensor,56,True,True,1.0,dos,63.5,0.99999089574491,False,False
+512,5 운영 방해,2910,2914,4,plug-proximity,전원 관리,근접 센서 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_plug-proximity,19,True,True,1.0,recon,49.0,0.9999917338643196,False,False
+513,5 운영 방해,2914,2921,7,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-tcp-syn-stealth,6,attack_recon_host-disc-tcp-syn-stealth_whole-network,37,False,False,,,,,False,False
+514,5 운영 방해,2916,2918,2,motion-sensor,출입·출하장,침입 움직임 감지,dos,dos_udp-flood,0,attack_dos_udp-flood_motion-sensor,44,True,True,1.0,dos,71.5,0.9999932745837038,False,False
+515,5 운영 방해,2920,2928,8,light-sensor,출입·출하장,조도 감지,dos,dos_icmp-flood,0,attack_dos_icmp-flood_light-sensor,21,True,True,1.0,dos,74.2,0.999989013276302,False,False
+516,5 운영 방해,2926,2934,8,sound-sensor,펌프·보일러실,이상 소음 감지,ddos,ddos_udp-flood-port-1883,0,attack_ddos_udp-flood-port-1883_sound-sensor,20,True,True,1.0,ddos,81.0,0.9999945325876658,False,False
+517,5 운영 방해,2928,2937,9,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-tcp-syn-stealth,7,attack_recon_host-disc-tcp-syn-stealth_whole-network,27,False,False,,,,,False,False
+518,5 운영 방해,2938,2948,10,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-tcp-syn-stealth,8,attack_recon_host-disc-tcp-syn-stealth_whole-network,30,False,False,,,,,False,False
+519,5 운영 방해,2939,2947,8,water-sensor,탱크 저장,배수·침수 감지,ddos,ddos_udp-frag-flood,0,attack_ddos_udp-frag-flood_water-sensor,35,True,True,1.0,ddos,83.7,0.9999903792074116,False,False
+520,5 운영 방해,2947,2954,7,myq-camera,영상 감시,차고·창고 카메라,ddos,ddos_tcp-flood-port-80,1,attack_ddos_tcp-flood-port-80_myq-camera,7,True,True,2.0,ddos,71.0,0.999993201066291,False,False
+521,5 운영 방해,2951,2960,9,plug-all-rpb,전원 관리,소형 컴퓨터 전원,ddos,ddos_tcp-flood-port-80,0,attack_ddos_tcp-flood-port-80_plug-all-rpb,34,True,True,1.0,ddos,68.3,0.999994343961222,False,False
+522,5 운영 방해,2955,2959,4,switch,통신·관제실,내부망 연결,dos,dos_http-flood-port-80,0,attack_dos_http-flood-port-80_switch,6,True,True,1.0,ddos,81.3,0.99995675024305,False,False
+523,5 운영 방해,2959,2960,1,wisenet-camera,영상 감시,정문 카메라,ddos,ddos_syn-flood-port-80,0,attack_ddos_syn-flood-port-80_wisenet-camera,20,True,True,1.0,ddos,73.0,0.999979570707348,False,False
+524,5 운영 방해,2962,2964,2,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-tcp-syn-stealth,2,attack_recon_host-disc-tcp-syn-stealth_whole-network,2,False,False,,,,,False,False
+525,5 운영 방해,2969,2975,6,weather-sensor,탱크 저장,옥외 기상 측정,ddos,ddos_udp-frag-flood,0,attack_ddos_udp-frag-flood_weather-sensor,29,True,True,1.0,ddos,77.7,0.999989961916822,False,False
+526,5 운영 방해,2972,2973,1,water-sensor,탱크 저장,배수·침수 감지,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_water-sensor,25,True,True,1.0,dos,75.5,0.9999886358814912,False,False
+527,5 운영 방해,2974,2984,10,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-tcp-syn-stealth,7,attack_recon_host-disc-tcp-syn-stealth_whole-network,19,True,False,3.0,recon,53.0,0.9969259814938136,False,False
+528,5 운영 방해,2975,2976,1,soil-sensor,탱크 저장,방유제 토양 상태 감지,ddos,ddos_icmp-frag-flood,0,attack_ddos_icmp-frag-flood_soil-sensor,38,True,True,1.0,ddos,73.0,0.9999871371561132,False,False
+529,5 운영 방해,2976,2982,6,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_plug-all-sensors,21,True,True,1.0,recon,54.3,0.9999913997243114,False,False
+530,5 운영 방해,2985,2986,1,steam-sensor,펌프·보일러실,스팀 누출 감지,ddos,ddos_push-ack-flood-port-1883,0,attack_ddos_push-ack-flood-port-1883_steam-sensor,21,True,True,1.0,ddos,75.7,0.9999902396659428,False,False
+531,5 운영 방해,2985,2989,4,yi-camera,영상 감시,관제실 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_yi-camera,21,True,True,1.0,dos,68.8,0.9999871010858092,False,False
+532,5 운영 방해,2987,2996,9,vibration-sensor,펌프·보일러실,펌프 진동 감시,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_whole-network,6,True,True,1.0,recon,63.7,0.999992643215587,False,False
+533,5 운영 방해,2990,2996,6,plug-proximity,전원 관리,근접 센서 전원,recon,recon_host-disc-tcp-syn-stealth,5,attack_recon_host-disc-tcp-syn-stealth_whole-network,24,True,False,3.0,recon,46.3,0.9958585432784268,False,False
+534,5 운영 방해,2996,2998,2,myq-camera,영상 감시,차고·창고 카메라,dos,dos_icmp-flood,0,attack_dos_icmp-flood_myq-camera,54,True,True,1.0,dos,64.8,0.99998723358262,False,False
+535,5 운영 방해,3002,3007,5,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-tcp-syn-stealth,2,attack_recon_host-disc-tcp-syn-stealth_whole-network,20,False,False,,,,,False,False
+536,5 운영 방해,3005,3009,4,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-tcp-syn-stealth,2,attack_recon_host-disc-tcp-syn-stealth_whole-network,3,True,False,2.0,recon,48.3,0.9947014415623116,False,False
+537,5 운영 방해,3011,3021,10,soil-sensor,탱크 저장,방유제 토양 상태 감지,dos,dos_push-ack-flood-port-1883,0,attack_dos_push-ack-flood-port-1883_soil-sensor,6,True,True,1.0,dos,77.5,0.9999926026075177,False,False
+538,5 운영 방해,3012,3016,4,router,통신·관제실,외부망 연결,malware,malware_mirai-syn-flood,0,"attack_malware_mirai-syn-flood_router--edge1,mqtt-broker",81,True,True,2.0,malware,86.0,0.99995668788106,False,False
+539,5 운영 방해,3013,3018,5,yi-camera,영상 감시,관제실 카메라,dos,dos_tcp-flood-port-80,0,attack_dos_tcp-flood-port-80_yi-camera,15,True,True,1.0,dos,74.2,0.9999901572741902,False,False
+540,5 운영 방해,3016,3021,5,motion-sensor,출입·출하장,침입 움직임 감지,ddos,ddos_icmp-frag-flood,0,attack_ddos_icmp-frag-flood_motion-sensor,15,True,True,1.0,ddos,81.0,0.9999888145234004,False,False
+541,5 운영 방해,3019,3021,2,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,dos,dos_ack-frag-flood-port-1883,0,attack_dos_ack-frag-flood-port-1883_accelerometer-sensor,13,True,True,1.0,dos,64.8,0.9999902798485018,False,False
+542,5 운영 방해,3019,3027,8,rfid-sensor,출입·출하장,출입 카드 인식,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_whole-network,12,True,True,1.0,recon,67.0,0.9999925965103004,False,False
+543,5 운영 방해,3023,3029,6,plug-flame,전원 관리,화염 센서 전원,recon,recon_vuln-scan,3,attack_recon_vuln-scan_plug-flame,3,True,False,2.0,recon,42.9,0.9919847875851614,False,False
+544,5 운영 방해,3023,3031,8,plug-proximity,전원 관리,근접 센서 전원,recon,recon_host-disc-tcp-syn-stealth,7,attack_recon_host-disc-tcp-syn-stealth_whole-network,22,True,False,5.0,recon,49.6,0.9958585432784268,False,False
+545,5 운영 방해,3030,3033,3,flame-sensor,탱크 저장,화염 감지,ddos,ddos_udp-flood-port-1883,2,attack_ddos_udp-flood-port-1883_flame-sensor,6,True,True,3.0,ddos,75.7,0.9999904201018208,False,False
+546,5 운영 방해,3036,3040,4,soil-sensor,탱크 저장,방유제 토양 상태 감지,dos,dos_push-ack-flood-port-1883,0,attack_dos_push-ack-flood-port-1883_soil-sensor,18,True,True,1.0,dos,75.5,0.9999896167657664,False,False
+547,5 운영 방해,3036,3038,2,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,dos,dos_rst-fin-flood-port-1883,0,attack_dos_rst-fin-flood-port-1883_proximity-collision-sensor,46,True,True,1.0,dos,68.2,0.9999903823367688,False,False
+548,5 운영 방해,3044,3045,1,ultrasonic-sensor,탱크 저장,탱크 액위 측정,ddos,ddos_syn-flood-port-1883,0,attack_ddos_syn-flood-port-1883_ultrasonic-sensor,56,True,True,1.0,ddos,73.0,0.9999932545196164,False,False
+549,5 운영 방해,3047,3048,1,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-tcp-syn-stealth,1,attack_recon_host-disc-tcp-syn-stealth_whole-network,39,False,False,,,,,False,False
+550,5 운영 방해,3055,3065,10,plug-proximity,전원 관리,근접 센서 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_plug-proximity,33,True,True,1.0,recon,61.0,0.9999932846569176,False,False
+551,5 운영 방해,3061,3062,1,weather-sensor,탱크 저장,옥외 기상 측정,dos,dos_udp-flood,0,attack_dos_udp-flood_weather-sensor,16,True,True,1.0,dos,66.2,0.9999910534347968,False,False
+552,5 운영 방해,3068,3076,8,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-tcp-syn-stealth,7,attack_recon_host-disc-tcp-syn-stealth_whole-network,36,False,False,,,,,False,False
+553,5 운영 방해,3069,3073,4,sound-sensor,펌프·보일러실,이상 소음 감지,ddos,ddos_udp-flood-port-1883,0,attack_ddos_udp-flood-port-1883_sound-sensor,36,True,True,1.0,ddos,75.7,0.999994431659116,False,False
+554,5 운영 방해,3072,3076,4,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-tcp-syn-stealth,3,attack_recon_host-disc-tcp-syn-stealth_whole-network,44,False,False,,,,,False,False
+555,5 운영 방해,3075,3080,5,water-sensor,탱크 저장,배수·침수 감지,ddos,ddos_udp-frag-flood,0,attack_ddos_udp-frag-flood_water-sensor,11,True,True,1.0,ddos,87.0,0.9999926354953712,False,False
+556,5 운영 방해,3075,3084,9,soil-sensor,탱크 저장,방유제 토양 상태 감지,recon,recon_host-disc-tcp-syn-stealth,1,attack_recon_host-disc-tcp-syn-stealth_whole-network,46,True,True,2.0,recon,67.0,0.999990219236493,False,False
+557,5 운영 방해,3077,3087,10,rfid-sensor,출입·출하장,출입 카드 인식,ddos,ddos_syn-flood-port-1883,0,attack_ddos_syn-flood-port-1883_rfid-sensor,42,True,True,1.0,ddos,81.0,0.9999949291175716,False,False
+558,5 운영 방해,3077,3080,3,wisenet-camera,영상 감시,정문 카메라,ddos,ddos_syn-flood-port-80,0,attack_ddos_syn-flood-port-80_wisenet-camera,29,True,True,1.0,ddos,73.7,0.9999693614189088,False,False
+559,5 운영 방해,3077,3087,10,plug-cameras-yi,전원 관리,관제실 카메라 전원,recon,recon_host-disc-tcp-syn-stealth,6,attack_recon_host-disc-tcp-syn-stealth_whole-network,20,True,False,5.0,recon,48.3,0.9971043999966708,False,False
+560,5 운영 방해,3080,3089,9,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,ddos,ddos_icmp-frag-flood,0,attack_ddos_icmp-frag-flood_accelerometer-sensor,31,True,True,1.0,ddos,77.7,0.9999875232105924,False,False
+561,5 운영 방해,3081,3084,3,myq-camera,영상 감시,차고·창고 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_myq-camera,28,True,True,1.0,dos,70.2,0.99998738477296,False,False
+562,5 운영 방해,3082,3087,5,switch,통신·관제실,내부망 연결,ddos,ddos_udp-flood-port-80,4,attack_ddos_udp-flood-port-80_switch,4,True,True,5.0,ddos,78.7,0.9999882079718118,False,False
+563,5 운영 방해,3090,3094,4,proximity-collision-sensor,출입·출하장,탱크로리 충돌 방지,dos,dos_rst-fin-flood-port-1883,0,attack_dos_rst-fin-flood-port-1883_proximity-collision-sensor,28,True,True,1.0,dos,68.8,0.9999911722959502,False,False
+564,5 운영 방해,3090,3096,6,plug-all-sensors,전원 관리,센서 전체 전원,recon,recon_host-disc-tcp-syn-stealth,5,attack_recon_host-disc-tcp-syn-stealth_whole-network,6,True,True,2.0,recon,49.7,0.9990623489765518,False,False
+565,5 운영 방해,3092,3097,5,steam-sensor,펌프·보일러실,스팀 누출 감지,ddos,ddos_udp-flood-port-1883,0,attack_ddos_udp-flood-port-1883_steam-sensor,0,True,True,1.0,ddos,87.0,0.9996658073029544,False,False
+566,5 운영 방해,3092,3097,5,plug-flame,전원 관리,화염 센서 전원,recon,recon_vuln-scan,2,attack_recon_vuln-scan_plug-flame,4,True,False,1.0,recon,46.2,0.9919847875851614,False,False
+567,5 운영 방해,3103,3113,10,geeni-camera,영상 감시,보일러실 카메라,dos,dos_ack-frag-flood-port-80,10,attack_dos_ack-frag-flood-port-80_geeni-camera,25,False,False,,,,,False,False
+568,5 운영 방해,3104,3106,2,motion-sensor,출입·출하장,침입 움직임 감지,ddos,ddos_http-flood-port-1883,0,attack_ddos_http-flood-port-1883_motion-sensor,23,True,True,1.0,ddos,75.0,0.9999871561898476,False,False
+569,5 운영 방해,3107,3108,1,dekco-camera,영상 감시,출하장 카메라,ddos,ddos_http-flood-port-80,0,attack_ddos_http-flood-port-80_dekco-camera,45,True,True,1.0,ddos,63.0,0.999987774232142,False,False
+570,5 운영 방해,3114,3120,6,plug-rfid,전원 관리,출입 카드기 전원,recon,recon_host-disc-tcp-syn-stealth,3,attack_recon_host-disc-tcp-syn-stealth_whole-network,20,False,False,,,,,False,False
+571,5 운영 방해,3123,3133,10,water-sensor,탱크 저장,배수·침수 감지,dos,dos_synonymousip-flood-port-1883,0,attack_dos_synonymousip-flood-port-1883_water-sensor,36,True,True,1.0,dos,83.5,0.9999926759706655,False,False
+572,5 운영 방해,3124,3125,1,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_whole-network,19,False,False,,,,,False,False
+573,5 운영 방해,3129,3133,4,rfid-sensor,출입·출하장,출입 카드 인식,dos,dos_push-ack-flood-port-1883,0,attack_dos_push-ack-flood-port-1883_rfid-sensor,52,True,True,1.0,dos,75.5,0.9999898504001724,False,False
+574,5 운영 방해,3132,3137,5,plug-cameras-yi,전원 관리,관제실 카메라 전원,recon,recon_host-disc-tcp-syn-ping,0,attack_recon_host-disc-tcp-syn-ping_plug-cameras-yi,26,True,True,1.0,recon,54.3,0.9999907190999164,False,False
+575,5 운영 방해,3142,3144,2,blurams-camera,영상 감시,탱크 구역 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_blurams-camera,24,True,True,1.0,dos,64.8,0.999989169723942,False,False
+576,5 운영 방해,3143,3148,5,router,통신·관제실,외부망 연결,dos,dos_udp-flood,0,attack_dos_udp-flood_router,34,True,True,1.0,dos,82.8,0.9999921172891216,False,False
+577,5 운영 방해,3147,3157,10,ultrasonic-sensor,탱크 저장,탱크 액위 측정,ddos,ddos_push-ack-flood-port-1883,0,attack_ddos_push-ack-flood-port-1883_ultrasonic-sensor,39,True,True,1.0,ddos,81.0,0.9999929226599176,False,False
+578,5 운영 방해,3147,3152,5,plug-all-cameras,전원 관리,카메라 전체 전원,dos,dos_synonymousip-flood-port-80,1,attack_dos_synonymousip-flood-port-80_plug-all-cameras,40,True,True,1.0,recon,49.0,0.9996878635536488,False,False
+579,5 운영 방해,3163,3173,10,plug-vibration,전원 관리,진동 센서 전원,recon,recon_host-disc-tcp-syn-stealth,8,attack_recon_host-disc-tcp-syn-stealth_whole-network,9,False,False,,,,,False,True
+580,5 운영 방해,3166,3168,2,gas-sensor,탱크 저장,가연성 가스 누출 감지,ddos,ddos_udp-flood-port-1883,0,attack_ddos_udp-flood-port-1883_gas-sensor,17,True,True,1.0,ddos,71.0,0.9999946790688744,False,False
+581,5 운영 방해,3173,3183,10,yi-camera,영상 감시,관제실 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_yi-camera,17,True,True,1.0,dos,77.5,0.9999881545387548,False,False
+582,5 운영 방해,3174,3180,6,mqtt-broker,통신·관제실,센서 메시지 중계 서버,dos,dos_connect-flood,0,attack_dos_connect-flood_mqtt-broker,41,True,True,1.0,ddos,86.3,0.9999943134849132,False,False
+583,5 운영 방해,3179,3189,10,flame-sensor,탱크 저장,화염 감지,ddos,ddos_udp-flood-port-1883,0,attack_ddos_udp-flood-port-1883_flame-sensor,18,True,True,1.0,ddos,80.3,0.9999946790688744,False,False
+584,5 운영 방해,3180,3186,6,motion-sensor,출입·출하장,침입 움직임 감지,dos,dos_tcp-flood-port-1883,0,attack_dos_tcp-flood-port-1883_motion-sensor,53,True,True,1.0,dos,77.5,0.9999923112891702,False,False
+585,5 운영 방해,3180,3187,7,plug-all-rpb,전원 관리,소형 컴퓨터 전원,ddos,ddos_tcp-flood-port-80,0,attack_ddos_tcp-flood-port-80_plug-all-rpb,19,True,True,1.0,ddos,68.3,0.9999953025439507,False,False
+586,5 운영 방해,3181,3183,2,accelerometer-sensor,펌프·보일러실,배관 흔들림 감시,ddos,ddos_icmp-frag-flood,0,attack_ddos_icmp-frag-flood_accelerometer-sensor,49,True,True,1.0,ddos,75.0,0.9999888743180017,False,False
+587,5 운영 방해,3185,3194,9,plug-cameras-yi,전원 관리,관제실 카메라 전원,recon,recon_host-disc-tcp-syn-stealth,6,attack_recon_host-disc-tcp-syn-stealth_whole-network,35,True,False,2.0,recon,49.6,0.9951753697227458,False,False
+588,5 운영 방해,3188,3189,1,dekco-camera,영상 감시,출하장 카메라,ddos,ddos_http-flood-port-80,0,attack_ddos_http-flood-port-80_dekco-camera,46,True,True,1.0,ddos,66.3,0.9999869103850604,False,False
+589,5 운영 방해,3191,3192,1,plug-cameras-geeni,전원 관리,보일러실 카메라 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_whole-network,56,True,True,1.0,recon,46.3,0.9999818136124632,False,False
+590,5 운영 방해,3193,3199,6,plug-mqtt,전원 관리,메시지 서버 전원,recon,recon_host-disc-tcp-syn-stealth,5,attack_recon_host-disc-tcp-syn-stealth_whole-network,8,False,False,,,,,False,False
+591,5 운영 방해,3194,3198,4,water-sensor,탱크 저장,배수·침수 감지,dos,dos_icmp-frag-flood,0,attack_dos_icmp-frag-flood_water-sensor,50,True,True,1.0,dos,81.5,0.9999875829131826,False,False
+592,5 운영 방해,3202,3210,8,sound-sensor,펌프·보일러실,이상 소음 감지,recon,recon_host-disc-udp-ping,0,attack_recon_host-disc-udp-ping_sound-sensor,47,True,True,1.0,recon,63.7,0.9999780719375296,False,False
+593,5 운영 방해,3207,3214,7,motion-sensor,출입·출하장,침입 움직임 감지,ddos,ddos_udp-frag-flood,0,attack_ddos_udp-frag-flood_motion-sensor,22,True,True,1.0,ddos,81.0,0.9999903354862224,False,False
+594,5 운영 방해,3218,3226,8,flame-sensor,탱크 저장,화염 감지,dos,dos_icmp-frag-flood,1,attack_dos_icmp-frag-flood_flame-sensor,1,True,True,2.0,dos,80.2,0.9999858704983724,False,False
+595,5 운영 방해,3219,3227,8,myq-camera,영상 감시,차고·창고 카메라,dos,dos_tcp-flood-port-554,0,attack_dos_tcp-flood-port-554_myq-camera,5,True,True,1.0,dos,77.5,0.9999909776566416,False,False
+596,5 운영 방해,3219,3224,5,plug-proximity,전원 관리,근접 센서 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_plug-proximity,56,True,True,1.0,recon,61.0,0.9999930863019432,False,False
+597,5 운영 방해,3223,3230,7,plug-cameras-dekco-blurams,전원 관리,카메라 2대 전원,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_whole-network,46,True,True,5.0,recon,47.0,0.9999917081260312,False,False
+598,5 운영 방해,3228,3232,4,weather-sensor,탱크 저장,옥외 기상 측정,recon,recon_os-scan,0,attack_recon_os-scan_weather-sensor,2,True,True,1.0,recon,61.7,0.9999949420042,False,False
+599,5 운영 방해,3230,3234,4,motion-sensor,출입·출하장,침입 움직임 감지,recon,recon_host-disc-tcp-syn-stealth,0,attack_recon_host-disc-tcp-syn-stealth_whole-network,20,True,True,1.0,recon,65.0,0.9999932377155772,False,False

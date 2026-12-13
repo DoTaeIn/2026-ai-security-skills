@@ -1,0 +1,3 @@
+mode,eligible,plain_sounds,exception_sounds,newly_audible,newly_silent,fixed_first_critical,silent_before,silent_after,became_audible_in_fixed,remained_silent_in_fixed,became_silent_in_fixed,long_sounds,long_silent_fixed,anchored_sounds,anchored_silent_fixed
+approx,468,61,86,35,10,57,38,11,32,6,5,71,15,99,0
+strict,467,61,86,35,10,57,38,11,32,6,5,71,15,99,0

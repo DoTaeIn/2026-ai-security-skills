@@ -1,0 +1,9 @@
+label1,label2,rows,n_label3,n_label4,n_label_full,n_device,pct,attack_pct
+benign,benign,136800,1,1,1,38,60.21,
+attack,recon,33648,9,9,233,38,14.81,37.22
+attack,dos,18420,37,37,320,34,8.11,20.38
+attack,ddos,18056,25,25,294,33,7.95,19.98
+attack,mitm,8062,3,3,60,26,3.55,8.92
+attack,malware,7541,2,2,16,9,3.32,8.34
+attack,web,2796,5,5,5,1,1.23,3.09
+attack,bruteforce,1868,2,2,8,5,0.82,2.07

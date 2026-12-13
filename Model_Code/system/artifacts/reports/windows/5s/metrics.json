@@ -1,0 +1,111 @@
+{
+  "k": 5,
+  "preprocess": {
+    "raw_rows": 45055,
+    "n_base_features": 71,
+    "window_structure": {
+      "attack": {
+        "len_sec": 5.0,
+        "step_sec": 5.0,
+        "overlap_share": 0.0
+      },
+      "benign": {
+        "len_sec": 5.0,
+        "step_sec": 5.0,
+        "overlap_share": 0.0
+      }
+    },
+    "removed_zero_rows": 3481,
+    "removed_dup_rows": 129,
+    "removed_conflict_rows": 0,
+    "purge_window_sec": 10.0,
+    "purged_rows": 2502,
+    "final_rows": 38943
+  },
+  "n_features": 84,
+  "split_rows": {
+    "train": 30153,
+    "val": 4286,
+    "test": 4504
+  },
+  "split_dist": {
+    "test": {
+      "benign": 2399,
+      "bruteforce": 45,
+      "ddos": 375,
+      "dos": 418,
+      "malware": 190,
+      "mitm": 177,
+      "recon": 846,
+      "web": 54
+    },
+    "train": {
+      "benign": 17620,
+      "bruteforce": 226,
+      "ddos": 2546,
+      "dos": 2609,
+      "malware": 982,
+      "mitm": 1059,
+      "recon": 4728,
+      "web": 383
+    },
+    "val": {
+      "benign": 2318,
+      "bruteforce": 58,
+      "ddos": 403,
+      "dos": 411,
+      "malware": 189,
+      "mitm": 239,
+      "recon": 614,
+      "web": 54
+    }
+  },
+  "binary": {
+    "best_iter": 177,
+    "train": {
+      "precision": 0.9919111038483536,
+      "recall": 0.9686427830527408,
+      "f1": 0.9801388664621347,
+      "f2": 0.9732087027625018,
+      "roc_auc": 0.9981575836160301,
+      "pr_auc": 0.9977561577075439,
+      "fpr_benign": 0.005618615209988649
+    },
+    "val": {
+      "precision": 0.993225638353309,
+      "recall": 0.9684959349593496,
+      "f1": 0.9807049138152817,
+      "f2": 0.9733428658972526,
+      "roc_auc": 0.9958408084134767,
+      "pr_auc": 0.9961291707474671,
+      "fpr_benign": 0.0056082830025884385
+    }
+  },
+  "multi": {
+    "best_iter": 193,
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train": {
+      "accuracy": 0.9859383809239545,
+      "balanced_acc": 0.9926772518092375,
+      "macro_f1": 0.9914386812010386,
+      "attack_macro_f1": 0.9919187296123463
+    },
+    "val": {
+      "accuracy": 0.9703686420905273,
+      "balanced_acc": 0.9516559655202111,
+      "macro_f1": 0.9587001516508629,
+      "attack_macro_f1": 0.9555639615476758
+    }
+  },
+  "ttl_win_importance_share": 0.177,
+  "elapsed_sec": 33.6
+}

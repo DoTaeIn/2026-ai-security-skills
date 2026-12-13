@@ -1,0 +1,6 @@
+﻿device,start,end,n_sec,attack_ids,truth
+plug-cameras-dekco-blurams,1022,1027,5,[173],recon
+plug-edge1,2273,2273,1,[360],recon
+plug-flame,930,931,2,[142],recon
+plug-motion,785,785,1,[86],recon
+plug-vibration,3168,3172,3,[579],recon

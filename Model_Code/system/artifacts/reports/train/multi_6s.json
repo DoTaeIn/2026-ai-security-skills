@@ -1,0 +1,35 @@
+{
+  "k": 6,
+  "best_iter": 229,
+  "n_features": 84,
+  "drop_fingerprint": false,
+  "params": {
+    "n_estimators": 3000,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 50,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0
+  },
+  "rows": {
+    "train": 25783,
+    "val": 3668,
+    "test": 3279
+  },
+  "train": {
+    "accuracy": 0.989566768801148,
+    "balanced_acc": 0.9953384382613559,
+    "macro_f1": 0.9928896067369749,
+    "attack_macro_f1": 0.9931311099966119
+  },
+  "val": {
+    "accuracy": 0.9689203925845147,
+    "balanced_acc": 0.9452229311999248,
+    "macro_f1": 0.9527666795332574,
+    "attack_macro_f1": 0.9491118458288775
+  },
+  "elapsed_sec": 14.5
+}

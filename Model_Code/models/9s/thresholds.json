@@ -1,0 +1,13 @@
+{
+  "RECHECK_LOW": 0.1,
+  "ATK_THRESH": 0.6,
+  "BENIGN_SAFE_PROB": 0.8,
+  "STRONG_ATTACK_PROB": 0.8,
+  "PROMOTE_MAX_BENIGN": 0.3,
+  "MIN_TYPE_GAP": 0.15,
+  "MIN_TYPE_PROB": 0.45,
+  "LOW_CONF_TYPES": [
+    "bruteforce",
+    "web"
+  ]
+}

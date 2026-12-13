@@ -1,0 +1,30 @@
+{
+ "strict_1": {
+  "atk1": 0.9,
+  "atkk": 0.9,
+  "low": 0.05,
+  "strong": 0.95,
+  "kmax": 1
+ },
+ "strict_10": {
+  "atk1": 0.95,
+  "atkk": 0.995,
+  "low": 0.15,
+  "strong": 0.95,
+  "kmax": 10
+ },
+ "approx_1": {
+  "atk1": 0.9,
+  "atkk": 0.9,
+  "low": 0.05,
+  "strong": 0.95,
+  "kmax": 1
+ },
+ "approx_10": {
+  "atk1": 0.95,
+  "atkk": 0.95,
+  "low": 0.15,
+  "strong": 0.99,
+  "kmax": 10
+ }
+}

@@ -1,0 +1,9 @@
+label2,benign,bruteforce,ddos,dos,malware,mitm,recon,web
+benign,2396,0,3,2,1,0,37,2
+bruteforce,0,64,1,0,0,0,1,0
+ddos,22,1,450,12,1,4,10,0
+dos,4,0,1,523,0,0,0,0
+malware,4,0,2,0,209,0,0,0
+mitm,1,0,3,0,6,195,3,0
+recon,83,1,1,2,7,2,995,0
+web,1,0,0,0,0,0,0,87

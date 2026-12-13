@@ -1,0 +1,83 @@
+{
+  "k": 2,
+  "evaluated_at": "2026-12-12T05:55:02",
+  "test_rows": 12614,
+  "thresholds": {
+    "RECHECK_LOW": 0.2,
+    "ATK_THRESH": 0.6,
+    "BENIGN_SAFE_PROB": 0.9,
+    "STRONG_ATTACK_PROB": 0.8,
+    "PROMOTE_MAX_BENIGN": 0.3,
+    "MIN_TYPE_GAP": 0.15,
+    "MIN_TYPE_PROB": 0.45,
+    "LOW_CONF_TYPES": [
+      "bruteforce",
+      "web"
+    ]
+  },
+  "preprocess": {
+    "raw_rows": 113144,
+    "dropped_meta_cols": 17,
+    "n_base_features": 71,
+    "window_structure": {
+      "attack": {
+        "len_sec": 2.0,
+        "step_sec": 2.0,
+        "overlap_share": 0.0
+      },
+      "benign": {
+        "len_sec": 2.0,
+        "step_sec": 2.0,
+        "overlap_share": 0.0
+      }
+    },
+    "removed_zero_rows": 28860,
+    "removed_dup_rows": 411,
+    "removed_conflict_rows": 20,
+    "purge_window_sec": 4.0,
+    "purged_rows": 1632,
+    "final_rows": 82221
+  },
+  "binary": {
+    "precision": 0.9926626447089516,
+    "recall": 0.9516961075504142,
+    "f1": 0.9717478052673584,
+    "f2": 0.9596166577346238,
+    "roc_auc": 0.9951168525921288,
+    "pr_auc": 0.995959113611464,
+    "fpr_benign": 0.007238217789930835
+  },
+  "multi": {
+    "accuracy": 0.9590930711907405,
+    "balanced_acc": 0.9527072172617644,
+    "macro_f1": 0.9524713988226483,
+    "attack_macro_f1": 0.9497756127269158
+  },
+  "pipeline": {
+    "selected": {
+      "fn_rate": 0.029388775988744724,
+      "attack_caution_rate": 0.022823198374237925,
+      "attack_block_rate": 0.9477880256370174,
+      "benign_block_rate": 0.005468875663503297,
+      "benign_caution_rate": 0.027826926170178543,
+      "caution_rate": 0.02528936102742984,
+      "type_acc_on_attack": 0.9746000329869702
+    },
+    "binary@0.5": {
+      "fn_rate": 0.048303892449585745,
+      "attack_caution_rate": 0.0,
+      "attack_block_rate": 0.9516961075504142,
+      "benign_block_rate": 0.007238217789930835,
+      "benign_caution_rate": 0.0,
+      "caution_rate": 0.0,
+      "type_acc_on_attack": 0.974868593955322
+    }
+  },
+  "verification_counts": {
+    "VERIFIED_NORMAL": 6198,
+    "VERIFIED_ATTACK": 5741,
+    "AMBIGUOUS_ATTACK_TYPE": 343,
+    "CAUTION_PENDING_ADMIN_REVIEW": 319,
+    "REVERIFIED_ATTACK": 13
+  }
+}

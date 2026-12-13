@@ -1,0 +1,89 @@
+column,nunique,unique_ratio,rule,H(label2|x)/H(label2),pure_value_share,single_feat_macroF1,benign_nonzero_rate,attack_nonzero_rate_min,attack_nonzero_rate_max,verdict
+log_data-types,7,0.0,log type list (device-specific),0.9772,0.0,,,,,DROP (collection artifact)
+timestamp_start,92136,0.4055,timestamp,-0.0,1.0,,,,,DROP (meta/identifier)
+timestamp_end,92136,0.4055,timestamp,-0.0,1.0,,,,,DROP (meta/identifier)
+device_name,38,0.0002,device identifier,0.8672,0.0,,,,,DROP (meta/identifier)
+device_mac,38,0.0002,device identifier,0.8672,0.0,,,,,DROP (meta/identifier)
+network_ips_all,20004,0.088,IP/MAC/port/protocol list,0.3863,0.1577,,,,,DROP (meta/identifier)
+network_ips_dst,19141,0.0843,IP/MAC/port/protocol list,0.3904,0.1509,,,,,DROP (meta/identifier)
+network_ips_src,19119,0.0842,IP/MAC/port/protocol list,0.3581,0.1885,,,,,DROP (meta/identifier)
+network_macs_all,19416,0.0855,IP/MAC/port/protocol list,0.3972,0.1369,,,,,DROP (meta/identifier)
+network_macs_dst,18124,0.0798,IP/MAC/port/protocol list,0.3978,0.1217,,,,,DROP (meta/identifier)
+network_macs_src,17291,0.0761,IP/MAC/port/protocol list,0.36,0.1544,,,,,DROP (meta/identifier)
+network_ports_all,64550,0.2841,IP/MAC/port/protocol list,0.2698,0.5089,,,,,DROP (meta/identifier)
+network_ports_dst,57883,0.2548,IP/MAC/port/protocol list,0.2879,0.4747,,,,,DROP (meta/identifier)
+network_ports_src,64015,0.2818,IP/MAC/port/protocol list,0.2712,0.5071,,,,,DROP (meta/identifier)
+network_protocols_all,2423,0.0107,IP/MAC/port/protocol list,0.6124,0.0234,,,,,DROP (meta/identifier)
+network_protocols_dst,1670,0.0074,IP/MAC/port/protocol list,0.7133,0.0145,,,,,DROP (meta/identifier)
+network_protocols_src,913,0.004,IP/MAC/port/protocol list,0.6577,0.0191,,,,,DROP (meta/identifier)
+network_packets_all_count,21739,0.0957,,0.4426,0.1515,0.4068,0.494,0.781,0.96,KEEP
+network_packets_dst_count,19035,0.0838,,0.4563,0.1454,0.3733,0.389,0.752,0.95,KEEP
+network_time-delta_std_deviation,128169,0.5641,,0.1768,0.578,0.3614,0.39,0.77,0.948,KEEP
+network_time-delta_avg,135113,0.5947,,0.1461,0.6466,0.3569,0.49,0.781,0.959,KEEP
+network_ip-length_avg,40835,0.1797,,0.3108,0.2416,0.3445,0.399,0.754,0.946,KEEP
+network_ports_all_count,12575,0.0553,,0.55,0.0898,0.3277,0.4,0.735,0.925,KEEP
+network_ips_all_count,237,0.001,,0.7464,0.0147,0.3181,0.468,0.781,0.953,KEEP
+network_ports_src_count,10905,0.048,,0.5676,0.0795,0.3154,0.4,0.735,0.925,KEEP
+network_interval-packets,47110,0.2074,,0.3153,0.2847,0.3128,0.295,0.743,0.943,KEEP
+network_macs_all_count,43,0.0002,,0.7589,0.0001,0.306,0.494,0.781,0.96,KEEP
+network_tcp-flags-ack_count,8466,0.0373,,0.6764,0.0556,0.305,0.326,0.544,0.886,KEEP
+network_tcp-flags_avg,24540,0.108,,0.541,0.1508,0.302,0.326,0.613,0.902,KEEP
+network_ips_src_count,43,0.0002,,0.7604,0.0,0.3012,0.468,0.781,0.953,KEEP
+network_time-delta_max,118941,0.5235,,0.1509,0.6371,0.2982,0.49,0.781,0.959,KEEP
+network_macs_dst_count,41,0.0002,,0.7557,0.0001,0.2966,0.494,0.781,0.96,KEEP
+network_macs_src_count,41,0.0002,,0.7557,0.0001,0.2966,0.494,0.781,0.96,KEEP
+network_ips_dst_count,235,0.001,,0.7757,0.0147,0.2893,0.468,0.781,0.953,KEEP
+network_tcp-flags-rst_count,7077,0.0312,,0.7053,0.0363,0.2819,0.001,0.002,0.661,KEEP
+network_ip-length_std_deviation,47275,0.2081,,0.4153,0.2658,0.28,0.325,0.584,0.906,KEEP
+network_packets_src_count,6974,0.0307,,0.6827,0.0368,0.279,0.49,0.675,0.933,KEEP
+network_ports_dst_count,5528,0.0243,,0.64,0.0362,0.2745,0.4,0.735,0.925,KEEP
+network_tcp-flags_std_deviation,26440,0.1164,,0.5656,0.1633,0.2677,0.321,0.468,0.886,KEEP
+network_time-delta_min,23023,0.1013,,0.432,0.1381,0.263,0.214,0.232,0.958,KEEP
+network_packet-size_avg,35766,0.1574,,0.4152,0.2326,0.2623,0.494,0.781,0.96,KEEP
+network_tcp-flags-fin_count,2630,0.0116,,0.9122,0.017,0.2558,0.002,0.005,0.598,KEEP
+network_ip-flags_avg,23560,0.1037,,0.6012,0.1576,0.2548,0.334,0.583,0.923,KEEP
+network_payload-length_avg,34597,0.1523,,0.5536,0.1885,0.2505,0.398,0.437,0.857,KEEP
+network_ip-length_min,93,0.0004,,0.7723,0.0037,0.2492,0.399,0.754,0.946,KEEP
+network_ip-flags_std_deviation,23032,0.1014,,0.642,0.1298,0.2473,0.298,0.333,0.789,KEEP
+network_payload-length_std_deviation,39921,0.1757,,0.5734,0.2098,0.2213,0.325,0.405,0.836,KEEP
+network_packet-size_max,1719,0.0076,,0.6728,0.0227,0.2174,0.494,0.781,0.96,KEEP
+network_packet-size_std_deviation,43610,0.192,,0.4818,0.3313,0.2163,0.339,0.437,0.912,KEEP
+network_tcp-flags-syn_count,6359,0.028,,0.725,0.045,0.2122,0.002,0.009,0.666,KEEP
+network_tcp-flags_max,16,0.0001,,0.8354,0.0022,0.2067,0.326,0.613,0.902,KEEP
+network_packet-size_min,89,0.0004,,0.6802,0.1811,0.2029,0.494,0.781,0.96,KEEP
+network_ip-length_max,1719,0.0076,,0.567,0.0211,0.2009,0.399,0.754,0.946,KEEP
+network_fragmentation-score,173,0.0008,,0.9313,0.001,0.1937,0.0,0.0,0.241,KEEP
+network_mss_max,11,0.0,,0.8278,0.0007,0.1904,0.002,0.009,0.666,KEEP
+network_fragmented-packets,673,0.003,,0.9317,0.0204,0.1888,0.0,0.0,0.241,KEEP
+network_protocols_all_count,20,0.0001,,0.8783,0.0001,0.188,0.494,0.781,0.96,KEEP
+network_protocols_dst_count,20,0.0001,,0.857,0.0001,0.1833,0.389,0.752,0.95,KEEP
+network_tcp-flags_min,10,0.0,,0.7694,0.0,0.1798,0.326,0.543,0.902,KEEP
+network_protocols_src_count,11,0.0,,0.9012,0.0,0.1559,0.49,0.675,0.933,KEEP
+network_payload-length_max,1718,0.0076,,0.7454,0.0159,0.1544,0.398,0.437,0.857,KEEP
+network_ip-flags_max,3,0.0,,0.9123,0.0,0.1433,0.334,0.583,0.923,KEEP
+network_mss_min,19,0.0001,,0.825,0.0026,0.1421,0.002,0.009,0.666,KEEP
+network_mss_avg,437,0.0019,,0.8245,0.0052,0.1415,0.002,0.009,0.666,KEEP
+network_tcp-flags-psh_count,3239,0.0143,,0.8764,0.0176,0.1244,0.323,0.268,0.815,KEEP
+network_header-length_avg,68,0.0003,,0.905,0.0003,0.1179,0.399,0.754,0.946,KEEP
+network_header-length_min,3,0.0,,0.9055,0.0,0.1178,0.399,0.754,0.946,KEEP
+network_header-length_max,3,0.0,,0.9055,0.0,0.1177,0.399,0.754,0.946,KEEP
+network_payload-length_min,102,0.0004,,0.9138,0.0037,0.1132,0.076,0.012,0.307,KEEP
+network_tcp-flags-urg_count,9,0.0,,0.997,0.002,0.0986,0.0,0.0,0.015,KEEP
+log_data-ranges_min,571,0.0025,,0.9221,0.0362,0.0694,0.229,0.0,0.257,KEEP
+network_ip-flags_min,2,0.0,,0.984,0.0,0.0568,0.036,0.015,0.51,KEEP
+log_messages_count,67,0.0003,,0.9672,0.0002,0.0543,0.252,0.0,0.284,KEEP
+log_data-ranges_avg,1437,0.0063,,0.9116,0.0602,0.0419,0.229,0.0,0.258,KEEP
+log_data-ranges_max,620,0.0027,,0.9223,0.0512,0.0419,0.229,0.0,0.258,KEEP
+log_data-ranges_std_deviation,1199,0.0053,,0.9763,0.0257,0.0378,0.032,0.0,0.082,KEEP
+log_data-types_count,3,0.0,,0.9775,0.0,0.0315,0.252,0.0,0.284,KEEP
+log_interval-messages,919,0.004,,0.9882,0.0072,0.0311,0.007,0.0,0.082,KEEP
+network_header-length_std_deviation,64,0.0003,,0.9995,0.0003,0.0127,0.0,0.0,0.001,KEEP
+network_mss_std_deviation,462,0.002,,0.9928,0.0045,0.0091,0.001,0.0,0.028,KEEP
+network_ttl_avg,37173,0.1636,,0.4063,0.2016,0.3816,0.399,0.754,0.946,REVIEW (host/OS fingerprint)
+network_window-size_min,859,0.0038,,0.6285,0.167,0.3272,0.326,0.362,0.718,REVIEW (host/OS fingerprint)
+network_window-size_avg,42748,0.1882,,0.3894,0.3936,0.3233,0.326,0.624,0.902,REVIEW (host/OS fingerprint)
+network_ttl_min,44,0.0002,,0.6611,0.091,0.3086,0.399,0.754,0.946,REVIEW (host/OS fingerprint)
+network_window-size_max,458,0.002,,0.6691,0.058,0.2897,0.326,0.624,0.902,REVIEW (host/OS fingerprint)
+network_window-size_std_deviation,42085,0.1852,,0.4179,0.4029,0.2505,0.324,0.469,0.885,REVIEW (host/OS fingerprint)
+network_ttl_std_deviation,45398,0.1998,,0.529,0.2186,0.2485,0.325,0.432,0.828,REVIEW (host/OS fingerprint)
+network_ttl_max,49,0.0002,,0.8419,0.0014,0.1982,0.399,0.754,0.946,REVIEW (host/OS fingerprint)

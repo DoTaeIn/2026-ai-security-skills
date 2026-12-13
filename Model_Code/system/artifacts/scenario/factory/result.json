@@ -1,0 +1,34 @@
+{
+ "attacks": 599,
+ "detected": 504,
+ "detect": 0.8414023372287145,
+ "rang": 0.7779632721202003,
+ "undetectable_all_quiet": 25,
+ "non_plug": 0.9659367396593674,
+ "plug": 0.5691489361702128,
+ "type_acc": 0.9623015873015873,
+ "in_1s_of_detected": 0.8591269841269841,
+ "delay_p95": 3.849999999999966,
+ "alerts": 509,
+ "alerts_sound": 466,
+ "false_alerts": 5,
+ "false_sound": 0,
+ "watch_strict": {
+  "entries": 0,
+  "attacks": 0,
+  "false": 0,
+  "types": {},
+  "plug": 0,
+  "total_detect": 0.8414023372287145
+ },
+ "watch_approx": {
+  "entries": 5,
+  "attacks": 5,
+  "false": 0,
+  "types": {
+   "recon": 5
+  },
+  "plug": 5,
+  "total_detect": 0.8497495826377296
+ }
+}

@@ -1,0 +1,4 @@
+responses/
+*.json
+*.csv
+__pycache__/

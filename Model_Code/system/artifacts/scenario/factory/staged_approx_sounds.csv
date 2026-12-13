@@ -1,0 +1,87 @@
+﻿time,zone,type,reason,first_device,devices,n_incidents,last,risk
+369,영상 감시,recon,새 알림,geeni-camera,"geeni-camera, dekco-camera, yi-camera, blurams-camera, myq-camera, wisenet-camera",24,951,67.0
+374,탱크 저장,recon,새 알림,gas-sensor,"gas-sensor, soil-sensor",2,384,63.0
+379,전원 관리,recon,새 알림,plug-rfid,"plug-rfid, plug-all-rpb, plug-all-cameras, plug-cameras-geeni, plug-cameras-yi, plug-cameras-dekco-blurams, plug-all-sensors",23,964,61.0
+386,출입·출하장,recon,새 알림,rfid-sensor,"rfid-sensor, light-sensor, proximity-collision-sensor, motion-sensor",16,952,67.0
+387,펌프·보일러실,recon,새 알림,steam-sensor,"steam-sensor, vibration-sensor, accelerometer-sensor, sound-sensor",22,983,67.0
+406,탱크 저장,recon,중요 장비 추가,water-sensor,"water-sensor, ultrasonic-sensor, weather-sensor, soil-sensor, gas-sensor",12,636,73.0
+481,통신·관제실,recon,새 알림,ap,ap,1,481,66.0
+490,통신·관제실,recon,중요 장비 추가,mqtt-broker,"mqtt-broker, ap",2,562,69.0
+642,탱크 저장,recon,중요 장비 추가,flame-sensor,"flame-sensor, gas-sensor, weather-sensor, soil-sensor, ultrasonic-sensor, water-sensor",22,1208,73.0
+695,통신·관제실,recon,중요 장비 추가,edge1,edge1,1,695,69.0
+767,통신·관제실,recon,중요 장비 추가,switch,"switch, ap, edge1, mqtt-broker",6,997,72.7
+993,전원 관리,recon,새 알림,plug-cameras-geeni,"plug-cameras-geeni, plug-all-rpb, plug-all-cameras, plug-cameras-yi, plug-cameras-dekco-blurams, plug-vibration, plug-motion",10,1590,55.0
+1002,펌프·보일러실,recon,새 알림,accelerometer-sensor,"accelerometer-sensor, vibration-sensor, sound-sensor",3,1020,65.0
+1007,영상 감시,recon,새 알림,geeni-camera,"geeni-camera, yi-camera, blurams-camera, myq-camera, dekco-camera, wisenet-camera",13,1590,63.7
+1029,출입·출하장,recon,새 알림,light-sensor,"light-sensor, rfid-sensor, motion-sensor",5,1556,60.3
+1031,통신·관제실,recon,중요 장비 추가,router,"router, mqtt-broker",2,1067,68.3
+1058,펌프·보일러실,recon,중요 장비 추가,steam-sensor,steam-sensor,1,1058,66.3
+1093,통신·관제실,web,새 알림,edge1,edge1,5,1677,94.7
+1128,통신·관제실,bruteforce,새 알림,mqtt-broker,mqtt-broker,1,1128,93.2
+1130,펌프·보일러실,ddos,새 알림,sound-sensor,sound-sensor,1,1130,77.7
+1142,통신·관제실,bruteforce,중요 장비 추가,router,router,1,1142,87.8
+1166,통신·관제실,bruteforce,중요 장비 추가,switch,switch,2,1252,86.8
+1247,탱크 저장,recon,새 알림,soil-sensor,"soil-sensor, ultrasonic-sensor",3,1579,57.0
+1262,통신·관제실,bruteforce,중요 장비 추가,ap,ap,1,1262,78.8
+1263,통신·관제실,bruteforce,중요 장비 추가,edge1,"edge1, switch, ap, mqtt-broker, router",17,1718,96.5
+1281,영상 감시,mitm,새 알림,geeni-camera,"geeni-camera, blurams-camera, yi-camera",4,1842,74.1
+1515,통신·관제실,mitm,새 알림,router,router,1,1515,76.7
+1590,탱크 저장,recon,중요 장비 추가,flame-sensor,"flame-sensor, ultrasonic-sensor",4,1821,63.0
+1619,전원 관리,recon,새 알림,plug-cameras-dekco-blurams,"plug-cameras-dekco-blurams, plug-flame, plug-cameras-geeni, plug-cameras-yi, plug-edge1, plug-all-cameras, plug-rfid",15,2130,61.0
+1716,영상 감시,recon,새 알림,myq-camera,"myq-camera, wisenet-camera, geeni-camera, yi-camera",7,2137,63.7
+1817,펌프·보일러실,mitm,새 알림,accelerometer-sensor,"accelerometer-sensor, vibration-sensor",4,2121,79.4
+1828,출입·출하장,mitm,새 알림,rfid-sensor,"rfid-sensor, motion-sensor",2,2242,76.1
+1834,탱크 저장,recon,중요 장비 추가,gas-sensor,"gas-sensor, weather-sensor, flame-sensor, ultrasonic-sensor",5,2046,66.3
+1850,펌프·보일러실,dos,새 알림,accelerometer-sensor,accelerometer-sensor,1,1850,76.1
+1858,출입·출하장,recon,새 알림,rfid-sensor,"rfid-sensor, light-sensor, proximity-collision-sensor",5,2388,60.3
+1860,펌프·보일러실,malware,새 알림,steam-sensor,steam-sensor,4,2073,90.7
+1869,탱크 저장,mitm,새 알림,soil-sensor,soil-sensor,1,1869,76.1
+1924,통신·관제실,malware,새 알림,ap,ap,2,1971,87.0
+1956,펌프·보일러실,recon,새 알림,sound-sensor,"sound-sensor, accelerometer-sensor, vibration-sensor",4,2349,60.3
+1987,통신·관제실,malware,중요 장비 추가,mqtt-broker,mqtt-broker,1,1987,96.7
+1987,통신·관제실,malware,중요 장비 추가,edge1,"edge1, mqtt-broker",5,2382,100.0
+2016,탱크 저장,mitm,중요 장비 추가,gas-sensor,"gas-sensor, soil-sensor, weather-sensor",5,2260,85.4
+2046,탱크 저장,recon,중요 장비 추가,water-sensor,"water-sensor, weather-sensor, gas-sensor, ultrasonic-sensor",11,2481,69.7
+2088,통신·관제실,mitm,중요 장비 추가,mqtt-broker,"mqtt-broker, router",8,2502,94.7
+2133,영상 감시,mitm,새 알림,blurams-camera,"blurams-camera, yi-camera",2,2141,79.4
+2151,통신·관제실,recon,새 알림,switch,switch,1,2151,66.0
+2173,펌프·보일러실,mitm,중요 장비 추가,steam-sensor,"steam-sensor, accelerometer-sensor, sound-sensor",5,2459,86.7
+2190,출입·출하장,malware,새 알림,motion-sensor,motion-sensor,2,2378,78.7
+2264,전원 관리,recon,새 알림,plug-all-rpb,"plug-all-rpb, plug-all-cameras, plug-mqtt",8,2843,61.0
+2300,탱크 저장,mitm,중요 장비 추가,water-sensor,"water-sensor, soil-sensor",3,2359,85.4
+2319,영상 감시,recon,새 알림,blurams-camera,"blurams-camera, wisenet-camera, geeni-camera",5,2475,63.7
+2343,영상 감시,malware,새 알림,yi-camera,yi-camera,2,2377,81.3
+2373,탱크 저장,mitm,중요 장비 추가,flame-sensor,"flame-sensor, weather-sensor",3,2473,82.7
+2431,통신·관제실,dos,새 알림,mqtt-broker,mqtt-broker,1,2431,89.5
+2520,영상 감시,ddos,새 알림,dekco-camera,"dekco-camera, blurams-camera, yi-camera, geeni-camera, wisenet-camera, myq-camera",16,3107,81.0
+2521,탱크 저장,ddos,새 알림,gas-sensor,"gas-sensor, weather-sensor",2,2524,83.7
+2523,출입·출하장,ddos,새 알림,rfid-sensor,"rfid-sensor, light-sensor, motion-sensor",10,3104,81.0
+2528,영상 감시,dos,새 알림,wisenet-camera,"wisenet-camera, dekco-camera, geeni-camera, yi-camera, myq-camera",10,3081,77.5
+2538,통신·관제실,dos,중요 장비 추가,edge1,edge1,1,2538,93.3
+2538,통신·관제실,dos,중요 장비 추가,router,"router, mqtt-broker",2,2661,89.5
+2541,전원 관리,dos,새 알림,plug-cameras-yi,"plug-cameras-yi, plug-cameras-geeni, plug-all-cameras, plug-cameras-dekco-blurams",7,2675,64.8
+2552,탱크 저장,dos,새 알림,ultrasonic-sensor,"ultrasonic-sensor, soil-sensor",5,2754,77.5
+2594,출입·출하장,dos,새 알림,rfid-sensor,"rfid-sensor, motion-sensor, proximity-collision-sensor, light-sensor",12,3180,77.5
+2597,펌프·보일러실,ddos,새 알림,steam-sensor,"steam-sensor, sound-sensor, accelerometer-sensor",8,3181,87.0
+2603,펌프·보일러실,recon,새 알림,accelerometer-sensor,"accelerometer-sensor, vibration-sensor, sound-sensor",3,3202,63.7
+2614,펌프·보일러실,dos,새 알림,sound-sensor,"sound-sensor, vibration-sensor",4,2778,77.5
+2628,전원 관리,ddos,새 알림,plug-cameras-geeni,"plug-cameras-geeni, plug-all-rpb",4,3180,75.0
+2631,통신·관제실,ddos,새 알림,mqtt-broker,mqtt-broker,1,2631,91.0
+2632,탱크 저장,ddos,중요 장비 추가,flame-sensor,flame-sensor,1,2632,83.7
+2699,탱크 저장,ddos,중요 장비 추가,water-sensor,"water-sensor, flame-sensor, ultrasonic-sensor, weather-sensor, soil-sensor, gas-sensor",14,3179,87.0
+2732,탱크 저장,recon,새 알림,soil-sensor,"soil-sensor, weather-sensor",5,3228,67.0
+2746,출입·출하장,recon,새 알림,rfid-sensor,"rfid-sensor, motion-sensor",3,3230,67.0
+2752,통신·관제실,dos,중요 장비 추가,ap,ap,1,2752,76.5
+2787,전원 관리,malware,새 알림,plug-cameras-yi,plug-cameras-yi,1,2787,69.5
+2789,탱크 저장,dos,중요 장비 추가,gas-sensor,"gas-sensor, weather-sensor, ultrasonic-sensor",5,2892,77.5
+2800,펌프·보일러실,dos,중요 장비 추가,steam-sensor,"steam-sensor, sound-sensor, vibration-sensor, accelerometer-sensor",5,3019,77.5
+2848,통신·관제실,dos,중요 장비 추가,switch,"switch, router",2,3143,82.8
+2874,전원 관리,recon,새 알림,plug-mqtt,"plug-mqtt, plug-proximity, plug-rfid, plug-all-sensors, plug-cameras-yi, plug-all-cameras, plug-vibration, plug-cameras-geeni, plug-cameras-dekco-blurams",12,3227,61.0
+2903,통신·관제실,malware,새 알림,mqtt-broker,mqtt-broker,1,2903,88.7
+2955,통신·관제실,ddos,중요 장비 추가,switch,"switch, mqtt-broker",3,3174,86.3
+2972,탱크 저장,dos,중요 장비 추가,water-sensor,"water-sensor, soil-sensor, weather-sensor",6,3194,83.5
+3013,통신·관제실,malware,중요 장비 추가,router,router,1,3013,86.0
+3142,영상 감시,dos,새 알림,blurams-camera,"blurams-camera, yi-camera, myq-camera",3,3219,77.5
+3188,영상 감시,ddos,새 알림,dekco-camera,dekco-camera,1,3188,66.3
+3207,출입·출하장,ddos,새 알림,motion-sensor,motion-sensor,1,3207,81.0
+3219,탱크 저장,dos,중요 장비 추가,flame-sensor,flame-sensor,1,3219,80.2

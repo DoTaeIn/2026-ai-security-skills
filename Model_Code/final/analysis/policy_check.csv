@@ -1,0 +1,9 @@
+mode,gap_s,critical_cut,sounds,silent_new_devices,silent_new_critical,silent_wrong_type,silent_after_600s
+strict,0,-,467,0,0,0,0
+strict,600,-,61,144,38,10,0
+strict,600,0.8,86,101,0,8,0
+strict,1200,0.8,71,82,0,8,67
+approx,0,-,468,0,0,0,0
+approx,600,-,61,145,38,10,0
+approx,600,0.8,86,102,0,8,0
+approx,1200,0.8,71,83,0,8,67

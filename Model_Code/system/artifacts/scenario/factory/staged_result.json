@@ -1,0 +1,71 @@
+{
+ "policy": {
+  "atk1": 0.95,
+  "atkk": 0.95,
+  "low": 0.15,
+  "strong": 0.99,
+  "kmax": 10
+ },
+ "strict": {
+  "detected": 504,
+  "detect": 0.8414023372287145,
+  "rang": 0.7796327212020033,
+  "non_plug": 0.9635036496350365,
+  "plug": 0.574468085106383,
+  "type_acc": 0.9642857142857143,
+  "in_1s": 0.8591269841269841,
+  "alerts": 511,
+  "sound": 467,
+  "false": 7,
+  "sound_grouped": 86,
+  "sound_critical": 33,
+  "false_sound": 0,
+  "false_by_stage": {
+   "1": 4,
+   "2": 1,
+   "9": 1,
+   "8": 1
+  },
+  "caution_entries": 696,
+  "caution_false": 658,
+  "caution_attacks": 38,
+  "stage_of_detected": {
+   "1": 501,
+   "2": 3
+  },
+  "caution_entries_if_1s_only": 1312
+ },
+ "approx": {
+  "detected": 505,
+  "detect": 0.8430717863105175,
+  "rang": 0.7813021702838063,
+  "non_plug": 0.9635036496350365,
+  "plug": 0.5797872340425532,
+  "type_acc": 0.9643564356435643,
+  "in_1s": 0.8574257425742574,
+  "alerts": 514,
+  "sound": 468,
+  "false": 9,
+  "sound_grouped": 86,
+  "sound_critical": 33,
+  "false_sound": 0,
+  "false_by_stage": {
+   "1": 3,
+   "9": 2,
+   "3": 1,
+   "5": 1,
+   "2": 1,
+   "8": 1
+  },
+  "caution_entries": 50,
+  "caution_false": 18,
+  "caution_attacks": 32,
+  "stage_of_detected": {
+   "1": 499,
+   "2": 3,
+   "3": 2,
+   "7": 1
+  },
+  "caution_entries_if_1s_only": 1312
+ }
+}

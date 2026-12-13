@@ -1,0 +1,9 @@
+﻿device,start,end,n_sec,type,type_first,type_status,p_max,repeat,risk,tier,notify,fold,abs,n90,n99
+blurams-camera,361,395,19,mitm,mitm,확정,0.9949488043785095,0,72.7,높음,목록,0,361,17,1
+geeni-camera,32,32,1,recon,recon,추정,0.9178305864334106,0,47.8,보통,목록,0,32,1,0
+geeni-camera,308,308,1,recon,recon,확정,0.6006797552108765,1,46.3,보통,목록,0,308,0,0
+blurams-camera,689,691,3,recon,recon,확정,0.5407020449638367,0,46.1,보통,목록,0,689,0,0
+router,243,243,1,malware,malware,추정,0.9396253824234009,0,81.1,긴급,목록,2,1678,1,0
+plug-proximity,243,243,1,recon,recon,확정,0.9937416911125183,0,42.9,보통,목록,2,1678,1,1
+geeni-camera,306,306,1,ddos,ddos,추정,0.8077516555786133,0,60.1,높음,목록,4,3171,0,0
+plug-rfid,655,655,1,recon,recon,확정,0.522973358631134,0,35.8,보통,목록,4,3520,0,0

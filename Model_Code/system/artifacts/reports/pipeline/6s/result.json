@@ -1,0 +1,133 @@
+{
+  "k": 6,
+  "feasible": true,
+  "constraints": {
+    "max_benign_block": 0.005,
+    "max_caution": 0.02
+  },
+  "thresholds": {
+    "RECHECK_LOW": 0.02,
+    "ATK_THRESH": 0.7,
+    "BENIGN_SAFE_PROB": 0.6,
+    "STRONG_ATTACK_PROB": 0.8,
+    "PROMOTE_MAX_BENIGN": 0.3,
+    "MIN_TYPE_GAP": 0.15,
+    "MIN_TYPE_PROB": 0.45,
+    "LOW_CONF_TYPES": [
+      "bruteforce",
+      "web"
+    ]
+  },
+  "comparison_block": {
+    "binary@0.5": {
+      "fn_rate": 0.043719896257873286,
+      "attack_caution_rate": 0.0,
+      "attack_block_rate": 0.9562801037421267,
+      "benign_block_rate": 0.007115647236397613,
+      "benign_caution_rate": 0.0,
+      "caution_rate": 0.0,
+      "type_acc_on_attack": 0.970747772181325
+    },
+    "PLAN default": {
+      "fn_rate": 0.03260466839570211,
+      "attack_caution_rate": 0.006298629121896999,
+      "attack_block_rate": 0.9610967024824009,
+      "benign_block_rate": 0.013368791777474305,
+      "benign_caution_rate": 0.012506289082153382,
+      "caution_rate": 0.009794002185438504,
+      "type_acc_on_attack": 0.9693523515805705
+    },
+    "selected": {
+      "fn_rate": 0.032882549092256394,
+      "attack_caution_rate": 0.014820303816228233,
+      "attack_block_rate": 0.9522971470915154,
+      "benign_block_rate": 0.004384388701214692,
+      "benign_caution_rate": 0.023143822324444764,
+      "caution_rate": 0.019507062204055202,
+      "type_acc_on_attack": 0.9715008267678241
+    }
+  },
+  "fold_stability": {
+    "fn_rate": {
+      "mean": 0.03282815882981108,
+      "std": 0.013827585611543907
+    },
+    "attack_caution_rate": {
+      "mean": 0.014532453450533611,
+      "std": 0.003496967314901238
+    },
+    "attack_block_rate": {
+      "mean": 0.9526393877196554,
+      "std": 0.015586906231535828
+    },
+    "benign_block_rate": {
+      "mean": 0.004390089706809054,
+      "std": 0.0008141235471457673
+    },
+    "benign_caution_rate": {
+      "mean": 0.02313635898533469,
+      "std": 0.0023536749123092464
+    },
+    "caution_rate": {
+      "mean": 0.019460177969528102,
+      "std": 0.002069058490865057
+    },
+    "type_acc_on_attack": {
+      "mean": 0.9715486889186113,
+      "std": 0.005921632102696358
+    }
+  },
+  "calibration_block": {
+    "binary_ece": 0.003770195979157046,
+    "binary_brier": 0.019240890968692796,
+    "multi_top1_ece": 0.007386393940264627,
+    "multi_top1_mean_conf": 0.9585008734837509,
+    "multi_top1_acc": 0.9612691731757659
+  },
+  "rows_block": 24709,
+  "scenario": {
+    "selected": {
+      "fn_rate": 0.029980340760157275,
+      "attack_caution_rate": 0.016546526867627784,
+      "attack_block_rate": 0.953473132372215,
+      "benign_block_rate": 0.004944871366521884,
+      "benign_caution_rate": 0.027129969929836285,
+      "caution_rate": 0.022375151805100652,
+      "type_acc_on_attack": 0.9429553264604811
+    },
+    "PLAN default": {
+      "fn_rate": 0.030389908256880736,
+      "attack_caution_rate": 0.005078636959370904,
+      "attack_block_rate": 0.9645314547837484,
+      "benign_block_rate": 0.013431339792849984,
+      "benign_caution_rate": 0.015569662545940529,
+      "caution_rate": 0.010856364773856401,
+      "type_acc_on_attack": 0.9409766454352442
+    },
+    "binary@0.5": {
+      "fn_rate": 0.040137614678899085,
+      "attack_caution_rate": 0.0,
+      "attack_block_rate": 0.9598623853211009,
+      "benign_block_rate": 0.007150016705646509,
+      "benign_caution_rate": 0.0,
+      "caution_rate": 0.0,
+      "type_acc_on_attack": 0.9419696193889743
+    },
+    "fold_std": {
+      "fn_rate": 0.012794207777216626,
+      "attack_caution_rate": 0.006792495438102167,
+      "attack_block_rate": 0.019537075940056155,
+      "benign_block_rate": 0.0015860600589916068,
+      "benign_caution_rate": 0.005937754229239965,
+      "caution_rate": 0.0026490966264527665,
+      "type_acc_on_attack": 0.021424439645912396
+    },
+    "calibration": {
+      "binary_ece": 0.003687839098960534,
+      "binary_brier": 0.01869740983793408,
+      "multi_top1_ece": 0.006793761796636404,
+      "multi_top1_mean_conf": 0.9439770884635484,
+      "multi_top1_acc": 0.9489198837080925
+    }
+  }
+}

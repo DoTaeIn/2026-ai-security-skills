@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DataSense | 보안 경보 읽기 실험</title>
+<style>
+*{box-sizing:border-box}body{background:#eef3f4;color:#153345;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;margin:0}
+main{max-width:1030px;margin:auto;padding:4vh 24px}header{display:flex;justify-content:space-between;align-items:center;margin:0 0 18px;color:#126962;font-weight:bold}section{background:white;padding:clamp(16px,3vw,32px);border-radius:12px;margin-bottom:16px}h1{font-size:clamp(22px,3vw,32px);margin:0 0 10px;line-height:1.25}p{margin:8px 0 16px}button,select,input{font:inherit;padding:9px 15px;border:1px solid #a2b4bf;border-radius:7px;color:inherit;background:white}button{cursor:pointer}button.primary{background:#00655e;color:#fff;border-color:transparent}label{display:block;margin:14px 0}input[type=checkbox]{width:20px;height:20px;vertical-align:middle}input[type=number]{width:120px}table{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:7px 8px;border-bottom:1px solid #d8e4e6}th{background:#e6efef}b.warn{color:#9e391b}small{color:#44616d}.two{display:grid;grid-template-columns:1.35fr 1fr;gap:15px}.two section{padding:16px}.two select{width:100%}button:focus-visible{outline:3px solid orange}.accent{background:#fff1e3}.metric{color:#08655d;font-weight:700}.answer{margin:15px 0}.answer button{margin:4px}.answer button[aria-pressed=true]{color:white;background:#105860}
+@media(max-width:830px){.two{display:block}main{padding:12px}td,th{padding:5px 3px;font-size:14px}}
+</style>
+<main><header><span>DataSense　/　관제 화면 평가</span><button id="quit" hidden>참여 중단</button></header><div id="root"></div></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), root=$('root');
+// Two fabricated, matched incident lists. Each has 10 rows, 4 groups and 6 devices.
+// Risk is an observation for this task, not a measurement of physical danger.
+const cases=[
+ {code:'X',names:['가스','토양','입구','배수','영상','기상'],zones:['저장','출하','감시'],rows:[[0,0,0,79],[2,1,1,53],[1,0,0,48],[4,2,1,65],[5,0,2,61],[3,0,0,81],[2,1,1,67],[1,0,0,58],[4,2,1,92],[5,0,2,62]]},
+ {code:'Y',names:['스팀','진동','후문','화염','주차','온도'],zones:['펌프','입구','외곽'],rows:[[0,0,0,78],[4,2,1,63],[2,1,1,51],[1,0,0,49],[3,0,0,83],[5,0,2,62],[4,2,1,68],[2,1,1,94],[1,0,0,57],[5,0,2,60]]}
+];
+const modes=[['AX','BY'],['BY','AX'],['BX','AY'],['AY','BX']];
+let pid=0,index=0,results=[],order,active=false,interrupted=false,start=0,caseData,first=null,reading=0;
+function welcome(){
+ active=false;results=[];pid=0;first=null;index=0;$('quit').hidden=true;
+ root.innerHTML='<section><h1>경보 목록에서 장비 찾기</h1><p>두 가지 관제 화면을 한 번씩 읽는 약 3분의 수업용 실험입니다. 모든 사건은 실험용 가상 사례입니다. 실제 사고나 개인정보를 사용하지 않습니다.</p><p>화면이 보이면 <b>위험 점수가 가장 높은 장비</b>를 먼저 누르세요. 첫 선택을 바꿀 수 없습니다. 이후 서로 다른 장비 수와 같은 구역·유형에 두 번째로 등장한 중요 장비를 답합니다. 별표(★)는 중요 장비입니다. 위험 점수와 중요도는 다를 수 있습니다.</p><p>참여는 자율입니다. 익명 번호, 화면 순서, 응답, 소요 시간, 탭 이탈 여부와 부담감만 저장합니다. 언제든 중단하면 현재 응답을 지웁니다. 제출할 파일은 직접 내려받아 진행자에게 전달합니다. 자동 전송은 없습니다. 기말 발표용 익명 집계에 사용합니다. 진행자가 안내한 삭제 일정을 확인해 주세요.</p><form id="begin"><label>진행자가 배정한 번호　<input id="pid" type="number" min="1" max="999" required></label><label><input type="checkbox" required> 안내를 읽고 참여 및 익명 결과 활용에 동의합니다.</label><button class="primary">준비하기</button></form></section>';
+ $('begin').onsubmit=e=>{e.preventDefault();pid=Number($('pid').value);order=modes[(pid-1)%4];$('quit').hidden=false;ready()}
+}
+$('quit').onclick=welcome;
+function ready(){
+ active=false;
+ root.innerHTML='<section><h1>과제 '+(index+1)+' / 2</h1><p>먼저 위험 점수가 가장 높은 장비를 고르세요. 화면이 열릴 때부터 시간을 잽니다. 정확하게 선택하는 것이 우선입니다.</p><button id="go" class="primary">경보 목록 열기</button></section>';
+ $('go').onclick=trial
+}
+function trial(){
+ const [mode,code]=order[index];caseData=cases.find(x=>x.code===code);first=null;interrupted=false;
+ const {names,zones,rows}=caseData;
+ const items=rows.map(([d,z,k,r],n)=>({d,z,k,r,name:names[d]+([0,3].includes(d)?' ★':''),clock:'07:'+String(10+n*4).padStart(2,'0'),type:['정찰','DoS','웹'][k]}));
+ let html='';
+ if(mode==='A'){
+ html='<tr><th>시각</th><th>구역</th><th>유형</th><th>장비</th><th>점수</th></tr>'+items.map(a=>'<tr><td>'+a.clock+'</td><td>'+zones[a.z]+'</td><td>'+a.type+'</td><td>'+a.name+'</td><td>'+a.r+'</td></tr>').join('')
+ }else{
+ const groups={};for(const a of items)(groups[a.z+'-'+a.k]??=[]).push(a);
+ const peak=g=>Math.max(...g.map(a=>a.r));
+ html='<tr><th>구역 / 유형</th><th>시간순 장비와 점수</th></tr>'+Object.values(groups).sort((a,b)=>peak(b)-peak(a)).map(g=>'<tr><td>'+zones[g[0].z]+' / '+g[0].type+'</td><td>'+g.map(a=>'<div class="'+([0,3].includes(a.d)?'accent':'')+'">'+a.clock+'　'+a.name+'　'+(a.r===peak(g)?'<b class="metric">'+a.r+'</b>':a.r)+'</div>').join('')+'</td></tr>').join('')
+ }
+ root.innerHTML='<div class="two"><section><b>'+(index+1)+' / 2　'+(mode==='A'?'시간순 사건':'구역·유형별 사건')+'</b><p><small>★ 중요 장비　/　점수 범위 0~100</small></p><table>'+html+'</table></section><section><b>위험 점수가 가장 높은 장비는?</b><div class="answer" id="pick">'+names.map((n,i)=>'<button data-idx="'+i+'">'+n+'</button>').join('')+'</div><div id="more"></div></section></div>';
+ $('pick').onclick=e=>{
+   if(first!==null||e.target.dataset.idx===undefined)return;
+   first=Number(e.target.dataset.idx);reading=Math.round(performance.now()-start);
+   for(const b of $('pick').children){b.disabled=true;b.setAttribute('aria-pressed',String(+b.dataset.idx===first))}
+   const ask=(id,title,options)=>'<label>'+title+'<select id="'+id+'" required><option value="">선택</option>'+options.map((x,j)=>'<option value="'+j+'">'+x+'</option>').join('')+'</select></label>';
+   $('more').innerHTML='<form id="finish">'+ask('count','중복을 제외한 장비 수는?',[3,4,5,6,7,8,9,10])+ask('critical','같은 구역의 정찰 묶음에 두 번째로 등장한 ★ 장비는?',names)+'<button class="primary">답변 확정</button></form>';
+   $('finish').onsubmit=e=>{e.preventDefault();active=false;const row={task:mode+code,top:first,count:3+Number($('count').value),critical:Number($('critical').value),first_ms:reading,task_ms:Math.round(performance.now()-start),interrupted};rate(row)}
+ };
+ window.scrollTo(0,0);start=performance.now();active=true;
+}
+function rate(row){
+ root.innerHTML='<section><h1>방금 화면의 정보량은 얼마나 부담스러웠나요?</h1><p>1은 전혀 부담스럽지 않음, 5는 매우 부담스러움입니다.</p><div class="answer" id="scale">'+[1,2,3,4,5].map(n=>'<button data-rate="'+n+'">'+n+'</button>').join('')+'</div></section>';
+ $('scale').onclick=e=>{if(!e.target.dataset.rate)return;results.push({...row,load:+e.target.dataset.rate});if(++index<2)ready();else done()}
+}
+document.addEventListener('visibilitychange',()=>{if(active&&document.hidden)interrupted=true});
+function done(){
+ $('quit').hidden=true;
+ root.innerHTML='<section><h1>참여해 주셔서 감사합니다.</h1><p>결과를 저장해 진행자에게 전달한 뒤 다음 참가자 버튼을 눌러주세요. 저장하지 않고 닫으면 응답은 사라집니다.</p><button class="primary" id="save">익명 응답 저장</button> <button id="reset">다음 참가자</button></section>';
+ $('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,pid,results})],{type:'application/json'}));a.download='study-'+pid+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+ $('reset').onclick=welcome;
+}
+welcome();
+</script></html>

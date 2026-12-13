@@ -1,0 +1,64 @@
+{
+  "preprocess": {
+    "raw_rows": 227191,
+    "dropped_meta_cols": 17,
+    "n_features": 71,
+    "removed_zero_rows": 78859,
+    "removed_dup_rows": 904,
+    "removed_conflict_rows": 53,
+    "purged_boundary_rows": 1886,
+    "final_rows": 145489
+  },
+  "split_rows": {
+    "train": 104440,
+    "val": 19809,
+    "test": 21240
+  },
+  "binary_1s": {
+    "best_iter": 303,
+    "train": {
+      "precision": 0.9987265202164916,
+      "recall": 0.9692070030895984,
+      "f1": 0.9837453614174463,
+      "f2": 0.9749704742763607,
+      "roc_auc": 0.9979086676235338,
+      "pr_auc": 0.9984903504089008,
+      "fpr_benign": 0.001559116500649632
+    },
+    "val": {
+      "precision": 0.9944614659439076,
+      "recall": 0.9869021167114957,
+      "f1": 0.990667371016024,
+      "f2": 0.9884047786366831,
+      "roc_auc": 0.9985405718531756,
+      "pr_auc": 0.9984561707993339,
+      "fpr_benign": 0.004174809024693551
+    }
+  },
+  "multi_1s": {
+    "best_iter": 556,
+    "classes": [
+      "benign",
+      "bruteforce",
+      "ddos",
+      "dos",
+      "malware",
+      "mitm",
+      "recon",
+      "web"
+    ],
+    "train": {
+      "accuracy": 0.9838759096131751,
+      "balanced_acc": 0.9900924388439747,
+      "macro_f1": 0.9890268136561606,
+      "attack_macro_f1": 0.9899443571092119
+    },
+    "val": {
+      "accuracy": 0.9751123226816094,
+      "balanced_acc": 0.9723734531985426,
+      "macro_f1": 0.9639510721906122,
+      "attack_macro_f1": 0.9608553470004246
+    }
+  },
+  "elapsed_sec": 75.9
+}

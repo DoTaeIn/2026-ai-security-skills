@@ -1,0 +1,370 @@
+{
+  "k": 1,
+  "shape": {
+    "attack": [
+      90391,
+      94
+    ],
+    "benign": [
+      136800,
+      94
+    ],
+    "merged": [
+      227191,
+      94
+    ]
+  },
+  "same_columns": true,
+  "n_numeric_features": 71,
+  "label1_values": {
+    "benign": 136800,
+    "attack": 90391
+  },
+  "label1_vs_source_mismatch": 0,
+  "label2_multi_label1": 0,
+  "label2_counts": {
+    "benign": 136800,
+    "recon": 33648,
+    "dos": 18420,
+    "ddos": 18056,
+    "mitm": 8062,
+    "malware": 7541,
+    "web": 2796,
+    "bruteforce": 1868
+  },
+  "imbalance_ratio_max_min": 73.2,
+  "missing": {
+    "cols_with_nan": 0,
+    "cols_with_inf": 0,
+    "rows_with_any_nan": 0,
+    "total_inf": 0
+  },
+  "constant_numeric_cols": [],
+  "leakage_verdict_counts": {
+    "KEEP": 63,
+    "DROP (meta/identifier)": 16,
+    "REVIEW (host/OS fingerprint)": 8,
+    "DROP (collection artifact)": 1
+  },
+  "benign_devices": [
+    "accelerometer-sensor",
+    "ap",
+    "blurams-camera",
+    "dekco-camera",
+    "edge1",
+    "flame-sensor",
+    "gas-sensor",
+    "geeni-camera",
+    "light-sensor",
+    "motion-sensor",
+    "mqtt-broker",
+    "myq-camera",
+    "plug-all-cameras",
+    "plug-all-rpb",
+    "plug-all-sensors",
+    "plug-cameras-dekco-blurams",
+    "plug-cameras-geeni",
+    "plug-cameras-yi",
+    "plug-edge1",
+    "plug-flame",
+    "plug-motion",
+    "plug-mqtt",
+    "plug-proximity",
+    "plug-rfid",
+    "plug-vibration",
+    "proximity-collision-sensor",
+    "rfid-sensor",
+    "router",
+    "soil-sensor",
+    "sound-sensor",
+    "steam-sensor",
+    "switch",
+    "ultrasonic-sensor",
+    "vibration-sensor",
+    "water-sensor",
+    "weather-sensor",
+    "wisenet-camera",
+    "yi-camera"
+  ],
+  "devices_per_label2": {
+    "benign": 38,
+    "bruteforce": 5,
+    "ddos": 33,
+    "dos": 34,
+    "malware": 9,
+    "mitm": 26,
+    "recon": 38,
+    "web": 1
+  },
+  "window_len_sec_median": 1.0,
+  "label2_time_range": {
+    "benign": {
+      "min": "2025-09-09 14:09",
+      "max": "2025-09-09 15:09"
+    },
+    "bruteforce": {
+      "min": "2025-02-13 20:09",
+      "max": "2025-02-14 18:58"
+    },
+    "ddos": {
+      "min": "2025-01-23 15:20",
+      "max": "2025-02-13 04:38"
+    },
+    "dos": {
+      "min": "2025-01-16 15:58",
+      "max": "2025-02-12 22:05"
+    },
+    "malware": {
+      "min": "2025-06-12 17:07",
+      "max": "2025-06-12 19:11"
+    },
+    "mitm": {
+      "min": "2025-01-27 16:18",
+      "max": "2025-02-25 17:39"
+    },
+    "recon": {
+      "min": "2025-01-15 13:04",
+      "max": "2025-01-16 15:27"
+    },
+    "web": {
+      "min": "2025-01-28 20:00",
+      "max": "2025-02-04 21:43"
+    }
+  },
+  "segments_per_label2": {
+    "benign": {
+      "label_full": 1,
+      "devices": 38,
+      "segments": 38,
+      "rows": 136800,
+      "median_seg_rows": 3600.0,
+      "median_span_min": 60.0,
+      "zero_row_rate": 0.506,
+      "log_nonzero_rate": 0.252
+    },
+    "bruteforce": {
+      "label_full": 8,
+      "devices": 5,
+      "segments": 8,
+      "rows": 1868,
+      "median_seg_rows": 301.0,
+      "median_span_min": 5.0,
+      "zero_row_rate": 0.219,
+      "log_nonzero_rate": 0.0
+    },
+    "ddos": {
+      "label_full": 294,
+      "devices": 33,
+      "segments": 294,
+      "rows": 18056,
+      "median_seg_rows": 61.0,
+      "median_span_min": 1.0,
+      "zero_row_rate": 0.079,
+      "log_nonzero_rate": 0.076
+    },
+    "dos": {
+      "label_full": 320,
+      "devices": 34,
+      "segments": 320,
+      "rows": 18420,
+      "median_seg_rows": 61.0,
+      "median_span_min": 1.0,
+      "zero_row_rate": 0.04,
+      "log_nonzero_rate": 0.031
+    },
+    "malware": {
+      "label_full": 16,
+      "devices": 9,
+      "segments": 46,
+      "rows": 7541,
+      "median_seg_rows": 156.0,
+      "median_span_min": 2.6,
+      "zero_row_rate": 0.046,
+      "log_nonzero_rate": 0.085
+    },
+    "mitm": {
+      "label_full": 60,
+      "devices": 26,
+      "segments": 106,
+      "rows": 8062,
+      "median_seg_rows": 61.0,
+      "median_span_min": 1.0,
+      "zero_row_rate": 0.065,
+      "log_nonzero_rate": 0.236
+    },
+    "recon": {
+      "label_full": 233,
+      "devices": 38,
+      "segments": 566,
+      "rows": 33648,
+      "median_seg_rows": 61.0,
+      "median_span_min": 1.0,
+      "zero_row_rate": 0.173,
+      "log_nonzero_rate": 0.284
+    },
+    "web": {
+      "label_full": 5,
+      "devices": 1,
+      "segments": 5,
+      "rows": 2796,
+      "median_seg_rows": 384.0,
+      "median_span_min": 6.4,
+      "zero_row_rate": 0.142,
+      "log_nonzero_rate": 0.0
+    }
+  },
+  "median_window_step_sec": 1.0,
+  "adjacent_identical_feature_rate": 0.2528,
+  "duplicates": {
+    "exact_dup_rows_excl_time": 78570,
+    "feature_dup_rows (numeric features only)": 79794,
+    "feature_dup_rows_same_label2": 79755,
+    "feature_vectors_with_conflicting_label2": 22,
+    "rows_in_conflicting_vectors": 79131,
+    "all_zero_or_nan_feature_rows": 78859,
+    "nonzero_rows": 148332,
+    "nonzero_feature_dup_rows": 936,
+    "nonzero_conflicting_vectors": 21,
+    "nonzero_rows_in_conflicting_vectors": 272
+  },
+  "feature_dup_rate_by_label2": {
+    "benign": 0.5105,
+    "bruteforce": 0.2184,
+    "ddos": 0.0811,
+    "dos": 0.0407,
+    "malware": 0.0467,
+    "mitm": 0.0831,
+    "recon": 0.1745,
+    "web": 0.1416
+  },
+  "top_conflict_label_pairs": {
+    "benign|ddos|mitm": 4,
+    "ddos|recon": 4,
+    "ddos|dos|malware|recon": 2,
+    "benign|mitm": 2,
+    "dos|malware|recon": 1,
+    "benign|bruteforce|ddos|dos|malware|mitm|recon|web": 1,
+    "benign|ddos|recon": 1,
+    "benign|dos": 1,
+    "benign|recon": 1,
+    "dos|recon": 1
+  },
+  "split_feasibility": {
+    "rows_after_zero_dup_conflict_removal": 147375,
+    "removed_zero_rows": 78859,
+    "block_sec": 30.0,
+    "n_groups": 2711,
+    "cross_split_boundaries_in_same_segment": 2926,
+    "purge_windows_suggested_per_boundary": 1,
+    "table": [
+      {
+        "y": "benign",
+        "train": 49053.0,
+        "val": 8350.0,
+        "test": 9545.0,
+        "train_pct": 73.3,
+        "train_groups": 88.0,
+        "val_pct": 12.5,
+        "val_groups": 15.0,
+        "test_pct": 14.3,
+        "test_groups": 17.0
+      },
+      {
+        "y": "bruteforce",
+        "train": 910.0,
+        "val": 272.0,
+        "test": 277.0,
+        "train_pct": 62.4,
+        "train_groups": 44.0,
+        "val_pct": 18.6,
+        "val_groups": 10.0,
+        "test_pct": 19.0,
+        "test_groups": 12.0
+      },
+      {
+        "y": "ddos",
+        "train": 12053.0,
+        "val": 2400.0,
+        "test": 2125.0,
+        "train_pct": 72.7,
+        "train_groups": 546.0,
+        "val_pct": 14.5,
+        "val_groups": 115.0,
+        "test_pct": 12.8,
+        "test_groups": 100.0
+      },
+      {
+        "y": "dos",
+        "train": 12318.0,
+        "val": 2512.0,
+        "test": 2832.0,
+        "train_pct": 69.7,
+        "train_groups": 557.0,
+        "val_pct": 14.2,
+        "val_groups": 112.0,
+        "test_pct": 16.0,
+        "test_groups": 119.0
+      },
+      {
+        "y": "malware",
+        "train": 5212.0,
+        "val": 1102.0,
+        "test": 868.0,
+        "train_pct": 72.6,
+        "train_groups": 70.0,
+        "val_pct": 15.3,
+        "val_groups": 14.0,
+        "test_pct": 12.1,
+        "test_groups": 11.0
+      },
+      {
+        "y": "mitm",
+        "train": 5441.0,
+        "val": 1023.0,
+        "test": 919.0,
+        "train_pct": 73.7,
+        "train_groups": 143.0,
+        "val_pct": 13.9,
+        "val_groups": 25.0,
+        "test_pct": 12.4,
+        "test_groups": 26.0
+      },
+      {
+        "y": "recon",
+        "train": 18753.0,
+        "val": 4741.0,
+        "test": 4270.0,
+        "train_pct": 67.5,
+        "train_groups": 419.0,
+        "val_pct": 17.1,
+        "val_groups": 91.0,
+        "test_pct": 15.4,
+        "test_groups": 83.0
+      },
+      {
+        "y": "web",
+        "train": 1712.0,
+        "val": 408.0,
+        "test": 279.0,
+        "train_pct": 71.4,
+        "train_groups": 67.0,
+        "val_pct": 17.0,
+        "val_groups": 16.0,
+        "test_pct": 11.6,
+        "test_groups": 11.0
+      },
+      {
+        "y": "TOTAL",
+        "train": 105452.0,
+        "val": 20808.0,
+        "test": 21115.0,
+        "train_pct": 71.6,
+        "train_groups": 1934.0,
+        "val_pct": 14.1,
+        "val_groups": 398.0,
+        "test_pct": 14.3,
+        "test_groups": 379.0
+      }
+    ]
+  }
+}
